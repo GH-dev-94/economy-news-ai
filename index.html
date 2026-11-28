@@ -800,6 +800,29 @@
       display: block;
       overflow: visible;
     }
+    .m-chart-crosshair {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      border-left: 1px dashed rgba(148, 163, 184, 0.55);
+      pointer-events: none;
+      display: none;
+      z-index: 2;
+    }
+    .m-chart-dot {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 2.5px solid #f87171;
+      box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.16);
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      display: none;
+      z-index: 3;
+    }
     .m-label {
       font-size: 0.74rem;
       color: var(--text-muted);
@@ -1575,6 +1598,8 @@
           <div class="m-chart-svg-wrap">
             <svg class="m-chart-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"
                  onmousemove="handleChartHover(event, '${selectedChartKey}')"
+                 onmouseleave="resetChartHover()"
+                 ontouchstart="handleChartHover(event, '${selectedChartKey}')"
                  ontouchmove="handleChartHover(event, '${selectedChartKey}')">
               <defs>
                 <linearGradient id="mChartGrad" x1="0" y1="0" x2="0" y2="1">
@@ -1586,10 +1611,15 @@
               <polyline fill="none" stroke="${lineCol}" stroke-width="2.2" stroke-linejoin="round" points="${polyPts}" />
               <circle cx="${coords[coords.length - 1].x.toFixed(1)}" cy="${coords[coords.length - 1].y.toFixed(1)}" r="3.5" fill="#fff" stroke="${lineCol}" stroke-width="2" />
             </svg>
+            <div id="m-chart-crosshair" class="m-chart-crosshair"></div>
+            <div id="m-chart-dot" class="m-chart-dot" style="border-color:${lineCol};"></div>
           </div>
         </div>
       `;
       panelEl._slicedData = sliced;
+      panelEl._coords = coords;
+      panelEl._chartDims = { w: W, h: H };
+      panelEl._defaultRangeText = `${sliced[0][0]} ~ ${sliced[sliced.length - 1][0]}`;
       panelEl._itemMeta = it;
     }
 
@@ -1603,8 +1633,37 @@
       const ratio = Math.max(0, Math.min(1, (clientX - rect.left) / (rect.width || 1)));
       const idx = Math.round(ratio * (panelEl._slicedData.length - 1));
       const pt = panelEl._slicedData[idx];
+      const coord = panelEl._coords?.[idx];
+      const dims = panelEl._chartDims;
       if (pt) {
         infoEl.innerHTML = `<strong style="color:#fafafa">${pt[0]}</strong> · <strong style="color:#3dd56d">${formatMarketPrice({ ...panelEl._itemMeta, price: pt[1] })}</strong>`;
+      }
+      if (coord && dims) {
+        const lineEl = document.getElementById("m-chart-crosshair");
+        const dotEl = document.getElementById("m-chart-dot");
+        const xPct = (coord.x / dims.w) * 100;
+        const yPct = (coord.y / dims.h) * 100;
+        if (lineEl) {
+          lineEl.style.left = `${xPct.toFixed(3)}%`;
+          lineEl.style.display = "block";
+        }
+        if (dotEl) {
+          dotEl.style.left = `${xPct.toFixed(3)}%`;
+          dotEl.style.top = `${yPct.toFixed(3)}%`;
+          dotEl.style.display = "block";
+        }
+      }
+    };
+
+    window.resetChartHover = function() {
+      const panelEl = document.getElementById("market-chart-panel");
+      const infoEl = document.getElementById("m-chart-hover-info");
+      const lineEl = document.getElementById("m-chart-crosshair");
+      const dotEl = document.getElementById("m-chart-dot");
+      if (lineEl) lineEl.style.display = "none";
+      if (dotEl) dotEl.style.display = "none";
+      if (infoEl && panelEl?._defaultRangeText) {
+        infoEl.textContent = panelEl._defaultRangeText;
       }
     };
 
