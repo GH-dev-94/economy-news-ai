@@ -339,7 +339,7 @@ def run_batch(only=None):
 
 
 def _fetch_market_snapshot(now: datetime) -> dict:
-    """Yahoo Finance 공개 차트 API에서 주요 지수·환율·금리·VIX·BTC 스냅샷 수집(4시간 백업용)."""
+    """Yahoo Finance 공개 차트 API에서 1년치 일봉 + 현재가 스냅샷 수집(4시간 백업 & 차트용)."""
     specs = [
         ("kospi", "^KS11", "코스피", "", 2),
         ("kosdaq", "^KQ11", "코스닥", "", 2),
@@ -353,9 +353,9 @@ def _fetch_market_snapshot(now: datetime) -> dict:
     items = {}
     for key, symbol, label, unit, decimals in specs:
         try:
-            url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?range=5d&interval=1d"
+            url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?range=1y&interval=1d"
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (ZippyMarket/1.0)"})
-            with urllib.request.urlopen(req, timeout=6) as resp:
+            with urllib.request.urlopen(req, timeout=8) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
             result_obj = data["chart"]["result"][0]
             meta = result_obj["meta"]
@@ -363,20 +363,27 @@ def _fetch_market_snapshot(now: datetime) -> dict:
 
             timestamps = result_obj.get("timestamp") or []
             raw_closes = ((result_obj.get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
-            valid_bars = [
-                (timestamps[i] if i < len(timestamps) else 0, float(c))
-                for i, c in enumerate(raw_closes)
-                if isinstance(c, (int, float))
-            ]
+            gmtoff = int(meta.get("gmtoffset") or 0)
+
+            def _local_day(sec: int) -> str:
+                return datetime.fromtimestamp(sec + gmtoff, tz=timezone.utc).strftime("%Y-%m-%d")
+
+            valid_bars = []
+            for i, c in enumerate(raw_closes):
+                if isinstance(c, (int, float)) and i < len(timestamps):
+                    valid_bars.append((timestamps[i], _local_day(int(timestamps[i])), round(float(c), max(2, decimals))))
 
             prev = float(meta.get("previousClose") or meta.get("chartPreviousClose") or price)
             if len(valid_bars) >= 2:
-                gmtoff = int(meta.get("gmtoffset") or 0)
-                def _local_day(sec: int) -> str:
-                    return datetime.fromtimestamp(sec + gmtoff, tz=timezone.utc).strftime("%Y-%m-%d")
                 mkt_day = _local_day(int(meta.get("regularMarketTime") or valid_bars[-1][0]))
-                last_day = _local_day(int(valid_bars[-1][0]))
-                prev = valid_bars[-2][1] if last_day == mkt_day else valid_bars[-1][1]
+                last_day = valid_bars[-1][1]
+                prev = valid_bars[-2][2] if last_day == mkt_day else valid_bars[-1][2]
+
+            # 날짜별 중복 제거 후 [YY-MM-DD, 종가] 컴팩트 배열 저장
+            hist_map = {}
+            for _, d_str, c_val in valid_bars:
+                hist_map[d_str[2:]] = c_val
+            history = [[d, v] for d, v in hist_map.items()]
 
             chg = price - prev
             chg_pct = (chg / prev * 100.0) if prev > 0 else 0.0
@@ -392,6 +399,7 @@ def _fetch_market_snapshot(now: datetime) -> dict:
                 "changePct": chg_pct,
                 "high52w": meta.get("fiftyTwoWeekHigh"),
                 "low52w": meta.get("fiftyTwoWeekLow"),
+                "history": history,
             }
         except Exception:
             continue

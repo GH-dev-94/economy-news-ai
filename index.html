@@ -710,6 +710,95 @@
       border-radius: 9px;
       padding: 0.55rem 0.65rem;
       min-width: 0;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .m-card:hover {
+      border-color: rgba(59, 130, 246, 0.55);
+      background: rgba(59, 130, 246, 0.07);
+    }
+    .m-card.is-active {
+      border-color: var(--accent-blue);
+      background: rgba(59, 130, 246, 0.14);
+    }
+    .m-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.3rem;
+    }
+    .m-spark {
+      width: 44px;
+      height: 18px;
+      flex-shrink: 0;
+      display: block;
+    }
+    /* 📈 확대 상세 시장 지표 차트 패널 */
+    .m-chart-panel {
+      margin-top: 0.75rem;
+      padding: 0.85rem 0.95rem;
+      background: rgba(11, 14, 20, 0.85);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      border-radius: 10px;
+    }
+    .m-chart-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.55rem;
+    }
+    .m-chart-title {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+    .m-chart-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    .m-period-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.2rem 0.48rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .m-period-btn.active {
+      background: var(--accent-blue);
+      border-color: var(--accent-blue);
+      color: #fff;
+    }
+    .m-chart-stats {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      margin-bottom: 0.4rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .m-chart-svg-wrap {
+      width: 100%;
+      position: relative;
+    }
+    .m-chart-svg {
+      width: 100%;
+      height: 150px;
+      display: block;
+      overflow: visible;
     }
     .m-label {
       font-size: 0.74rem;
@@ -1059,6 +1148,7 @@
         </div>
       </div>
       <div class="market-grid" id="market-grid"></div>
+      <div id="market-chart-panel" style="display:none;"></div>
       <div class="market-thermo" id="market-thermo"></div>
     </section>
 
@@ -1363,6 +1453,9 @@
     const LIVE_MARKET_API_URL = "https://economy-news-ai.vercel.app/api/market"; // 1분 CDN 캐시 실시간 시세 API
     const MARKET_ORDER = ["kospi", "kosdaq", "nasdaq", "sp500", "usdkrw", "us10y", "vix", "btc"];
     let currentMarketState = null;
+    const marketHistoryStore = {}; // GitHub 4시간 스냅샷에서 받은 1년치 일봉 [YY-MM-DD, close] 보관
+    let selectedChartKey = null;
+    let selectedChartPeriod = "1m"; // 1m | 3m | 6m | 1y
 
     function formatMarketPrice(item) {
       const val = Number(item.price || 0);
@@ -1377,8 +1470,151 @@
       return formatted;
     }
 
+    function buildSparklineSvg(historyArr) {
+      if (!Array.isArray(historyArr) || historyArr.length < 2) return "";
+      const pts = historyArr.slice(-22); // 최근 약 1개월(22거래일)
+      const vals = pts.map(p => Number(p[1]));
+      const minV = Math.min(...vals);
+      const maxV = Math.max(...vals);
+      const span = maxV - minV || 1;
+      const w = 44, h = 18, pad = 2;
+      const coords = vals.map((v, i) => {
+        const x = (i / (vals.length - 1)) * w;
+        const y = h - pad - ((v - minV) / span) * (h - pad * 2);
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      }).join(" ");
+      const isUp = vals[vals.length - 1] >= vals[0];
+      const stroke = isUp ? "#f87171" : "#60a5fa";
+      return `<svg class="m-spark" viewBox="0 0 ${w} ${h}" aria-hidden="true"><polyline fill="none" stroke="${stroke}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="${coords}" /></svg>`;
+    }
+
+    window.selectMarketChart = function(key) {
+      selectedChartKey = selectedChartKey === key ? null : key;
+      if (currentMarketState) renderMarketDashboard(currentMarketState);
+    };
+
+    window.setChartPeriod = function(period) {
+      selectedChartPeriod = period;
+      if (currentMarketState) renderExpandedMarketChart(currentMarketState);
+    };
+
+    function renderExpandedMarketChart(snapshot) {
+      const panelEl = document.getElementById("market-chart-panel");
+      if (!panelEl) return;
+      if (!selectedChartKey || !snapshot?.items?.[selectedChartKey]) {
+        panelEl.style.display = "none";
+        panelEl.innerHTML = "";
+        return;
+      }
+      const it = snapshot.items[selectedChartKey];
+      const fullHist = it.history || marketHistoryStore[selectedChartKey] || [];
+      if (fullHist.length < 2) {
+        panelEl.style.display = "block";
+        panelEl.innerHTML = `<div class="m-chart-panel"><div style="font-size:0.82rem; color:var(--text-muted);">차트 데이터를 불러오는 중입니다...</div></div>`;
+        return;
+      }
+
+      const countMap = { "1m": 22, "3m": 65, "6m": 130, "1y": 260 };
+      const sliced = fullHist.slice(-(countMap[selectedChartPeriod] || 22));
+      const vals = sliced.map(p => Number(p[1]));
+      const minV = Math.min(...vals);
+      const maxV = Math.max(...vals);
+      const span = maxV - minV || 1;
+      const startV = vals[0];
+      const endV = vals[vals.length - 1];
+      const pChgPct = startV > 0 ? ((endV - startV) / startV) * 100 : 0;
+      const isUp = pChgPct >= 0;
+      const lineCol = isUp ? "#f87171" : "#60a5fa";
+
+      const W = 560, H = 140, padT = 10, padB = 18;
+      const coords = sliced.map((p, i) => {
+        const x = (i / (sliced.length - 1)) * W;
+        const y = H - padB - ((Number(p[1]) - minV) / span) * (H - padT - padB);
+        return { x, y, d: p[0], v: Number(p[1]) };
+      });
+      const polyPts = coords.map(c => `${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(" ");
+      const areaPts = `0,${H - padB} ${polyPts} ${W},${H - padB}`;
+
+      const fmtVal = (v) => formatMarketPrice({ ...it, price: v });
+      const periods = [
+        { k: "1m", l: "1개월" },
+        { k: "3m", l: "3개월" },
+        { k: "6m", l: "6개월" },
+        { k: "1y", l: "1년" }
+      ];
+
+      panelEl.style.display = "block";
+      panelEl.innerHTML = `
+        <div class="m-chart-panel">
+          <div class="m-chart-head">
+            <div class="m-chart-title">
+              <span>📈 ${escapeHtml(it.label)} 추이</span>
+              <span class="${isUp ? "m-up" : "m-down"}" style="font-size:0.82rem; font-family:ui-monospace,monospace;">
+                ${pChgPct >= 0 ? "+" : ""}${pChgPct.toFixed(2)}%
+              </span>
+            </div>
+            <div class="m-chart-controls">
+              ${periods.map(p => `<button type="button" class="m-period-btn ${selectedChartPeriod === p.k ? "active" : ""}" onclick="setChartPeriod('${p.k}')">${p.l}</button>`).join("")}
+              <button type="button" class="m-period-btn" onclick="selectMarketChart('${selectedChartKey}')" aria-label="차트 닫기">✕</button>
+            </div>
+          </div>
+          <div class="m-chart-stats">
+            <span>최고 <strong style="color:#f87171">${fmtVal(maxV)}</strong> · 최저 <strong style="color:#60a5fa">${fmtVal(minV)}</strong></span>
+            <span id="m-chart-hover-info">${sliced[0][0]} ~ ${sliced[sliced.length - 1][0]}</span>
+          </div>
+          <div class="m-chart-svg-wrap">
+            <svg class="m-chart-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"
+                 onmousemove="handleChartHover(event, '${selectedChartKey}')"
+                 ontouchmove="handleChartHover(event, '${selectedChartKey}')">
+              <defs>
+                <linearGradient id="mChartGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="${lineCol}" stop-opacity="0.32" />
+                  <stop offset="100%" stop-color="${lineCol}" stop-opacity="0.0" />
+                </linearGradient>
+              </defs>
+              <polygon points="${areaPts}" fill="url(#mChartGrad)" />
+              <polyline fill="none" stroke="${lineCol}" stroke-width="2.2" stroke-linejoin="round" points="${polyPts}" />
+              <circle cx="${coords[coords.length - 1].x.toFixed(1)}" cy="${coords[coords.length - 1].y.toFixed(1)}" r="3.5" fill="#fff" stroke="${lineCol}" stroke-width="2" />
+            </svg>
+          </div>
+        </div>
+      `;
+      panelEl._slicedData = sliced;
+      panelEl._itemMeta = it;
+    }
+
+    window.handleChartHover = function(evt, key) {
+      const panelEl = document.getElementById("market-chart-panel");
+      const infoEl = document.getElementById("m-chart-hover-info");
+      if (!panelEl || !infoEl || !panelEl._slicedData) return;
+      const svg = evt.currentTarget;
+      const rect = svg.getBoundingClientRect();
+      const clientX = evt.touches ? evt.touches[0].clientX : evt.clientX;
+      const ratio = Math.max(0, Math.min(1, (clientX - rect.left) / (rect.width || 1)));
+      const idx = Math.round(ratio * (panelEl._slicedData.length - 1));
+      const pt = panelEl._slicedData[idx];
+      if (pt) {
+        infoEl.innerHTML = `<strong style="color:#fafafa">${pt[0]}</strong> · <strong style="color:#3dd56d">${formatMarketPrice({ ...panelEl._itemMeta, price: pt[1] })}</strong>`;
+      }
+    };
+
     function renderMarketDashboard(snapshot) {
       if (!snapshot || !snapshot.items) return;
+      // 1년치 일봉 캐시 보존 및 실시간 현재가 병합
+      const nowKst = new Date(Date.now() + 9 * 3600000).toISOString().slice(2, 10);
+      Object.keys(snapshot.items).forEach(k => {
+        const it = snapshot.items[k];
+        if (Array.isArray(it.history) && it.history.length > 0) {
+          marketHistoryStore[k] = it.history;
+        } else if (marketHistoryStore[k]) {
+          const cloned = marketHistoryStore[k].slice();
+          const last = cloned[cloned.length - 1];
+          if (last && last[0] === nowKst) last[1] = Number(it.price);
+          else cloned.push([nowKst, Number(it.price)]);
+          it.history = cloned;
+        }
+      });
+
       currentMarketState = snapshot;
       const gridEl = document.getElementById("market-grid");
       const thermoEl = document.getElementById("market-thermo");
@@ -1391,15 +1627,20 @@
         const chgPct = Number(it.changePct || 0);
         const cls = chgPct > 0.005 ? "m-up" : chgPct < -0.005 ? "m-down" : "m-flat";
         const arrow = chgPct > 0.005 ? "▲" : chgPct < -0.005 ? "▼" : "•";
+        const sparkHtml = buildSparklineSvg(it.history || marketHistoryStore[key]);
         return `
-          <div class="m-card">
-            <div class="m-label">${escapeHtml(it.label || key)}</div>
+          <div class="m-card ${selectedChartKey === key ? "is-active" : ""}" onclick="selectMarketChart('${key}')" title="터치하여 추이 그래프 보기">
+            <div class="m-card-head">
+              <div class="m-label">${escapeHtml(it.label || key)}</div>
+              ${sparkHtml}
+            </div>
             <div class="m-price">${formatMarketPrice(it)}</div>
             <div class="m-chg ${cls}">${arrow} ${chgPct >= 0 ? "+" : ""}${chgPct.toFixed(2)}%</div>
           </div>
         `;
       }).join("");
       gridEl.innerHTML = cardsHtml;
+      renderExpandedMarketChart(snapshot);
 
       // 시장 온도계 (VIX 공포지수 + 원/달러 52주 위치)
       const vix = snapshot.items.vix;
