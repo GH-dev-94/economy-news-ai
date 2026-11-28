@@ -1470,7 +1470,7 @@
       return formatted;
     }
 
-    function buildSparklineSvg(historyArr) {
+    function buildSparklineSvg(historyArr, changePct) {
       if (!Array.isArray(historyArr) || historyArr.length < 2) return "";
       const pts = historyArr.slice(-22); // 최근 약 1개월(22거래일)
       const vals = pts.map(p => Number(p[1]));
@@ -1483,8 +1483,8 @@
         const y = h - pad - ((v - minV) / span) * (h - pad * 2);
         return `${x.toFixed(1)},${y.toFixed(1)}`;
       }).join(" ");
-      const isUp = vals[vals.length - 1] >= vals[0];
-      const stroke = isUp ? "#f87171" : "#60a5fa";
+      const chg = Number(changePct || 0);
+      const stroke = chg > 0.005 ? "#f87171" : chg < -0.005 ? "#60a5fa" : "#94a3b8";
       return `<svg class="m-spark" viewBox="0 0 ${w} ${h}" aria-hidden="true"><polyline fill="none" stroke="${stroke}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="${coords}" /></svg>`;
     }
 
@@ -1638,7 +1638,7 @@
         const chgPct = Number(it.changePct || 0);
         const cls = chgPct > 0.005 ? "m-up" : chgPct < -0.005 ? "m-down" : "m-flat";
         const arrow = chgPct > 0.005 ? "▲" : chgPct < -0.005 ? "▼" : "•";
-        const sparkHtml = buildSparklineSvg(it.history || marketHistoryStore[key]);
+        const sparkHtml = buildSparklineSvg(it.history || marketHistoryStore[key], chgPct);
         let priceSub = "";
         if (key === "btc" && fxRate > 0) {
           const krwWon = Number(it.price || 0) * fxRate;
@@ -2307,8 +2307,8 @@
       const banner = document.getElementById("pwa-install-banner");
       if (banner) banner.style.display = "none";
       try {
-        sessionStorage.setItem("zippy_pwa_dismissed_session", "1");
       } catch (e) {}
+      sessionStorage.setItem("zippy_pwa_dismissed_session", "1");
     };
   </script>
 </body>
