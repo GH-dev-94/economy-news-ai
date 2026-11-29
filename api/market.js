@@ -73,15 +73,20 @@ async function fetchYahooTicker(spec) {
   };
 }
 
-function isKstWeekendClosed(now = new Date()) {
-  const kst = new Date(now.getTime() + 9 * 3600 * 1000);
-  const day = kst.getUTCDay(); // 0=Sun, 6=Sat
-  const hour = kst.getUTCHours();
-  return (day === 6 && hour >= 7) || day === 0 || (day === 1 && hour < 7);
+function isNyWeekendClosed(now = new Date()) {
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/New_York",
+    weekday: "short",
+    hour: "numeric",
+    hourCycle: "h23"
+  }).formatToParts(now);
+  const weekday = parts.find((p) => p.type === "weekday")?.value;
+  const hour = Number(parts.find((p) => p.type === "hour")?.value);
+  return (weekday === "Fri" && hour >= 17) || weekday === "Sat" || (weekday === "Sun" && hour < 17);
 }
 
 export default async function handler(req, res) {
-  const weekendClosed = isKstWeekendClosed();
+  const weekendClosed = isNyWeekendClosed();
   const sMaxAge = weekendClosed ? 600 : 60;
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "GET, OPTIONS");
