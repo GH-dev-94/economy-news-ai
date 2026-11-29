@@ -1769,9 +1769,22 @@
         const hhmm = isNaN(dt.getTime())
           ? ""
           : dt.toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit" });
-        const modeText = snapshot.source === "vercel-cached-60s" ? "1분 실시간" : "시세 기준";
+        const modeText = snapshot.source === "weekend-btc-live" || isMarketWeekendClosed()
+          ? "주말 휴장 · BTC 실시간"
+          : snapshot.source === "vercel-cached-60s"
+            ? "1분 실시간"
+            : "시세 기준";
         labelEl.textContent = hhmm ? `${hhmm} ${modeText}` : modeText;
       }
+    }
+
+    let hasFetchedLiveMarket = false;
+
+    function isMarketWeekendClosed() {
+      const kst = new Date(Date.now() + 9 * 3600000);
+      const day = kst.getUTCDay(); // 0=일, 6=토
+      const hour = kst.getUTCHours();
+      return (day === 6 && hour >= 7) || day === 0 || (day === 1 && hour < 7);
     }
 
     async function fetchLiveMarket(isManual) {
@@ -1780,13 +1793,16 @@
         if (labelEl) labelEl.textContent = "갱신 중...";
       }
 
-      // 1. Vercel 1분 캐시 API가 설정된 경우 전 종목 실시간 조회
-      if (LIVE_MARKET_API_URL) {
+      const weekendClosed = isMarketWeekendClosed();
+
+      // 1. 평일(또는 최초 1회 / 수동 갱신)에는 Vercel 캐시 API로 전 종목 조회
+      if (LIVE_MARKET_API_URL && (!weekendClosed || isManual || !hasFetchedLiveMarket)) {
         try {
           const res = await fetch(LIVE_MARKET_API_URL, { cache: "no-store" });
           if (res.ok) {
             const data = await res.json();
             if (data && data.items) {
+              hasFetchedLiveMarket = true;
               renderMarketDashboard(data);
               return;
             }
@@ -1794,41 +1810,26 @@
         } catch (e) {}
       }
 
-      // 2. 폴백: CORS 허용 무료 API로 환율(USD/KRW)과 BTC 실시간 보강
-      try {
-        const merged = currentMarketState
-          ? JSON.parse(JSON.stringify(currentMarketState))
-          : { updatedAt: new Date().toISOString(), source: "live-partial", items: {} };
-
-        const [fxRes, btcRes] = await Promise.allSettled([
-          fetch("https://open.er-api.com/v6/latest/USD"),
-          fetch("https://api.coinbase.com/v2/prices/BTC-USD/spot")
-        ]);
-
-        if (fxRes.status === "fulfilled" && fxRes.value.ok) {
-          const fxData = await fxRes.value.json();
-          const krw = fxData?.rates?.KRW;
-          if (krw && merged.items.usdkrw) {
-            const prev = merged.items.usdkrw.prevClose || krw;
-            merged.items.usdkrw.price = krw;
-            merged.items.usdkrw.change = krw - prev;
-            merged.items.usdkrw.changePct = prev > 0 ? ((krw - prev) / prev) * 100 : 0;
+      // 2. 주말 자동 갱신 시에는 서버 호출 없이 코인베이스 무료 API로 비트코인만 갱신
+      if (weekendClosed && currentMarketState?.items?.btc) {
+        try {
+          const btcRes = await fetch("https://api.coinbase.com/v2/prices/BTC-USD/spot");
+          if (btcRes.ok) {
+            const btcData = await btcRes.json();
+            const amt = Number(btcData?.data?.amount);
+            if (amt) {
+              const merged = JSON.parse(JSON.stringify(currentMarketState));
+              const prev = merged.items.btc.prevClose || amt;
+              merged.items.btc.price = amt;
+              merged.items.btc.change = amt - prev;
+              merged.items.btc.changePct = prev > 0 ? ((amt - prev) / prev) * 100 : 0;
+              merged.updatedAt = new Date().toISOString();
+              merged.source = "weekend-btc-live";
+              renderMarketDashboard(merged);
+            }
           }
-        }
-
-        if (btcRes.status === "fulfilled" && btcRes.value.ok) {
-          const btcData = await btcRes.value.json();
-          const amt = Number(btcData?.data?.amount);
-          if (amt && merged.items.btc) {
-            const prev = merged.items.btc.prevClose || amt;
-            merged.items.btc.price = amt;
-            merged.items.btc.change = amt - prev;
-            merged.items.btc.changePct = prev > 0 ? ((amt - prev) / prev) * 100 : 0;
-          }
-        }
-        merged.updatedAt = new Date().toISOString();
-        renderMarketDashboard(merged);
-      } catch (e) {}
+        } catch (e) {}
+      }
     }
 
     // 1분(60초)마다 자동 시세 갱신
@@ -2371,4 +2372,4 @@
     };
   </script>
 </body>
-</html>
+ 기</html>
