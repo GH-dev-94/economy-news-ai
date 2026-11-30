@@ -326,6 +326,9 @@ def run_batch(only=None):
             output["macro_calendar"] = cal
             print(f"-> 경제 일정 {len(cal['events'])}건 갱신 완료")
 
+    print("\n8단계: Kalshi FOMC 예측 확률 · 거시 보조 지표 · 기간별 투자 전략 점검 중...")
+    _update_macro_strategy(output, now, api_key)
+
     output["updated_at"] = now.strftime("%Y-%m-%d %H:%M:%S KST")
 
     with open(DATA_PATH, "w", encoding="utf-8") as f:
@@ -542,6 +545,212 @@ def _fetch_macro_calendar(now: datetime) -> dict:
         "range": {"start": f"{past_start:%Y-%m-%d}", "end": f"{future_end:%Y-%m-%d}"},
         "events": events,
     }
+
+
+def _fetch_kalshi_fomc() -> dict:
+    """Kalshi 공개 예측시장 API에서 가장 가까운 FOMC 회의의 금리 결정 확률 Top 3 조회."""
+    try:
+        url = "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXFEDDECISION&status=open&with_nested_markets=true&limit=20"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (ZippyMarket/1.0)"})
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        events = [e for e in (data.get("events") or []) if e.get("markets")]
+        if not events:
+            return {}
+        events.sort(key=lambda e: min((m.get("close_time") or "9999") for m in e["markets"]))
+        nearest = events[0]
+        label_map = {
+            "Cut >25bps": "50bp+ 인하",
+            "Cut 25bps": "25bp 인하",
+            "Fed maintains rate": "동결",
+            "Hike 25bps": "25bp 인상",
+            "Hike >25bps": "50bp+ 인상",
+        }
+        options = []
+        for m in nearest.get("markets") or []:
+            sub = m.get("yes_sub_title") or ""
+            bid = float(m.get("yes_bid_dollars") or 0)
+            ask = float(m.get("yes_ask_dollars") or 0)
+            last = float(m.get("last_price_dollars") or 0)
+            prob = ((bid + ask) / 2.0) if (bid > 0 or ask > 0) else last
+            pct = round(max(0.0, min(100.0, prob * 100.0)), 1)
+            options.append({
+                "key": m.get("ticker") or sub,
+                "label": label_map.get(sub, sub),
+                "pct": pct,
+            })
+        options.sort(key=lambda x: x["pct"], reverse=True)
+        top3 = options[:3]
+        other_pct = round(max(0.0, 100.0 - sum(o["pct"] for o in top3)), 1)
+        return {
+            "event_ticker": nearest.get("event_ticker", ""),
+            "meeting_title": nearest.get("title", "다음 FOMC 금리 결정"),
+            "top3": top3,
+            "other_pct": other_pct,
+            "source": "Kalshi",
+        }
+    except Exception as e:
+        print(f"[경고] Kalshi FOMC 확률 수집 실패: {e}")
+        return {}
+
+
+def _calc_horizon_deltas(history: list, current_price: float, is_rate: bool = False) -> dict:
+    """일봉 history([[YY-MM-DD, close], ...])에서 1주/1개월/3개월/6개월/1년 변화량 계산."""
+    if not history or current_price <= 0:
+        return {}
+    offsets = {"1w": 5, "1m": 22, "3m": 65, "6m": 130, "1y": 250}
+    res = {}
+    n = len(history)
+    for k, back in offsets.items():
+        idx = max(0, n - 1 - back)
+        base_v = float(history[idx][1] or 0)
+        if base_v > 0:
+            if is_rate:
+                diff = current_price - base_v
+                res[k] = f"{diff:+.2f}%p"
+            else:
+                pct = ((current_price - base_v) / base_v) * 100.0
+                res[k] = f"{pct:+.1f}%"
+    return res
+
+
+def _fetch_macro_aux(now: datetime, core_items: dict) -> dict:
+    """거시경제 투자 전략용 보조 지표(DXY, WTI 유가, 금, 미 국채 2년물, HYG, 10Y-2Y 금리차) 수집."""
+    aux_specs = [
+        ("dxy", "DX-Y.NYB", "달러인덱스", "", 2, False),
+        ("wti", "CL=F", "WTI 유가", "$", 2, False),
+        ("gold", "GC=F", "금 (Gold)", "$", 1, False),
+        ("us2y", "2YY=F", "미 국채 2년", "%", 2, True),
+        ("hyg", "HYG", "하이일드(HYG)", "$", 2, False),
+    ]
+    aux = {}
+    for key, symbol, label, unit, decimals, is_rate in aux_specs:
+        try:
+            url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?range=1y&interval=1d"
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (ZippyMarket/1.0)"})
+            with urllib.request.urlopen(req, timeout=8) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            res_obj = data["chart"]["result"][0]
+            meta = res_obj["meta"]
+            price = float(meta["regularMarketPrice"])
+            ts = res_obj.get("timestamp") or []
+            closes = ((res_obj.get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
+            bars = []
+            for i, c in enumerate(closes):
+                if isinstance(c, (int, float)) and i < len(ts):
+                    d_str = datetime.fromtimestamp(int(ts[i]), tz=timezone.utc).strftime("%y-%m-%d")
+                    bars.append([d_str, round(float(c), max(2, decimals))])
+            deltas = _calc_horizon_deltas(bars, price, is_rate=is_rate)
+            aux[key] = {
+                "key": key,
+                "label": label,
+                "unit": unit,
+                "decimals": decimals,
+                "price": round(price, decimals),
+                "deltas": deltas,
+            }
+        except Exception:
+            continue
+
+    us10y_val = (core_items.get("us10y") or {}).get("price")
+    us2y_val = (aux.get("us2y") or {}).get("price")
+    if isinstance(us10y_val, (int, float)) and isinstance(us2y_val, (int, float)):
+        spread = round(float(us10y_val) - float(us2y_val), 2)
+        aux["spread_10y2y"] = {
+            "key": "spread_10y2y",
+            "label": "10Y-2Y 금리차",
+            "unit": "%p",
+            "decimals": 2,
+            "price": spread,
+            "deltas": {},
+        }
+    return aux
+
+
+def _update_macro_strategy(output: dict, now: datetime, api_key: str):
+    """단기(매일)·중기(매주 월요일)·장기(매월 1일) 주기에 맞춰 거시경제 투자 전략 갱신."""
+    from pipeline import generate_macro_strategy
+
+    existing = output.get("macro_strategy") or {}
+    horizons_existing = existing.get("horizons") or {}
+
+    day_key = f"{now:%Y-%m-%d}"
+    monday_dt = now.date() - timedelta(days=now.weekday())
+    week_key = f"{monday_dt:%Y-%m-%d}"
+    month_key = f"{now:%Y-%m}"
+
+    expected_keys = {"short": day_key, "mid": week_key, "long": month_key}
+    targets = []
+    for tier, exp_key in expected_keys.items():
+        cur = horizons_existing.get(tier) or {}
+        if not cur.get("headline") or cur.get("period_key") != exp_key or cur.get("is_fallback"):
+            targets.append(tier)
+
+    fomc_odds = _fetch_kalshi_fomc() or existing.get("fomc_odds") or {}
+    core_items = (output.get("market_snapshot") or {}).get("items") or {}
+    aux_indicators = _fetch_macro_aux(now, core_items) or existing.get("aux_indicators") or {}
+
+    if not targets:
+        print("-> 거시경제 투자 전략: 단기/중기/장기 모두 최신 상태 유지")
+        existing["fomc_odds"] = fomc_odds
+        existing["aux_indicators"] = aux_indicators
+        output["macro_strategy"] = existing
+        return
+
+    # 정량 근거 요약 생성 (핵심 8개 + 보조 6개)
+    metrics_summary = []
+    for k, is_rate in [("us10y", True), ("vix", False), ("usdkrw", False), ("sp500", False), ("nasdaq", False), ("kospi", False), ("btc", False)]:
+        it = core_items.get(k)
+        if not it:
+            continue
+        d = _calc_horizon_deltas(it.get("history") or [], float(it.get("price") or 0), is_rate=is_rate)
+        d_txt = ", ".join(f"{hk}:{hv}" for hk, hv in d.items())
+        metrics_summary.append(f"{it.get('label', k)}: {it.get('price')}{it.get('unit','')} ({d_txt})")
+    for k, a in aux_indicators.items():
+        d_txt = ", ".join(f"{hk}:{hv}" for hk, hv in (a.get("deltas") or {}).items())
+        metrics_summary.append(f"{a.get('label', k)}: {a.get('price')}{a.get('unit','')}" + (f" ({d_txt})" if d_txt else ""))
+
+    cal_events = (output.get("macro_calendar") or {}).get("events") or []
+    today_date_str = f"{now:%Y-%m-%d}"
+    upcoming_events = [
+        f"{ev.get('date')} {ev.get('region','')} {ev.get('title','')}"
+        for ev in cal_events
+        if str(ev.get("date", "")) >= today_date_str
+    ][:6]
+
+    today_news = ((output.get("today") or {}).get("news") or {})
+    news_themes = []
+    for reg_list in (today_news.get("domestic") or []) + (today_news.get("global") or []):
+        if isinstance(reg_list, dict) and reg_list.get("keyword"):
+            news_themes.append(reg_list["keyword"])
+
+    macro_context = {
+        "fomc_odds": fomc_odds,
+        "metrics_summary": metrics_summary,
+        "upcoming_events": upcoming_events,
+        "news_themes": news_themes[:6],
+    }
+
+    print(f"-> 거시경제 투자 전략 갱신 대상: {targets}")
+    generated = generate_macro_strategy(macro_context, targets, api_key)
+
+    new_horizons = dict(horizons_existing)
+    for tier in targets:
+        if isinstance(generated.get(tier), dict):
+            item = dict(generated[tier])
+            item["period_key"] = expected_keys[tier]
+            item["updated_label"] = f"{now:%m.%d}"
+            new_horizons[tier] = item
+
+    output["macro_strategy"] = {
+        "updatedAt": now.isoformat(),
+        "regime_label": generated.get("regime_label") or existing.get("regime_label") or "거시 국면 점검",
+        "regime_summary": generated.get("regime_summary") or existing.get("regime_summary") or "",
+        "fomc_odds": fomc_odds,
+        "aux_indicators": aux_indicators,
+        "horizons": new_horizons,
+    }
+    print(f"-> 거시경제 투자 전략 저장 완료 (국면: {output['macro_strategy']['regime_label']})")
 
 
 def _sync_static_seo_files(output: dict, now: datetime):

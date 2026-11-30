@@ -992,3 +992,141 @@ def build_newsletter_md(
 
     md += ["---", "_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._"]
     return "\n".join(md)
+
+
+def _build_macro_strategy_fallback(macro_context: dict, targets: list[str]) -> dict:
+    """Gemini 호출 실패 또는 API 키 미설정 시 정량 지표 기반 기본 전략 생성."""
+    fomc = macro_context.get("fomc_odds") or {}
+    top_opt = (fomc.get("top3") or [{}])[0]
+    fomc_txt = (
+        f"다음 FOMC '{top_opt.get('label', '동결')}' 확률 {top_opt.get('pct', 0):.1f}%"
+        if top_opt
+        else "연준 통화정책 불확실성 점검 구간"
+    )
+    metrics = macro_context.get("metrics_summary") or []
+    ev_base = metrics[:2] if metrics else [fomc_txt, "주요 거시 지표 변동성 구간"]
+
+    out = {
+        "regime_label": "거시 지표 점검 국면",
+        "regime_summary": f"{fomc_txt}과 주요 금리·변동성 지표 추세를 함께 점검해야 하는 구간입니다.",
+    }
+    defaults = {
+        "short": {
+            "headline": "단기 주요 지표 발표 전후 변동성 관리 및 분할 대응",
+            "data_evidence": ev_base,
+            "equity_stance": "지표 발표 직전 추격 매수를 자제하고 실적 방어주 중심의 분할 접근 유지",
+            "bond_fx_stance": "단기 금리·환율 급등락에 대비해 단기채 및 달러 자산으로 변동성 완충",
+            "cash_hint": "현금 비중 20~30% 확보로 급락 시 분할 매수 여력 유지",
+            "bull_case": "물가·고용 지표가 예상보다 안정적으로 나올 경우 기술주·성장주 단기 반등 탄력 활용",
+            "bear_case": "금리·환율 동반 급등 시 레버리지 축소 및 현금·단기채 방어 기조 유지",
+            "trigger": "VIX 공포지수 ±15% 급변 또는 미 국채 10년물 ±0.15%p 급등락 시 비중 재점검",
+        },
+        "mid": {
+            "headline": "1~3개월 금리·환율 추세에 맞춘 스타일 균형 배분",
+            "data_evidence": ev_base,
+            "equity_stance": "금리 레벨 부담 구간에서는 밸류에이션 부담이 낮은 현금흐름 우수주 비중 확대",
+            "bond_fx_stance": "장단기 금리차와 달러 인덱스(DXY) 방향에 맞춰 중기채·달러 헤지 병행",
+            "cash_hint": "균형 현금 20% 내외 유지하며 분기 실적·정책 변화 대기",
+            "bull_case": "인플레이션 둔화 및 금리 하향 안정 시 성장주·신흥국 자산 비중 점진 확대",
+            "bear_case": "고금리 장기화 및 신용 스프레드 확대 시 가치주·배당주·달러 자산 중심 방어",
+            "trigger": "미 국채 10년물·2년물 금리차 추세 반전 또는 달러인덱스(DXY) 주요 지지선 이탈 시 재조정",
+        },
+        "long": {
+            "headline": "반기~1년 거시 사이클 기반 핵심 자산 분산 유지",
+            "data_evidence": ev_base,
+            "equity_stance": "단기 노이즈보다 기업 이익 성장과 구조적 산업(AI·전력·헬스케어 등) 장기 분할 적립",
+            "bond_fx_stance": "인플레이션·지정학 헤지용 금(Gold) 및 중장기 국채로 포트폴리오 분산",
+            "cash_hint": "장기 유동성 10~15% 유지로 분기별 리밸런싱 재원 확보",
+            "bull_case": "통화정책 완화 전환 및 경기 연착륙 확인 시 주식·위험자산 비중 상향",
+            "bear_case": "물가 재점화 및 경기 둔화(스태그플레이션) 우려 시 실물·금·현금성 자산 비중 확대",
+            "trigger": "연준 기준금리 기조 전환(인하↔인상) 또는 반기 거시 지표 추세 꺾임 확인 시 리밸런싱",
+        },
+    }
+    for t in targets:
+        if t in defaults:
+            item = dict(defaults[t])
+            item["is_fallback"] = True
+            out[t] = item
+    return out
+
+
+def generate_macro_strategy(
+    macro_context: dict,
+    targets: list[str],
+    api_key: str,
+) -> dict:
+    """정량 거시 지표 + Kalshi FOMC 확률 + 경제 일정을 바탕으로 기간별(short/mid/long) 전략 생성."""
+    if not targets:
+        return {}
+    if not api_key:
+        return _build_macro_strategy_fallback(macro_context, targets)
+
+    tier_desc = {
+        "short": "short (단기 · 일/주 단위: 이번 주 경제지표 발표·단기 변동성·전술적 대응)",
+        "mid": "mid (중기 · 월/분기 단위: 최근 1~3개월 금리·환율·유가·신용 추세 기반 포지션)",
+        "long": "long (장기 · 반기/1년 단위: 금리 사이클·장단기 금리차·인플레/금 기반 자산배분)",
+    }
+    requested_desc = "\n".join(f"- {tier_desc[t]}" for t in targets if t in tier_desc)
+
+    fomc = macro_context.get("fomc_odds") or {}
+    fomc_lines = ", ".join(
+        f"{o['label']} {o['pct']:.1f}%" for o in (fomc.get("top3") or [])
+    ) or "데이터 없음"
+    metrics_block = "\n".join(f"- {m}" for m in (macro_context.get("metrics_summary") or []))
+    cal_block = "\n".join(f"- {c}" for c in (macro_context.get("upcoming_events") or [])) or "- 특이 일정 없음"
+    news_block = "\n".join(f"- {n}" for n in (macro_context.get("news_themes") or [])) or "- 주요 테마 없음"
+
+    prompt = f"""당신은 글로벌 거시경제 및 자산배분 전략가입니다.
+아래의 실제 정량 데이터와 일정, 시장 이슈만을 근거로 한국 개인 투자자가 참고할 수 있는 실질적인 '거시경제 투자 전략'을 JSON으로 작성하세요.
+
+[요청 생성 기간 키]
+{requested_desc}
+
+[Kalshi 예측시장 다음 FOMC 금리 결정 확률 Top 3]
+- 회의: {fomc.get('meeting_title', '다음 FOMC')}
+- 확률: {fomc_lines}
+
+[실제 시장·거시 지표 변화율 (현재값 및 1주·1개월·3개월·6개월·1년 추세)]
+{metrics_block}
+
+[향후 14일 주요 경제 일정]
+{cal_block}
+
+[최근 시장 핵심 이슈]
+{news_block}
+
+[필수 작성 규칙]
+1. "변동성에 유의하세요", "분산 투자하세요" 같은 상투적이고 뻔한 문구 절대 금지.
+2. 반드시 위 수치(금리 %, bp, VIX 수치, FOMC 확률 %, DXY, 유가, 금 등)를 직접 인용해 구체적인 대응 논리를 제시할 것.
+3. 특정 종목 매수/매도 지시가 아니라 자산군·스타일(성장주 vs 가치·배당주, 장기채 vs 단기채, 달러·금·현금 비중) 관점의 객관적 대응 가이드로 작성할 것.
+4. "AI"라는 단어는 출력 텍스트에 절대 포함하지 말 것.
+5. 아래 JSON 스키마만 순수 JSON으로 출력할 것 (요청한 기간 키만 포함).
+
+{{
+  "regime_label": "현재 거시 국면 짧은 뱃지 (15자 이내, 예: 금리 인상 경계 · 변동성 고조)",
+  "regime_summary": "현재 거시경제 국면 핵심 요약 1~2문장",
+  {', '.join(f'''"{t}": {{
+    "headline": "해당 기간 전략 한 줄 핵심 결론 (35자 이내)",
+    "data_evidence": ["실제 수치가 들어간 근거 문장 1", "실제 수치가 들어간 근거 문장 2"],
+    "equity_stance": "주식/위험자산 구체적 대응 (유리한 스타일·섹터 및 진입 속도)",
+    "bond_fx_stance": "채권·환율·금 등 안전/대체자산 구체적 대응",
+    "cash_hint": "적정 현금 비중 범위 및 활용 전략 (예: 20~30% 유지 후 눌림목 분할)",
+    "bull_case": "상방 시나리오: [구체적 지표/조건] 확인 시 → [대응 행동]",
+    "bear_case": "하방 시나리오: [구체적 리스크/조건] 발생 시 → [방어 행동]",
+    "trigger": "전략 수정 기준선: 구체적 수치 경계선 명시 (예: VIX XX 또는 국채 10년 X.X% 돌파 시)"
+  }}''' for t in targets)}
+}}"""
+
+    try:
+        raw = _gemini(prompt, api_key)
+        parsed = _extract_json(raw)
+        if not isinstance(parsed, dict):
+            raise ValueError("JSON root is not dict")
+        # 최소 필드 검증
+        for t in targets:
+            if not isinstance(parsed.get(t), dict) or not parsed[t].get("headline"):
+                raise ValueError(f"Missing tier '{t}' in Gemini response")
+        return parsed
+    except Exception as e:
+        print(f"[경고] 거시경제 투자 전략 Gemini 생성 실패, 폴백 사용: {e}")
+        return _build_macro_strategy_fallback(macro_context, targets)
