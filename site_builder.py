@@ -1341,10 +1341,6 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
 
     body_html = f"""
     <div class="page-head">
-      <div class="meta-line" style="margin-bottom:0.45rem;">
-        <span class="tag">{_html.escape(str(strategy.get("regime_label") or "거시 국면 점검"))}</span>
-        <span>금리 · 물가 · 변동성 기반 기간별 대응 전략</span>
-      </div>
       <h1>📊 거시경제 투자 전략</h1>
       <p>{_html.escape(str(strategy.get("regime_summary") or "현재 거시 지표와 예측시장 확률을 바탕으로 단기·중기·장기 투자 호흡별 대응 전략을 정리했습니다."))}</p>
     </div>
@@ -1357,8 +1353,7 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
         </span>
         <span>예측시장 Kalshi Top 3{f" (기타 {fomc.get('other_pct')}%)" if fomc.get("other_pct") else ""}</span>
       </div>
-      <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.8rem;">{fomc_pills_html or '<span style="color:var(--text-muted);font-size:0.84rem;">데이터 수집 중...</span>'}</div>
-      {f'<div style="display:flex;flex-wrap:wrap;gap:0.45rem;">{aux_chips_html}</div>' if aux_chips_html else ""}
+      <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">{fomc_pills_html or '<span style="color:var(--text-muted);font-size:0.84rem;">데이터 수집 중...</span>'}</div>
     </div>
 
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1rem;padding-bottom:0.75rem;border-bottom:1px solid var(--border);">

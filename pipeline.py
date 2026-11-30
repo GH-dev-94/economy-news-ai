@@ -1018,16 +1018,46 @@ def _build_macro_strategy_fallback(macro_context: dict, targets: list[str]) -> d
         else "연준의 차기 통화정책 방향을 확인해야 하는 구간입니다."
     )
 
-    ev_list = []
-    if isinstance(us10y, (int, float)):
-        ev_list.append(f"미 국채 10년물 금리가 {us10y:.2f}% 수준에 머물러 기업 자금조달 및 밸류에이션 부담이 이어지고 있습니다.")
-    if isinstance(vix, (int, float)):
-        vix_note = "경계 구간" if vix >= 20 else "안정 구간"
-        ev_list.append(f"S&P 500 변동성(VIX)은 {vix:.2f}로 단기 {vix_note}에 위치해 지표 발표 전후 출렁임에 대비가 필요합니다.")
-    if isinstance(dxy, (int, float)) and isinstance(wti, (int, float)):
-        ev_list.append(f"달러인덱스({dxy:.1f})와 WTI 국제유가(${wti:.2f}) 흐름이 향후 물가와 외국인 수급 방향을 가늠하는 핵심 변수입니다.")
-    if not ev_list:
-        ev_list = [fomc_sentence, "주요 채권 금리와 환율 변동성을 함께 점검해야 하는 시점입니다."]
+    trend_map = {r.get("key"): r for r in (macro_context.get("trend_table") or []) if isinstance(r, dict)}
+    upcoming = macro_context.get("upcoming_events") or []
+
+    # 기간별(단기/중기/장기)로 서로 다른 수치 근거 구성
+    short_ev = []
+    if "vix" in trend_map:
+        v = trend_map["vix"]
+        short_ev.append(f"공포지수(VIX)는 현재 {v['price']} (최근 1주 {v['d1w']})로 단기 변동성 경계 구간입니다.")
+    if "us10y" in trend_map:
+        u10 = trend_map["us10y"]
+        short_ev.append(f"미 국채 10년물 금리는 최근 1주일간 {u10['d1w']} 변동하며 {u10['price']} 수준에서 등락하고 있습니다.")
+    if upcoming:
+        short_ev.append(f"다가오는 주요 일정({upcoming[0]}) 전후로 단기 수급 쏠림이 나타날 수 있습니다.")
+    elif not short_ev:
+        short_ev.append(fomc_sentence)
+
+    mid_ev = []
+    if "us10y" in trend_map:
+        u10 = trend_map["us10y"]
+        mid_ev.append(f"미 국채 10년물 금리가 최근 1개월 {u10['d1m']}, 3개월 {u10['d3m']} 움직이며 중기 할인율 부담을 좌우하고 있습니다.")
+    if "dxy" in trend_map:
+        dx = trend_map["dxy"]
+        mid_ev.append(f"달러인덱스는 {dx['price']} (1개월 {dx['d1m']}, 3개월 {dx['d3m']})로 글로벌 자금의 위험자산 선호도를 반영 중입니다.")
+    if "wti" in trend_map:
+        wt = trend_map["wti"]
+        mid_ev.append(f"WTI 국제유가는 {wt['price']} (1개월 {wt['d1m']}, 3개월 {wt['d3m']})로 향후 1~3개월 물가 압력의 선행 신호 역할을 합니다.")
+    if not mid_ev:
+        mid_ev = [fomc_sentence, "최근 1~3개월 금리와 환율 추세 점검이 필요합니다."]
+
+    long_ev = []
+    if "sp500" in trend_map and "kospi" in trend_map:
+        sp5, kp = trend_map["sp500"], trend_map["kospi"]
+        long_ev.append(f"최근 6개월 누적 흐름에서 S&P 500은 {sp5['d6m']}, 코스피는 {kp['d6m']} 변동하며 지역별 수익률 차별화가 나타났습니다.")
+    if "gold" in trend_map:
+        gd = trend_map["gold"]
+        long_ev.append(f"대표 안전자산인 금(Gold)은 현재 {gd['price']} (6개월 {gd['d6m']})로 인플레이션·지정학 헤지 수요를 반영하고 있습니다.")
+    if isinstance(spread, (int, float)):
+        long_ev.append(f"장단기 금리차(10Y-2Y)는 {spread:+.2f}%p로 중장기 경기 사이클과 자산 배분 비율을 가늠하는 기준점입니다.")
+    if not long_ev:
+        long_ev = [fomc_sentence, "반기~1년 단위 경기 사이클과 인플레이션 헤지 비중 점검이 필요합니다."]
 
     spread_txt = f"장단기 금리차(10Y-2Y)는 {spread:+.2f}%p" if isinstance(spread, (int, float)) else "장단기 금리차 흐름"
     out = {
@@ -1046,7 +1076,7 @@ def _build_macro_strategy_fallback(macro_context: dict, targets: list[str]) -> d
                 "고용·물가 발표를 앞두면 기관 투자자들이 포지션을 줄여 장중 등락폭이 커지는 특징이 나타납니다.",
                 "급등락이 반복되는 시기에는 방향을 맞히려 하기보다 2~3회로 나누어 접근하는 편이 안전합니다.",
             ],
-            "data_evidence": ev_list,
+            "data_evidence": short_ev,
             "equity_do": "실적과 현금흐름이 탄탄한 대형 우량주·배당주 위주로 관심 목록을 추리고, 지수가 눌릴 때마다 소액씩 분할 매수하세요.",
             "equity_avoid": "장 초반 급등할 때 따라 붙는 추격 매수나 레버리지(신용·미수) 확대는 지표 발표 한 번에 큰 손실로 이어질 수 있습니다.",
             "bond_fx_do": "금리 변동성이 클 때는 만기가 짧은 단기채나 CMA·파킹통장으로 이자를 챙기고, 일부 달러 자산으로 환율 급등 위험을 완충하세요.",
@@ -1064,7 +1094,7 @@ def _build_macro_strategy_fallback(macro_context: dict, targets: list[str]) -> d
                 f"고금리 환경이 이어지면 적자 테마주보다 당장 이익을 내는 기업으로 자금이 이동하며, {spread_txt}도 경기 체력을 가늠하는 힌트가 됩니다.",
                 "달러와 금리가 동반 강세를 보일 때는 신흥국·중소형주보다 미국 대형주와 달러 자산의 방어력이 높게 나타나는 경향이 있습니다.",
             ],
-            "data_evidence": ev_list,
+            "data_evidence": mid_ev,
             "equity_do": "영업이익률과 현금흐름이 검증된 실적 우량주·배당주를 포트폴리오 중심에 두고, 주도주와 방어주를 절반씩 섞어 분기 변동성을 낮추세요.",
             "equity_avoid": "단기 테마성 급등주나 실적 없이 기대감만으로 오른 고밸류 종목에 비중을 과도하게 싣는 것은 피해야 합니다.",
             "bond_fx_do": "고금리 이자를 꾸준히 쌓을 수 있는 중단기 우량 채권 ETF를 활용하고, 달러 자산 일부 보유로 원화 약세 위험에 대비하세요.",
@@ -1082,7 +1112,7 @@ def _build_macro_strategy_fallback(macro_context: dict, targets: list[str]) -> d
                 "금리 고점 통과 구간은 당장 주가가 답답할 수 있지만, 장기 투자자에게는 우량 자산을 싼 가격에 모아갈 수 있는 시기이기도 합니다.",
                 "서로 다르게 움직이는 자산(주식·채권·금·현금)을 섞어두면 반기 단위 자산 변동폭을 크게 줄일 수 있습니다.",
             ],
-            "data_evidence": ev_list,
+            "data_evidence": long_ev,
             "equity_do": "S&P 500·나스닥·코스피 대표주 등 장기 이익 성장이 이어지는 핵심 지수 및 구조적 성장 산업을 매월 정해진 날짜에 꾸준히 분할 적립하세요.",
             "equity_avoid": "단기 악재 뉴스에 흔들려 장기 보유 중인 우량 자산을 저점에서 한꺼번에 투매하는 실수를 가장 경계해야 합니다.",
             "bond_fx_do": "인플레이션·지정학 헤지용 금(Gold)과 향후 금리 인하 사이클에 시세 차익까지 노릴 수 있는 중장기 국채를 일정 비중 섞어두세요.",
@@ -1153,8 +1183,9 @@ def generate_macro_strategy(
 2. "1w:-0.11%p, 1m:-0.05%p" 같은 raw 나열 문자열은 절대 출력하지 말고, 반드시 사람이 읽기 쉬운 한국어 해석 문장으로 풀어서 쓸 것.
 3. 한국어 조사(은/는/이/가/과/와)가 어색하지 않도록 자연스럽게 작성할 것.
 4. "분산 투자하세요, 변동성에 유의하세요" 같은 뻔한 교과서 문구 금지. 실제 수치와 경제 메커니즘(왜 그런지 → 무엇을 할지 → 무엇을 피할지)을 구체적으로 쓸 것.
-5. "AI"라는 단어는 출력 텍스트에 절대 포함하지 말 것.
-6. 아래 JSON 스키마만 순수 JSON으로 출력할 것 (요청한 기간 키만 포함).
+5. 기간별 차별화 필수: 단기(short)는 최근 1주 변화·다가오는 지표 일정, 중기(mid)는 1~3개월 금리·달러·유가 추세, 장기(long)는 6개월~1년 금리 사이클·금·지수 추세를 인용해 각 기간의 data_evidence와 전략이 중복되지 않게 작성할 것.
+6. "AI"라는 단어는 출력 텍스트에 절대 포함하지 말 것.
+7. 아래 JSON 스키마만 순수 JSON으로 출력할 것 (요청한 기간 키만 포함).
 
 {{
   "regime_label": "현재 거시 국면 짧은 뱃지 (15자 이내, 예: 금리 인상 경계 · 변동성 대비)",
