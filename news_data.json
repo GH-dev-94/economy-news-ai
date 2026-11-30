@@ -5,338 +5,326 @@
     "end_date": "2026-11-30",
     "domestic": {
       "keywords": [
-        "서울 아파트값 하락",
-        "증안펀드 가동 본격화",
-        "생산 소비 투자 감소"
+        "증안펀드 5천피 탈환",
+        "해킹으로 개인정보 유출",
+        "산업생산 트리플 감소"
       ],
       "results": {
-        "서울 아파트값 하락": {
-          "headline": "서울 아파트값 하락세 지속과 주택 공급 지표의 엇갈림",
+        "증안펀드 5천피 탈환": {
+          "headline": "증안펀드 투입에 코스피 5000선 탈환",
           "facts": [
-            "서울 아파트 가격이 하락 추세를 나타내는 가운데 전월세 시장 안정화 유지를 위한 대책 마련 필요성이 커지고 있다.",
-            "10월 서울 주택 착공은 전년 대비 21% 감소하고 분양은 56% 급감한 반면 준공 물량은 22% 늘어 수급 불균형이 발생했다.",
-            "서울 집값 하락과 매매 침체 속에서 경기 지역 아파트를 매수한 서울 거주자 수가 4년 만에 최다 기록을 경신했다.",
-            "고점 대비 46% 하락한 코스피 지수의 하향세와 더불어 부동산 시장도 관망세가 짙어지며 자산 시장 전반이 위축됐다."
+            "코스피 지수가 전 거래일 대비 3%대 급등하며 5000선을 재탈환했다. 뉴욕증시의 반도체 랠리와 정부의 증시 안정 펀드 규모 확대 소식이 투자 심리를 자극했다.",
+            "금융위원회는 기존 10.7조 원 규모의 증시 안정 펀드 자금을 오늘부터 즉시 납입하기로 결정했다. 시장 상황에 따라 펀드 규모를 추가로 확대할 방침이다.",
+            "지수는 개장 직후 2% 넘게 오른 5012로 출발해 장중 상승 폭을 키웠다. 미국 반도체 지수 급등에 따른 국내 대형 IT 종목들의 강세가 지수 견인의 핵심 동력이 됐다.",
+            "증안펀드 조성에 참여하는 증권주와 은행주의 희비가 엇갈렸다. 증시 활성화 기대감에 증권주는 급등했으나, 자금 공여 부담이 부각된 은행주는 상대적으로 주춤한 모습을 보였다."
           ],
           "watch": [
-            "서울 지역 주택 착공·분양실적 추가 추이",
-            "서울 거주자의 경기 외곽 아파트 매수세 지속 여부"
+            "증안펀드 추가 증액 규모 및 시점",
+            "외국인 매수세 지속 여부",
+            "연준 금리 인상 관련 발언"
           ],
           "qna": [
             {
-              "q": "주택 착공과 분양이 급감했는데 준공만 22% 늘어난 기현상의 원인은 무엇인가?",
-              "a": "과거 착공된 물량이 시차를 두고 완공되면서 준공 수치는 늘어났으나, 신규 사업성은 악화되어 착공과 분양이 크게 줄어든 결과이다. 이는 향후 몇 년 뒤 공급 가뭄으로 이어져 전월세 시장 불안 요인으로 작용할 수 있다."
+              "q": "증안펀드 투입이 증권주와 은행주에 상반된 영향을 미치는 이유는 무엇인가?",
+              "a": "증권주는 증시 거래대금 증가와 지수 상승에 따른 수익 개선 기대감이 즉각 반영되지만, 은행주는 펀드 자금을 직접 출연해야 하는 공급 주체로서 단기적인 자금 부담과 배당 재원 감소 우려가 작용하기 때문이다."
             },
             {
-              "q": "서울 거주자의 경기도 아파트 매수량이 4년 만에 최다를 기록한 이유는 무엇인가?",
-              "a": "서울 아파트 진입 장벽과 집값 하락 관망세로 인해 상대적으로 가격 부담이 적은 경기 지역으로 매수 수요가 이동했기 때문이다. 서울 내 매매 거래가 정체되면서 수도권 외곽으로의 실수요 이탈이 심화되는 구조이다."
+              "q": "10.7조 원 규모의 자금 집행이 실제 시장 하방 경직성을 확보하는 데 충분한가?",
+              "a": "과거 사례를 볼 때 증안펀드는 실제 매수 집행액보다 '정부가 시장을 방어한다'는 신호 효과가 더 크며, 이번 10.7조 원은 투매를 진정시키고 기관의 매수 동참을 유도하는 마중물 역할을 할 것으로 분석된다."
             },
             {
-              "q": "아파트값 하락 추세 속에서 전월세 시장 안정에 만전을 기해야 하는 이유는 무엇인가?",
-              "a": "집값 하락 기대감으로 집을 사기보다 임대차 시장에 머무르려는 관망 수요가 전월세 가격을 자극할 수 있기 때문이다. 신규 분양과 착공 감소가 가시화된 상황에서 임대차 수급 불균형이 심화될 우려가 존재한다."
+              "q": "뉴욕증시 훈풍과 증안펀드 효과 중 어느 쪽이 5000선 안착의 핵심 변수인가?",
+              "a": "단기 탈환은 증안펀드라는 정책적 뒷받침이 컸으나, 5000선 안착 여부는 결국 국내 증시 비중이 높은 반도체 업황과 직결된 뉴욕증시 기술주들의 실적 지속성에 달려 있다."
             }
           ]
         },
-        "증안펀드 가동 본격화": {
-          "headline": "10조 원대 증안펀드 캐피탈콜 착수…코스피 반등 기대",
+        "해킹으로 개인정보 유출": {
+          "headline": "공공·금융기관 잇단 해킹에 개인정보 유출 비상",
           "facts": [
-            "금융위원회가 5대 금융지주 및 산업은행 회장을 긴급 소집해 10조 원대 증권시장안정펀드 가동 방안을 논의했다.",
-            "투자관리위원회가 자금 출자를 요청하는 캐피탈콜을 부르며 총 10조 7,600억 원 규모 증안펀드의 본격 가동 절차에 들어갔다.",
-            "금융당국의 긴급 점검회의를 기점으로 증안펀드 실탄 조성이 가속화됨에 따라 코스피 시장의 반등 기대감이 높아졌다.",
-            "증시 변동성이 확대된 상황에서 10조 원 이상의 유동성 공급 채비가 완료되어 증시 하방을 지지할 조치가 마련됐다."
+            "인터넷우체국이 해킹 공격을 받아 등기우편 이용 고객 11만 명 이상의 개인정보가 유출됐다. 우정사업본부는 유출 사실을 확인하고 대응에 나섰다.",
+            "KT스카이라이프에서도 해킹으로 인해 고객 7만 건의 개인정보가 유출되는 사고가 발생했다. 현재 정확한 유출 규모와 경로를 파악하기 위한 조사가 진행 중이다.",
+            "한국거래소 상장공시시스템(KIND)이 악성코드에 감염되어 이용자 138명의 정보가 노출됐다. 미국 SAT 시행기관도 AI를 이용한 해킹 공격에 정보가 노출되는 등 국내외에서 피해가 잇따랐다.",
+            "개인정보보호위원회는 유출 사고가 급증함에 따라 긴급 대응 체계를 가동하고 현장 점검을 강화하기로 했다. 기업들의 보안 관리 실태에 대한 고강도 조사가 예상된다."
           ],
           "watch": [
-            "증안펀드 캐피탈콜 자금의 증시 실제 유입 시점",
-            "5대 금융지주별 출자 집행 속도 및 규모"
+            "KT스카이라이프 최종 유출 규모 발표",
+            "개인정보보호위원회 과징금 부과 여부",
+            "추가 해킹 피해 사례"
           ],
           "qna": [
             {
-              "q": "증안펀드의 '캐피탈콜' 방식은 증시에 어떻게 자금을 공급하는가?",
-              "a": "약정된 전체 펀드 자금을 한 번에 집행하지 않고, 투자관리위원회가 요청할 때마다 참여 기관이 자금을 납입하는 구조이다. 하락장에 맞춰 단계적으로 매수 여력을 투입함으로써 시장 하방 압력을 효과적으로 완화한다."
+              "q": "미국 SAT 사례에서 나타난 AI 이용 해킹 공격은 기존 방식과 어떻게 다른가?",
+              "a": "AI를 활용해 보안 취약점을 실시간으로 찾아내고 대량의 피싱 메일을 정교하게 생성하여 유포함으로써, 기존 보안 시스템의 탐지망을 더 빠르고 지능적으로 우회하는 특징을 보인다."
             },
             {
-              "q": "10조 7,600억 원 규모의 증안펀드가 코스피 반등의 분기점이 될 수 있는가?",
-              "a": "대규모 기관 자금이 지수 대형주에 유입되는 신호를 주어 투매 심리를 진정시키는 효과를 발휘할 수 있다. 다만 글로벌 금리와 대외 악재 등 거시적 요인이 해소되지 않을 경우 반등폭은 제한될 수 있다."
+              "q": "한국거래소와 인터넷우체국 등 공공 성격 기관의 보안망이 뚫린 근본 원인은 무엇인가?",
+              "a": "상장공시시스템이나 우편 서비스처럼 외부 접속이 잦은 접점의 보안 취약점을 노린 악성코드 공격에 노출되었으며, 이는 망 분리나 실시간 모니터링 체계에 허점이 있었음을 시사한다."
             },
             {
-              "q": "금융당국이 5대 금융지주 회장단을 긴급 소집한 정책적 배경은 무엇인가?",
-              "a": "시장 변동성 급증에 대응해 금융권의 신속한 출자 이행 및 자금 집행 공조를 확인하기 위함이다. 민관 합동 대응 태세를 구축해 주시 시장의 신뢰를 회복하고 추가 하락을 막으려는 조치이다."
+              "q": "개인정보 유출 사고 발생 시 기업이 부담해야 할 법적 책임과 보상 범위는 어느 정도인가?",
+              "a": "개인정보보호법에 따라 매출액의 3% 이하에 해당하는 과징금이 부과될 수 있으며, 유출된 정보의 민감도와 기업의 과실 정도에 따라 피해자들에 대한 정신적 손해배상 책임까지 지게 된다."
             }
           ]
         },
-        "생산 소비 투자 감소": {
-          "headline": "10월 생산·소비·투자 '트리플 감소'…경기 둔화 우려",
+        "산업생산 트리플 감소": {
+          "headline": "생산·소비·투자 '트리플 감소'에 경기 침체 우려",
           "facts": [
-            "10월 산업활동동향에서 생산, 소비, 투자가 일제히 줄어들며 두 달 만에 다시 '트리플 감소' 현상이 발생했다.",
-            "10월 서울 주택 착공은 21%, 분양은 56% 줄어 부동산 및 건설 투자 부문에서의 감소세가 뚜렷하게 나타났다.",
-            "미국에서 한국 반도체 팹에 대해 구조적 과잉생산을 지적하는 등 대외 악재가 겹치며 투자가 급감했다.",
-            "집단소송법의 전 산업 확산 움직임으로 인해 기업들의 투자심리가 한층 위축되고 긴장감이 고조됐다."
+            "10월 산업생산과 소비, 투자가 두 달 만에 일제히 하락하는 '트리플 감소'를 기록했다. 특히 산업생산은 1년 만에 최대 폭으로 하락하며 경기 둔화 신호를 보냈다.",
+            "소비 지표는 전월 대비 4.2% 감소하며 6년 3개월 만에 가장 큰 낙폭을 보였다. 고물가와 고금리 여파로 가계의 실질 구매력이 약화되면서 내수 부진이 심화되는 양상이다.",
+            "건설 부문에서도 10월 서울 주택 착공 실적이 21%, 분양은 56% 급감했다. 다만 준공 물량은 22% 늘어났으나 전반적인 투자 심리는 위축된 것으로 나타났다.",
+            "통계청은 이번 지표 하락에 대해 지난달 상승에 따른 기저효과가 일부 반영됐다고 분석했다. 하지만 생산과 소비가 동시에 꺾이면서 향후 경기 회복세에 대한 불확실성이 커졌다."
           ],
           "watch": [
-            "향후 산업활동동향 주요 지표의 반등 여부",
-            "반도체 팹 생산 조정 및 대외 통상 여건 변화"
+            "11월 소비 지표 반등 여부",
+            "정부의 내수 활성화 대책 발표",
+            "연말 쇼핑 시즌 소비 데이터"
           ],
           "qna": [
             {
-              "q": "두 달 만에 재발한 '트리플 감소'의 핵심 원인은 무엇인가?",
-              "a": "내수 소비 둔화와 더불어 주택 착공·분양 급감 등 건설 및 설비 투자가 동시에 위축되었기 때문이다. 여기에 대외 반도체 과잉생산 논란 등이 겹치며 산업 생산 실적까지 하향 곡선을 그렸다."
+              "q": "소비 지표가 6년여 만에 최대 폭으로 감소한 배경에 고금리 외에 어떤 요인이 있는가?",
+              "a": "실질 임금 상승률이 물가 상승률을 따라잡지 못하는 상황에서 월세 비중이 68.6%까지 치솟는 등 주거비 부담이 가중되어 가계의 가처분 소득이 급격히 줄어들었기 때문이다."
             },
             {
-              "q": "미국의 반도체 팹 과잉생산 지적이 국내 산업 투자에 어떤 영향을 미쳤는가?",
-              "a": "글로벌 반도체 수요 공급에 대한 불확실성이 커지면서 국내 주요 기업의 설비 투자 결정이 보수적으로 돌아섰다. 그 결과 10월 전체 투자 지표 감소로 이어지는 악순환을 유발했다."
+              "q": "주택 착공과 분양이 급감한 상황에서 준공 물량만 늘어난 현상을 어떻게 해석해야 하는가?",
+              "a": "과거 호황기에 착공했던 물량들이 완공 시점에 도달해 일시적으로 준공 수치는 늘었으나, 향후 공급을 결정하는 착공과 분양이 급감했다는 것은 건설 경기의 장기 침체 가능성을 시사한다."
             },
             {
-              "q": "집단소송법 확산 우려가 기업 투자 축소로 이어지는 경로는 무엇인가?",
-              "a": "소송 리스크가 전 산업 영역으로 넓어지면 기업의 법적 분쟁 비용과 경영 불확실성이 급격히 증대된다. 위험 부담이 커진 기업들이 신규 설비 투자와 공격적인 자본 집행을 미루게 만든다."
+              "q": "기저효과를 제외하더라도 산업생산이 1년 만에 최대 폭으로 하락한 점이 시사하는 바는 무엇인가?",
+              "a": "반도체 등 주력 산업의 생산 조정이 시작되었거나 글로벌 수요 둔화가 국내 제조 현장에 본격적으로 반영되기 시작했다는 신호로, 경기 정점을 지나 하강 국면에 진입했을 위험이 크다."
             }
           ]
         }
       },
       "news": {
-        "서울 아파트값 하락": [
+        "증안펀드 5천피 탈환": [
           {
-            "title": "[사설]서울 아파트값 하락 추세, 전월세 안정에도 만전 기해야 - 경향신문",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZlNMUGQ3WEpMWXItZGhfdDNxdUxRRTJyRjVfbnVzSlVoNEU3eE1oZ0dyOWdxWkswOHhJd1VZSV9ET1Y0dkNPRFlMdjZ1Z0FXTXI0RUVtSmVxd9IBX0FVX3lxTE5SMUhLbk8wbmdvemw1eWtQQ0s3czl6dnI1UXdfRE15ZlN1eU1SbnBZaE84U2gxb1FvV0xoblNFclFYMFVrX093VTFpNHZUM0diTHh4TjFTQUJ4MThPb193?oc=5",
-            "source": "경향신문",
-            "published": "11-29 19:05",
-            "snippet": "[사설]서울 아파트값 하락 추세, 전월세 안정에도 만전 기해야 경향신문 稅 부담에, 상위50개 아파트 46개월래 최대폭 하락 동아일보 잠실5단지 연중 최저가…꺾인 강남, 전셋값 급등이 변수 뉴스1 강남 이어 한강벨트 아파트도 하락세 시작됐나 뉴시스 [부동산 손품노트] 변곡점 맞은 서울 집값 … 실거래에서 답 찾아라 매일경제"
-          },
-          {
-            "title": "10월 서울 주택 착공 21%·분양 56% 감소…준공 22% 늘어 - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82bmtNR0hxSzZVVmttTFFybDA5a1AxSGc5ZFhTcXVnX1c1WGc4VjNmYTFVZlB4ZEJJLXBXUmZzcXY3aDY3TXJLM09UNnFtUU5MOWNJZklmS0hZMHRhTndOdmtaYWNHUjFfa3V6czFHSFY?oc=5",
-            "source": "연합인포맥스",
-            "published": "11-30 06:00",
-            "snippet": "10월 서울 주택 착공 21%·분양 56% 감소…준공 22% 늘어 연합인포맥스 10월까지 수도권 주택 착공 11만 가구…정부 목표치의 41% KBS 뉴스 서울 인허가 44% 늘었는데 준공은 15% 감소…공급 속도 관건 조선일보 10월 전국 미분양 2.2% 증가…악성 미분양 2.7만 가구 뉴스핌 서울 아파트 매매 1년 새 62% 급감…지방 미분양 다시 5만호대 부산파이낸셜뉴스"
-          },
-          {
-            "title": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려 - YTN",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XcTNDWW01WjlMXzMyRVJuLTVlS3dNdi1sTGd0dUVuZXFHck9COS1uWnFGeEFhM05KRzFfNnFoX1dnYTNibEd6SHg4NDVEUERTYjRCRktjNjE0Z0ZmTnc?oc=5",
-            "source": "YTN",
-            "published": "11-29 08:01",
-            "snippet": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려 YTN Google 뉴스에서 헤드라인 및 의견 더보기"
-          },
-          {
-            "title": "경기 아파트 매수한 서울 거주자, 4년 만에 최다 - 조선일보",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYmQ4VUhzakY2M05BZjhJZVNJWE1aRUJtNmtfVF80TEp1NHdfVkY0YU55ZGQ4alZWc0pJZXRIbks2Q193NHlibUlfOFlUcERZYWJhc0dnVGpIVkRKcm9HV0xpQWlUcy1Cd21ySVVoNXZERVlURUJ1WU9HOFRiMG5MOFFzNGptU2I3?oc=5",
-            "source": "조선일보",
-            "published": "11-30 00:36",
-            "snippet": "경기 아파트 매수한 서울 거주자, 4년 만에 최다 조선일보 서울 아파트 규제 강화에 ‘탈서울’…경기 매수 비중 4년 만에 최고 브릿지경제 [속보]집값 치솟는데 꽉 막힌 대출…결국 '탈서울' 한경매거진 서울 집값·대출 규제에 경기로 눈 돌린다…'탈서울' 매수 4년 만에 최대 아시아경제 집값·규제에 밀려… 경기도 경매장서 내 집 찾는 서울사람들 파이낸셜뉴스"
-          },
-          {
-            "title": "\"코스피, 고점 대비 46% 하락…연말 작은 호재에도 급등 가능\"-상상인 - 한국경제",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZQlhrWkJvbnVHdDVjMWotOHNBNFZWeVd3bThYalFZSXRlLUVXVWl0S2VHbUdiTklBY1VMVDhZai03SU8wM3lXLTNkWDRmQVFRUjdZQXNFelhnUQ?oc=5",
-            "source": "한국경제",
-            "published": "11-30 07:47",
-            "snippet": "\"코스피, 고점 대비 46% 하락…연말 작은 호재에도 급등 가능\"-상상인 한국경제"
-          },
-          {
-            "title": "美 증시 하락에도 월가 낙관론…2027년 S&P500 9,100선 전망 - 제민일보",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDYnVuejJ4cnphX0lFTER5U296WDRDWW1qUlBfTXByTDN4UXVjWjlVakJqVnlWNTdFZjZNOFdWenVWTklQRlljQ1Y3TDBxZGI2b1FETEYycEp3WENsQ015OXdGQjA0UQ?oc=5",
-            "source": "제민일보",
-            "published": "11-29 23:37",
-            "snippet": "美 증시 하락에도 월가 낙관론…2027년 S&P500 9,100선 전망 제민일보"
-          }
-        ],
-        "증안펀드 가동 본격화": [
-          {
-            "title": "'캐피탈콜' 부른 투자관리委…증안펀드 가동 '본격화' - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90c1VybldEN1BuT0JOOTNSamJjR044WXFrczJ2SXQ4cVZMN2ozc2JNWGo4T1g5enlBQzh0SjRqQ3lTenpiWnFQazZzTlNlRkFady1kaThzTWlxZ2pTdGxPeFhNOGdDWTlFakV4SWJXQ0g?oc=5",
-            "source": "연합인포맥스",
-            "published": "11-29 20:41",
-            "snippet": "'캐피탈콜' 부른 투자관리委…증안펀드 가동 '본격화' 연합인포맥스 증안펀드 최대 40조까지 몸집 키우나 조선일보 증안펀드 가동할까…금융위, 오늘 시장안정 긴급회의 개최 경향신문 10조원대 증안펀드 자금 납입키로…발동요건도 재논의 연합뉴스 '20조 확대' 탄력받은 증안펀드…적정 규모 우려 더 커진다 연합인포맥스"
-          },
-          {
-            "title": "[마켓뷰] 증안펀드 가동 기대감…코스피, 상승세 이어갈까 - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYcXpXOG9YUFhHUjNNY1Jha0J0V2xSaDF2RkJXVEZiUmdWRFZ0cVlia1ZUU3dFb0tZb3gtNG5xMU9Ob3hlVS1ib2llZEg2Vy1rRm1NeDI4OEdUS1nSAWBBVV95cUxQTVQ2cG9QZ1k4eGVnYVYwMXIyd2RaMU82SnpKbmV5ZmhicHowQnVlVTJfZzdIWFN3VXZoMzF3ZHA5ZmhjUlp1cVd6cHRRb1BTellPNXdrWmlYQTMzUFY5d2s?oc=5",
-            "source": "연합뉴스",
-            "published": "11-30 08:09",
-            "snippet": "[마켓뷰] 증안펀드 가동 기대감…코스피, 상승세 이어갈까 연합뉴스"
-          },
-          {
-            "title": "[속보]금융위, 5대 금융지주·산은 회장 긴급회의… 10조 원대 '증안펀드' 가동 초읽기 - KBC광주방송",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HN0hKckQyVzhDUlBIdmJKd2V4U2s2YjBoNjJoSFhSdGZVRHBsZWwzQlppN0hpOWFlaFhlXzZrN2tpUzhoVTN6a1QzNGJna1RIa1pOM0wwdHNzXzN0NGpCQw?oc=5",
-            "source": "KBC광주방송",
-            "published": "11-30 08:08",
-            "snippet": "[속보]금융위, 5대 금융지주·산은 회장 긴급회의… 10조 원대 '증안펀드' 가동 초읽기 KBC광주방송"
-          },
-          {
-            "title": "10조원대 증안펀드 가동 채비…코스피 반등 이어갈까 - 경북매일",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53S2Z1ZEZsbUZNbHp6dkhZTFhZaTFFWnNnVUN6aVBwUU1pZTBsbzlZWl9NcHhqRXpIdWw3RkJrZVdnZXJpSWVGXy04VUtwb09DVmFMXzFEeUdFdw?oc=5",
-            "source": "경북매일",
-            "published": "11-30 08:14",
-            "snippet": "10조원대 증안펀드 가동 채비…코스피 반등 이어갈까 경북매일"
-          },
-          {
-            "title": "금융위, 오늘 금융권 긴급 점검회의…10조7600억원 증안펀드 가동 초읽기 - 전자신문",
-            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40NnV3cUtLY243Q3NyZ3NvUnhvLXdCdElaYVpKb3dXT09uU2c3S0N3a3VYSzVMM1luMnoybFNGMUIyeFZ2N3pDYWlRZk43dw?oc=5",
-            "source": "전자신문",
-            "published": "11-30 08:33",
-            "snippet": "금융위, 오늘 금융권 긴급 점검회의…10조7600억원 증안펀드 가동 초읽기 전자신문"
-          },
-          {
-            "title": "금융위, 5대 금융지주 회장 소집…증안펀드 가동 방안 논의 - 한국NGO신문",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xVFBjdGVtVlgwNmxHNzc5M25tRUdvMno1OWJIaE5ESk1CblJWUkxjd0dQZmdsaFZuTUJkUFNfcTJOWXdvWWQ1Q3JSMC0xbTVEWUppUG82QXY3eU1KNGduakpRZzdCREQ2?oc=5",
-            "source": "한국NGO신문",
-            "published": "11-30 08:15",
-            "snippet": "금융위, 5대 금융지주 회장 소집…증안펀드 가동 방안 논의 한국NGO신문"
-          }
-        ],
-        "생산 소비 투자 감소": [
-          {
-            "title": "10월 생산·소비·투자 모두 줄어…두 달 만에 다시 ‘트리플 감소’ - KBS 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SWFlncEpZLV8yVlEtMU1kYUtrbW1TTEVlQWh1d3Z1NGxrT1Nxam1GNzYtOWlibjFCb2NXVmVwVXhFQy16Z3RMT244ZWd4aVQzT3VYcDAtOGxrZUhZSERmbHhXSy1kZw?oc=5",
+            "title": "코스피 3%대 급등 ‘5천피 탈환’…증안펀드 규모 확대키로 - KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GN05mOGpMOXhLYVJpTjFnQWtlUDBjdTdkcXNGNzRwdzZzakVsRmZyTWkwem1lamMzLTRhRXdVNUcwczB4TUw1NVlLbDEwa2RzbU9Sb0VBV29hbVE?oc=5",
             "source": "KBS 뉴스",
-            "published": "11-30 08:08",
-            "snippet": "10월 생산·소비·투자 모두 줄어…두 달 만에 다시 ‘트리플 감소’ KBS 뉴스 10월 소비·생산·투자, 두달만에 트리플 감소···소비지표 6년3개월 만에 가장 크게 감소 경향신문 10월 부울경 광공업 생산 모두 증가, 기계장비·자동차 등 견인 부산일보 10월 산업생산 2.1%↓…소비·투자도 동반 감소 동아일보 반도체·자동차 기저효과…10월 생산·소비·투자 ‘트리플 감소’ 한겨레"
+            "published": "11-30 12:10",
+            "snippet": "코스피 3%대 급등 ‘5천피 탈환’…증안펀드 규모 확대키로 KBS 뉴스 [속보] 코스피 급등세에 매수 사이드카 발동 YTN 코스피 4%대 상승…매수 사이드카 발동 연합인포맥스 \"구원투수 온다\" 4거래일만에 5000피 탈환…증안펀드 기대 '솔솔' - 머니투데이 머니투데이 코스피, 4%대 급등…‘매수 사이드카’ 발동 동아일보"
           },
           {
-            "title": "'캐피탈콜' 부른 투자관리委…증안펀드 가동 '본격화' - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90c1VybldEN1BuT0JOOTNSamJjR044WXFrczJ2SXQ4cVZMN2ozc2JNWGo4T1g5enlBQzh0SjRqQ3lTenpiWnFQazZzTlNlRkFady1kaThzTWlxZ2pTdGxPeFhNOGdDWTlFakV4SWJXQ0g?oc=5",
+            "title": "[개장시황] 美 반도체 랠리·증안펀드 기대감…코스피 5000선 탈환 - 뉴스핌",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZNWx1Tlk5cXJLWXlkaENreDJVbWJ0d1k5MkUzb2N6VlgyeFlCYkdNVW56NHBobEluOUJlRVc2UGhyblZKbURZWlRFeUt4a1UtR0dGcXgySl9nZWNr?oc=5",
+            "source": "뉴스핌",
+            "published": "11-30 09:16",
+            "snippet": "[개장시황] 美 반도체 랠리·증안펀드 기대감…코스피 5000선 탈환 뉴스핌"
+          },
+          {
+            "title": "코스피, 증안펀드 기대·뉴욕증시 훈풍에 '5000피' 탈환 - 대전일보",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14el90WW8yQnpIVnVoVkRqZjdQSXo4REZoUjRDM1BHQnFlVU1wUFFQdE9CcGZhakViU0xkbFNmeHV0aUpYanFlSnV5S0haeUFqQ1JObXdpV19vZnRQVWx5QUF4b3N1eGxDR3FVb1VuMNIBc0FVX3lxTE9vZDFvRmdfbXNKNjhZbjdUUzlWRTJHSVRvSktYZUw4U0Zyb2RGY2l4RnpzRzJFTHNiaDBKc19MWm81ZmY4Mng1WmZkbEdnd0ZTMHVqcVdldTM0aTNWT2RaUExWa21rSHRycEQzaDlDTi15UUE?oc=5",
+            "source": "대전일보",
+            "published": "11-30 09:35",
+            "snippet": "코스피, 증안펀드 기대·뉴욕증시 훈풍에 '5000피' 탈환 대전일보"
+          },
+          {
+            "title": "증권·은행 같이 돈대는 증안펀드…증권주 뛰고 은행주 주춤한 이유는 - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RY1l1VngxWmlTUTFqcnExZmNEeGtiZy1UVHlPQVQxOG9NbzVERFVfTTJnMm16YXZuanhuZE4yZmMtWmxrZGtuRmNZdU5GMk1fVVFsOFJiT0s2U2FQVFh5bkpCc2hmMEZlNVFMcF9nb1Y?oc=5",
             "source": "연합인포맥스",
-            "published": "11-29 20:41",
-            "snippet": "'캐피탈콜' 부른 투자관리委…증안펀드 가동 '본격화' 연합인포맥스 증안펀드 최대 40조까지 몸집 키우나 조선일보 증안펀드 가동할까…금융위, 오늘 시장안정 긴급회의 개최 경향신문 10조원대 증안펀드 자금 납입키로…발동요건도 재논의 연합뉴스 '20조 확대' 탄력받은 증안펀드…적정 규모 우려 더 커진다 연합인포맥스"
+            "published": "11-30 09:02",
+            "snippet": "증권·은행 같이 돈대는 증안펀드…증권주 뛰고 은행주 주춤한 이유는 연합인포맥스 증안펀드 10.7조원 오늘부터 납입‥펀드 규모도 키운다 MBC 뉴스 증안펀드 2배 증액 본격화, 금융당국-업계 논의…\"RWA 완화 건의\" - 머니투데이 머니투데이 증시 변동성 확대에 정부, 증시안정펀드 즉시 가동 준비 대한민국 정책브리핑 증안펀드, 오늘부터 자금 납입…규모도 추가 확대키로 [종합] 한국경제"
+          },
+          {
+            "title": "[e마켓오프닝] 코스피 2% 오른 5012 출발···5000선 재탈환 - 시사저널e",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lUVctZFlnLURXRHFLRDExWjkxZTZjSlg1ejBkbmE5YnM2Ni1reWZVNVNSWmZHZm9iSVNGaGIzYlMyV3RERjN6eFNhUmZkY2V5NzE3UzBIbE1ad1ZSY3J5UTMxMGNLSk1HNVRUUXRqWEM1dw?oc=5",
+            "source": "시사저널e",
+            "published": "11-30 09:24",
+            "snippet": "[e마켓오프닝] 코스피 2% 오른 5012 출발···5000선 재탈환 시사저널e"
+          },
+          {
+            "title": "[속보]금융위 “증안펀드 확대하기로”···기존 10.7조원 오늘부터 납입 - 경향신문",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uVElOeWJtRFFZY1NXSjBwakEtSUZFNU5fai1HM0hKRHpSZWpYR0Y5VWdONmVGM3drd3NnZFJ0TmFla3E3ZWxmZEwyelBZd1ZwWHpxTzJKWnU0d9IBX0FVX3lxTE9uSDFMNk5GaFc5TDNFdHFnOE9iNWxOb2RRaXp6a09aN1cwZlJDY2pxVmQyMW5tWWFIYzU0VmhHSDBYcEFZOGUwaVV3THdVRTBWVm94b1Z1ckxxVXV2bHNv?oc=5",
+            "source": "경향신문",
+            "published": "11-30 10:58",
+            "snippet": "[속보]금융위 “증안펀드 확대하기로”···기존 10.7조원 오늘부터 납입 경향신문"
+          }
+        ],
+        "해킹으로 개인정보 유출": [
+          {
+            "title": "미국 SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황 - KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EUnhieXdCY2h5a3pPeUpwNGh1TmN3Wnd2UW1jdjhDS1JKTXF6bnRyYTE2RU1NTHgwRWhlWHRjSG5PY19IQ1FYTTNVbkZpUzhBcHN0Tkl3UmI5M2NzVzZNZmxkMGFlZw?oc=5",
+            "source": "KBS 뉴스",
+            "published": "11-30 05:29",
+            "snippet": "미국 SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황 KBS 뉴스 美SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황 연합뉴스 美 대입시험 기관도 뚫렸다…AI ‘아르텍스’ 활용 사이버 공격 정황 동아일보 College Board 사이버 공격으로 이용자 정보 유출…신규 계정 등록 중단 Investing.com 한국어 “미국판 수능도 뚫렸다”…中 기반 AI 해킹 도구에 개인정보 노출 경기일보"
+          },
+          {
+            "title": "개인정보 유출 급증, 긴급대응·현장 점검 강화 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXNfLUZWTXJrWFhVVVNuY1F4THFzbUlEVEttMzZiazJhMmtZbjRMdm42cTVINmVLd2JURVdsbWQwU00zLUFzOGJZenpuRXJHSTRDTms3VXRqZGV5MlJKNUJiNnFkY2loaHJ3R29SVklyNzJNTG9CNGJvd1FLXzd1S0lDTTc1TERTWklj?oc=5",
+            "source": "대한민국 정책브리핑",
+            "published": "11-30 10:13",
+            "snippet": "개인정보 유출 급증, 긴급대응·현장 점검 강화 - 카드/한컷 | 멀티미디어 대한민국 정책브리핑 안보실, 해킹발 금융범죄 차단 총력…AI 기반 이상거래 감시 강화 제민일보 2026년 ‘개인정보 유출 신고’ 1019건…2025년보다 2.3배 폭증 세계일보 AI 기반 해킹 급증에 유출 사고 2배... 개인정보위, 긴급대응·점검체계 가동 보안뉴스 \"더 뚫릴 것도 없다\"…올해 개인정보 유출 신고만 1019건 '역대급 비상' 한경매거진"
+          },
+          {
+            "title": "인터넷우체국 해킹…등기우편 고객 정보 11만명 이상 유출 - KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ERDQ5WmVzQVlia3dVSWwzQkx6NGNCamNSVy1fM3VhUTdvOGNBemhoLWRwQS1TaExoYk0yOXJNTHg5N1ppdTdRUzhTd3hidTNycXhRZHNEYW8zQ1k?oc=5",
+            "source": "KBS 뉴스",
+            "published": "11-29 07:05",
+            "snippet": "인터넷우체국 해킹…등기우편 고객 정보 11만명 이상 유출 KBS 뉴스 Google 뉴스에서 헤드라인 및 의견 더보기"
+          },
+          {
+            "title": "한국거래소 상장공시시스템 악성코드로 138명 정보 유출 - YTN",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXeGRfVHk2WHE2ZV93ZHJPY2lfUUdMX3JIU0NaaUlsVnhKX2trclhwU2pZd0ZkZ2s3V1AwdkZuVGxxQlFhWC1VREFqbjE3YUNweVprd2hBSTdybGM0NERSd1M1UHN5bXdGcWRrSGkyZFVOVG1kdlE?oc=5",
+            "source": "YTN",
+            "published": "11-30 10:02",
+            "snippet": "한국거래소 상장공시시스템 악성코드로 138명 정보 유출 YTN 한국거래소 상장공시시스템 뚫렸다…138명 이름 등 개인정보 유출 JTBC 금융투자협회에도 해킹 시도 확인…피해 여부 점검중 연합뉴스 한국거래소까지 개인정보 유출…9월 이후 금융권 피해 11만건 넘어 동아일보 한국거래소 공시망 보안 사고…등록 이용자 138명 정보 유출 제민일보"
+          },
+          {
+            "title": "KT스카이라이프, 고객 개인정보 유출... 유출 규모 파악 중 - 보안뉴스",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiODd0MHZnMkV4UXdxX3NzcE44aWtJdGJLSk4tRkZscFVNTENidjBvWktmRTQ4eGZ5cjg1c3dQTDI3alVfWXl2VEY3Ujc4RzY5X1pDR2FFa1l1Z1B3OFlHZ0hjeko2eVFqT05R?oc=5",
+            "source": "보안뉴스",
+            "published": "11-30 12:08",
+            "snippet": "KT스카이라이프, 고객 개인정보 유출... 유출 규모 파악 중 보안뉴스"
+          },
+          {
+            "title": "KT스카이라이프, 해킹으로 고객 개인정보 7만건 유출 - 톱데일리",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kYTRUWXRwbExRSnN4SDhPTVAxYTBfaUNwNlRPNlRyUHBvWnI0RGJaaG1YLV9OdW9oZmlSWUs3TExsa3BZZmU5UEIyNkFUd0U?oc=5",
+            "source": "톱데일리",
+            "published": "11-30 11:41",
+            "snippet": "KT스카이라이프, 해킹으로 고객 개인정보 7만건 유출 톱데일리"
+          }
+        ],
+        "산업생산 트리플 감소": [
+          {
+            "title": "산업생산 1년 만에 최대폭 하락‥소비·투자까지 트리플 감소 - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xZDVmUDVsUXBCVkRvQ0FObGJyWm0xdW5RUWVXRWN2Q1JBUGlBb1oteGhwTjhLSUNiRUVPSXBmU1lBYmhBTllzQy1UVE5qR2R2TlZZaUxrLTVvc2xDUmxVSDNxV0VBcFE3YkNJakQzbzVHMmsz0gF0QVVfeXFMUE9Nbk9wUUhYclYwaVNObklLRldBQkN5R3oydUkzeDRfdGhzN1J2VjZJV29TZnNkQXNFeC1oNkhkOFpkQzdMbmdkUjZ0N2hXUktPTFJiZ29KMEdRSmg0RU54bTd0dklCRDFJVl9LVDA3bFp0czE?oc=5",
+            "source": "MBC 뉴스",
+            "published": "11-30 09:12",
+            "snippet": "산업생산 1년 만에 최대폭 하락‥소비·투자까지 트리플 감소 MBC 뉴스 [속보] 반도체 생산 확 꺾였다…5개월만 최대폭 감소 www.dt.co.kr 10월 생산·소비·투자 '트리플 감소'...\"기저효과 영향\" YTN 2026년 10월 산업활동동향 발표 뉴시스 10월 전남광주 대형소매점 판매 13%↓…대형마트 '휘청' 연합뉴스"
           },
           {
             "title": "10월 서울 주택 착공 21%·분양 56% 감소…준공 22% 늘어 - 연합인포맥스",
             "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82bmtNR0hxSzZVVmttTFFybDA5a1AxSGc5ZFhTcXVnX1c1WGc4VjNmYTFVZlB4ZEJJLXBXUmZzcXY3aDY3TXJLM09UNnFtUU5MOWNJZklmS0hZMHRhTndOdmtaYWNHUjFfa3V6czFHSFY?oc=5",
             "source": "연합인포맥스",
             "published": "11-30 06:00",
-            "snippet": "10월 서울 주택 착공 21%·분양 56% 감소…준공 22% 늘어 연합인포맥스 10월까지 수도권 주택 착공 11만 가구…정부 목표치의 41% KBS 뉴스 서울 인허가 44% 늘었는데 준공은 15% 감소…공급 속도 관건 조선일보 10월 전국 미분양 2.2% 증가…악성 미분양 2.7만 가구 뉴스핌 서울 아파트 매매 1년 새 62% 급감…지방 미분양 다시 5만호대 부산파이낸셜뉴스"
+            "snippet": "10월 서울 주택 착공 21%·분양 56% 감소…준공 22% 늘어 연합인포맥스 서울 인허가 44% 늘었는데 준공은 15% 감소…공급 속도 관건 조선일보 10월까지 수도권 주택 착공 11만 가구…정부 목표치의 41% KBS 뉴스 10월 전국 미분양 2.2% 증가…악성 미분양 2.7만 가구 뉴스핌 10월 서울 주택 거래량 전년대비 ‘반 토막’…아파트는 61% 감소 한겨레"
           },
           {
-            "title": "미국의 광주 반도체 팹 ‘구조적 과잉생산’ 지적에... 李 “예민하게 반응할 필요 있나” - Chosunbiz",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV1hfd2taeTZJZUQ5dEs4bTV6VFk3VTROYTBEZmQ0Uk91UV92LUM0ZUN6dmFYZTU5aG1qSnlyVkNKTzc3a3c0NVJwSkR5d2pRMWlwMms2d0pMY1BQNTQ3ZC1sajFfOHczU2M2MlpiSTBKUUhyMS10bUdDMWh4eDdUeHh5T1VpNGVLYlZMZHVhWG9nWTl2bXFOc2ZR0gGuAUFVX3lxTE5lYzFwZ1NKVi1GTWlZUlc0ZVZuT0NlXzYzaEJTVko2QnpYQTVEaG95QmZfVlRuWVFNRmxyMjlxNmRPYTBmNmtVU2xrS0tBQnRLRVlUcUVNR0JPR1dGS0V2VUp6T0tEcTJqRFlhSWRZRmZwSTZraW0tZFR4OHBGSEtpRW9NS1Z0aEhpWnJTeVl0WkJTcHVpNDFkTkxTQWhPZ3d4anJ3bHUxSFR0OVB0dw?oc=5",
-            "source": "Chosunbiz",
-            "published": "11-29 19:45",
-            "snippet": "미국의 광주 반도체 팹 ‘구조적 과잉생산’ 지적에... 李 “예민하게 반응할 필요 있나” Chosunbiz 미 언론 \"관세, 경제적 자해\"...중국, 무역 전쟁 재개? YTN 美, 반도체 ‘공급과잉’ 근거로 메가프로젝트 거론 KBS 뉴스 '자동차 과잉생산' 미국 주장 물음표…사실과 다른 수치 인용 연합뉴스 李대통령, 美 관세 압박에 \"예민할 필요 없어, 美 국내정치 이해\" 뉴스1"
+            "title": "[11/30 미국금리와 서민경제] 코스피 5,000선 회복…소비 4.2% 감소·월세 비중 68.6%, 살림은 팍팍 - 전국시민의소리",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxcHE0RVE3VmxMZlNIZVh2Wjc5XzYzODBLZTZpa2FVdEpqd3dxWlJNMmwzanZ0U1RZd2x2SWFGaDhiM3ZiN2ZhM0p0WG1lYUQtSndQczZBRW9sdUF6NHdCcVo5ZkpucmNVaWJYZQ?oc=5",
+            "source": "전국시민의소리",
+            "published": "11-30 11:23",
+            "snippet": "[11/30 미국금리와 서민경제] 코스피 5,000선 회복…소비 4.2% 감소·월세 비중 68.6%, 살림은 팍팍 전국시민의소리"
           },
           {
-            "title": "집단소송법 전 산업으로 확산되나…긴장하는 투자자들 - 조선일보",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSnlpY2x1T2J0bmtINTJ0SzNUWXhxUTFCZHZocWV2ZW82VlFMX1JVX29xVmNjbi1icXlHcFA3UjNGOHRJZGZ1Q3JKQVVGclpnanVXdTE0SE91dnk1WS1oWnlHN2hSY3VSVzlQclVkME9QQTg0dWRYa3lFNEVMYTN0N05UQm9QSGZvZ2Zr?oc=5",
-            "source": "조선일보",
-            "published": "11-29 10:15",
-            "snippet": "집단소송법 전 산업으로 확산되나…긴장하는 투자자들 조선일보 쿠팡 개인정보 유출 1년, 여전한 ‘쿠팡 공화국’…그래도 끝까지 책임 추궁하는 시민들 경향신문 손해배상 엎친데 '집단소송' 덮치나… 정보유출 기업들 눈덩이 배상 긴장 매일경제 쿠팡 사태 1년, 과징금이 능사가 아니었다…개인정보 ‘전방위’ 유출 글로벌이코노믹 [쿠팡 유출 1년下] 6247억 과징금, 쿠팡만 '본보기'?…잇단 민·관 사고에 형평성 도마 더팩트"
+            "title": "10월 생산·소비·투자 '트리플 감소'...\"기저효과 영향\" - YTN",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sMDB1MUdoUWpSQ1hFWnZtbG1SMU9rSUZ2N2VGQTN1OU5oekhUWnF5Ylp4Zm43TlZBdUdGSVIwbWNQcUZUU1VSaV9QMnNoS1gxRG91M216WUw3blZJSzRwTFhrOTcxRGJFc1lCdnFubVBXU1ZScXc?oc=5",
+            "source": "YTN",
+            "published": "11-30 10:58",
+            "snippet": "10월 생산·소비·투자 '트리플 감소'...\"기저효과 영향\" YTN"
           },
           {
-            "title": "엔비디아까지 끌어올린 美 증시 반등…AI 투자심리 전환점 되나 - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhYXd3MDh3eFRaWDRoRktRMVI0a0cyTnN1V0p4UzJpZlNCNGlQVVlfWTJRUTBmVHBfWGxzRjdOWFB4QXg3M3VNcE13M0h3U1RCVl81SkpWaEI0R2FzZll5MGJaeUpWV29BTFBBdkxnTHk?oc=5",
-            "source": "연합인포맥스",
-            "published": "11-30 07:39",
-            "snippet": "엔비디아까지 끌어올린 美 증시 반등…AI 투자심리 전환점 되나 연합인포맥스 Google 뉴스에서 헤드라인 및 의견 더보기"
+            "title": "10월 소비·생산·투자, 두달만에 트리플 감소···소비지표 6년3개월 만에 가장 크게 감소 - 경향신문",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoOS1vVVFrMFFoa0FhbE5XQjFlNmFWNGV2RFpCRTgwdVpyR0pVNWRhS3k4bXJWYjJZRDl5ZFFnTjdicGN3QmNTb1hxbXpRUnRPcm5SVGZ4SXRqd9IBX0FVX3lxTE5zZEhwVkNrQ3V0b0VXajJRMGNEOGVndVdxQms0VVlUZFVLSTR3eS1yMDZYZVYtaFcybkJ6aUlMbkwwRHU1XzF1WUZQUUVFNzNIbHBlU0QzeHAtXzY2V2tJ?oc=5",
+            "source": "경향신문",
+            "published": "11-30 08:02",
+            "snippet": "10월 소비·생산·투자, 두달만에 트리플 감소···소비지표 6년3개월 만에 가장 크게 감소 경향신문"
+          },
+          {
+            "title": "10월 산업생산·소비·투자 '트리플 감소'···생산 1년 만에 최대 낙폭 - 서울파이낸스",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rSi12NktlWFF5dzg5ekE1RGRoSXQzZEdQaUVKWTgtQjI4cWI0UWJadGtHWTdHc1M4UnV2dUlCUTlpeFAxLW1zQXliaUkwcTN2Z0lhWHdxQ1dMZldUUXJzSjFtWVZqNkZoM2c?oc=5",
+            "source": "서울파이낸스",
+            "published": "11-30 10:29",
+            "snippet": "10월 산업생산·소비·투자 '트리플 감소'···생산 1년 만에 최대 낙폭 서울파이낸스"
           }
         ]
       },
       "queries": {
-        "서울 아파트값 하락": [
-          "서울 아파트값",
-          "서울 아파트값 87주 연속 상승 원인과 강북권 중저가 아파트 매수세 현황",
-          "서울 아파트값 상승률",
-          "서울 아파트값 추이",
-          "서울 아파트값 상승",
-          "서울 아파트값 평균",
-          "서울 아파트값 순위",
-          "서울 아파트값 86주"
+        "증안펀드 5천피 탈환": [],
+        "해킹으로 개인정보 유출": [
+          "해킹으로 인한 개인정보유출"
         ],
-        "증안펀드 가동 본격화": [
-          "증안펀드 가동"
-        ],
-        "생산 소비 투자 감소": [
-          "생산 소비 그래프",
-          "생산 소비 투자",
-          "생산 소비 분배",
-          "생산 소비",
-          "생산 소비 곡선",
-          "생산 소비자",
-          "생산 소비 폐기",
-          "엔드필드 생산 소비"
-        ]
+        "산업생산 트리플 감소": []
       }
     },
     "global": {
       "keywords": [
         "젠슨 황 의회 청문회",
-        "연준 12월 금리 인상",
+        "미국 고용지표 발표 주목",
         "뉴욕증시 기술주 반등"
       ],
       "results": {
         "젠슨 황 의회 청문회": {
-          "headline": "젠슨 황 미 의회 청문회 출석 앞두고 AI 투자심리 기로",
+          "headline": "젠슨 황 의회 청문회 등판에 AI 투자심리 분수령",
           "facts": [
-            "엔비디아 CEO 젠슨 황의 미 의회 청문회 증언이 예정되면서 AI 기술주 향방을 가를 핵심 시험대가 마련됐다.",
-            "미국 의회 내 대중 매파 의원들이 젠슨 황의 입을 겨누고 있으며 여당 일각에서는 신뢰성 의문을 제기했다.",
-            "미국 고용보고서 발표와 젠슨 황의 의회 증언 결과에 따라 글로벌 증시와 코스피의 연말 흐름이 결정될 전망이다.",
-            "국내 증시에서는 10조 원 규모 증안펀드 가동과 함께 젠슨 황의 의회 발언 수위가 반등의 분수령으로 꼽힌다."
+            "엔비디아 CEO 젠슨 황이 미국 의회 청문회 증언대에 선다. 이번 청문회는 AI 산업의 성장 지속성과 독점 여부를 가늠할 중대 분수령이 될 전망이다.",
+            "월가는 젠슨 황의 입에 주목하며 AI 투자 심리의 향방을 예의주시하고 있다. 청문회 결과에 따라 최근 변동성이 커진 반도체 및 기술주들의 주가 방향성이 결정될 것으로 보인다.",
+            "이번 청문회는 미국 11월 고용보고서 발표와 맞물려 진행되어 시장의 긴장감을 높이고 있다. AI 수익성에 대한 의구심이 제기되는 상황에서 젠슨 황이 내놓을 답변에 관심이 쏠린다.",
+            "국내 증시 전문가들은 젠슨 황의 증언 내용에 따라 12월 코스피 지수의 변동성이 확대될 수 있다고 경고했다. 특히 반도체 비중이 높은 국내 증시 특성상 직접적인 영향권에 들 전망이다."
           ],
           "watch": [
-            "미 의회 청문회 속 젠슨 황의 대중국 반도체 규제 발언",
-            "청문회 직후 엔비디아 및 AI 관련주 주가 변동성"
+            "청문회 내 AI 독점 및 규제 관련 발언",
+            "엔비디아 주가 변동성",
+            "국내 반도체주 수급 변화"
           ],
           "qna": [
             {
-              "q": "미 의회 매파 의원들이 젠슨 황 CEO의 청문회 증언을 벼르는 이유는 무엇인가?",
-              "a": "엔비디아의 대중국 반도체 우회 수출 및 기술 유출 가능성을 엄격히 검증하려는 정치적 의도 때문이다. AI 반도체 선도 기업에 대한 대중 수출 규제 강화를 압박하기 위해 청문회를 소집했다."
+              "q": "미국 의회가 젠슨 황을 소환해 집중적으로 검증하려는 핵심 쟁점은 무엇인가?",
+              "a": "엔비디아의 GPU 시장 독점력이 AI 생태계의 경쟁을 저해하는지 여부와, 천문학적인 AI 투자 비용 대비 실제 산업 현장에서의 생산성 향상 수치가 정당한지를 검증하려 할 것이다."
             },
             {
-              "q": "젠슨 황의 청문회 증언이 한국 코스피 시장에 파급되는 경로는 어떠한가?",
-              "a": "엔비디아의 실적 및 규제 불확실성은 삼성전자, SK하이닉스 등 국내 HBM 반도체 공급망 기업의 투심에 직결된다. 발언 내용에 따라 글로벌 AI 밸류체인 전반의 주가 불확실성이 커질 수 있다."
+              "q": "젠슨 황의 발언이 연준의 금리 결정이나 거시 경제 지표보다 시장에 더 큰 영향을 미칠 수 있는가?",
+              "a": "현재 뉴욕증시 상승의 핵심 동력이 AI 기술주에 집중되어 있어, 젠슨 황의 발언이 AI 산업의 미래 전망을 훼손할 경우 금리 인하 기대감보다 더 큰 투매를 유발할 수 있는 파괴력을 가진다."
             },
             {
-              "q": "AI 투자심리가 반전될 수 있는 청문회 핵심 분기점은 무엇인가?",
-              "a": "대중 규제 속에서도 글로벌 AI 칩 수요가 견고함을 입증하고 청문회 리스크를 원만히 해소하는가에 달렸다. 의회의 강경 기조를 누르고 비전과 실적 정당성을 확보해야 투심 반전이 가능하다."
+              "q": "청문회에서 AI 거품론이 제기될 경우 국내 삼성전자와 SK하이닉스에 미칠 파장은 어느 정도인가?",
+              "a": "엔비디아에 HBM을 공급하는 국내 반도체 기업들은 공급망 밸류체인으로 묶여 있어, 엔비디아의 성장성 둔화 우려가 곧바로 국내 기업의 실적 전망 하향과 외국인 자금 유출로 이어질 수 있다."
             }
           ]
         },
-        "연준 12월 금리 인상": {
-          "headline": "미 연준 12월 금리 인상 가능성 고조에 증시 긴장감 확대",
+        "미국 고용지표 발표 주목": {
+          "headline": "12월 금리 향방 가를 미국 고용보고서 발표 임박",
           "facts": [
-            "견조한 고용과 여전한 물가 상승세를 근거로 미 연준이 12월 기준금리 인상 쪽에 무게를 두고 있다.",
-            "미국 11월 신규 고용이 8만 5,000명으로 전망되며 고용지표 결과가 연준 금리 결정의 최종 변수로 부각됐다.",
-            "연준 미셸 보먼 부의장의 금리 인상 관련 발언과 블랙아웃 진입이 증시 변동성 확대의 요인으로 작용했다.",
-            "연준의 금리 인상이 종료되는 내년 3월 전까지는 증시의 지속적 상승이 어렵다."
+            "미국 연준의 금리 결정에 결정적 역할을 할 11월 고용보고서 발표를 앞두고 글로벌 금융시장이 관망세에 돌입했다. 고용 시장의 냉각 여부가 금리 인하 속도를 결정할 핵심 변수다.",
+            "비트코인 등 가상자산 시장도 고용 지표 결과에 촉각을 곤두세우고 있다. 지표 결과에 따라 6만 달러 선을 둘러싼 공방이 치열해질 것으로 예상되며 변동성 확대가 우려된다.",
+            "외환 시장에서는 이번 주 원·달러 환율 변동 범위를 1320원에서 1390원 사이로 전망하고 있다. 고용 지표가 예상보다 강할 경우 달러 강세가 심화되며 환율 상승 압력이 커질 수 있다.",
+            "시장 전문가들은 고용 지표와 함께 발표될 임금 상승률 데이터에도 주목하고 있다. 임금 상승세가 둔화되지 않을 경우 인플레이션 우려가 재점화되어 연준의 매파적 기조가 강화될 가능성이 있다."
           ],
           "watch": [
-            "미국 11월 신규 고용보고서 최종 발표치",
-            "12월 FOMC 정례회의 기준금리 결정 결과"
+            "11월 비농업 부문 신규 고용자 수",
+            "실업률 수치 변화",
+            "12월 FOMC 금리 동결 가능성"
           ],
           "qna": [
             {
-              "q": "신규 고용 호조가 왜 금리 인상 공포를 자극하는 역설을 낳는가?",
-              "a": "고용 시장의 탄탄함은 임금 상승과 인플레이션 압력이 지속되고 있음을 의미하기 때문이다. 연준이 물가를 잡기 위해 기준금리를 추가로 올릴 수밖에 없다는 매파적 명분을 제공한다."
+              "q": "고용 지표가 예상보다 견조하게 나올 경우 왜 가상자산 시장에 악재로 작용하는가?",
+              "a": "고용이 강하면 연준이 금리를 높게 유지할 명분이 생기고, 이는 무이익 자산인 비트코인의 보유 비용을 높이며 위험자산에 대한 투자 심리를 위축시키기 때문이다."
             },
             {
-              "q": "SG가 내년 3월까지 증시 상승이 어려울 것이라고 분석한 근거는 무엇인가?",
-              "a": "연준의 금리 인상기 동안 높은 긴축 재정 환경이 계속되어 기업 금융 비용이 급증하기 때문이다. 금리 인상 기조가 완벽히 종료되고 통화 정책 전환 신호가 나오기 전까지는 상방이 제한된다."
+              "q": "현재 환율 전망치 상단이 1390원까지 열려 있는 이유는 고용 지표와 어떤 상관관계가 있는가?",
+              "a": "미국 고용 지표가 호조를 보이면 달러 인덱스가 상승하고, 상대적으로 원화 가치가 하락하면서 환율이 1400원에 육박하는 수준까지 치솟을 수 있다는 경계감이 반영된 결과다."
             },
             {
-              "q": "연준 인사들의 '블랙아웃' 진입이 증시 시장에 미치는 영향은 무엇인가?",
-              "a": "FOMC 직전 연준 위원들의 공식 발언이 금지되면서 시장은 지표 해석을 두고 불확실성에 직면한다. 정책 방향을 가늠할 힌트가 사라져 고용지표 하나에 주가가 과도하게 반응하는 현상이 발생한다."
+              "q": "연준이 고용 시장의 '완만한 둔화'를 기대하는 상황에서 시장이 우려하는 최악의 시나리오는 무엇인가?",
+              "a": "고용 지표가 너무 강력해 금리 인하 기대가 완전히 소멸하거나, 반대로 지표가 너무 처참해 경기 침체 공포가 시장을 지배하는 '하드 랜딩' 시나리오가 동시에 우려되고 있다."
             }
           ]
         },
         "뉴욕증시 기술주 반등": {
-          "headline": "저가 매수세 유입에 뉴욕증시 기술주 급등…국내 반도체주 훈풍",
+          "headline": "저가 매수세 유입에 나스닥 2.3% 급등 반등 성공",
           "facts": [
-            "뉴욕증시에서 AI 및 기술주에 강력한 저가 매수세가 들어오며 나스닥 지수가 2.31% 대폭 상승했다.",
-            "필라델피아 반도체 지수가 4.69% 급등하며 그간의 주가 하락 폭을 빠르게 회복하는 모습을 보여주었다.",
-            "뉴욕증시 훈풍에 힘입어 삼성전자와 SK하이닉스의 장전 프리장 주가가 1~3% 수준의 급등세를 나타냈다.",
-            "뉴욕증시 기술주 급반등과 10조 원대 증안펀드 실탄 조성이 결합하며 국내 코스피 반등 기대감이 고조됐다."
+            "뉴욕증시에서 AI 및 대형 기술주를 중심으로 강한 저가 매수세가 유입되며 주요 지수가 일제히 상승했다. 나스닥 지수는 2.31% 급등하며 최근의 하락분을 상당 부분 만회했다.",
+            "반도체 업종의 강세가 두드러졌다. 필라델피아 반도체 지수는 4.69% 폭등하며 기술주 반등을 주도했다. 이는 국내 증시의 삼성전자와 SK하이닉스 주가에도 긍정적인 영향을 미쳤다.",
+            "시장 참여자들은 고용보고서와 젠슨 황의 의회 증언을 앞두고 낙폭 과대 종목을 선제적으로 매수하는 움직임을 보였다. 특히 AI 수익성 우려로 하락했던 종목들에 매수세가 집중됐다.",
+            "뉴욕증시 선물 시장도 상승세를 이어가며 추가 반등에 대한 기대감을 높였다. 기술주 훈풍에 힘입어 국내 증시 개장 전 시간외 거래에서도 주요 반도체 종목들이 1~3%대 급등세를 기록했다."
           ],
           "watch": [
-            "필라델피아 반도체 지수 상승세 지속 여부",
-            "삼성전자 및 SK하이닉스 본장 주가 상승 폭"
+            "필라델피아 반도체 지수의 전고점 회복 여부",
+            "대형 테크 기업들의 추가 자사주 매입 계획",
+            "외국인 투자자의 국내 IT주 순매수 전환"
           ],
           "qna": [
             {
-              "q": "기술주 급락 후 나스닥이 2.31% 급등하게 된 주요 동력은 무엇인가?",
-              "a": "단기 폭락에 따른 과매도 인식 속에 AI 밸류체인 핵심주를 중심으로 저가 매수세가 집중 유입됐기 때문이다. 반도체 업황에 대한 과도한 우려가 일부 해소되며 필라델피아 반도체 지수가 급반등했다."
+              "q": "필라델피아 반도체 지수가 나스닥 상승률의 두 배를 기록한 원동력은 무엇인가?",
+              "a": "최근 과도한 매도로 인해 밸류에이션 매력이 높아진 상황에서, AI 인프라 투자가 여전히 견고하다는 분석이 나오자 반도체 종목들에 대한 숏커버링과 저가 매수세가 집중되었기 때문이다."
             },
             {
-              "q": "뉴욕증시 반등이 국내 반도체 대장주 프리장 급등으로 직결된 메커니즘은 무엇인가?",
-              "a": "미국 AI 및 반도체 업종의 투심 회복이 한국의 메모리 반도체 공급업체 실적 기대감으로 즉시 이어진 결과이다. 글로벌 반도체 커플링 현상으로 국내 주식 장 시작 전부터 매수 주문이 쏠렸다."
+              "q": "이번 반등이 추세적 상승으로의 전환인가, 아니면 주요 지표 발표를 앞둔 일시적 기술적 반등인가?",
+              "a": "고용보고서와 젠슨 황의 증언이라는 대형 이벤트를 앞둔 시점에서의 반등이므로, 해당 이벤트 결과에 따라 상승세가 꺾일 수 있는 변동성 장세 속의 기술적 반등 성격이 짙다."
             },
             {
-              "q": "증안펀드 가동과 뉴욕증시 반등이 동시 작용할 때 코스피 반등의 분기점은 무엇인가?",
-              "a": "대외 기술주 상승 훈풍과 국내 10조 원 증권안정 자금 조성이 연준 금리 인상 공포를 압도하는가에 달려있다. 외인 매수세 재유입과 거래량 회복이 동반되어야 지속적 반등 국면에 진입한다."
+              "q": "뉴욕발 기술주 훈풍이 국내 증시에서 삼성전자보다 SK하이닉스에 더 민감하게 작용하는 이유는 무엇인가?",
+              "a": "SK하이닉스는 엔비디아로의 HBM 공급 비중이 압도적으로 높아 뉴욕증시 반도체 지수와의 상관계수가 삼성전자보다 훨씬 높게 형성되어 있기 때문이다."
             }
           ]
         }
@@ -351,25 +339,25 @@
             "snippet": "AI주 불안 속 美 고용보고서·젠슨 황 의회 청문회 시험대[월가프리뷰] 뉴스1"
           },
           {
-            "title": "젠슨황 증언 벼르는 미국 의회 대중 매파…여당 의원 “황, 신뢰 없어” - KBS 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VZGloRU4ybnI3QUpRd3VGMkdnWkk2NWVOUWphd2kyUUxyYUhQMzZ1QlhYUEJ6T0FELVk1dVdBQTBxOTc3Nkl6Wk84YUxGOUR3LVVLOG5kaTNZUTg?oc=5",
-            "source": "KBS 뉴스",
-            "published": "11-30 06:38",
-            "snippet": "젠슨황 증언 벼르는 미국 의회 대중 매파…여당 의원 “황, 신뢰 없어” KBS 뉴스 “중국에 넘어가도 곧 구형”…젠슨 황 감싸는 백악관 KBS 뉴스 한투증권 \"코스피, 단기 반등 가능…추세 반전은 시기상조\" 연합뉴스 젠슨 황 부른 미 의회, 블랙웰 밀반입·정경유착 캔다 경향신문 “코스피 바닥 확인했다…5500선까지 반등 가능” 마켓인"
+            "title": "[뉴욕증시 금주 전망] 젠슨 황 의회 청문회·美 고용지표 촉각…AI 투자심리 분수령 - 굿모닝경제",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uanJkVVpEcnFRdFp5cnlONVZoUEJFVmhMZUI3STFxMWtzcDRNcHBveUZMdmVOcFBpaVdmd2syUjkwVTdmWDlBMDRQeFJZbDZGNi1qamFONndtTmE5NGlvVi1CRVBPTnpzR3JwSQ?oc=5",
+            "source": "굿모닝경제",
+            "published": "11-30 08:48",
+            "snippet": "[뉴욕증시 금주 전망] 젠슨 황 의회 청문회·美 고용지표 촉각…AI 투자심리 분수령 굿모닝경제"
           },
           {
             "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] - KBS 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nUzNCVGJCcUpIYkw3cHU0eGg3bmd0M2FSNTBNbEltYk9GMDctd29mVW5LYVZDcE9UaVVyMHhKd005dEJrcmdta0JHTENKRF9Wd3VpbjlZNkRLaURCczQ5akVxNjJadw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kbUJmU2VpNnh4WmM3dDJHaU9IOF8waXp2MnhFZWdKQ2tibFQ3bW0zdlFFSl9Wb01hZ3pZcXcycWhkS2tQTWVuR2M2MVRja2FmVnZWVnpNT1QzT2s?oc=5",
             "source": "KBS 뉴스",
             "published": "11-30 06:53",
             "snippet": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] KBS 뉴스"
           },
           {
-            "title": "“코스피 5000선 다시 뚫을까”…젠슨 황 청문회·증안펀드에 쏠린 눈 - 매일경제 마켓",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMT0U4NmxzVFNOQjh6enNKVHlGdE1VbXdJQTlhQzFkd0RVdzNRbHlTUGF4WTZTTFFQWU54ckZLaTVBUWZiNUdzT1BmOEN3QXp4M2c?oc=5",
-            "source": "매일경제 마켓",
-            "published": "11-30 08:05",
-            "snippet": "“코스피 5000선 다시 뚫을까”…젠슨 황 청문회·증안펀드에 쏠린 눈 매일경제 마켓"
+            "title": "뉴욕증시 선물 상승세…젠슨 황 청문회·美 고용보고서 앞두고 반등 모색 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRSG14RVE0bDV4ZF9oNTlYNTRBRUF4TTdfZnpwOW14Y29zS0lndjMzTmczLTVoSDE1QUtPWmhoR25NZTZPUnF5NDBfNWNvbFdrdThZWFhubWRjXzNJdUNhRjBvLXZOekU?oc=5",
+            "source": "뉴스1",
+            "published": "11-30 08:50",
+            "snippet": "뉴욕증시 선물 상승세…젠슨 황 청문회·美 고용보고서 앞두고 반등 모색 뉴스1"
           },
           {
             "title": "고용지표, 연준 매파 기조 누그러질까…AI 투자심리 가 젠슨 황 의회 증언[이번주 美 증시는] - 머니투데이 - 머니투데이",
@@ -379,58 +367,65 @@
             "snippet": "고용지표, 연준 매파 기조 누그러질까…AI 투자심리 가 젠슨 황 의회 증언[이번주 美 증시는] - 머니투데이 머니투데이"
           },
           {
-            "title": "젠슨 황 의회 청문회 줄줄이 예정‥\"앨리스 황에 더 관심\" - MBC 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56NWI3X1FKZVc4al9IeThMN3BZR0pkR1g3aXZMUWpQRFpOV19zZTBUbzJiWDdoUFpmOVRRdXI2clNwY0VjNE9vUjh2bFp6UWg3OExIc3BuWFdFTEdLWFNQNlJVejdMSUpLOERKcVE4bUhBZG5f0gF0QVVfeXFMTUNFZ3VBcXJNNG0xUmhFUmhxZHA1UnUwMC01d1JwbWVQNTBZMXMtTk1lLWd1T2tGc09ITGY5RnRkTjVGZUFYUFVuN3hLNjV3N0RaemhIN0dwWjRKa0FWbUlQRE1nVFFqeG9tNmJDQkY2ZXNKUW0?oc=5",
-            "source": "MBC 뉴스",
-            "published": "11-30 06:36",
-            "snippet": "젠슨 황 의회 청문회 줄줄이 예정‥\"앨리스 황에 더 관심\" MBC 뉴스"
+            "title": "[주간 뉴욕증시] 젠슨 황 복귀 후 첫 의회 검증…11월 고용지표도 변수 - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13V3J3SWUyeU82UkxOeGVqRktwY3NzT2VjdVlFblAycEdpWHVoZEFPVkFsOFZvNmR3UVpycXZoSmdGWkszeUJhWTFfUG5YU3pqa3ZUUzFmNTdwc0NxczYxNtIBeEFVX3lxTE83NlllelJ6eWRaZjZUempISFRLYzlHeHdKc2VUWHg1bW9EWF9UWDRKblV2YXdhRTdNaXQ3OFR1QTlMVm9OVFpQWkQ2c1ZFcmZvVmFicmxjVDhreTNLaUx2YkpLSmlPR1B0VFdSVElpcUNHLXgzWEdGeQ?oc=5",
+            "source": "뉴시스",
+            "published": "11-30 09:33",
+            "snippet": "[주간 뉴욕증시] 젠슨 황 복귀 후 첫 의회 검증…11월 고용지표도 변수 뉴시스"
           }
         ],
-        "연준 12월 금리 인상": [
+        "미국 고용지표 발표 주목": [
           {
-            "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] - KBS 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nUzNCVGJCcUpIYkw3cHU0eGg3bmd0M2FSNTBNbEltYk9GMDctd29mVW5LYVZDcE9UaVVyMHhKd005dEJrcmdta0JHTENKRF9Wd3VpbjlZNkRLaURCczQ5akVxNjJadw?oc=5",
+            "title": "[크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까 - 지디넷코리아",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wVTB4UDg0YzdCUDdDNnJpZHZMVnlRbGhabV9RRzBXX3VWNjl5ZmVJTHZQSTVQNGdTdGR6cTlLUUtmY0RLekpLTUFDcTBlOUtFZ2hZR3l3?oc=5",
+            "source": "지디넷코리아",
+            "published": "11-30 11:24",
+            "snippet": "[크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까 지디넷코리아"
+          },
+          {
+            "title": "iM증권 \"이번주 환율 1320~1390원 전망, 젠슨 황 증언·미국 고용지표 변수\" - 비즈니스포스트",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LVVdmVFV1YjVnQy02SnltQUk2Q2xUeW9fNzQ4MVhWUUpCQ2wxVWZiMzVOYjdCVV93OWNkWWxqR09oVXBLUVlLSG9hbnNkTjlNcEowdU5pLVNQd3oxYVdvQy1KRFYzMU9iR2hMS1J6aFFEN2s?oc=5",
+            "source": "비즈니스포스트",
+            "published": "11-30 09:10",
+            "snippet": "iM증권 \"이번주 환율 1320~1390원 전망, 젠슨 황 증언·미국 고용지표 변수\" 비즈니스포스트"
+          },
+          {
+            "title": "비트코인 '운명의 12월'…미국 고용지표·FOMC 앞두고 6만 달러 공방 - 코인리더스",
+            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNZUZYaU1NWFR2cmEyNlNURzJ3VkZXUzQ3eHQxaXNCeFYyRWRQRWJJdV9yRU5icDJRTXVIelRJMkVYVDdOTThoZGZn?oc=5",
+            "source": "코인리더스",
+            "published": "11-30 08:18",
+            "snippet": "비트코인 '운명의 12월'…미국 고용지표·FOMC 앞두고 6만 달러 공방 코인리더스"
+          },
+          {
+            "title": "[마켓무버]뉴욕증시, 반도체 저가 매수에 반등…이번 주 젠슨 황·고용지표 주목 - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONmIxNUVoeEdwRzJYek5zYVhYZDZwN0ZNRW1PZ1VmNUNCbHlsemNWd19pRWtmWFg1YTJiVWZ2Q0VaSjI2dnlBU1FBX3g0eFR6TzBaNkV6ZWVkVFIwbmtxYVMwRlo5Z3BNQlVicmJLVUl1Q1dDaktENFR0WkgxTElKOQ?oc=5",
+            "source": "이데일리",
+            "published": "11-30 07:27",
+            "snippet": "[마켓무버]뉴욕증시, 반도체 저가 매수에 반등…이번 주 젠슨 황·고용지표 주목 이데일리"
+          },
+          {
+            "title": "한국 ‘커닝 논란’ 부른 스마트 안경, 미국 일터에서도 골머리 - JTBC",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rdU80WWNUdmtteGdpV25JYVlqOWdWRUN3Q2d4NUJpc19kRkNReVR6ZVRnTy1rOXVwWHFYSE5WUXJhY2lKTjc5dFpNRWxIMWt0amM2MA?oc=5",
+            "source": "JTBC",
+            "published": "11-30 07:28",
+            "snippet": "한국 ‘커닝 논란’ 부른 스마트 안경, 미국 일터에서도 골머리 JTBC 한국 '커닝논란' 촉발 스마트안경, 美기업·공공기관서도 골머리 연합뉴스 [시론] 진화하는 AI 안경...시험부정 이렇게 막아야 지디넷코리아 스마트안경 쓴 동료가 녹음 중?…美직장 '신뢰 위기' 마켓인 나도 모르는 새 찍힐라…전 세계 덮친 ‘안경 공포’ 경향신문"
+          },
+          {
+            "title": "미국 SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황 - KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EUnhieXdCY2h5a3pPeUpwNGh1TmN3Wnd2UW1jdjhDS1JKTXF6bnRyYTE2RU1NTHgwRWhlWHRjSG5PY19IQ1FYTTNVbkZpUzhBcHN0Tkl3UmI5M2NzVzZNZmxkMGFlZw?oc=5",
             "source": "KBS 뉴스",
-            "published": "11-30 06:53",
-            "snippet": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] KBS 뉴스"
-          },
-          {
-            "title": "“고용 탄탄, 물가는 여전”…연준, 12월 기준금리 인상 무게｜Global Money Club - 중앙일보",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lQ1JNWUdNMm95WnhOc1otZUdSVHdfdDlNSTlHXy0ySWo5Rm1KVEJHQjgzUTVjNHhFb0JuUVM5eXoyQjB0Q3VkY19la2NBYkZfYVhhNy16OWp5QVk?oc=5",
-            "source": "중앙일보",
-            "published": "11-30 08:15",
-            "snippet": "“고용 탄탄, 물가는 여전”…연준, 12월 기준금리 인상 무게｜Global Money Club 중앙일보"
-          },
-          {
-            "title": "美 증시, 12월 고용지표에 긴장…연준 금리 인상·젠슨 황 청문회 분수령 - 제민일보",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiOE5BVzkyZDBJNDdpTDFfSlFxcE5uWmE1TDFzNDVocFRvZlhJZEc1S2Qtb3RKdlh3Sm9KeEw2ZmtjeGM0QU5qRWVfdnUyX2pfeXc4NzhkSGdzcEM3M3JsSndyWmxCQQ?oc=5",
-            "source": "제민일보",
-            "published": "11-29 14:06",
-            "snippet": "美 증시, 12월 고용지표에 긴장…연준 금리 인상·젠슨 황 청문회 분수령 제민일보"
-          },
-          {
-            "title": "SG \"연준 금리 인상 종료되는 내년 3월전까지 증시 상승 어려워\" - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aMlFfUVhGUEd1VjV1RjE0NDZMdTdRVHQwMndGbVFKNmVRVFM3UXBpOEw0aHVPeGcxb0RQOUJQSUJUUTA4akhoY0JMQW8zWVlON2lsTzlNbXlWVkhrdmZ6TjhIWXdtX29wbk42bWo1dng?oc=5",
-            "source": "연합인포맥스",
-            "published": "11-30 07:42",
-            "snippet": "SG \"연준 금리 인상 종료되는 내년 3월전까지 증시 상승 어려워\" 연합인포맥스"
-          },
-          {
-            "title": "[김대호 인물] 미셸 보먼 \"금리인상 블랙아웃\" ... 미국 연준(Fed ) 부의장 - 글로벌이코노믹",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeFRZeVV2MUlQS3VVQmRWY1pZNmFnNGEtWEh6bG9PeEhHejR0bHFoUG00RTFVZEtHMHl0Nmd2dHB5Z243U256SWdHYW5EZFJnNzJmS2U0aUJJTEMybXVZR0xfX0pDMUpPYmFWRF9JdTQ1ZzJ6RHA0TjRkbUZKN3NHM3R4VDdNWUU?oc=5",
-            "source": "글로벌이코노믹",
-            "published": "11-30 06:12",
-            "snippet": "[김대호 인물] 미셸 보먼 \"금리인상 블랙아웃\" ... 미국 연준(Fed ) 부의장 글로벌이코노믹"
-          },
-          {
-            "title": "美 11월 신규 고용 8만5000명 전망…연준 금리 인상 변수 - 글로벌이코노믹",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWm93X1pCa0J5SV9xZ3JMTzlpRnZxeWpKY25VSDlobE1iOFpZeU5VbF9YbURwUHFNV21NdWxjdGNXM01uYm1iQ09fcUYwb1ZZOW9OdHdHUGc4eS05Z3hhWnAtTnIxTWY2ckRjLWsxVzJidFJwb3UwS1dmaDFuWDFPcXk2aU5ncTlC?oc=5",
-            "source": "글로벌이코노믹",
-            "published": "11-30 03:00",
-            "snippet": "美 11월 신규 고용 8만5000명 전망…연준 금리 인상 변수 글로벌이코노믹"
+            "published": "11-30 05:29",
+            "snippet": "미국 SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황 KBS 뉴스 美SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황 연합뉴스 美 대입시험 기관도 뚫렸다…AI ‘아르텍스’ 활용 사이버 공격 정황 동아일보 College Board 사이버 공격으로 이용자 정보 유출…신규 계정 등록 중단 Investing.com 한국어 “미국판 수능도 뚫렸다”…中 기반 AI 해킹 도구에 개인정보 노출 경기일보"
           }
         ],
         "뉴욕증시 기술주 반등": [
+          {
+            "title": "[굿모닝 마켓] 뉴욕증시, AI·기술주 반등에 일제히 상승 - SBS Biz",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbEJPeTBaX3RfaHpZdWRRX2diSlQ5Q3A2VUNrZUszOU9uWWpuRlBFNjRGWUJNWkk4Tk9NU1ljMm81T2ltVWpSQURxODBqZEZ0M3Vr0gFYQVVfeXFMTzh0MVM0MHhCQjVvbDNBdWZTQ2pENXEyWUdiLVVkcW9ZdjBYMXpjUjhEVnFabHI2djA2UUhtLXN0b0NkMnBsYTgyMDdMalBxZFdXSFVKUXJocA?oc=5",
+            "source": "SBS Biz",
+            "published": "11-30 07:49",
+            "snippet": "[굿모닝 마켓] 뉴욕증시, AI·기술주 반등에 일제히 상승 SBS Biz"
+          },
           {
             "title": "[모닝 경제 브리핑] 뉴욕증시, 저가 매수에 기술주 반등…필라델피아 반도체 4.69%↑·나스닥 2.31%↑ - 프리진경제",
             "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5TzF5dTFUeUo1VTAxV1ppeFlRTF9TQ05UTUdUNFpDaXhCZE05amNzUWdYelY0ajJJdzZIUlB6V0YyV0Z4X3REVGN4Z3RyZlMwVlk1bDNvdFgxbGJfSTVxQUJJaTAzV0p3QWdkWg?oc=5",
@@ -446,6 +441,13 @@
             "snippet": "이번주 뉴욕증시,고용보고서·젠슨 황 증언 '초미관심'...지난 27일 AI·기술주 반등 나스닥 2.31%↑ 퍼블릭타임스"
           },
           {
+            "title": "뉴욕증시 선물 상승세…젠슨 황 청문회·美 고용보고서 앞두고 반등 모색 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRSG14RVE0bDV4ZF9oNTlYNTRBRUF4TTdfZnpwOW14Y29zS0lndjMzTmczLTVoSDE1QUtPWmhoR25NZTZPUnF5NDBfNWNvbFdrdThZWFhubWRjXzNJdUNhRjBvLXZOekU?oc=5",
+            "source": "뉴스1",
+            "published": "11-30 08:50",
+            "snippet": "뉴욕증시 선물 상승세…젠슨 황 청문회·美 고용보고서 앞두고 반등 모색 뉴스1"
+          },
+          {
             "title": "[속보] 뉴욕증시 기술주 훈풍에 … 삼전닉스 프리장 1~3% 급등세 - 뉴데일리 경제",
             "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zTVA1WndsdFFZSTVCUFFnMUF1cU4zNl9RWHRON3Z1UTZHWlBrY2lsbkFhcGRBRlF6bHhVVlphY0lRQkVVQnA4bmd2UHR2ZXdKV04yVEc3X3lPODZaZmdkTk1fR2NFZEpoZ1U0WncxZ015UHhIZkhoLWZrTdIBgAFBVV95cUxOSkk2Y0NEcno1V2tJWVl0cUhBU184ZW1LYmxLcnFkcFdaa3RCdGR3N2RQWUJTby1fXzZVQTBTeTFjV2hKbTJOenZkekhqemJUUGpYZWRnNkU0Ukc0NmFBWC1fT2w2Y0E5UFhyN1hZM3pweW9Ld2ZVV0xiaW10a09Zcw?oc=5",
             "source": "뉴데일리 경제",
@@ -453,25 +455,11 @@
             "snippet": "[속보] 뉴욕증시 기술주 훈풍에 … 삼전닉스 프리장 1~3% 급등세 뉴데일리 경제"
           },
           {
-            "title": "뉴욕증시 급반등에 증안펀드 20조 실탄…코스피 반등 기대감 - www.ebn.co.kr",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91b2VBNUdGNjVnRmVKci1PcmxWY1loZEZGUy11dERlUGE5Vl9uakVuczl2UEluejFCVzZUM2Jmb2ZfenV3Z2RsbUZtSU5KdkpKSDVvYWVzWUlseENaeUpwbW9hQXZySXAt?oc=5",
-            "source": "www.ebn.co.kr",
-            "published": "11-30 06:44",
-            "snippet": "뉴욕증시 급반등에 증안펀드 20조 실탄…코스피 반등 기대감 www.ebn.co.kr"
-          },
-          {
             "title": "[개장] 뉴욕증시, AI 기술주에 저가 매수 유입..고용보고서와 '젠슨 황의 입' 주목 - 알파경제",
             "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRWkdQTHAwUzVjemQwRnJjZDgtSHBJZFFsandZd3FwSTJodUtnS0cwYXlTbGF3bjNleDNWMEYtWS1uRXdVNmJTMUc0RlJTT1Fod1IxcXg5RGNMdTE5ZnBvS1p0QXFSNndjUmlRd2RR?oc=5",
             "source": "알파경제",
             "published": "11-30 08:10",
             "snippet": "[개장] 뉴욕증시, AI 기술주에 저가 매수 유입..고용보고서와 '젠슨 황의 입' 주목 알파경제"
-          },
-          {
-            "title": "[증시전략] 젠슨 황의 입·고용보고서 주목…뉴욕증시 반등 시험대 - SBS Biz",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Cb1RablI3NHcxSmQzcHZzS2N6UWNuajBybWtlQk1Ta0NKTVpvV3VxOHZxMUFDNDU5TEUwN19Zak5oOWVaZmRQSXkxY3ZJQm1FRURv0gFYQVVfeXFMTUhNREQ4Q2dnVllmZ3A1cnFwZk1GS1Ria1ZxODQzbTdYMjd2QlplbDhTS2Q5SFNIdjNDanVacXUzazFOcFB1dUI1alVock81Zl95Q0FNUkUwbA?oc=5",
-            "source": "SBS Biz",
-            "published": "11-30 06:01",
-            "snippet": "[증시전략] 젠슨 황의 입·고용보고서 주목…뉴욕증시 반등 시험대 SBS Biz"
           }
         ]
       },
@@ -486,15 +474,15 @@
           "젠슨 황 한국어",
           "젠슨 황 여자"
         ],
-        "연준 12월 금리 인상": [
-          "연준 12월 금리",
-          "연준 12월 금리 인하",
-          "연준 12월 fomc",
-          "연준 12월",
-          "연준 12월 금리 발표",
-          "연준 12월 금리 발표일",
-          "연준 12월 금리인하 확률",
-          "연준 12월 일정"
+        "미국 고용지표 발표 주목": [
+          "미국 고용지표",
+          "미국 고용지표 발표일",
+          "미국 고용지표 발표",
+          "미국 고용지표 발표 한국시간",
+          "미국 고용지표 발표 시간",
+          "미국 고용지표 보는 곳",
+          "미국 고용지표 전망",
+          "미국 고용지표 발표 결과"
         ],
         "뉴욕증시 기술주 반등": [
           "뉴욕증시 기술주"
@@ -502,308 +490,314 @@
       }
     },
     "keywords": [
-      "서울 아파트값 하락",
-      "증안펀드 가동 본격화",
-      "생산 소비 투자 감소",
+      "증안펀드 5천피 탈환",
+      "해킹으로 개인정보 유출",
+      "산업생산 트리플 감소",
       "젠슨 황 의회 청문회",
-      "연준 12월 금리 인상",
+      "미국 고용지표 발표 주목",
       "뉴욕증시 기술주 반등"
     ],
     "results": {
-      "서울 아파트값 하락": {
-        "headline": "서울 아파트값 하락세 지속과 주택 공급 지표의 엇갈림",
+      "증안펀드 5천피 탈환": {
+        "headline": "증안펀드 투입에 코스피 5000선 탈환",
         "facts": [
-          "서울 아파트 가격이 하락 추세를 나타내는 가운데 전월세 시장 안정화 유지를 위한 대책 마련 필요성이 커지고 있다.",
-          "10월 서울 주택 착공은 전년 대비 21% 감소하고 분양은 56% 급감한 반면 준공 물량은 22% 늘어 수급 불균형이 발생했다.",
-          "서울 집값 하락과 매매 침체 속에서 경기 지역 아파트를 매수한 서울 거주자 수가 4년 만에 최다 기록을 경신했다.",
-          "고점 대비 46% 하락한 코스피 지수의 하향세와 더불어 부동산 시장도 관망세가 짙어지며 자산 시장 전반이 위축됐다."
+          "코스피 지수가 전 거래일 대비 3%대 급등하며 5000선을 재탈환했다. 뉴욕증시의 반도체 랠리와 정부의 증시 안정 펀드 규모 확대 소식이 투자 심리를 자극했다.",
+          "금융위원회는 기존 10.7조 원 규모의 증시 안정 펀드 자금을 오늘부터 즉시 납입하기로 결정했다. 시장 상황에 따라 펀드 규모를 추가로 확대할 방침이다.",
+          "지수는 개장 직후 2% 넘게 오른 5012로 출발해 장중 상승 폭을 키웠다. 미국 반도체 지수 급등에 따른 국내 대형 IT 종목들의 강세가 지수 견인의 핵심 동력이 됐다.",
+          "증안펀드 조성에 참여하는 증권주와 은행주의 희비가 엇갈렸다. 증시 활성화 기대감에 증권주는 급등했으나, 자금 공여 부담이 부각된 은행주는 상대적으로 주춤한 모습을 보였다."
         ],
         "watch": [
-          "서울 지역 주택 착공·분양실적 추가 추이",
-          "서울 거주자의 경기 외곽 아파트 매수세 지속 여부"
+          "증안펀드 추가 증액 규모 및 시점",
+          "외국인 매수세 지속 여부",
+          "연준 금리 인상 관련 발언"
         ],
         "qna": [
           {
-            "q": "주택 착공과 분양이 급감했는데 준공만 22% 늘어난 기현상의 원인은 무엇인가?",
-            "a": "과거 착공된 물량이 시차를 두고 완공되면서 준공 수치는 늘어났으나, 신규 사업성은 악화되어 착공과 분양이 크게 줄어든 결과이다. 이는 향후 몇 년 뒤 공급 가뭄으로 이어져 전월세 시장 불안 요인으로 작용할 수 있다."
+            "q": "증안펀드 투입이 증권주와 은행주에 상반된 영향을 미치는 이유는 무엇인가?",
+            "a": "증권주는 증시 거래대금 증가와 지수 상승에 따른 수익 개선 기대감이 즉각 반영되지만, 은행주는 펀드 자금을 직접 출연해야 하는 공급 주체로서 단기적인 자금 부담과 배당 재원 감소 우려가 작용하기 때문이다."
           },
           {
-            "q": "서울 거주자의 경기도 아파트 매수량이 4년 만에 최다를 기록한 이유는 무엇인가?",
-            "a": "서울 아파트 진입 장벽과 집값 하락 관망세로 인해 상대적으로 가격 부담이 적은 경기 지역으로 매수 수요가 이동했기 때문이다. 서울 내 매매 거래가 정체되면서 수도권 외곽으로의 실수요 이탈이 심화되는 구조이다."
+            "q": "10.7조 원 규모의 자금 집행이 실제 시장 하방 경직성을 확보하는 데 충분한가?",
+            "a": "과거 사례를 볼 때 증안펀드는 실제 매수 집행액보다 '정부가 시장을 방어한다'는 신호 효과가 더 크며, 이번 10.7조 원은 투매를 진정시키고 기관의 매수 동참을 유도하는 마중물 역할을 할 것으로 분석된다."
           },
           {
-            "q": "아파트값 하락 추세 속에서 전월세 시장 안정에 만전을 기해야 하는 이유는 무엇인가?",
-            "a": "집값 하락 기대감으로 집을 사기보다 임대차 시장에 머무르려는 관망 수요가 전월세 가격을 자극할 수 있기 때문이다. 신규 분양과 착공 감소가 가시화된 상황에서 임대차 수급 불균형이 심화될 우려가 존재한다."
+            "q": "뉴욕증시 훈풍과 증안펀드 효과 중 어느 쪽이 5000선 안착의 핵심 변수인가?",
+            "a": "단기 탈환은 증안펀드라는 정책적 뒷받침이 컸으나, 5000선 안착 여부는 결국 국내 증시 비중이 높은 반도체 업황과 직결된 뉴욕증시 기술주들의 실적 지속성에 달려 있다."
           }
         ]
       },
-      "증안펀드 가동 본격화": {
-        "headline": "10조 원대 증안펀드 캐피탈콜 착수…코스피 반등 기대",
+      "해킹으로 개인정보 유출": {
+        "headline": "공공·금융기관 잇단 해킹에 개인정보 유출 비상",
         "facts": [
-          "금융위원회가 5대 금융지주 및 산업은행 회장을 긴급 소집해 10조 원대 증권시장안정펀드 가동 방안을 논의했다.",
-          "투자관리위원회가 자금 출자를 요청하는 캐피탈콜을 부르며 총 10조 7,600억 원 규모 증안펀드의 본격 가동 절차에 들어갔다.",
-          "금융당국의 긴급 점검회의를 기점으로 증안펀드 실탄 조성이 가속화됨에 따라 코스피 시장의 반등 기대감이 높아졌다.",
-          "증시 변동성이 확대된 상황에서 10조 원 이상의 유동성 공급 채비가 완료되어 증시 하방을 지지할 조치가 마련됐다."
+          "인터넷우체국이 해킹 공격을 받아 등기우편 이용 고객 11만 명 이상의 개인정보가 유출됐다. 우정사업본부는 유출 사실을 확인하고 대응에 나섰다.",
+          "KT스카이라이프에서도 해킹으로 인해 고객 7만 건의 개인정보가 유출되는 사고가 발생했다. 현재 정확한 유출 규모와 경로를 파악하기 위한 조사가 진행 중이다.",
+          "한국거래소 상장공시시스템(KIND)이 악성코드에 감염되어 이용자 138명의 정보가 노출됐다. 미국 SAT 시행기관도 AI를 이용한 해킹 공격에 정보가 노출되는 등 국내외에서 피해가 잇따랐다.",
+          "개인정보보호위원회는 유출 사고가 급증함에 따라 긴급 대응 체계를 가동하고 현장 점검을 강화하기로 했다. 기업들의 보안 관리 실태에 대한 고강도 조사가 예상된다."
         ],
         "watch": [
-          "증안펀드 캐피탈콜 자금의 증시 실제 유입 시점",
-          "5대 금융지주별 출자 집행 속도 및 규모"
+          "KT스카이라이프 최종 유출 규모 발표",
+          "개인정보보호위원회 과징금 부과 여부",
+          "추가 해킹 피해 사례"
         ],
         "qna": [
           {
-            "q": "증안펀드의 '캐피탈콜' 방식은 증시에 어떻게 자금을 공급하는가?",
-            "a": "약정된 전체 펀드 자금을 한 번에 집행하지 않고, 투자관리위원회가 요청할 때마다 참여 기관이 자금을 납입하는 구조이다. 하락장에 맞춰 단계적으로 매수 여력을 투입함으로써 시장 하방 압력을 효과적으로 완화한다."
+            "q": "미국 SAT 사례에서 나타난 AI 이용 해킹 공격은 기존 방식과 어떻게 다른가?",
+            "a": "AI를 활용해 보안 취약점을 실시간으로 찾아내고 대량의 피싱 메일을 정교하게 생성하여 유포함으로써, 기존 보안 시스템의 탐지망을 더 빠르고 지능적으로 우회하는 특징을 보인다."
           },
           {
-            "q": "10조 7,600억 원 규모의 증안펀드가 코스피 반등의 분기점이 될 수 있는가?",
-            "a": "대규모 기관 자금이 지수 대형주에 유입되는 신호를 주어 투매 심리를 진정시키는 효과를 발휘할 수 있다. 다만 글로벌 금리와 대외 악재 등 거시적 요인이 해소되지 않을 경우 반등폭은 제한될 수 있다."
+            "q": "한국거래소와 인터넷우체국 등 공공 성격 기관의 보안망이 뚫린 근본 원인은 무엇인가?",
+            "a": "상장공시시스템이나 우편 서비스처럼 외부 접속이 잦은 접점의 보안 취약점을 노린 악성코드 공격에 노출되었으며, 이는 망 분리나 실시간 모니터링 체계에 허점이 있었음을 시사한다."
           },
           {
-            "q": "금융당국이 5대 금융지주 회장단을 긴급 소집한 정책적 배경은 무엇인가?",
-            "a": "시장 변동성 급증에 대응해 금융권의 신속한 출자 이행 및 자금 집행 공조를 확인하기 위함이다. 민관 합동 대응 태세를 구축해 주시 시장의 신뢰를 회복하고 추가 하락을 막으려는 조치이다."
+            "q": "개인정보 유출 사고 발생 시 기업이 부담해야 할 법적 책임과 보상 범위는 어느 정도인가?",
+            "a": "개인정보보호법에 따라 매출액의 3% 이하에 해당하는 과징금이 부과될 수 있으며, 유출된 정보의 민감도와 기업의 과실 정도에 따라 피해자들에 대한 정신적 손해배상 책임까지 지게 된다."
           }
         ]
       },
-      "생산 소비 투자 감소": {
-        "headline": "10월 생산·소비·투자 '트리플 감소'…경기 둔화 우려",
+      "산업생산 트리플 감소": {
+        "headline": "생산·소비·투자 '트리플 감소'에 경기 침체 우려",
         "facts": [
-          "10월 산업활동동향에서 생산, 소비, 투자가 일제히 줄어들며 두 달 만에 다시 '트리플 감소' 현상이 발생했다.",
-          "10월 서울 주택 착공은 21%, 분양은 56% 줄어 부동산 및 건설 투자 부문에서의 감소세가 뚜렷하게 나타났다.",
-          "미국에서 한국 반도체 팹에 대해 구조적 과잉생산을 지적하는 등 대외 악재가 겹치며 투자가 급감했다.",
-          "집단소송법의 전 산업 확산 움직임으로 인해 기업들의 투자심리가 한층 위축되고 긴장감이 고조됐다."
+          "10월 산업생산과 소비, 투자가 두 달 만에 일제히 하락하는 '트리플 감소'를 기록했다. 특히 산업생산은 1년 만에 최대 폭으로 하락하며 경기 둔화 신호를 보냈다.",
+          "소비 지표는 전월 대비 4.2% 감소하며 6년 3개월 만에 가장 큰 낙폭을 보였다. 고물가와 고금리 여파로 가계의 실질 구매력이 약화되면서 내수 부진이 심화되는 양상이다.",
+          "건설 부문에서도 10월 서울 주택 착공 실적이 21%, 분양은 56% 급감했다. 다만 준공 물량은 22% 늘어났으나 전반적인 투자 심리는 위축된 것으로 나타났다.",
+          "통계청은 이번 지표 하락에 대해 지난달 상승에 따른 기저효과가 일부 반영됐다고 분석했다. 하지만 생산과 소비가 동시에 꺾이면서 향후 경기 회복세에 대한 불확실성이 커졌다."
         ],
         "watch": [
-          "향후 산업활동동향 주요 지표의 반등 여부",
-          "반도체 팹 생산 조정 및 대외 통상 여건 변화"
+          "11월 소비 지표 반등 여부",
+          "정부의 내수 활성화 대책 발표",
+          "연말 쇼핑 시즌 소비 데이터"
         ],
         "qna": [
           {
-            "q": "두 달 만에 재발한 '트리플 감소'의 핵심 원인은 무엇인가?",
-            "a": "내수 소비 둔화와 더불어 주택 착공·분양 급감 등 건설 및 설비 투자가 동시에 위축되었기 때문이다. 여기에 대외 반도체 과잉생산 논란 등이 겹치며 산업 생산 실적까지 하향 곡선을 그렸다."
+            "q": "소비 지표가 6년여 만에 최대 폭으로 감소한 배경에 고금리 외에 어떤 요인이 있는가?",
+            "a": "실질 임금 상승률이 물가 상승률을 따라잡지 못하는 상황에서 월세 비중이 68.6%까지 치솟는 등 주거비 부담이 가중되어 가계의 가처분 소득이 급격히 줄어들었기 때문이다."
           },
           {
-            "q": "미국의 반도체 팹 과잉생산 지적이 국내 산업 투자에 어떤 영향을 미쳤는가?",
-            "a": "글로벌 반도체 수요 공급에 대한 불확실성이 커지면서 국내 주요 기업의 설비 투자 결정이 보수적으로 돌아섰다. 그 결과 10월 전체 투자 지표 감소로 이어지는 악순환을 유발했다."
+            "q": "주택 착공과 분양이 급감한 상황에서 준공 물량만 늘어난 현상을 어떻게 해석해야 하는가?",
+            "a": "과거 호황기에 착공했던 물량들이 완공 시점에 도달해 일시적으로 준공 수치는 늘었으나, 향후 공급을 결정하는 착공과 분양이 급감했다는 것은 건설 경기의 장기 침체 가능성을 시사한다."
           },
           {
-            "q": "집단소송법 확산 우려가 기업 투자 축소로 이어지는 경로는 무엇인가?",
-            "a": "소송 리스크가 전 산업 영역으로 넓어지면 기업의 법적 분쟁 비용과 경영 불확실성이 급격히 증대된다. 위험 부담이 커진 기업들이 신규 설비 투자와 공격적인 자본 집행을 미루게 만든다."
+            "q": "기저효과를 제외하더라도 산업생산이 1년 만에 최대 폭으로 하락한 점이 시사하는 바는 무엇인가?",
+            "a": "반도체 등 주력 산업의 생산 조정이 시작되었거나 글로벌 수요 둔화가 국내 제조 현장에 본격적으로 반영되기 시작했다는 신호로, 경기 정점을 지나 하강 국면에 진입했을 위험이 크다."
           }
         ]
       },
       "젠슨 황 의회 청문회": {
-        "headline": "젠슨 황 미 의회 청문회 출석 앞두고 AI 투자심리 기로",
+        "headline": "젠슨 황 의회 청문회 등판에 AI 투자심리 분수령",
         "facts": [
-          "엔비디아 CEO 젠슨 황의 미 의회 청문회 증언이 예정되면서 AI 기술주 향방을 가를 핵심 시험대가 마련됐다.",
-          "미국 의회 내 대중 매파 의원들이 젠슨 황의 입을 겨누고 있으며 여당 일각에서는 신뢰성 의문을 제기했다.",
-          "미국 고용보고서 발표와 젠슨 황의 의회 증언 결과에 따라 글로벌 증시와 코스피의 연말 흐름이 결정될 전망이다.",
-          "국내 증시에서는 10조 원 규모 증안펀드 가동과 함께 젠슨 황의 의회 발언 수위가 반등의 분수령으로 꼽힌다."
+          "엔비디아 CEO 젠슨 황이 미국 의회 청문회 증언대에 선다. 이번 청문회는 AI 산업의 성장 지속성과 독점 여부를 가늠할 중대 분수령이 될 전망이다.",
+          "월가는 젠슨 황의 입에 주목하며 AI 투자 심리의 향방을 예의주시하고 있다. 청문회 결과에 따라 최근 변동성이 커진 반도체 및 기술주들의 주가 방향성이 결정될 것으로 보인다.",
+          "이번 청문회는 미국 11월 고용보고서 발표와 맞물려 진행되어 시장의 긴장감을 높이고 있다. AI 수익성에 대한 의구심이 제기되는 상황에서 젠슨 황이 내놓을 답변에 관심이 쏠린다.",
+          "국내 증시 전문가들은 젠슨 황의 증언 내용에 따라 12월 코스피 지수의 변동성이 확대될 수 있다고 경고했다. 특히 반도체 비중이 높은 국내 증시 특성상 직접적인 영향권에 들 전망이다."
         ],
         "watch": [
-          "미 의회 청문회 속 젠슨 황의 대중국 반도체 규제 발언",
-          "청문회 직후 엔비디아 및 AI 관련주 주가 변동성"
+          "청문회 내 AI 독점 및 규제 관련 발언",
+          "엔비디아 주가 변동성",
+          "국내 반도체주 수급 변화"
         ],
         "qna": [
           {
-            "q": "미 의회 매파 의원들이 젠슨 황 CEO의 청문회 증언을 벼르는 이유는 무엇인가?",
-            "a": "엔비디아의 대중국 반도체 우회 수출 및 기술 유출 가능성을 엄격히 검증하려는 정치적 의도 때문이다. AI 반도체 선도 기업에 대한 대중 수출 규제 강화를 압박하기 위해 청문회를 소집했다."
+            "q": "미국 의회가 젠슨 황을 소환해 집중적으로 검증하려는 핵심 쟁점은 무엇인가?",
+            "a": "엔비디아의 GPU 시장 독점력이 AI 생태계의 경쟁을 저해하는지 여부와, 천문학적인 AI 투자 비용 대비 실제 산업 현장에서의 생산성 향상 수치가 정당한지를 검증하려 할 것이다."
           },
           {
-            "q": "젠슨 황의 청문회 증언이 한국 코스피 시장에 파급되는 경로는 어떠한가?",
-            "a": "엔비디아의 실적 및 규제 불확실성은 삼성전자, SK하이닉스 등 국내 HBM 반도체 공급망 기업의 투심에 직결된다. 발언 내용에 따라 글로벌 AI 밸류체인 전반의 주가 불확실성이 커질 수 있다."
+            "q": "젠슨 황의 발언이 연준의 금리 결정이나 거시 경제 지표보다 시장에 더 큰 영향을 미칠 수 있는가?",
+            "a": "현재 뉴욕증시 상승의 핵심 동력이 AI 기술주에 집중되어 있어, 젠슨 황의 발언이 AI 산업의 미래 전망을 훼손할 경우 금리 인하 기대감보다 더 큰 투매를 유발할 수 있는 파괴력을 가진다."
           },
           {
-            "q": "AI 투자심리가 반전될 수 있는 청문회 핵심 분기점은 무엇인가?",
-            "a": "대중 규제 속에서도 글로벌 AI 칩 수요가 견고함을 입증하고 청문회 리스크를 원만히 해소하는가에 달렸다. 의회의 강경 기조를 누르고 비전과 실적 정당성을 확보해야 투심 반전이 가능하다."
+            "q": "청문회에서 AI 거품론이 제기될 경우 국내 삼성전자와 SK하이닉스에 미칠 파장은 어느 정도인가?",
+            "a": "엔비디아에 HBM을 공급하는 국내 반도체 기업들은 공급망 밸류체인으로 묶여 있어, 엔비디아의 성장성 둔화 우려가 곧바로 국내 기업의 실적 전망 하향과 외국인 자금 유출로 이어질 수 있다."
           }
         ]
       },
-      "연준 12월 금리 인상": {
-        "headline": "미 연준 12월 금리 인상 가능성 고조에 증시 긴장감 확대",
+      "미국 고용지표 발표 주목": {
+        "headline": "12월 금리 향방 가를 미국 고용보고서 발표 임박",
         "facts": [
-          "견조한 고용과 여전한 물가 상승세를 근거로 미 연준이 12월 기준금리 인상 쪽에 무게를 두고 있다.",
-          "미국 11월 신규 고용이 8만 5,000명으로 전망되며 고용지표 결과가 연준 금리 결정의 최종 변수로 부각됐다.",
-          "연준 미셸 보먼 부의장의 금리 인상 관련 발언과 블랙아웃 진입이 증시 변동성 확대의 요인으로 작용했다.",
-          "연준의 금리 인상이 종료되는 내년 3월 전까지는 증시의 지속적 상승이 어렵다."
+          "미국 연준의 금리 결정에 결정적 역할을 할 11월 고용보고서 발표를 앞두고 글로벌 금융시장이 관망세에 돌입했다. 고용 시장의 냉각 여부가 금리 인하 속도를 결정할 핵심 변수다.",
+          "비트코인 등 가상자산 시장도 고용 지표 결과에 촉각을 곤두세우고 있다. 지표 결과에 따라 6만 달러 선을 둘러싼 공방이 치열해질 것으로 예상되며 변동성 확대가 우려된다.",
+          "외환 시장에서는 이번 주 원·달러 환율 변동 범위를 1320원에서 1390원 사이로 전망하고 있다. 고용 지표가 예상보다 강할 경우 달러 강세가 심화되며 환율 상승 압력이 커질 수 있다.",
+          "시장 전문가들은 고용 지표와 함께 발표될 임금 상승률 데이터에도 주목하고 있다. 임금 상승세가 둔화되지 않을 경우 인플레이션 우려가 재점화되어 연준의 매파적 기조가 강화될 가능성이 있다."
         ],
         "watch": [
-          "미국 11월 신규 고용보고서 최종 발표치",
-          "12월 FOMC 정례회의 기준금리 결정 결과"
+          "11월 비농업 부문 신규 고용자 수",
+          "실업률 수치 변화",
+          "12월 FOMC 금리 동결 가능성"
         ],
         "qna": [
           {
-            "q": "신규 고용 호조가 왜 금리 인상 공포를 자극하는 역설을 낳는가?",
-            "a": "고용 시장의 탄탄함은 임금 상승과 인플레이션 압력이 지속되고 있음을 의미하기 때문이다. 연준이 물가를 잡기 위해 기준금리를 추가로 올릴 수밖에 없다는 매파적 명분을 제공한다."
+            "q": "고용 지표가 예상보다 견조하게 나올 경우 왜 가상자산 시장에 악재로 작용하는가?",
+            "a": "고용이 강하면 연준이 금리를 높게 유지할 명분이 생기고, 이는 무이익 자산인 비트코인의 보유 비용을 높이며 위험자산에 대한 투자 심리를 위축시키기 때문이다."
           },
           {
-            "q": "SG가 내년 3월까지 증시 상승이 어려울 것이라고 분석한 근거는 무엇인가?",
-            "a": "연준의 금리 인상기 동안 높은 긴축 재정 환경이 계속되어 기업 금융 비용이 급증하기 때문이다. 금리 인상 기조가 완벽히 종료되고 통화 정책 전환 신호가 나오기 전까지는 상방이 제한된다."
+            "q": "현재 환율 전망치 상단이 1390원까지 열려 있는 이유는 고용 지표와 어떤 상관관계가 있는가?",
+            "a": "미국 고용 지표가 호조를 보이면 달러 인덱스가 상승하고, 상대적으로 원화 가치가 하락하면서 환율이 1400원에 육박하는 수준까지 치솟을 수 있다는 경계감이 반영된 결과다."
           },
           {
-            "q": "연준 인사들의 '블랙아웃' 진입이 증시 시장에 미치는 영향은 무엇인가?",
-            "a": "FOMC 직전 연준 위원들의 공식 발언이 금지되면서 시장은 지표 해석을 두고 불확실성에 직면한다. 정책 방향을 가늠할 힌트가 사라져 고용지표 하나에 주가가 과도하게 반응하는 현상이 발생한다."
+            "q": "연준이 고용 시장의 '완만한 둔화'를 기대하는 상황에서 시장이 우려하는 최악의 시나리오는 무엇인가?",
+            "a": "고용 지표가 너무 강력해 금리 인하 기대가 완전히 소멸하거나, 반대로 지표가 너무 처참해 경기 침체 공포가 시장을 지배하는 '하드 랜딩' 시나리오가 동시에 우려되고 있다."
           }
         ]
       },
       "뉴욕증시 기술주 반등": {
-        "headline": "저가 매수세 유입에 뉴욕증시 기술주 급등…국내 반도체주 훈풍",
+        "headline": "저가 매수세 유입에 나스닥 2.3% 급등 반등 성공",
         "facts": [
-          "뉴욕증시에서 AI 및 기술주에 강력한 저가 매수세가 들어오며 나스닥 지수가 2.31% 대폭 상승했다.",
-          "필라델피아 반도체 지수가 4.69% 급등하며 그간의 주가 하락 폭을 빠르게 회복하는 모습을 보여주었다.",
-          "뉴욕증시 훈풍에 힘입어 삼성전자와 SK하이닉스의 장전 프리장 주가가 1~3% 수준의 급등세를 나타냈다.",
-          "뉴욕증시 기술주 급반등과 10조 원대 증안펀드 실탄 조성이 결합하며 국내 코스피 반등 기대감이 고조됐다."
+          "뉴욕증시에서 AI 및 대형 기술주를 중심으로 강한 저가 매수세가 유입되며 주요 지수가 일제히 상승했다. 나스닥 지수는 2.31% 급등하며 최근의 하락분을 상당 부분 만회했다.",
+          "반도체 업종의 강세가 두드러졌다. 필라델피아 반도체 지수는 4.69% 폭등하며 기술주 반등을 주도했다. 이는 국내 증시의 삼성전자와 SK하이닉스 주가에도 긍정적인 영향을 미쳤다.",
+          "시장 참여자들은 고용보고서와 젠슨 황의 의회 증언을 앞두고 낙폭 과대 종목을 선제적으로 매수하는 움직임을 보였다. 특히 AI 수익성 우려로 하락했던 종목들에 매수세가 집중됐다.",
+          "뉴욕증시 선물 시장도 상승세를 이어가며 추가 반등에 대한 기대감을 높였다. 기술주 훈풍에 힘입어 국내 증시 개장 전 시간외 거래에서도 주요 반도체 종목들이 1~3%대 급등세를 기록했다."
         ],
         "watch": [
-          "필라델피아 반도체 지수 상승세 지속 여부",
-          "삼성전자 및 SK하이닉스 본장 주가 상승 폭"
+          "필라델피아 반도체 지수의 전고점 회복 여부",
+          "대형 테크 기업들의 추가 자사주 매입 계획",
+          "외국인 투자자의 국내 IT주 순매수 전환"
         ],
         "qna": [
           {
-            "q": "기술주 급락 후 나스닥이 2.31% 급등하게 된 주요 동력은 무엇인가?",
-            "a": "단기 폭락에 따른 과매도 인식 속에 AI 밸류체인 핵심주를 중심으로 저가 매수세가 집중 유입됐기 때문이다. 반도체 업황에 대한 과도한 우려가 일부 해소되며 필라델피아 반도체 지수가 급반등했다."
+            "q": "필라델피아 반도체 지수가 나스닥 상승률의 두 배를 기록한 원동력은 무엇인가?",
+            "a": "최근 과도한 매도로 인해 밸류에이션 매력이 높아진 상황에서, AI 인프라 투자가 여전히 견고하다는 분석이 나오자 반도체 종목들에 대한 숏커버링과 저가 매수세가 집중되었기 때문이다."
           },
           {
-            "q": "뉴욕증시 반등이 국내 반도체 대장주 프리장 급등으로 직결된 메커니즘은 무엇인가?",
-            "a": "미국 AI 및 반도체 업종의 투심 회복이 한국의 메모리 반도체 공급업체 실적 기대감으로 즉시 이어진 결과이다. 글로벌 반도체 커플링 현상으로 국내 주식 장 시작 전부터 매수 주문이 쏠렸다."
+            "q": "이번 반등이 추세적 상승으로의 전환인가, 아니면 주요 지표 발표를 앞둔 일시적 기술적 반등인가?",
+            "a": "고용보고서와 젠슨 황의 증언이라는 대형 이벤트를 앞둔 시점에서의 반등이므로, 해당 이벤트 결과에 따라 상승세가 꺾일 수 있는 변동성 장세 속의 기술적 반등 성격이 짙다."
           },
           {
-            "q": "증안펀드 가동과 뉴욕증시 반등이 동시 작용할 때 코스피 반등의 분기점은 무엇인가?",
-            "a": "대외 기술주 상승 훈풍과 국내 10조 원 증권안정 자금 조성이 연준 금리 인상 공포를 압도하는가에 달려있다. 외인 매수세 재유입과 거래량 회복이 동반되어야 지속적 반등 국면에 진입한다."
+            "q": "뉴욕발 기술주 훈풍이 국내 증시에서 삼성전자보다 SK하이닉스에 더 민감하게 작용하는 이유는 무엇인가?",
+            "a": "SK하이닉스는 엔비디아로의 HBM 공급 비중이 압도적으로 높아 뉴욕증시 반도체 지수와의 상관계수가 삼성전자보다 훨씬 높게 형성되어 있기 때문이다."
           }
         ]
       }
     },
     "news": {
-      "서울 아파트값 하락": [
+      "증안펀드 5천피 탈환": [
         {
-          "title": "[사설]서울 아파트값 하락 추세, 전월세 안정에도 만전 기해야 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZlNMUGQ3WEpMWXItZGhfdDNxdUxRRTJyRjVfbnVzSlVoNEU3eE1oZ0dyOWdxWkswOHhJd1VZSV9ET1Y0dkNPRFlMdjZ1Z0FXTXI0RUVtSmVxd9IBX0FVX3lxTE5SMUhLbk8wbmdvemw1eWtQQ0s3czl6dnI1UXdfRE15ZlN1eU1SbnBZaE84U2gxb1FvV0xoblNFclFYMFVrX093VTFpNHZUM0diTHh4TjFTQUJ4MThPb193?oc=5",
-          "source": "경향신문",
-          "published": "11-29 19:05",
-          "snippet": "[사설]서울 아파트값 하락 추세, 전월세 안정에도 만전 기해야 경향신문 稅 부담에, 상위50개 아파트 46개월래 최대폭 하락 동아일보 잠실5단지 연중 최저가…꺾인 강남, 전셋값 급등이 변수 뉴스1 강남 이어 한강벨트 아파트도 하락세 시작됐나 뉴시스 [부동산 손품노트] 변곡점 맞은 서울 집값 … 실거래에서 답 찾아라 매일경제"
-        },
-        {
-          "title": "10월 서울 주택 착공 21%·분양 56% 감소…준공 22% 늘어 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82bmtNR0hxSzZVVmttTFFybDA5a1AxSGc5ZFhTcXVnX1c1WGc4VjNmYTFVZlB4ZEJJLXBXUmZzcXY3aDY3TXJLM09UNnFtUU5MOWNJZklmS0hZMHRhTndOdmtaYWNHUjFfa3V6czFHSFY?oc=5",
-          "source": "연합인포맥스",
-          "published": "11-30 06:00",
-          "snippet": "10월 서울 주택 착공 21%·분양 56% 감소…준공 22% 늘어 연합인포맥스 10월까지 수도권 주택 착공 11만 가구…정부 목표치의 41% KBS 뉴스 서울 인허가 44% 늘었는데 준공은 15% 감소…공급 속도 관건 조선일보 10월 전국 미분양 2.2% 증가…악성 미분양 2.7만 가구 뉴스핌 서울 아파트 매매 1년 새 62% 급감…지방 미분양 다시 5만호대 부산파이낸셜뉴스"
-        },
-        {
-          "title": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려 - YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XcTNDWW01WjlMXzMyRVJuLTVlS3dNdi1sTGd0dUVuZXFHck9COS1uWnFGeEFhM05KRzFfNnFoX1dnYTNibEd6SHg4NDVEUERTYjRCRktjNjE0Z0ZmTnc?oc=5",
-          "source": "YTN",
-          "published": "11-29 08:01",
-          "snippet": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려 YTN Google 뉴스에서 헤드라인 및 의견 더보기"
-        },
-        {
-          "title": "경기 아파트 매수한 서울 거주자, 4년 만에 최다 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYmQ4VUhzakY2M05BZjhJZVNJWE1aRUJtNmtfVF80TEp1NHdfVkY0YU55ZGQ4alZWc0pJZXRIbks2Q193NHlibUlfOFlUcERZYWJhc0dnVGpIVkRKcm9HV0xpQWlUcy1Cd21ySVVoNXZERVlURUJ1WU9HOFRiMG5MOFFzNGptU2I3?oc=5",
-          "source": "조선일보",
-          "published": "11-30 00:36",
-          "snippet": "경기 아파트 매수한 서울 거주자, 4년 만에 최다 조선일보 서울 아파트 규제 강화에 ‘탈서울’…경기 매수 비중 4년 만에 최고 브릿지경제 [속보]집값 치솟는데 꽉 막힌 대출…결국 '탈서울' 한경매거진 서울 집값·대출 규제에 경기로 눈 돌린다…'탈서울' 매수 4년 만에 최대 아시아경제 집값·규제에 밀려… 경기도 경매장서 내 집 찾는 서울사람들 파이낸셜뉴스"
-        },
-        {
-          "title": "\"코스피, 고점 대비 46% 하락…연말 작은 호재에도 급등 가능\"-상상인 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZQlhrWkJvbnVHdDVjMWotOHNBNFZWeVd3bThYalFZSXRlLUVXVWl0S2VHbUdiTklBY1VMVDhZai03SU8wM3lXLTNkWDRmQVFRUjdZQXNFelhnUQ?oc=5",
-          "source": "한국경제",
-          "published": "11-30 07:47",
-          "snippet": "\"코스피, 고점 대비 46% 하락…연말 작은 호재에도 급등 가능\"-상상인 한국경제"
-        },
-        {
-          "title": "美 증시 하락에도 월가 낙관론…2027년 S&P500 9,100선 전망 - 제민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDYnVuejJ4cnphX0lFTER5U296WDRDWW1qUlBfTXByTDN4UXVjWjlVakJqVnlWNTdFZjZNOFdWenVWTklQRlljQ1Y3TDBxZGI2b1FETEYycEp3WENsQ015OXdGQjA0UQ?oc=5",
-          "source": "제민일보",
-          "published": "11-29 23:37",
-          "snippet": "美 증시 하락에도 월가 낙관론…2027년 S&P500 9,100선 전망 제민일보"
-        }
-      ],
-      "증안펀드 가동 본격화": [
-        {
-          "title": "'캐피탈콜' 부른 투자관리委…증안펀드 가동 '본격화' - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90c1VybldEN1BuT0JOOTNSamJjR044WXFrczJ2SXQ4cVZMN2ozc2JNWGo4T1g5enlBQzh0SjRqQ3lTenpiWnFQazZzTlNlRkFady1kaThzTWlxZ2pTdGxPeFhNOGdDWTlFakV4SWJXQ0g?oc=5",
-          "source": "연합인포맥스",
-          "published": "11-29 20:41",
-          "snippet": "'캐피탈콜' 부른 투자관리委…증안펀드 가동 '본격화' 연합인포맥스 증안펀드 최대 40조까지 몸집 키우나 조선일보 증안펀드 가동할까…금융위, 오늘 시장안정 긴급회의 개최 경향신문 10조원대 증안펀드 자금 납입키로…발동요건도 재논의 연합뉴스 '20조 확대' 탄력받은 증안펀드…적정 규모 우려 더 커진다 연합인포맥스"
-        },
-        {
-          "title": "[마켓뷰] 증안펀드 가동 기대감…코스피, 상승세 이어갈까 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYcXpXOG9YUFhHUjNNY1Jha0J0V2xSaDF2RkJXVEZiUmdWRFZ0cVlia1ZUU3dFb0tZb3gtNG5xMU9Ob3hlVS1ib2llZEg2Vy1rRm1NeDI4OEdUS1nSAWBBVV95cUxQTVQ2cG9QZ1k4eGVnYVYwMXIyd2RaMU82SnpKbmV5ZmhicHowQnVlVTJfZzdIWFN3VXZoMzF3ZHA5ZmhjUlp1cVd6cHRRb1BTellPNXdrWmlYQTMzUFY5d2s?oc=5",
-          "source": "연합뉴스",
-          "published": "11-30 08:09",
-          "snippet": "[마켓뷰] 증안펀드 가동 기대감…코스피, 상승세 이어갈까 연합뉴스"
-        },
-        {
-          "title": "[속보]금융위, 5대 금융지주·산은 회장 긴급회의… 10조 원대 '증안펀드' 가동 초읽기 - KBC광주방송",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HN0hKckQyVzhDUlBIdmJKd2V4U2s2YjBoNjJoSFhSdGZVRHBsZWwzQlppN0hpOWFlaFhlXzZrN2tpUzhoVTN6a1QzNGJna1RIa1pOM0wwdHNzXzN0NGpCQw?oc=5",
-          "source": "KBC광주방송",
-          "published": "11-30 08:08",
-          "snippet": "[속보]금융위, 5대 금융지주·산은 회장 긴급회의… 10조 원대 '증안펀드' 가동 초읽기 KBC광주방송"
-        },
-        {
-          "title": "10조원대 증안펀드 가동 채비…코스피 반등 이어갈까 - 경북매일",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53S2Z1ZEZsbUZNbHp6dkhZTFhZaTFFWnNnVUN6aVBwUU1pZTBsbzlZWl9NcHhqRXpIdWw3RkJrZVdnZXJpSWVGXy04VUtwb09DVmFMXzFEeUdFdw?oc=5",
-          "source": "경북매일",
-          "published": "11-30 08:14",
-          "snippet": "10조원대 증안펀드 가동 채비…코스피 반등 이어갈까 경북매일"
-        },
-        {
-          "title": "금융위, 오늘 금융권 긴급 점검회의…10조7600억원 증안펀드 가동 초읽기 - 전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40NnV3cUtLY243Q3NyZ3NvUnhvLXdCdElaYVpKb3dXT09uU2c3S0N3a3VYSzVMM1luMnoybFNGMUIyeFZ2N3pDYWlRZk43dw?oc=5",
-          "source": "전자신문",
-          "published": "11-30 08:33",
-          "snippet": "금융위, 오늘 금융권 긴급 점검회의…10조7600억원 증안펀드 가동 초읽기 전자신문"
-        },
-        {
-          "title": "금융위, 5대 금융지주 회장 소집…증안펀드 가동 방안 논의 - 한국NGO신문",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xVFBjdGVtVlgwNmxHNzc5M25tRUdvMno1OWJIaE5ESk1CblJWUkxjd0dQZmdsaFZuTUJkUFNfcTJOWXdvWWQ1Q3JSMC0xbTVEWUppUG82QXY3eU1KNGduakpRZzdCREQ2?oc=5",
-          "source": "한국NGO신문",
-          "published": "11-30 08:15",
-          "snippet": "금융위, 5대 금융지주 회장 소집…증안펀드 가동 방안 논의 한국NGO신문"
-        }
-      ],
-      "생산 소비 투자 감소": [
-        {
-          "title": "10월 생산·소비·투자 모두 줄어…두 달 만에 다시 ‘트리플 감소’ - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SWFlncEpZLV8yVlEtMU1kYUtrbW1TTEVlQWh1d3Z1NGxrT1Nxam1GNzYtOWlibjFCb2NXVmVwVXhFQy16Z3RMT244ZWd4aVQzT3VYcDAtOGxrZUhZSERmbHhXSy1kZw?oc=5",
+          "title": "코스피 3%대 급등 ‘5천피 탈환’…증안펀드 규모 확대키로 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GN05mOGpMOXhLYVJpTjFnQWtlUDBjdTdkcXNGNzRwdzZzakVsRmZyTWkwem1lamMzLTRhRXdVNUcwczB4TUw1NVlLbDEwa2RzbU9Sb0VBV29hbVE?oc=5",
           "source": "KBS 뉴스",
-          "published": "11-30 08:08",
-          "snippet": "10월 생산·소비·투자 모두 줄어…두 달 만에 다시 ‘트리플 감소’ KBS 뉴스 10월 소비·생산·투자, 두달만에 트리플 감소···소비지표 6년3개월 만에 가장 크게 감소 경향신문 10월 부울경 광공업 생산 모두 증가, 기계장비·자동차 등 견인 부산일보 10월 산업생산 2.1%↓…소비·투자도 동반 감소 동아일보 반도체·자동차 기저효과…10월 생산·소비·투자 ‘트리플 감소’ 한겨레"
+          "published": "11-30 12:10",
+          "snippet": "코스피 3%대 급등 ‘5천피 탈환’…증안펀드 규모 확대키로 KBS 뉴스 [속보] 코스피 급등세에 매수 사이드카 발동 YTN 코스피 4%대 상승…매수 사이드카 발동 연합인포맥스 \"구원투수 온다\" 4거래일만에 5000피 탈환…증안펀드 기대 '솔솔' - 머니투데이 머니투데이 코스피, 4%대 급등…‘매수 사이드카’ 발동 동아일보"
         },
         {
-          "title": "'캐피탈콜' 부른 투자관리委…증안펀드 가동 '본격화' - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90c1VybldEN1BuT0JOOTNSamJjR044WXFrczJ2SXQ4cVZMN2ozc2JNWGo4T1g5enlBQzh0SjRqQ3lTenpiWnFQazZzTlNlRkFady1kaThzTWlxZ2pTdGxPeFhNOGdDWTlFakV4SWJXQ0g?oc=5",
+          "title": "[개장시황] 美 반도체 랠리·증안펀드 기대감…코스피 5000선 탈환 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZNWx1Tlk5cXJLWXlkaENreDJVbWJ0d1k5MkUzb2N6VlgyeFlCYkdNVW56NHBobEluOUJlRVc2UGhyblZKbURZWlRFeUt4a1UtR0dGcXgySl9nZWNr?oc=5",
+          "source": "뉴스핌",
+          "published": "11-30 09:16",
+          "snippet": "[개장시황] 美 반도체 랠리·증안펀드 기대감…코스피 5000선 탈환 뉴스핌"
+        },
+        {
+          "title": "코스피, 증안펀드 기대·뉴욕증시 훈풍에 '5000피' 탈환 - 대전일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14el90WW8yQnpIVnVoVkRqZjdQSXo4REZoUjRDM1BHQnFlVU1wUFFQdE9CcGZhakViU0xkbFNmeHV0aUpYanFlSnV5S0haeUFqQ1JObXdpV19vZnRQVWx5QUF4b3N1eGxDR3FVb1VuMNIBc0FVX3lxTE9vZDFvRmdfbXNKNjhZbjdUUzlWRTJHSVRvSktYZUw4U0Zyb2RGY2l4RnpzRzJFTHNiaDBKc19MWm81ZmY4Mng1WmZkbEdnd0ZTMHVqcVdldTM0aTNWT2RaUExWa21rSHRycEQzaDlDTi15UUE?oc=5",
+          "source": "대전일보",
+          "published": "11-30 09:35",
+          "snippet": "코스피, 증안펀드 기대·뉴욕증시 훈풍에 '5000피' 탈환 대전일보"
+        },
+        {
+          "title": "증권·은행 같이 돈대는 증안펀드…증권주 뛰고 은행주 주춤한 이유는 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RY1l1VngxWmlTUTFqcnExZmNEeGtiZy1UVHlPQVQxOG9NbzVERFVfTTJnMm16YXZuanhuZE4yZmMtWmxrZGtuRmNZdU5GMk1fVVFsOFJiT0s2U2FQVFh5bkpCc2hmMEZlNVFMcF9nb1Y?oc=5",
           "source": "연합인포맥스",
-          "published": "11-29 20:41",
-          "snippet": "'캐피탈콜' 부른 투자관리委…증안펀드 가동 '본격화' 연합인포맥스 증안펀드 최대 40조까지 몸집 키우나 조선일보 증안펀드 가동할까…금융위, 오늘 시장안정 긴급회의 개최 경향신문 10조원대 증안펀드 자금 납입키로…발동요건도 재논의 연합뉴스 '20조 확대' 탄력받은 증안펀드…적정 규모 우려 더 커진다 연합인포맥스"
+          "published": "11-30 09:02",
+          "snippet": "증권·은행 같이 돈대는 증안펀드…증권주 뛰고 은행주 주춤한 이유는 연합인포맥스 증안펀드 10.7조원 오늘부터 납입‥펀드 규모도 키운다 MBC 뉴스 증안펀드 2배 증액 본격화, 금융당국-업계 논의…\"RWA 완화 건의\" - 머니투데이 머니투데이 증시 변동성 확대에 정부, 증시안정펀드 즉시 가동 준비 대한민국 정책브리핑 증안펀드, 오늘부터 자금 납입…규모도 추가 확대키로 [종합] 한국경제"
+        },
+        {
+          "title": "[e마켓오프닝] 코스피 2% 오른 5012 출발···5000선 재탈환 - 시사저널e",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lUVctZFlnLURXRHFLRDExWjkxZTZjSlg1ejBkbmE5YnM2Ni1reWZVNVNSWmZHZm9iSVNGaGIzYlMyV3RERjN6eFNhUmZkY2V5NzE3UzBIbE1ad1ZSY3J5UTMxMGNLSk1HNVRUUXRqWEM1dw?oc=5",
+          "source": "시사저널e",
+          "published": "11-30 09:24",
+          "snippet": "[e마켓오프닝] 코스피 2% 오른 5012 출발···5000선 재탈환 시사저널e"
+        },
+        {
+          "title": "[속보]금융위 “증안펀드 확대하기로”···기존 10.7조원 오늘부터 납입 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uVElOeWJtRFFZY1NXSjBwakEtSUZFNU5fai1HM0hKRHpSZWpYR0Y5VWdONmVGM3drd3NnZFJ0TmFla3E3ZWxmZEwyelBZd1ZwWHpxTzJKWnU0d9IBX0FVX3lxTE9uSDFMNk5GaFc5TDNFdHFnOE9iNWxOb2RRaXp6a09aN1cwZlJDY2pxVmQyMW5tWWFIYzU0VmhHSDBYcEFZOGUwaVV3THdVRTBWVm94b1Z1ckxxVXV2bHNv?oc=5",
+          "source": "경향신문",
+          "published": "11-30 10:58",
+          "snippet": "[속보]금융위 “증안펀드 확대하기로”···기존 10.7조원 오늘부터 납입 경향신문"
+        }
+      ],
+      "해킹으로 개인정보 유출": [
+        {
+          "title": "미국 SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EUnhieXdCY2h5a3pPeUpwNGh1TmN3Wnd2UW1jdjhDS1JKTXF6bnRyYTE2RU1NTHgwRWhlWHRjSG5PY19IQ1FYTTNVbkZpUzhBcHN0Tkl3UmI5M2NzVzZNZmxkMGFlZw?oc=5",
+          "source": "KBS 뉴스",
+          "published": "11-30 05:29",
+          "snippet": "미국 SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황 KBS 뉴스 美SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황 연합뉴스 美 대입시험 기관도 뚫렸다…AI ‘아르텍스’ 활용 사이버 공격 정황 동아일보 College Board 사이버 공격으로 이용자 정보 유출…신규 계정 등록 중단 Investing.com 한국어 “미국판 수능도 뚫렸다”…中 기반 AI 해킹 도구에 개인정보 노출 경기일보"
+        },
+        {
+          "title": "개인정보 유출 급증, 긴급대응·현장 점검 강화 - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXNfLUZWTXJrWFhVVVNuY1F4THFzbUlEVEttMzZiazJhMmtZbjRMdm42cTVINmVLd2JURVdsbWQwU00zLUFzOGJZenpuRXJHSTRDTms3VXRqZGV5MlJKNUJiNnFkY2loaHJ3R29SVklyNzJNTG9CNGJvd1FLXzd1S0lDTTc1TERTWklj?oc=5",
+          "source": "대한민국 정책브리핑",
+          "published": "11-30 10:13",
+          "snippet": "개인정보 유출 급증, 긴급대응·현장 점검 강화 - 카드/한컷 | 멀티미디어 대한민국 정책브리핑 안보실, 해킹발 금융범죄 차단 총력…AI 기반 이상거래 감시 강화 제민일보 2026년 ‘개인정보 유출 신고’ 1019건…2025년보다 2.3배 폭증 세계일보 AI 기반 해킹 급증에 유출 사고 2배... 개인정보위, 긴급대응·점검체계 가동 보안뉴스 \"더 뚫릴 것도 없다\"…올해 개인정보 유출 신고만 1019건 '역대급 비상' 한경매거진"
+        },
+        {
+          "title": "인터넷우체국 해킹…등기우편 고객 정보 11만명 이상 유출 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ERDQ5WmVzQVlia3dVSWwzQkx6NGNCamNSVy1fM3VhUTdvOGNBemhoLWRwQS1TaExoYk0yOXJNTHg5N1ppdTdRUzhTd3hidTNycXhRZHNEYW8zQ1k?oc=5",
+          "source": "KBS 뉴스",
+          "published": "11-29 07:05",
+          "snippet": "인터넷우체국 해킹…등기우편 고객 정보 11만명 이상 유출 KBS 뉴스 Google 뉴스에서 헤드라인 및 의견 더보기"
+        },
+        {
+          "title": "한국거래소 상장공시시스템 악성코드로 138명 정보 유출 - YTN",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXeGRfVHk2WHE2ZV93ZHJPY2lfUUdMX3JIU0NaaUlsVnhKX2trclhwU2pZd0ZkZ2s3V1AwdkZuVGxxQlFhWC1VREFqbjE3YUNweVprd2hBSTdybGM0NERSd1M1UHN5bXdGcWRrSGkyZFVOVG1kdlE?oc=5",
+          "source": "YTN",
+          "published": "11-30 10:02",
+          "snippet": "한국거래소 상장공시시스템 악성코드로 138명 정보 유출 YTN 한국거래소 상장공시시스템 뚫렸다…138명 이름 등 개인정보 유출 JTBC 금융투자협회에도 해킹 시도 확인…피해 여부 점검중 연합뉴스 한국거래소까지 개인정보 유출…9월 이후 금융권 피해 11만건 넘어 동아일보 한국거래소 공시망 보안 사고…등록 이용자 138명 정보 유출 제민일보"
+        },
+        {
+          "title": "KT스카이라이프, 고객 개인정보 유출... 유출 규모 파악 중 - 보안뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiODd0MHZnMkV4UXdxX3NzcE44aWtJdGJLSk4tRkZscFVNTENidjBvWktmRTQ4eGZ5cjg1c3dQTDI3alVfWXl2VEY3Ujc4RzY5X1pDR2FFa1l1Z1B3OFlHZ0hjeko2eVFqT05R?oc=5",
+          "source": "보안뉴스",
+          "published": "11-30 12:08",
+          "snippet": "KT스카이라이프, 고객 개인정보 유출... 유출 규모 파악 중 보안뉴스"
+        },
+        {
+          "title": "KT스카이라이프, 해킹으로 고객 개인정보 7만건 유출 - 톱데일리",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kYTRUWXRwbExRSnN4SDhPTVAxYTBfaUNwNlRPNlRyUHBvWnI0RGJaaG1YLV9OdW9oZmlSWUs3TExsa3BZZmU5UEIyNkFUd0U?oc=5",
+          "source": "톱데일리",
+          "published": "11-30 11:41",
+          "snippet": "KT스카이라이프, 해킹으로 고객 개인정보 7만건 유출 톱데일리"
+        }
+      ],
+      "산업생산 트리플 감소": [
+        {
+          "title": "산업생산 1년 만에 최대폭 하락‥소비·투자까지 트리플 감소 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xZDVmUDVsUXBCVkRvQ0FObGJyWm0xdW5RUWVXRWN2Q1JBUGlBb1oteGhwTjhLSUNiRUVPSXBmU1lBYmhBTllzQy1UVE5qR2R2TlZZaUxrLTVvc2xDUmxVSDNxV0VBcFE3YkNJakQzbzVHMmsz0gF0QVVfeXFMUE9Nbk9wUUhYclYwaVNObklLRldBQkN5R3oydUkzeDRfdGhzN1J2VjZJV29TZnNkQXNFeC1oNkhkOFpkQzdMbmdkUjZ0N2hXUktPTFJiZ29KMEdRSmg0RU54bTd0dklCRDFJVl9LVDA3bFp0czE?oc=5",
+          "source": "MBC 뉴스",
+          "published": "11-30 09:12",
+          "snippet": "산업생산 1년 만에 최대폭 하락‥소비·투자까지 트리플 감소 MBC 뉴스 [속보] 반도체 생산 확 꺾였다…5개월만 최대폭 감소 www.dt.co.kr 10월 생산·소비·투자 '트리플 감소'...\"기저효과 영향\" YTN 2026년 10월 산업활동동향 발표 뉴시스 10월 전남광주 대형소매점 판매 13%↓…대형마트 '휘청' 연합뉴스"
         },
         {
           "title": "10월 서울 주택 착공 21%·분양 56% 감소…준공 22% 늘어 - 연합인포맥스",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82bmtNR0hxSzZVVmttTFFybDA5a1AxSGc5ZFhTcXVnX1c1WGc4VjNmYTFVZlB4ZEJJLXBXUmZzcXY3aDY3TXJLM09UNnFtUU5MOWNJZklmS0hZMHRhTndOdmtaYWNHUjFfa3V6czFHSFY?oc=5",
           "source": "연합인포맥스",
           "published": "11-30 06:00",
-          "snippet": "10월 서울 주택 착공 21%·분양 56% 감소…준공 22% 늘어 연합인포맥스 10월까지 수도권 주택 착공 11만 가구…정부 목표치의 41% KBS 뉴스 서울 인허가 44% 늘었는데 준공은 15% 감소…공급 속도 관건 조선일보 10월 전국 미분양 2.2% 증가…악성 미분양 2.7만 가구 뉴스핌 서울 아파트 매매 1년 새 62% 급감…지방 미분양 다시 5만호대 부산파이낸셜뉴스"
+          "snippet": "10월 서울 주택 착공 21%·분양 56% 감소…준공 22% 늘어 연합인포맥스 서울 인허가 44% 늘었는데 준공은 15% 감소…공급 속도 관건 조선일보 10월까지 수도권 주택 착공 11만 가구…정부 목표치의 41% KBS 뉴스 10월 전국 미분양 2.2% 증가…악성 미분양 2.7만 가구 뉴스핌 10월 서울 주택 거래량 전년대비 ‘반 토막’…아파트는 61% 감소 한겨레"
         },
         {
-          "title": "미국의 광주 반도체 팹 ‘구조적 과잉생산’ 지적에... 李 “예민하게 반응할 필요 있나” - Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV1hfd2taeTZJZUQ5dEs4bTV6VFk3VTROYTBEZmQ0Uk91UV92LUM0ZUN6dmFYZTU5aG1qSnlyVkNKTzc3a3c0NVJwSkR5d2pRMWlwMms2d0pMY1BQNTQ3ZC1sajFfOHczU2M2MlpiSTBKUUhyMS10bUdDMWh4eDdUeHh5T1VpNGVLYlZMZHVhWG9nWTl2bXFOc2ZR0gGuAUFVX3lxTE5lYzFwZ1NKVi1GTWlZUlc0ZVZuT0NlXzYzaEJTVko2QnpYQTVEaG95QmZfVlRuWVFNRmxyMjlxNmRPYTBmNmtVU2xrS0tBQnRLRVlUcUVNR0JPR1dGS0V2VUp6T0tEcTJqRFlhSWRZRmZwSTZraW0tZFR4OHBGSEtpRW9NS1Z0aEhpWnJTeVl0WkJTcHVpNDFkTkxTQWhPZ3d4anJ3bHUxSFR0OVB0dw?oc=5",
-          "source": "Chosunbiz",
-          "published": "11-29 19:45",
-          "snippet": "미국의 광주 반도체 팹 ‘구조적 과잉생산’ 지적에... 李 “예민하게 반응할 필요 있나” Chosunbiz 미 언론 \"관세, 경제적 자해\"...중국, 무역 전쟁 재개? YTN 美, 반도체 ‘공급과잉’ 근거로 메가프로젝트 거론 KBS 뉴스 '자동차 과잉생산' 미국 주장 물음표…사실과 다른 수치 인용 연합뉴스 李대통령, 美 관세 압박에 \"예민할 필요 없어, 美 국내정치 이해\" 뉴스1"
+          "title": "[11/30 미국금리와 서민경제] 코스피 5,000선 회복…소비 4.2% 감소·월세 비중 68.6%, 살림은 팍팍 - 전국시민의소리",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxcHE0RVE3VmxMZlNIZVh2Wjc5XzYzODBLZTZpa2FVdEpqd3dxWlJNMmwzanZ0U1RZd2x2SWFGaDhiM3ZiN2ZhM0p0WG1lYUQtSndQczZBRW9sdUF6NHdCcVo5ZkpucmNVaWJYZQ?oc=5",
+          "source": "전국시민의소리",
+          "published": "11-30 11:23",
+          "snippet": "[11/30 미국금리와 서민경제] 코스피 5,000선 회복…소비 4.2% 감소·월세 비중 68.6%, 살림은 팍팍 전국시민의소리"
         },
         {
-          "title": "집단소송법 전 산업으로 확산되나…긴장하는 투자자들 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSnlpY2x1T2J0bmtINTJ0SzNUWXhxUTFCZHZocWV2ZW82VlFMX1JVX29xVmNjbi1icXlHcFA3UjNGOHRJZGZ1Q3JKQVVGclpnanVXdTE0SE91dnk1WS1oWnlHN2hSY3VSVzlQclVkME9QQTg0dWRYa3lFNEVMYTN0N05UQm9QSGZvZ2Zr?oc=5",
-          "source": "조선일보",
-          "published": "11-29 10:15",
-          "snippet": "집단소송법 전 산업으로 확산되나…긴장하는 투자자들 조선일보 쿠팡 개인정보 유출 1년, 여전한 ‘쿠팡 공화국’…그래도 끝까지 책임 추궁하는 시민들 경향신문 손해배상 엎친데 '집단소송' 덮치나… 정보유출 기업들 눈덩이 배상 긴장 매일경제 쿠팡 사태 1년, 과징금이 능사가 아니었다…개인정보 ‘전방위’ 유출 글로벌이코노믹 [쿠팡 유출 1년下] 6247억 과징금, 쿠팡만 '본보기'?…잇단 민·관 사고에 형평성 도마 더팩트"
+          "title": "10월 생산·소비·투자 '트리플 감소'...\"기저효과 영향\" - YTN",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sMDB1MUdoUWpSQ1hFWnZtbG1SMU9rSUZ2N2VGQTN1OU5oekhUWnF5Ylp4Zm43TlZBdUdGSVIwbWNQcUZUU1VSaV9QMnNoS1gxRG91M216WUw3blZJSzRwTFhrOTcxRGJFc1lCdnFubVBXU1ZScXc?oc=5",
+          "source": "YTN",
+          "published": "11-30 10:58",
+          "snippet": "10월 생산·소비·투자 '트리플 감소'...\"기저효과 영향\" YTN"
         },
         {
-          "title": "엔비디아까지 끌어올린 美 증시 반등…AI 투자심리 전환점 되나 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhYXd3MDh3eFRaWDRoRktRMVI0a0cyTnN1V0p4UzJpZlNCNGlQVVlfWTJRUTBmVHBfWGxzRjdOWFB4QXg3M3VNcE13M0h3U1RCVl81SkpWaEI0R2FzZll5MGJaeUpWV29BTFBBdkxnTHk?oc=5",
-          "source": "연합인포맥스",
-          "published": "11-30 07:39",
-          "snippet": "엔비디아까지 끌어올린 美 증시 반등…AI 투자심리 전환점 되나 연합인포맥스 Google 뉴스에서 헤드라인 및 의견 더보기"
+          "title": "10월 소비·생산·투자, 두달만에 트리플 감소···소비지표 6년3개월 만에 가장 크게 감소 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoOS1vVVFrMFFoa0FhbE5XQjFlNmFWNGV2RFpCRTgwdVpyR0pVNWRhS3k4bXJWYjJZRDl5ZFFnTjdicGN3QmNTb1hxbXpRUnRPcm5SVGZ4SXRqd9IBX0FVX3lxTE5zZEhwVkNrQ3V0b0VXajJRMGNEOGVndVdxQms0VVlUZFVLSTR3eS1yMDZYZVYtaFcybkJ6aUlMbkwwRHU1XzF1WUZQUUVFNzNIbHBlU0QzeHAtXzY2V2tJ?oc=5",
+          "source": "경향신문",
+          "published": "11-30 08:02",
+          "snippet": "10월 소비·생산·투자, 두달만에 트리플 감소···소비지표 6년3개월 만에 가장 크게 감소 경향신문"
+        },
+        {
+          "title": "10월 산업생산·소비·투자 '트리플 감소'···생산 1년 만에 최대 낙폭 - 서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rSi12NktlWFF5dzg5ekE1RGRoSXQzZEdQaUVKWTgtQjI4cWI0UWJadGtHWTdHc1M4UnV2dUlCUTlpeFAxLW1zQXliaUkwcTN2Z0lhWHdxQ1dMZldUUXJzSjFtWVZqNkZoM2c?oc=5",
+          "source": "서울파이낸스",
+          "published": "11-30 10:29",
+          "snippet": "10월 산업생산·소비·투자 '트리플 감소'···생산 1년 만에 최대 낙폭 서울파이낸스"
         }
       ],
       "젠슨 황 의회 청문회": [
@@ -815,25 +809,25 @@
           "snippet": "AI주 불안 속 美 고용보고서·젠슨 황 의회 청문회 시험대[월가프리뷰] 뉴스1"
         },
         {
-          "title": "젠슨황 증언 벼르는 미국 의회 대중 매파…여당 의원 “황, 신뢰 없어” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VZGloRU4ybnI3QUpRd3VGMkdnWkk2NWVOUWphd2kyUUxyYUhQMzZ1QlhYUEJ6T0FELVk1dVdBQTBxOTc3Nkl6Wk84YUxGOUR3LVVLOG5kaTNZUTg?oc=5",
-          "source": "KBS 뉴스",
-          "published": "11-30 06:38",
-          "snippet": "젠슨황 증언 벼르는 미국 의회 대중 매파…여당 의원 “황, 신뢰 없어” KBS 뉴스 “중국에 넘어가도 곧 구형”…젠슨 황 감싸는 백악관 KBS 뉴스 한투증권 \"코스피, 단기 반등 가능…추세 반전은 시기상조\" 연합뉴스 젠슨 황 부른 미 의회, 블랙웰 밀반입·정경유착 캔다 경향신문 “코스피 바닥 확인했다…5500선까지 반등 가능” 마켓인"
+          "title": "[뉴욕증시 금주 전망] 젠슨 황 의회 청문회·美 고용지표 촉각…AI 투자심리 분수령 - 굿모닝경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uanJkVVpEcnFRdFp5cnlONVZoUEJFVmhMZUI3STFxMWtzcDRNcHBveUZMdmVOcFBpaVdmd2syUjkwVTdmWDlBMDRQeFJZbDZGNi1qamFONndtTmE5NGlvVi1CRVBPTnpzR3JwSQ?oc=5",
+          "source": "굿모닝경제",
+          "published": "11-30 08:48",
+          "snippet": "[뉴욕증시 금주 전망] 젠슨 황 의회 청문회·美 고용지표 촉각…AI 투자심리 분수령 굿모닝경제"
         },
         {
           "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nUzNCVGJCcUpIYkw3cHU0eGg3bmd0M2FSNTBNbEltYk9GMDctd29mVW5LYVZDcE9UaVVyMHhKd005dEJrcmdta0JHTENKRF9Wd3VpbjlZNkRLaURCczQ5akVxNjJadw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kbUJmU2VpNnh4WmM3dDJHaU9IOF8waXp2MnhFZWdKQ2tibFQ3bW0zdlFFSl9Wb01hZ3pZcXcycWhkS2tQTWVuR2M2MVRja2FmVnZWVnpNT1QzT2s?oc=5",
           "source": "KBS 뉴스",
           "published": "11-30 06:53",
           "snippet": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] KBS 뉴스"
         },
         {
-          "title": "“코스피 5000선 다시 뚫을까”…젠슨 황 청문회·증안펀드에 쏠린 눈 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMT0U4NmxzVFNOQjh6enNKVHlGdE1VbXdJQTlhQzFkd0RVdzNRbHlTUGF4WTZTTFFQWU54ckZLaTVBUWZiNUdzT1BmOEN3QXp4M2c?oc=5",
-          "source": "매일경제 마켓",
-          "published": "11-30 08:05",
-          "snippet": "“코스피 5000선 다시 뚫을까”…젠슨 황 청문회·증안펀드에 쏠린 눈 매일경제 마켓"
+          "title": "뉴욕증시 선물 상승세…젠슨 황 청문회·美 고용보고서 앞두고 반등 모색 - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRSG14RVE0bDV4ZF9oNTlYNTRBRUF4TTdfZnpwOW14Y29zS0lndjMzTmczLTVoSDE1QUtPWmhoR25NZTZPUnF5NDBfNWNvbFdrdThZWFhubWRjXzNJdUNhRjBvLXZOekU?oc=5",
+          "source": "뉴스1",
+          "published": "11-30 08:50",
+          "snippet": "뉴욕증시 선물 상승세…젠슨 황 청문회·美 고용보고서 앞두고 반등 모색 뉴스1"
         },
         {
           "title": "고용지표, 연준 매파 기조 누그러질까…AI 투자심리 가 젠슨 황 의회 증언[이번주 美 증시는] - 머니투데이 - 머니투데이",
@@ -843,58 +837,65 @@
           "snippet": "고용지표, 연준 매파 기조 누그러질까…AI 투자심리 가 젠슨 황 의회 증언[이번주 美 증시는] - 머니투데이 머니투데이"
         },
         {
-          "title": "젠슨 황 의회 청문회 줄줄이 예정‥\"앨리스 황에 더 관심\" - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56NWI3X1FKZVc4al9IeThMN3BZR0pkR1g3aXZMUWpQRFpOV19zZTBUbzJiWDdoUFpmOVRRdXI2clNwY0VjNE9vUjh2bFp6UWg3OExIc3BuWFdFTEdLWFNQNlJVejdMSUpLOERKcVE4bUhBZG5f0gF0QVVfeXFMTUNFZ3VBcXJNNG0xUmhFUmhxZHA1UnUwMC01d1JwbWVQNTBZMXMtTk1lLWd1T2tGc09ITGY5RnRkTjVGZUFYUFVuN3hLNjV3N0RaemhIN0dwWjRKa0FWbUlQRE1nVFFqeG9tNmJDQkY2ZXNKUW0?oc=5",
-          "source": "MBC 뉴스",
-          "published": "11-30 06:36",
-          "snippet": "젠슨 황 의회 청문회 줄줄이 예정‥\"앨리스 황에 더 관심\" MBC 뉴스"
+          "title": "[주간 뉴욕증시] 젠슨 황 복귀 후 첫 의회 검증…11월 고용지표도 변수 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13V3J3SWUyeU82UkxOeGVqRktwY3NzT2VjdVlFblAycEdpWHVoZEFPVkFsOFZvNmR3UVpycXZoSmdGWkszeUJhWTFfUG5YU3pqa3ZUUzFmNTdwc0NxczYxNtIBeEFVX3lxTE83NlllelJ6eWRaZjZUempISFRLYzlHeHdKc2VUWHg1bW9EWF9UWDRKblV2YXdhRTdNaXQ3OFR1QTlMVm9OVFpQWkQ2c1ZFcmZvVmFicmxjVDhreTNLaUx2YkpLSmlPR1B0VFdSVElpcUNHLXgzWEdGeQ?oc=5",
+          "source": "뉴시스",
+          "published": "11-30 09:33",
+          "snippet": "[주간 뉴욕증시] 젠슨 황 복귀 후 첫 의회 검증…11월 고용지표도 변수 뉴시스"
         }
       ],
-      "연준 12월 금리 인상": [
+      "미국 고용지표 발표 주목": [
         {
-          "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nUzNCVGJCcUpIYkw3cHU0eGg3bmd0M2FSNTBNbEltYk9GMDctd29mVW5LYVZDcE9UaVVyMHhKd005dEJrcmdta0JHTENKRF9Wd3VpbjlZNkRLaURCczQ5akVxNjJadw?oc=5",
+          "title": "[크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까 - 지디넷코리아",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wVTB4UDg0YzdCUDdDNnJpZHZMVnlRbGhabV9RRzBXX3VWNjl5ZmVJTHZQSTVQNGdTdGR6cTlLUUtmY0RLekpLTUFDcTBlOUtFZ2hZR3l3?oc=5",
+          "source": "지디넷코리아",
+          "published": "11-30 11:24",
+          "snippet": "[크립토하나] 美 금리 결정·고용지표 주목…디지털자산법 여야 합의 이뤄질까 지디넷코리아"
+        },
+        {
+          "title": "iM증권 \"이번주 환율 1320~1390원 전망, 젠슨 황 증언·미국 고용지표 변수\" - 비즈니스포스트",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LVVdmVFV1YjVnQy02SnltQUk2Q2xUeW9fNzQ4MVhWUUpCQ2wxVWZiMzVOYjdCVV93OWNkWWxqR09oVXBLUVlLSG9hbnNkTjlNcEowdU5pLVNQd3oxYVdvQy1KRFYzMU9iR2hMS1J6aFFEN2s?oc=5",
+          "source": "비즈니스포스트",
+          "published": "11-30 09:10",
+          "snippet": "iM증권 \"이번주 환율 1320~1390원 전망, 젠슨 황 증언·미국 고용지표 변수\" 비즈니스포스트"
+        },
+        {
+          "title": "비트코인 '운명의 12월'…미국 고용지표·FOMC 앞두고 6만 달러 공방 - 코인리더스",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNZUZYaU1NWFR2cmEyNlNURzJ3VkZXUzQ3eHQxaXNCeFYyRWRQRWJJdV9yRU5icDJRTXVIelRJMkVYVDdOTThoZGZn?oc=5",
+          "source": "코인리더스",
+          "published": "11-30 08:18",
+          "snippet": "비트코인 '운명의 12월'…미국 고용지표·FOMC 앞두고 6만 달러 공방 코인리더스"
+        },
+        {
+          "title": "[마켓무버]뉴욕증시, 반도체 저가 매수에 반등…이번 주 젠슨 황·고용지표 주목 - 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONmIxNUVoeEdwRzJYek5zYVhYZDZwN0ZNRW1PZ1VmNUNCbHlsemNWd19pRWtmWFg1YTJiVWZ2Q0VaSjI2dnlBU1FBX3g0eFR6TzBaNkV6ZWVkVFIwbmtxYVMwRlo5Z3BNQlVicmJLVUl1Q1dDaktENFR0WkgxTElKOQ?oc=5",
+          "source": "이데일리",
+          "published": "11-30 07:27",
+          "snippet": "[마켓무버]뉴욕증시, 반도체 저가 매수에 반등…이번 주 젠슨 황·고용지표 주목 이데일리"
+        },
+        {
+          "title": "한국 ‘커닝 논란’ 부른 스마트 안경, 미국 일터에서도 골머리 - JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rdU80WWNUdmtteGdpV25JYVlqOWdWRUN3Q2d4NUJpc19kRkNReVR6ZVRnTy1rOXVwWHFYSE5WUXJhY2lKTjc5dFpNRWxIMWt0amM2MA?oc=5",
+          "source": "JTBC",
+          "published": "11-30 07:28",
+          "snippet": "한국 ‘커닝 논란’ 부른 스마트 안경, 미국 일터에서도 골머리 JTBC 한국 '커닝논란' 촉발 스마트안경, 美기업·공공기관서도 골머리 연합뉴스 [시론] 진화하는 AI 안경...시험부정 이렇게 막아야 지디넷코리아 스마트안경 쓴 동료가 녹음 중?…美직장 '신뢰 위기' 마켓인 나도 모르는 새 찍힐라…전 세계 덮친 ‘안경 공포’ 경향신문"
+        },
+        {
+          "title": "미국 SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EUnhieXdCY2h5a3pPeUpwNGh1TmN3Wnd2UW1jdjhDS1JKTXF6bnRyYTE2RU1NTHgwRWhlWHRjSG5PY19IQ1FYTTNVbkZpUzhBcHN0Tkl3UmI5M2NzVzZNZmxkMGFlZw?oc=5",
           "source": "KBS 뉴스",
-          "published": "11-30 06:53",
-          "snippet": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] KBS 뉴스"
-        },
-        {
-          "title": "“고용 탄탄, 물가는 여전”…연준, 12월 기준금리 인상 무게｜Global Money Club - 중앙일보",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lQ1JNWUdNMm95WnhOc1otZUdSVHdfdDlNSTlHXy0ySWo5Rm1KVEJHQjgzUTVjNHhFb0JuUVM5eXoyQjB0Q3VkY19la2NBYkZfYVhhNy16OWp5QVk?oc=5",
-          "source": "중앙일보",
-          "published": "11-30 08:15",
-          "snippet": "“고용 탄탄, 물가는 여전”…연준, 12월 기준금리 인상 무게｜Global Money Club 중앙일보"
-        },
-        {
-          "title": "美 증시, 12월 고용지표에 긴장…연준 금리 인상·젠슨 황 청문회 분수령 - 제민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiOE5BVzkyZDBJNDdpTDFfSlFxcE5uWmE1TDFzNDVocFRvZlhJZEc1S2Qtb3RKdlh3Sm9KeEw2ZmtjeGM0QU5qRWVfdnUyX2pfeXc4NzhkSGdzcEM3M3JsSndyWmxCQQ?oc=5",
-          "source": "제민일보",
-          "published": "11-29 14:06",
-          "snippet": "美 증시, 12월 고용지표에 긴장…연준 금리 인상·젠슨 황 청문회 분수령 제민일보"
-        },
-        {
-          "title": "SG \"연준 금리 인상 종료되는 내년 3월전까지 증시 상승 어려워\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aMlFfUVhGUEd1VjV1RjE0NDZMdTdRVHQwMndGbVFKNmVRVFM3UXBpOEw0aHVPeGcxb0RQOUJQSUJUUTA4akhoY0JMQW8zWVlON2lsTzlNbXlWVkhrdmZ6TjhIWXdtX29wbk42bWo1dng?oc=5",
-          "source": "연합인포맥스",
-          "published": "11-30 07:42",
-          "snippet": "SG \"연준 금리 인상 종료되는 내년 3월전까지 증시 상승 어려워\" 연합인포맥스"
-        },
-        {
-          "title": "[김대호 인물] 미셸 보먼 \"금리인상 블랙아웃\" ... 미국 연준(Fed ) 부의장 - 글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeFRZeVV2MUlQS3VVQmRWY1pZNmFnNGEtWEh6bG9PeEhHejR0bHFoUG00RTFVZEtHMHl0Nmd2dHB5Z243U256SWdHYW5EZFJnNzJmS2U0aUJJTEMybXVZR0xfX0pDMUpPYmFWRF9JdTQ1ZzJ6RHA0TjRkbUZKN3NHM3R4VDdNWUU?oc=5",
-          "source": "글로벌이코노믹",
-          "published": "11-30 06:12",
-          "snippet": "[김대호 인물] 미셸 보먼 \"금리인상 블랙아웃\" ... 미국 연준(Fed ) 부의장 글로벌이코노믹"
-        },
-        {
-          "title": "美 11월 신규 고용 8만5000명 전망…연준 금리 인상 변수 - 글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWm93X1pCa0J5SV9xZ3JMTzlpRnZxeWpKY25VSDlobE1iOFpZeU5VbF9YbURwUHFNV21NdWxjdGNXM01uYm1iQ09fcUYwb1ZZOW9OdHdHUGc4eS05Z3hhWnAtTnIxTWY2ckRjLWsxVzJidFJwb3UwS1dmaDFuWDFPcXk2aU5ncTlC?oc=5",
-          "source": "글로벌이코노믹",
-          "published": "11-30 03:00",
-          "snippet": "美 11월 신규 고용 8만5000명 전망…연준 금리 인상 변수 글로벌이코노믹"
+          "published": "11-30 05:29",
+          "snippet": "미국 SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황 KBS 뉴스 美SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황 연합뉴스 美 대입시험 기관도 뚫렸다…AI ‘아르텍스’ 활용 사이버 공격 정황 동아일보 College Board 사이버 공격으로 이용자 정보 유출…신규 계정 등록 중단 Investing.com 한국어 “미국판 수능도 뚫렸다”…中 기반 AI 해킹 도구에 개인정보 노출 경기일보"
         }
       ],
       "뉴욕증시 기술주 반등": [
+        {
+          "title": "[굿모닝 마켓] 뉴욕증시, AI·기술주 반등에 일제히 상승 - SBS Biz",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbEJPeTBaX3RfaHpZdWRRX2diSlQ5Q3A2VUNrZUszOU9uWWpuRlBFNjRGWUJNWkk4Tk9NU1ljMm81T2ltVWpSQURxODBqZEZ0M3Vr0gFYQVVfeXFMTzh0MVM0MHhCQjVvbDNBdWZTQ2pENXEyWUdiLVVkcW9ZdjBYMXpjUjhEVnFabHI2djA2UUhtLXN0b0NkMnBsYTgyMDdMalBxZFdXSFVKUXJocA?oc=5",
+          "source": "SBS Biz",
+          "published": "11-30 07:49",
+          "snippet": "[굿모닝 마켓] 뉴욕증시, AI·기술주 반등에 일제히 상승 SBS Biz"
+        },
         {
           "title": "[모닝 경제 브리핑] 뉴욕증시, 저가 매수에 기술주 반등…필라델피아 반도체 4.69%↑·나스닥 2.31%↑ - 프리진경제",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5TzF5dTFUeUo1VTAxV1ppeFlRTF9TQ05UTUdUNFpDaXhCZE05amNzUWdYelY0ajJJdzZIUlB6V0YyV0Z4X3REVGN4Z3RyZlMwVlk1bDNvdFgxbGJfSTVxQUJJaTAzV0p3QWdkWg?oc=5",
@@ -910,6 +911,13 @@
           "snippet": "이번주 뉴욕증시,고용보고서·젠슨 황 증언 '초미관심'...지난 27일 AI·기술주 반등 나스닥 2.31%↑ 퍼블릭타임스"
         },
         {
+          "title": "뉴욕증시 선물 상승세…젠슨 황 청문회·美 고용보고서 앞두고 반등 모색 - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRSG14RVE0bDV4ZF9oNTlYNTRBRUF4TTdfZnpwOW14Y29zS0lndjMzTmczLTVoSDE1QUtPWmhoR25NZTZPUnF5NDBfNWNvbFdrdThZWFhubWRjXzNJdUNhRjBvLXZOekU?oc=5",
+          "source": "뉴스1",
+          "published": "11-30 08:50",
+          "snippet": "뉴욕증시 선물 상승세…젠슨 황 청문회·美 고용보고서 앞두고 반등 모색 뉴스1"
+        },
+        {
           "title": "[속보] 뉴욕증시 기술주 훈풍에 … 삼전닉스 프리장 1~3% 급등세 - 뉴데일리 경제",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zTVA1WndsdFFZSTVCUFFnMUF1cU4zNl9RWHRON3Z1UTZHWlBrY2lsbkFhcGRBRlF6bHhVVlphY0lRQkVVQnA4bmd2UHR2ZXdKV04yVEc3X3lPODZaZmdkTk1fR2NFZEpoZ1U0WncxZ015UHhIZkhoLWZrTdIBgAFBVV95cUxOSkk2Y0NEcno1V2tJWVl0cUhBU184ZW1LYmxLcnFkcFdaa3RCdGR3N2RQWUJTby1fXzZVQTBTeTFjV2hKbTJOenZkekhqemJUUGpYZWRnNkU0Ukc0NmFBWC1fT2w2Y0E5UFhyN1hZM3pweW9Ld2ZVV0xiaW10a09Zcw?oc=5",
           "source": "뉴데일리 경제",
@@ -917,52 +925,20 @@
           "snippet": "[속보] 뉴욕증시 기술주 훈풍에 … 삼전닉스 프리장 1~3% 급등세 뉴데일리 경제"
         },
         {
-          "title": "뉴욕증시 급반등에 증안펀드 20조 실탄…코스피 반등 기대감 - www.ebn.co.kr",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91b2VBNUdGNjVnRmVKci1PcmxWY1loZEZGUy11dERlUGE5Vl9uakVuczl2UEluejFCVzZUM2Jmb2ZfenV3Z2RsbUZtSU5KdkpKSDVvYWVzWUlseENaeUpwbW9hQXZySXAt?oc=5",
-          "source": "www.ebn.co.kr",
-          "published": "11-30 06:44",
-          "snippet": "뉴욕증시 급반등에 증안펀드 20조 실탄…코스피 반등 기대감 www.ebn.co.kr"
-        },
-        {
           "title": "[개장] 뉴욕증시, AI 기술주에 저가 매수 유입..고용보고서와 '젠슨 황의 입' 주목 - 알파경제",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRWkdQTHAwUzVjemQwRnJjZDgtSHBJZFFsandZd3FwSTJodUtnS0cwYXlTbGF3bjNleDNWMEYtWS1uRXdVNmJTMUc0RlJTT1Fod1IxcXg5RGNMdTE5ZnBvS1p0QXFSNndjUmlRd2RR?oc=5",
           "source": "알파경제",
           "published": "11-30 08:10",
           "snippet": "[개장] 뉴욕증시, AI 기술주에 저가 매수 유입..고용보고서와 '젠슨 황의 입' 주목 알파경제"
-        },
-        {
-          "title": "[증시전략] 젠슨 황의 입·고용보고서 주목…뉴욕증시 반등 시험대 - SBS Biz",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Cb1RablI3NHcxSmQzcHZzS2N6UWNuajBybWtlQk1Ta0NKTVpvV3VxOHZxMUFDNDU5TEUwN19Zak5oOWVaZmRQSXkxY3ZJQm1FRURv0gFYQVVfeXFMTUhNREQ4Q2dnVllmZ3A1cnFwZk1GS1Ria1ZxODQzbTdYMjd2QlplbDhTS2Q5SFNIdjNDanVacXUzazFOcFB1dUI1alVock81Zl95Q0FNUkUwbA?oc=5",
-          "source": "SBS Biz",
-          "published": "11-30 06:01",
-          "snippet": "[증시전략] 젠슨 황의 입·고용보고서 주목…뉴욕증시 반등 시험대 SBS Biz"
         }
       ]
     },
     "queries": {
-      "서울 아파트값 하락": [
-        "서울 아파트값",
-        "서울 아파트값 87주 연속 상승 원인과 강북권 중저가 아파트 매수세 현황",
-        "서울 아파트값 상승률",
-        "서울 아파트값 추이",
-        "서울 아파트값 상승",
-        "서울 아파트값 평균",
-        "서울 아파트값 순위",
-        "서울 아파트값 86주"
+      "증안펀드 5천피 탈환": [],
+      "해킹으로 개인정보 유출": [
+        "해킹으로 인한 개인정보유출"
       ],
-      "증안펀드 가동 본격화": [
-        "증안펀드 가동"
-      ],
-      "생산 소비 투자 감소": [
-        "생산 소비 그래프",
-        "생산 소비 투자",
-        "생산 소비 분배",
-        "생산 소비",
-        "생산 소비 곡선",
-        "생산 소비자",
-        "생산 소비 폐기",
-        "엔드필드 생산 소비"
-      ],
+      "산업생산 트리플 감소": [],
       "젠슨 황 의회 청문회": [
         "젠슨 황",
         "젠슨 황 부인",
@@ -973,21 +949,21 @@
         "젠슨 황 한국어",
         "젠슨 황 여자"
       ],
-      "연준 12월 금리 인상": [
-        "연준 12월 금리",
-        "연준 12월 금리 인하",
-        "연준 12월 fomc",
-        "연준 12월",
-        "연준 12월 금리 발표",
-        "연준 12월 금리 발표일",
-        "연준 12월 금리인하 확률",
-        "연준 12월 일정"
+      "미국 고용지표 발표 주목": [
+        "미국 고용지표",
+        "미국 고용지표 발표일",
+        "미국 고용지표 발표",
+        "미국 고용지표 발표 한국시간",
+        "미국 고용지표 발표 시간",
+        "미국 고용지표 보는 곳",
+        "미국 고용지표 전망",
+        "미국 고용지표 발표 결과"
       ],
       "뉴욕증시 기술주 반등": [
         "뉴욕증시 기술주"
       ]
     },
-    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-11-30 이슈 · 발행 2026-11-30_\n\n🇰🇷 **국내 경제:** `서울 아파트값 하락` · `증안펀드 가동 본격화` · `생산 소비 투자 감소`\n🌐 **해외 경제:** `젠슨 황 의회 청문회` · `연준 12월 금리 인상` · `뉴욕증시 기술주 반등`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 서울 아파트값 하락세 지속과 주택 공급 지표의 엇갈림\n> 키워드: 서울 아파트값 하락\n\n**📌 무슨 일이 있었나**\n- 서울 아파트 가격이 하락 추세를 나타내는 가운데 전월세 시장 안정화 유지를 위한 대책 마련 필요성이 커지고 있다.\n- 10월 서울 주택 착공은 전년 대비 21% 감소하고 분양은 56% 급감한 반면 준공 물량은 22% 늘어 수급 불균형이 발생했다.\n- 서울 집값 하락과 매매 침체 속에서 경기 지역 아파트를 매수한 서울 거주자 수가 4년 만에 최다 기록을 경신했다.\n- 고점 대비 46% 하락한 코스피 지수의 하향세와 더불어 부동산 시장도 관망세가 짙어지며 자산 시장 전반이 위축됐다.\n\n**💬 핵심 Q&A**\n- **Q. 주택 착공과 분양이 급감했는데 준공만 22% 늘어난 기현상의 원인은 무엇인가?**\n  A. 과거 착공된 물량이 시차를 두고 완공되면서 준공 수치는 늘어났으나, 신규 사업성은 악화되어 착공과 분양이 크게 줄어든 결과이다. 이는 향후 몇 년 뒤 공급 가뭄으로 이어져 전월세 시장 불안 요인으로 작용할 수 있다.\n- **Q. 서울 거주자의 경기도 아파트 매수량이 4년 만에 최다를 기록한 이유는 무엇인가?**\n  A. 서울 아파트 진입 장벽과 집값 하락 관망세로 인해 상대적으로 가격 부담이 적은 경기 지역으로 매수 수요가 이동했기 때문이다. 서울 내 매매 거래가 정체되면서 수도권 외곽으로의 실수요 이탈이 심화되는 구조이다.\n- **Q. 아파트값 하락 추세 속에서 전월세 시장 안정에 만전을 기해야 하는 이유는 무엇인가?**\n  A. 집값 하락 기대감으로 집을 사기보다 임대차 시장에 머무르려는 관망 수요가 전월세 가격을 자극할 수 있기 때문이다. 신규 분양과 착공 감소가 가시화된 상황에서 임대차 수급 불균형이 심화될 우려가 존재한다.\n\n**👀 앞으로 볼 포인트**\n- 서울 지역 주택 착공·분양실적 추가 추이\n- 서울 거주자의 경기 외곽 아파트 매수세 지속 여부\n\n<sub>참고: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZlNMUGQ3WEpMWXItZGhfdDNxdUxRRTJyRjVfbnVzSlVoNEU3eE1oZ0dyOWdxWkswOHhJd1VZSV9ET1Y0dkNPRFlMdjZ1Z0FXTXI0RUVtSmVxd9IBX0FVX3lxTE5SMUhLbk8wbmdvemw1eWtQQ0s3czl6dnI1UXdfRE15ZlN1eU1SbnBZaE84U2gxb1FvV0xoblNFclFYMFVrX093VTFpNHZUM0diTHh4TjFTQUJ4MThPb193?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE82bmtNR0hxSzZVVmttTFFybDA5a1AxSGc5ZFhTcXVnX1c1WGc4VjNmYTFVZlB4ZEJJLXBXUmZzcXY3aDY3TXJLM09UNnFtUU5MOWNJZklmS0hZMHRhTndOdmtaYWNHUjFfa3V6czFHSFY?oc=5) / [YTN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XcTNDWW01WjlMXzMyRVJuLTVlS3dNdi1sTGd0dUVuZXFHck9COS1uWnFGeEFhM05KRzFfNnFoX1dnYTNibEd6SHg4NDVEUERTYjRCRktjNjE0Z0ZmTnc?oc=5)</sub>\n\n---\n\n### 2. 10조 원대 증안펀드 캐피탈콜 착수…코스피 반등 기대\n> 키워드: 증안펀드 가동 본격화\n\n**📌 무슨 일이 있었나**\n- 금융위원회가 5대 금융지주 및 산업은행 회장을 긴급 소집해 10조 원대 증권시장안정펀드 가동 방안을 논의했다.\n- 투자관리위원회가 자금 출자를 요청하는 캐피탈콜을 부르며 총 10조 7,600억 원 규모 증안펀드의 본격 가동 절차에 들어갔다.\n- 금융당국의 긴급 점검회의를 기점으로 증안펀드 실탄 조성이 가속화됨에 따라 코스피 시장의 반등 기대감이 높아졌다.\n- 증시 변동성이 확대된 상황에서 10조 원 이상의 유동성 공급 채비가 완료되어 증시 하방을 지지할 조치가 마련됐다.\n\n**💬 핵심 Q&A**\n- **Q. 증안펀드의 '캐피탈콜' 방식은 증시에 어떻게 자금을 공급하는가?**\n  A. 약정된 전체 펀드 자금을 한 번에 집행하지 않고, 투자관리위원회가 요청할 때마다 참여 기관이 자금을 납입하는 구조이다. 하락장에 맞춰 단계적으로 매수 여력을 투입함으로써 시장 하방 압력을 효과적으로 완화한다.\n- **Q. 10조 7,600억 원 규모의 증안펀드가 코스피 반등의 분기점이 될 수 있는가?**\n  A. 대규모 기관 자금이 지수 대형주에 유입되는 신호를 주어 투매 심리를 진정시키는 효과를 발휘할 수 있다. 다만 글로벌 금리와 대외 악재 등 거시적 요인이 해소되지 않을 경우 반등폭은 제한될 수 있다.\n- **Q. 금융당국이 5대 금융지주 회장단을 긴급 소집한 정책적 배경은 무엇인가?**\n  A. 시장 변동성 급증에 대응해 금융권의 신속한 출자 이행 및 자금 집행 공조를 확인하기 위함이다. 민관 합동 대응 태세를 구축해 주시 시장의 신뢰를 회복하고 추가 하락을 막으려는 조치이다.\n\n**👀 앞으로 볼 포인트**\n- 증안펀드 캐피탈콜 자금의 증시 실제 유입 시점\n- 5대 금융지주별 출자 집행 속도 및 규모\n\n<sub>참고: [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE90c1VybldEN1BuT0JOOTNSamJjR044WXFrczJ2SXQ4cVZMN2ozc2JNWGo4T1g5enlBQzh0SjRqQ3lTenpiWnFQazZzTlNlRkFady1kaThzTWlxZ2pTdGxPeFhNOGdDWTlFakV4SWJXQ0g?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYcXpXOG9YUFhHUjNNY1Jha0J0V2xSaDF2RkJXVEZiUmdWRFZ0cVlia1ZUU3dFb0tZb3gtNG5xMU9Ob3hlVS1ib2llZEg2Vy1rRm1NeDI4OEdUS1nSAWBBVV95cUxQTVQ2cG9QZ1k4eGVnYVYwMXIyd2RaMU82SnpKbmV5ZmhicHowQnVlVTJfZzdIWFN3VXZoMzF3ZHA5ZmhjUlp1cVd6cHRRb1BTellPNXdrWmlYQTMzUFY5d2s?oc=5) / [KBC광주방송](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HN0hKckQyVzhDUlBIdmJKd2V4U2s2YjBoNjJoSFhSdGZVRHBsZWwzQlppN0hpOWFlaFhlXzZrN2tpUzhoVTN6a1QzNGJna1RIa1pOM0wwdHNzXzN0NGpCQw?oc=5)</sub>\n\n---\n\n### 3. 10월 생산·소비·투자 '트리플 감소'…경기 둔화 우려\n> 키워드: 생산 소비 투자 감소\n\n**📌 무슨 일이 있었나**\n- 10월 산업활동동향에서 생산, 소비, 투자가 일제히 줄어들며 두 달 만에 다시 '트리플 감소' 현상이 발생했다.\n- 10월 서울 주택 착공은 21%, 분양은 56% 줄어 부동산 및 건설 투자 부문에서의 감소세가 뚜렷하게 나타났다.\n- 미국에서 한국 반도체 팹에 대해 구조적 과잉생산을 지적하는 등 대외 악재가 겹치며 투자가 급감했다.\n- 집단소송법의 전 산업 확산 움직임으로 인해 기업들의 투자심리가 한층 위축되고 긴장감이 고조됐다.\n\n**💬 핵심 Q&A**\n- **Q. 두 달 만에 재발한 '트리플 감소'의 핵심 원인은 무엇인가?**\n  A. 내수 소비 둔화와 더불어 주택 착공·분양 급감 등 건설 및 설비 투자가 동시에 위축되었기 때문이다. 여기에 대외 반도체 과잉생산 논란 등이 겹치며 산업 생산 실적까지 하향 곡선을 그렸다.\n- **Q. 미국의 반도체 팹 과잉생산 지적이 국내 산업 투자에 어떤 영향을 미쳤는가?**\n  A. 글로벌 반도체 수요 공급에 대한 불확실성이 커지면서 국내 주요 기업의 설비 투자 결정이 보수적으로 돌아섰다. 그 결과 10월 전체 투자 지표 감소로 이어지는 악순환을 유발했다.\n- **Q. 집단소송법 확산 우려가 기업 투자 축소로 이어지는 경로는 무엇인가?**\n  A. 소송 리스크가 전 산업 영역으로 넓어지면 기업의 법적 분쟁 비용과 경영 불확실성이 급격히 증대된다. 위험 부담이 커진 기업들이 신규 설비 투자와 공격적인 자본 집행을 미루게 만든다.\n\n**👀 앞으로 볼 포인트**\n- 향후 산업활동동향 주요 지표의 반등 여부\n- 반도체 팹 생산 조정 및 대외 통상 여건 변화\n\n<sub>참고: [KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SWFlncEpZLV8yVlEtMU1kYUtrbW1TTEVlQWh1d3Z1NGxrT1Nxam1GNzYtOWlibjFCb2NXVmVwVXhFQy16Z3RMT244ZWd4aVQzT3VYcDAtOGxrZUhZSERmbHhXSy1kZw?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE90c1VybldEN1BuT0JOOTNSamJjR044WXFrczJ2SXQ4cVZMN2ozc2JNWGo4T1g5enlBQzh0SjRqQ3lTenpiWnFQazZzTlNlRkFady1kaThzTWlxZ2pTdGxPeFhNOGdDWTlFakV4SWJXQ0g?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE82bmtNR0hxSzZVVmttTFFybDA5a1AxSGc5ZFhTcXVnX1c1WGc4VjNmYTFVZlB4ZEJJLXBXUmZzcXY3aDY3TXJLM09UNnFtUU5MOWNJZklmS0hZMHRhTndOdmtaYWNHUjFfa3V6czFHSFY?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 젠슨 황 미 의회 청문회 출석 앞두고 AI 투자심리 기로\n> 키워드: 젠슨 황 의회 청문회\n\n**📌 무슨 일이 있었나**\n- 엔비디아 CEO 젠슨 황의 미 의회 청문회 증언이 예정되면서 AI 기술주 향방을 가를 핵심 시험대가 마련됐다.\n- 미국 의회 내 대중 매파 의원들이 젠슨 황의 입을 겨누고 있으며 여당 일각에서는 신뢰성 의문을 제기했다.\n- 미국 고용보고서 발표와 젠슨 황의 의회 증언 결과에 따라 글로벌 증시와 코스피의 연말 흐름이 결정될 전망이다.\n- 국내 증시에서는 10조 원 규모 증안펀드 가동과 함께 젠슨 황의 의회 발언 수위가 반등의 분수령으로 꼽힌다.\n\n**💬 핵심 Q&A**\n- **Q. 미 의회 매파 의원들이 젠슨 황 CEO의 청문회 증언을 벼르는 이유는 무엇인가?**\n  A. 엔비디아의 대중국 반도체 우회 수출 및 기술 유출 가능성을 엄격히 검증하려는 정치적 의도 때문이다. AI 반도체 선도 기업에 대한 대중 수출 규제 강화를 압박하기 위해 청문회를 소집했다.\n- **Q. 젠슨 황의 청문회 증언이 한국 코스피 시장에 파급되는 경로는 어떠한가?**\n  A. 엔비디아의 실적 및 규제 불확실성은 삼성전자, SK하이닉스 등 국내 HBM 반도체 공급망 기업의 투심에 직결된다. 발언 내용에 따라 글로벌 AI 밸류체인 전반의 주가 불확실성이 커질 수 있다.\n- **Q. AI 투자심리가 반전될 수 있는 청문회 핵심 분기점은 무엇인가?**\n  A. 대중 규제 속에서도 글로벌 AI 칩 수요가 견고함을 입증하고 청문회 리스크를 원만히 해소하는가에 달렸다. 의회의 강경 기조를 누르고 비전과 실적 정당성을 확보해야 투심 반전이 가능하다.\n\n**👀 앞으로 볼 포인트**\n- 미 의회 청문회 속 젠슨 황의 대중국 반도체 규제 발언\n- 청문회 직후 엔비디아 및 AI 관련주 주가 변동성\n\n<sub>참고: [뉴스1](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GeHFYb2dhZEZsYTd6VGRlMHRMNS1qMjlhQTlKVWhyS2hFeTZNOXBsRjJNc002TFZ0THVFTC16aTRoYWUzR3VtYzBHWUhlNHBseEt3LVRmX3Y3YUlVNWo0ZXU0SXpaLVU?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VZGloRU4ybnI3QUpRd3VGMkdnWkk2NWVOUWphd2kyUUxyYUhQMzZ1QlhYUEJ6T0FELVk1dVdBQTBxOTc3Nkl6Wk84YUxGOUR3LVVLOG5kaTNZUTg?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nUzNCVGJCcUpIYkw3cHU0eGg3bmd0M2FSNTBNbEltYk9GMDctd29mVW5LYVZDcE9UaVVyMHhKd005dEJrcmdta0JHTENKRF9Wd3VpbjlZNkRLaURCczQ5akVxNjJadw?oc=5)</sub>\n\n---\n\n### 2. 미 연준 12월 금리 인상 가능성 고조에 증시 긴장감 확대\n> 키워드: 연준 12월 금리 인상\n\n**📌 무슨 일이 있었나**\n- 견조한 고용과 여전한 물가 상승세를 근거로 미 연준이 12월 기준금리 인상 쪽에 무게를 두고 있다.\n- 미국 11월 신규 고용이 8만 5,000명으로 전망되며 고용지표 결과가 연준 금리 결정의 최종 변수로 부각됐다.\n- 연준 미셸 보먼 부의장의 금리 인상 관련 발언과 블랙아웃 진입이 증시 변동성 확대의 요인으로 작용했다.\n- 연준의 금리 인상이 종료되는 내년 3월 전까지는 증시의 지속적 상승이 어렵다.\n\n**💬 핵심 Q&A**\n- **Q. 신규 고용 호조가 왜 금리 인상 공포를 자극하는 역설을 낳는가?**\n  A. 고용 시장의 탄탄함은 임금 상승과 인플레이션 압력이 지속되고 있음을 의미하기 때문이다. 연준이 물가를 잡기 위해 기준금리를 추가로 올릴 수밖에 없다는 매파적 명분을 제공한다.\n- **Q. SG가 내년 3월까지 증시 상승이 어려울 것이라고 분석한 근거는 무엇인가?**\n  A. 연준의 금리 인상기 동안 높은 긴축 재정 환경이 계속되어 기업 금융 비용이 급증하기 때문이다. 금리 인상 기조가 완벽히 종료되고 통화 정책 전환 신호가 나오기 전까지는 상방이 제한된다.\n- **Q. 연준 인사들의 '블랙아웃' 진입이 증시 시장에 미치는 영향은 무엇인가?**\n  A. FOMC 직전 연준 위원들의 공식 발언이 금지되면서 시장은 지표 해석을 두고 불확실성에 직면한다. 정책 방향을 가늠할 힌트가 사라져 고용지표 하나에 주가가 과도하게 반응하는 현상이 발생한다.\n\n**👀 앞으로 볼 포인트**\n- 미국 11월 신규 고용보고서 최종 발표치\n- 12월 FOMC 정례회의 기준금리 결정 결과\n\n<sub>참고: [KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nUzNCVGJCcUpIYkw3cHU0eGg3bmd0M2FSNTBNbEltYk9GMDctd29mVW5LYVZDcE9UaVVyMHhKd005dEJrcmdta0JHTENKRF9Wd3VpbjlZNkRLaURCczQ5akVxNjJadw?oc=5) / [중앙일보](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lQ1JNWUdNMm95WnhOc1otZUdSVHdfdDlNSTlHXy0ySWo5Rm1KVEJHQjgzUTVjNHhFb0JuUVM5eXoyQjB0Q3VkY19la2NBYkZfYVhhNy16OWp5QVk?oc=5) / [제민일보](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiOE5BVzkyZDBJNDdpTDFfSlFxcE5uWmE1TDFzNDVocFRvZlhJZEc1S2Qtb3RKdlh3Sm9KeEw2ZmtjeGM0QU5qRWVfdnUyX2pfeXc4NzhkSGdzcEM3M3JsSndyWmxCQQ?oc=5)</sub>\n\n---\n\n### 3. 저가 매수세 유입에 뉴욕증시 기술주 급등…국내 반도체주 훈풍\n> 키워드: 뉴욕증시 기술주 반등\n\n**📌 무슨 일이 있었나**\n- 뉴욕증시에서 AI 및 기술주에 강력한 저가 매수세가 들어오며 나스닥 지수가 2.31% 대폭 상승했다.\n- 필라델피아 반도체 지수가 4.69% 급등하며 그간의 주가 하락 폭을 빠르게 회복하는 모습을 보여주었다.\n- 뉴욕증시 훈풍에 힘입어 삼성전자와 SK하이닉스의 장전 프리장 주가가 1~3% 수준의 급등세를 나타냈다.\n- 뉴욕증시 기술주 급반등과 10조 원대 증안펀드 실탄 조성이 결합하며 국내 코스피 반등 기대감이 고조됐다.\n\n**💬 핵심 Q&A**\n- **Q. 기술주 급락 후 나스닥이 2.31% 급등하게 된 주요 동력은 무엇인가?**\n  A. 단기 폭락에 따른 과매도 인식 속에 AI 밸류체인 핵심주를 중심으로 저가 매수세가 집중 유입됐기 때문이다. 반도체 업황에 대한 과도한 우려가 일부 해소되며 필라델피아 반도체 지수가 급반등했다.\n- **Q. 뉴욕증시 반등이 국내 반도체 대장주 프리장 급등으로 직결된 메커니즘은 무엇인가?**\n  A. 미국 AI 및 반도체 업종의 투심 회복이 한국의 메모리 반도체 공급업체 실적 기대감으로 즉시 이어진 결과이다. 글로벌 반도체 커플링 현상으로 국내 주식 장 시작 전부터 매수 주문이 쏠렸다.\n- **Q. 증안펀드 가동과 뉴욕증시 반등이 동시 작용할 때 코스피 반등의 분기점은 무엇인가?**\n  A. 대외 기술주 상승 훈풍과 국내 10조 원 증권안정 자금 조성이 연준 금리 인상 공포를 압도하는가에 달려있다. 외인 매수세 재유입과 거래량 회복이 동반되어야 지속적 반등 국면에 진입한다.\n\n**👀 앞으로 볼 포인트**\n- 필라델피아 반도체 지수 상승세 지속 여부\n- 삼성전자 및 SK하이닉스 본장 주가 상승 폭\n\n<sub>참고: [프리진경제](https://news.google.com/rss/articles/CBMibEFVX3lxTFA5TzF5dTFUeUo1VTAxV1ppeFlRTF9TQ05UTUdUNFpDaXhCZE05amNzUWdYelY0ajJJdzZIUlB6V0YyV0Z4X3REVGN4Z3RyZlMwVlk1bDNvdFgxbGJfSTVxQUJJaTAzV0p3QWdkWg?oc=5) / [퍼블릭타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE4xc0dLbDRjc0sweXR5WTVxNXRMLVllcjFfZ2h6dDVfdHZfSWZnV1VfM2N4cEhHTThXOXotNHdxMkJEemwyTlplcDRvemZXNWNzQ05XeDVGZmZNMlBnSHB5TFJwTllFTmEwRFHSAW5BVV95cUxOZVVOU2Fxd0VRLWZCckdHS09MMUVsYkQ0TFVWRUJOWGlpYVF1dWhNZ2lVbk5kODFXWGREZF8yc1FObVphQlljM1JqQWF0alpKNjAta0JzSEs5T21wMkVCNkhvUE5ZN0VYcUJPNjBxdw?oc=5) / [뉴데일리 경제](https://news.google.com/rss/articles/CBMie0FVX3lxTE8zTVA1WndsdFFZSTVCUFFnMUF1cU4zNl9RWHRON3Z1UTZHWlBrY2lsbkFhcGRBRlF6bHhVVlphY0lRQkVVQnA4bmd2UHR2ZXdKV04yVEc3X3lPODZaZmdkTk1fR2NFZEpoZ1U0WncxZ015UHhIZkhoLWZrTdIBgAFBVV95cUxOSkk2Y0NEcno1V2tJWVl0cUhBU184ZW1LYmxLcnFkcFdaa3RCdGR3N2RQWUJTby1fXzZVQTBTeTFjV2hKbTJOenZkekhqemJUUGpYZWRnNkU0Ukc0NmFBWC1fT2w2Y0E5UFhyN1hZM3pweW9Ld2ZVV0xiaW10a09Zcw?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
+    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-11-30 이슈 · 발행 2026-11-30_\n\n🇰🇷 **국내 경제:** `증안펀드 5천피 탈환` · `해킹으로 개인정보 유출` · `산업생산 트리플 감소`\n🌐 **해외 경제:** `젠슨 황 의회 청문회` · `미국 고용지표 발표 주목` · `뉴욕증시 기술주 반등`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 증안펀드 투입에 코스피 5000선 탈환\n> 키워드: 증안펀드 5천피 탈환\n\n**📌 무슨 일이 있었나**\n- 코스피 지수가 전 거래일 대비 3%대 급등하며 5000선을 재탈환했다. 뉴욕증시의 반도체 랠리와 정부의 증시 안정 펀드 규모 확대 소식이 투자 심리를 자극했다.\n- 금융위원회는 기존 10.7조 원 규모의 증시 안정 펀드 자금을 오늘부터 즉시 납입하기로 결정했다. 시장 상황에 따라 펀드 규모를 추가로 확대할 방침이다.\n- 지수는 개장 직후 2% 넘게 오른 5012로 출발해 장중 상승 폭을 키웠다. 미국 반도체 지수 급등에 따른 국내 대형 IT 종목들의 강세가 지수 견인의 핵심 동력이 됐다.\n- 증안펀드 조성에 참여하는 증권주와 은행주의 희비가 엇갈렸다. 증시 활성화 기대감에 증권주는 급등했으나, 자금 공여 부담이 부각된 은행주는 상대적으로 주춤한 모습을 보였다.\n\n**💬 핵심 Q&A**\n- **Q. 증안펀드 투입이 증권주와 은행주에 상반된 영향을 미치는 이유는 무엇인가?**\n  A. 증권주는 증시 거래대금 증가와 지수 상승에 따른 수익 개선 기대감이 즉각 반영되지만, 은행주는 펀드 자금을 직접 출연해야 하는 공급 주체로서 단기적인 자금 부담과 배당 재원 감소 우려가 작용하기 때문이다.\n- **Q. 10.7조 원 규모의 자금 집행이 실제 시장 하방 경직성을 확보하는 데 충분한가?**\n  A. 과거 사례를 볼 때 증안펀드는 실제 매수 집행액보다 '정부가 시장을 방어한다'는 신호 효과가 더 크며, 이번 10.7조 원은 투매를 진정시키고 기관의 매수 동참을 유도하는 마중물 역할을 할 것으로 분석된다.\n- **Q. 뉴욕증시 훈풍과 증안펀드 효과 중 어느 쪽이 5000선 안착의 핵심 변수인가?**\n  A. 단기 탈환은 증안펀드라는 정책적 뒷받침이 컸으나, 5000선 안착 여부는 결국 국내 증시 비중이 높은 반도체 업황과 직결된 뉴욕증시 기술주들의 실적 지속성에 달려 있다.\n\n**👀 앞으로 볼 포인트**\n- 증안펀드 추가 증액 규모 및 시점\n- 외국인 매수세 지속 여부\n- 연준 금리 인상 관련 발언\n\n<sub>참고: [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GN05mOGpMOXhLYVJpTjFnQWtlUDBjdTdkcXNGNzRwdzZzakVsRmZyTWkwem1lamMzLTRhRXdVNUcwczB4TUw1NVlLbDEwa2RzbU9Sb0VBV29hbVE?oc=5) / [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZNWx1Tlk5cXJLWXlkaENreDJVbWJ0d1k5MkUzb2N6VlgyeFlCYkdNVW56NHBobEluOUJlRVc2UGhyblZKbURZWlRFeUt4a1UtR0dGcXgySl9nZWNr?oc=5) / [대전일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE14el90WW8yQnpIVnVoVkRqZjdQSXo4REZoUjRDM1BHQnFlVU1wUFFQdE9CcGZhakViU0xkbFNmeHV0aUpYanFlSnV5S0haeUFqQ1JObXdpV19vZnRQVWx5QUF4b3N1eGxDR3FVb1VuMNIBc0FVX3lxTE9vZDFvRmdfbXNKNjhZbjdUUzlWRTJHSVRvSktYZUw4U0Zyb2RGY2l4RnpzRzJFTHNiaDBKc19MWm81ZmY4Mng1WmZkbEdnd0ZTMHVqcVdldTM0aTNWT2RaUExWa21rSHRycEQzaDlDTi15UUE?oc=5)</sub>\n\n---\n\n### 2. 공공·금융기관 잇단 해킹에 개인정보 유출 비상\n> 키워드: 해킹으로 개인정보 유출\n\n**📌 무슨 일이 있었나**\n- 인터넷우체국이 해킹 공격을 받아 등기우편 이용 고객 11만 명 이상의 개인정보가 유출됐다. 우정사업본부는 유출 사실을 확인하고 대응에 나섰다.\n- KT스카이라이프에서도 해킹으로 인해 고객 7만 건의 개인정보가 유출되는 사고가 발생했다. 현재 정확한 유출 규모와 경로를 파악하기 위한 조사가 진행 중이다.\n- 한국거래소 상장공시시스템(KIND)이 악성코드에 감염되어 이용자 138명의 정보가 노출됐다. 미국 SAT 시행기관도 AI를 이용한 해킹 공격에 정보가 노출되는 등 국내외에서 피해가 잇따랐다.\n- 개인정보보호위원회는 유출 사고가 급증함에 따라 긴급 대응 체계를 가동하고 현장 점검을 강화하기로 했다. 기업들의 보안 관리 실태에 대한 고강도 조사가 예상된다.\n\n**💬 핵심 Q&A**\n- **Q. 미국 SAT 사례에서 나타난 AI 이용 해킹 공격은 기존 방식과 어떻게 다른가?**\n  A. AI를 활용해 보안 취약점을 실시간으로 찾아내고 대량의 피싱 메일을 정교하게 생성하여 유포함으로써, 기존 보안 시스템의 탐지망을 더 빠르고 지능적으로 우회하는 특징을 보인다.\n- **Q. 한국거래소와 인터넷우체국 등 공공 성격 기관의 보안망이 뚫린 근본 원인은 무엇인가?**\n  A. 상장공시시스템이나 우편 서비스처럼 외부 접속이 잦은 접점의 보안 취약점을 노린 악성코드 공격에 노출되었으며, 이는 망 분리나 실시간 모니터링 체계에 허점이 있었음을 시사한다.\n- **Q. 개인정보 유출 사고 발생 시 기업이 부담해야 할 법적 책임과 보상 범위는 어느 정도인가?**\n  A. 개인정보보호법에 따라 매출액의 3% 이하에 해당하는 과징금이 부과될 수 있으며, 유출된 정보의 민감도와 기업의 과실 정도에 따라 피해자들에 대한 정신적 손해배상 책임까지 지게 된다.\n\n**👀 앞으로 볼 포인트**\n- KT스카이라이프 최종 유출 규모 발표\n- 개인정보보호위원회 과징금 부과 여부\n- 추가 해킹 피해 사례\n\n<sub>참고: [KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EUnhieXdCY2h5a3pPeUpwNGh1TmN3Wnd2UW1jdjhDS1JKTXF6bnRyYTE2RU1NTHgwRWhlWHRjSG5PY19IQ1FYTTNVbkZpUzhBcHN0Tkl3UmI5M2NzVzZNZmxkMGFlZw?oc=5) / [대한민국 정책브리핑](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXNfLUZWTXJrWFhVVVNuY1F4THFzbUlEVEttMzZiazJhMmtZbjRMdm42cTVINmVLd2JURVdsbWQwU00zLUFzOGJZenpuRXJHSTRDTms3VXRqZGV5MlJKNUJiNnFkY2loaHJ3R29SVklyNzJNTG9CNGJvd1FLXzd1S0lDTTc1TERTWklj?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ERDQ5WmVzQVlia3dVSWwzQkx6NGNCamNSVy1fM3VhUTdvOGNBemhoLWRwQS1TaExoYk0yOXJNTHg5N1ppdTdRUzhTd3hidTNycXhRZHNEYW8zQ1k?oc=5)</sub>\n\n---\n\n### 3. 생산·소비·투자 '트리플 감소'에 경기 침체 우려\n> 키워드: 산업생산 트리플 감소\n\n**📌 무슨 일이 있었나**\n- 10월 산업생산과 소비, 투자가 두 달 만에 일제히 하락하는 '트리플 감소'를 기록했다. 특히 산업생산은 1년 만에 최대 폭으로 하락하며 경기 둔화 신호를 보냈다.\n- 소비 지표는 전월 대비 4.2% 감소하며 6년 3개월 만에 가장 큰 낙폭을 보였다. 고물가와 고금리 여파로 가계의 실질 구매력이 약화되면서 내수 부진이 심화되는 양상이다.\n- 건설 부문에서도 10월 서울 주택 착공 실적이 21%, 분양은 56% 급감했다. 다만 준공 물량은 22% 늘어났으나 전반적인 투자 심리는 위축된 것으로 나타났다.\n- 통계청은 이번 지표 하락에 대해 지난달 상승에 따른 기저효과가 일부 반영됐다고 분석했다. 하지만 생산과 소비가 동시에 꺾이면서 향후 경기 회복세에 대한 불확실성이 커졌다.\n\n**💬 핵심 Q&A**\n- **Q. 소비 지표가 6년여 만에 최대 폭으로 감소한 배경에 고금리 외에 어떤 요인이 있는가?**\n  A. 실질 임금 상승률이 물가 상승률을 따라잡지 못하는 상황에서 월세 비중이 68.6%까지 치솟는 등 주거비 부담이 가중되어 가계의 가처분 소득이 급격히 줄어들었기 때문이다.\n- **Q. 주택 착공과 분양이 급감한 상황에서 준공 물량만 늘어난 현상을 어떻게 해석해야 하는가?**\n  A. 과거 호황기에 착공했던 물량들이 완공 시점에 도달해 일시적으로 준공 수치는 늘었으나, 향후 공급을 결정하는 착공과 분양이 급감했다는 것은 건설 경기의 장기 침체 가능성을 시사한다.\n- **Q. 기저효과를 제외하더라도 산업생산이 1년 만에 최대 폭으로 하락한 점이 시사하는 바는 무엇인가?**\n  A. 반도체 등 주력 산업의 생산 조정이 시작되었거나 글로벌 수요 둔화가 국내 제조 현장에 본격적으로 반영되기 시작했다는 신호로, 경기 정점을 지나 하강 국면에 진입했을 위험이 크다.\n\n**👀 앞으로 볼 포인트**\n- 11월 소비 지표 반등 여부\n- 정부의 내수 활성화 대책 발표\n- 연말 쇼핑 시즌 소비 데이터\n\n<sub>참고: [MBC 뉴스](https://news.google.com/rss/articles/CBMidEFVX3lxTE9xZDVmUDVsUXBCVkRvQ0FObGJyWm0xdW5RUWVXRWN2Q1JBUGlBb1oteGhwTjhLSUNiRUVPSXBmU1lBYmhBTllzQy1UVE5qR2R2TlZZaUxrLTVvc2xDUmxVSDNxV0VBcFE3YkNJakQzbzVHMmsz0gF0QVVfeXFMUE9Nbk9wUUhYclYwaVNObklLRldBQkN5R3oydUkzeDRfdGhzN1J2VjZJV29TZnNkQXNFeC1oNkhkOFpkQzdMbmdkUjZ0N2hXUktPTFJiZ29KMEdRSmg0RU54bTd0dklCRDFJVl9LVDA3bFp0czE?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE82bmtNR0hxSzZVVmttTFFybDA5a1AxSGc5ZFhTcXVnX1c1WGc4VjNmYTFVZlB4ZEJJLXBXUmZzcXY3aDY3TXJLM09UNnFtUU5MOWNJZklmS0hZMHRhTndOdmtaYWNHUjFfa3V6czFHSFY?oc=5) / [전국시민의소리](https://news.google.com/rss/articles/CBMibEFVX3lxTFBxcHE0RVE3VmxMZlNIZVh2Wjc5XzYzODBLZTZpa2FVdEpqd3dxWlJNMmwzanZ0U1RZd2x2SWFGaDhiM3ZiN2ZhM0p0WG1lYUQtSndQczZBRW9sdUF6NHdCcVo5ZkpucmNVaWJYZQ?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 젠슨 황 의회 청문회 등판에 AI 투자심리 분수령\n> 키워드: 젠슨 황 의회 청문회\n\n**📌 무슨 일이 있었나**\n- 엔비디아 CEO 젠슨 황이 미국 의회 청문회 증언대에 선다. 이번 청문회는 AI 산업의 성장 지속성과 독점 여부를 가늠할 중대 분수령이 될 전망이다.\n- 월가는 젠슨 황의 입에 주목하며 AI 투자 심리의 향방을 예의주시하고 있다. 청문회 결과에 따라 최근 변동성이 커진 반도체 및 기술주들의 주가 방향성이 결정될 것으로 보인다.\n- 이번 청문회는 미국 11월 고용보고서 발표와 맞물려 진행되어 시장의 긴장감을 높이고 있다. AI 수익성에 대한 의구심이 제기되는 상황에서 젠슨 황이 내놓을 답변에 관심이 쏠린다.\n- 국내 증시 전문가들은 젠슨 황의 증언 내용에 따라 12월 코스피 지수의 변동성이 확대될 수 있다고 경고했다. 특히 반도체 비중이 높은 국내 증시 특성상 직접적인 영향권에 들 전망이다.\n\n**💬 핵심 Q&A**\n- **Q. 미국 의회가 젠슨 황을 소환해 집중적으로 검증하려는 핵심 쟁점은 무엇인가?**\n  A. 엔비디아의 GPU 시장 독점력이 AI 생태계의 경쟁을 저해하는지 여부와, 천문학적인 AI 투자 비용 대비 실제 산업 현장에서의 생산성 향상 수치가 정당한지를 검증하려 할 것이다.\n- **Q. 젠슨 황의 발언이 연준의 금리 결정이나 거시 경제 지표보다 시장에 더 큰 영향을 미칠 수 있는가?**\n  A. 현재 뉴욕증시 상승의 핵심 동력이 AI 기술주에 집중되어 있어, 젠슨 황의 발언이 AI 산업의 미래 전망을 훼손할 경우 금리 인하 기대감보다 더 큰 투매를 유발할 수 있는 파괴력을 가진다.\n- **Q. 청문회에서 AI 거품론이 제기될 경우 국내 삼성전자와 SK하이닉스에 미칠 파장은 어느 정도인가?**\n  A. 엔비디아에 HBM을 공급하는 국내 반도체 기업들은 공급망 밸류체인으로 묶여 있어, 엔비디아의 성장성 둔화 우려가 곧바로 국내 기업의 실적 전망 하향과 외국인 자금 유출로 이어질 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 청문회 내 AI 독점 및 규제 관련 발언\n- 엔비디아 주가 변동성\n- 국내 반도체주 수급 변화\n\n<sub>참고: [뉴스1](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GeHFYb2dhZEZsYTd6VGRlMHRMNS1qMjlhQTlKVWhyS2hFeTZNOXBsRjJNc002TFZ0THVFTC16aTRoYWUzR3VtYzBHWUhlNHBseEt3LVRmX3Y3YUlVNWo0ZXU0SXpaLVU?oc=5) / [굿모닝경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE1uanJkVVpEcnFRdFp5cnlONVZoUEJFVmhMZUI3STFxMWtzcDRNcHBveUZMdmVOcFBpaVdmd2syUjkwVTdmWDlBMDRQeFJZbDZGNi1qamFONndtTmE5NGlvVi1CRVBPTnpzR3JwSQ?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kbUJmU2VpNnh4WmM3dDJHaU9IOF8waXp2MnhFZWdKQ2tibFQ3bW0zdlFFSl9Wb01hZ3pZcXcycWhkS2tQTWVuR2M2MVRja2FmVnZWVnpNT1QzT2s?oc=5)</sub>\n\n---\n\n### 2. 12월 금리 향방 가를 미국 고용보고서 발표 임박\n> 키워드: 미국 고용지표 발표 주목\n\n**📌 무슨 일이 있었나**\n- 미국 연준의 금리 결정에 결정적 역할을 할 11월 고용보고서 발표를 앞두고 글로벌 금융시장이 관망세에 돌입했다. 고용 시장의 냉각 여부가 금리 인하 속도를 결정할 핵심 변수다.\n- 비트코인 등 가상자산 시장도 고용 지표 결과에 촉각을 곤두세우고 있다. 지표 결과에 따라 6만 달러 선을 둘러싼 공방이 치열해질 것으로 예상되며 변동성 확대가 우려된다.\n- 외환 시장에서는 이번 주 원·달러 환율 변동 범위를 1320원에서 1390원 사이로 전망하고 있다. 고용 지표가 예상보다 강할 경우 달러 강세가 심화되며 환율 상승 압력이 커질 수 있다.\n- 시장 전문가들은 고용 지표와 함께 발표될 임금 상승률 데이터에도 주목하고 있다. 임금 상승세가 둔화되지 않을 경우 인플레이션 우려가 재점화되어 연준의 매파적 기조가 강화될 가능성이 있다.\n\n**💬 핵심 Q&A**\n- **Q. 고용 지표가 예상보다 견조하게 나올 경우 왜 가상자산 시장에 악재로 작용하는가?**\n  A. 고용이 강하면 연준이 금리를 높게 유지할 명분이 생기고, 이는 무이익 자산인 비트코인의 보유 비용을 높이며 위험자산에 대한 투자 심리를 위축시키기 때문이다.\n- **Q. 현재 환율 전망치 상단이 1390원까지 열려 있는 이유는 고용 지표와 어떤 상관관계가 있는가?**\n  A. 미국 고용 지표가 호조를 보이면 달러 인덱스가 상승하고, 상대적으로 원화 가치가 하락하면서 환율이 1400원에 육박하는 수준까지 치솟을 수 있다는 경계감이 반영된 결과다.\n- **Q. 연준이 고용 시장의 '완만한 둔화'를 기대하는 상황에서 시장이 우려하는 최악의 시나리오는 무엇인가?**\n  A. 고용 지표가 너무 강력해 금리 인하 기대가 완전히 소멸하거나, 반대로 지표가 너무 처참해 경기 침체 공포가 시장을 지배하는 '하드 랜딩' 시나리오가 동시에 우려되고 있다.\n\n**👀 앞으로 볼 포인트**\n- 11월 비농업 부문 신규 고용자 수\n- 실업률 수치 변화\n- 12월 FOMC 금리 동결 가능성\n\n<sub>참고: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wVTB4UDg0YzdCUDdDNnJpZHZMVnlRbGhabV9RRzBXX3VWNjl5ZmVJTHZQSTVQNGdTdGR6cTlLUUtmY0RLekpLTUFDcTBlOUtFZ2hZR3l3?oc=5) / [비즈니스포스트](https://news.google.com/rss/articles/CBMic0FVX3lxTE9LVVdmVFV1YjVnQy02SnltQUk2Q2xUeW9fNzQ4MVhWUUpCQ2wxVWZiMzVOYjdCVV93OWNkWWxqR09oVXBLUVlLSG9hbnNkTjlNcEowdU5pLVNQd3oxYVdvQy1KRFYzMU9iR2hMS1J6aFFEN2s?oc=5) / [코인리더스](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNZUZYaU1NWFR2cmEyNlNURzJ3VkZXUzQ3eHQxaXNCeFYyRWRQRWJJdV9yRU5icDJRTXVIelRJMkVYVDdOTThoZGZn?oc=5)</sub>\n\n---\n\n### 3. 저가 매수세 유입에 나스닥 2.3% 급등 반등 성공\n> 키워드: 뉴욕증시 기술주 반등\n\n**📌 무슨 일이 있었나**\n- 뉴욕증시에서 AI 및 대형 기술주를 중심으로 강한 저가 매수세가 유입되며 주요 지수가 일제히 상승했다. 나스닥 지수는 2.31% 급등하며 최근의 하락분을 상당 부분 만회했다.\n- 반도체 업종의 강세가 두드러졌다. 필라델피아 반도체 지수는 4.69% 폭등하며 기술주 반등을 주도했다. 이는 국내 증시의 삼성전자와 SK하이닉스 주가에도 긍정적인 영향을 미쳤다.\n- 시장 참여자들은 고용보고서와 젠슨 황의 의회 증언을 앞두고 낙폭 과대 종목을 선제적으로 매수하는 움직임을 보였다. 특히 AI 수익성 우려로 하락했던 종목들에 매수세가 집중됐다.\n- 뉴욕증시 선물 시장도 상승세를 이어가며 추가 반등에 대한 기대감을 높였다. 기술주 훈풍에 힘입어 국내 증시 개장 전 시간외 거래에서도 주요 반도체 종목들이 1~3%대 급등세를 기록했다.\n\n**💬 핵심 Q&A**\n- **Q. 필라델피아 반도체 지수가 나스닥 상승률의 두 배를 기록한 원동력은 무엇인가?**\n  A. 최근 과도한 매도로 인해 밸류에이션 매력이 높아진 상황에서, AI 인프라 투자가 여전히 견고하다는 분석이 나오자 반도체 종목들에 대한 숏커버링과 저가 매수세가 집중되었기 때문이다.\n- **Q. 이번 반등이 추세적 상승으로의 전환인가, 아니면 주요 지표 발표를 앞둔 일시적 기술적 반등인가?**\n  A. 고용보고서와 젠슨 황의 증언이라는 대형 이벤트를 앞둔 시점에서의 반등이므로, 해당 이벤트 결과에 따라 상승세가 꺾일 수 있는 변동성 장세 속의 기술적 반등 성격이 짙다.\n- **Q. 뉴욕발 기술주 훈풍이 국내 증시에서 삼성전자보다 SK하이닉스에 더 민감하게 작용하는 이유는 무엇인가?**\n  A. SK하이닉스는 엔비디아로의 HBM 공급 비중이 압도적으로 높아 뉴욕증시 반도체 지수와의 상관계수가 삼성전자보다 훨씬 높게 형성되어 있기 때문이다.\n\n**👀 앞으로 볼 포인트**\n- 필라델피아 반도체 지수의 전고점 회복 여부\n- 대형 테크 기업들의 추가 자사주 매입 계획\n- 외국인 투자자의 국내 IT주 순매수 전환\n\n<sub>참고: [SBS Biz](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbEJPeTBaX3RfaHpZdWRRX2diSlQ5Q3A2VUNrZUszOU9uWWpuRlBFNjRGWUJNWkk4Tk9NU1ljMm81T2ltVWpSQURxODBqZEZ0M3Vr0gFYQVVfeXFMTzh0MVM0MHhCQjVvbDNBdWZTQ2pENXEyWUdiLVVkcW9ZdjBYMXpjUjhEVnFabHI2djA2UUhtLXN0b0NkMnBsYTgyMDdMalBxZFdXSFVKUXJocA?oc=5) / [프리진경제](https://news.google.com/rss/articles/CBMibEFVX3lxTFA5TzF5dTFUeUo1VTAxV1ppeFlRTF9TQ05UTUdUNFpDaXhCZE05amNzUWdYelY0ajJJdzZIUlB6V0YyV0Z4X3REVGN4Z3RyZlMwVlk1bDNvdFgxbGJfSTVxQUJJaTAzV0p3QWdkWg?oc=5) / [퍼블릭타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE4xc0dLbDRjc0sweXR5WTVxNXRMLVllcjFfZ2h6dDVfdHZfSWZnV1VfM2N4cEhHTThXOXotNHdxMkJEemwyTlplcDRvemZXNWNzQ05XeDVGZmZNMlBnSHB5TFJwTllFTmEwRFHSAW5BVV95cUxOZVVOU2Fxd0VRLWZCckdHS09MMUVsYkQ0TFVWRUJOWGlpYVF1dWhNZ2lVbk5kODFXWGREZF8yc1FObVphQlljM1JqQWF0alpKNjAta0JzSEs5T21wMkVCNkhvUE5ZN0VYcUJPNjBxdw?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
     "generation_mode": "gemini"
   },
   "yesterday": {
@@ -2974,7 +2950,7 @@
     "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-11-23 ~ 2026-11-29 이슈 · 발행 2026-11-30_\n\n🇰🇷 **국내 경제:** `서울 아파트값 하락` · `증안펀드 실효성 논란` · `반도체 호황 성과급`\n🌐 **해외 경제:** `젠슨 황 복귀` · `뉴욕증시 기술주 반등` · `연준 긴축 우려`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 서울 아파트값 상승세 둔화하며 하락 자치구 확대\n> 키워드: 서울 아파트값 하락\n\n**📌 무슨 일이 있었나**\n- 서울 아파트 매매가격의 수십 주 이어진 장기 상승세가 힘을 잃으며 하락세로 돌아서는 자치구가 점차 늘어났다.\n- 매수 심리가 위축되고 매짐 경향이 약화됨에 따라 서울 전반의 집값 조정 양상이 점진적으로 가시화되었다.\n- 아파트값 하락 추세 전환과 함께 전월세 시장의 불안 요소에 만전을 기해야 한다는 시장의 우려가 제기되었다.\n- 강북권 등 중저가 단지를 중심으로 매수세가 약화되면서 매도·매수자 간 관망세가 팽팽하게 대립하고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 서울 일부 자치구의 아파트값 하락 전환이 전반적인 매수 심리에 미치는 영향은 무엇인가?**\n  A. 특정 자치구의 집값 하락은 시장 관망세를 서울 전역으로 확산시켜 거래 절벽 현상을 심화시킨다. 매수 대기자들이 추가 하락을 기대하며 관망으로 돌아서면서 시장 냉각이 가속화된다.\n- **Q. 집값 하락 추세 속에서 전월세 시장 불안이 동시에 나타나는 원인은 무엇인가?**\n  A. 매매 수요가 임대차 시장으로 전환되면서 전월세 가격이 상방 압력을 받기 때문이다. 집값 조정기에는 주택 구매 대신 임대차를 선택하는 수요가 급증해 전월세 수급 불균형이 악화된다.\n- **Q. 부동산 시장 거래 위축이 장기화될 경우 가계 부채 및 금융 시장으로 리스크가 전이되는 분기점은 어디인가?**\n  A. 대출 금리 부담 속에서 집값 하락이 지속되어 영끌 매수자들의 원리금 상환 부담이 한계에 도달하는 시점이 분기점이다. 경매 물건이 급증하고 금융권 연체율이 상승하면 가계부채 부실 우려가 극대화된다.\n\n**👀 앞으로 볼 포인트**\n- 서울 내 하락 전환 자치구 수의 지속적 증가 여부\n- 전월세 시장 가격 변동성 및 수급 안정성 지표\n\n<sub>참고: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZlNMUGQ3WEpMWXItZGhfdDNxdUxRRTJyRjVfbnVzSlVoNEU3eE1oZ0dyOWdxWkswOHhJd1VZSV9ET1Y0dkNPRFlMdjZ1Z0FXTXI0RUVtSmVxd9IBX0FVX3lxTE5SMUhLbk8wbmdvemw1eWtQQ0s3czl6dnI1UXdfRE15ZlN1eU1SbnBZaE84U2gxb1FvV0xoblNFclFYMFVrX093VTFpNHZUM0diTHh4TjFTQUJ4MThPb193?oc=5) / [YTN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XcTNDWW01WjlMXzMyRVJuLTVlS3dNdi1sTGd0dUVuZXFHck9COS1uWnFGeEFhM05KRzFfNnFoX1dnYTNibEd6SHg4NDVEUERTYjRCRktjNjE0Z0ZmTnc?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTFBsUkFlMlVyVjR2TWZEMm5QcjQ1ZFRLcDJjOVNxMXZaTzBaRGNzQlJwZ3IwR0ExdTJ0eklpbFdrVTRNSXY2b1ZmRUY5cEJia3FWSlU3SWdLV1dTd3pHZzhvd0ZEcWZKUFpMNzJ6eVBxdDjSAXRBVV95cUxQNzl1UVUzQ3gwQ2lrNV93dVVnVVZIWDZ6Z3VIRXlRRDd3WkdMaHhJUzM1WTBmRGw2VGQ0OVNDb2EzMlJEeGVnN1ZRWGh1c2dOdXk1RlVkX3JUY2xRSGFrS294bWVFZWQ5WGRrYnV2cnRCQXEtTA?oc=5)</sub>\n\n---\n\n### 2. 증안펀드 투입 기대 속 규모와 실효성 논란 과열\n> 키워드: 증안펀드 실효성 논란\n\n**📌 무슨 일이 있었나**\n- 대통령이 증시안정펀드와 관련해 웬만한 규모로는 시장 실효성을 담보하기 어려우며 시장 체질 개선이 우선이라는 견해를 표명했다.\n- 한국 증시는 코스피 반등 기대감과 함께 증안펀드가 수급과 투자 심리를 바꿀 구원투수가 될 수 있을지 집중하고 있다.\n- 시장에서 증안펀드가 코스피 3천선 후반 또는 5000선을 향한 발판이 될 것이라는 기대와 어설픈 규모는 역부족이라는 비판이 공존한다.\n- 가상자산거래소 소유 제한 위헌 논란 등 금융 시장 내 법적·제도적 불확실성이 함께 붉어지며 시장 구조 개선 목소리가 높아졌다.\n\n**💬 핵심 Q&A**\n- **Q. 증시안정펀드가 단순 자금 투입만으로 시장 실효성을 거두기 어려운 이유는 무엇인가?**\n  A. 글로벌 매도세나 구조적 리스크가 존재하는 상황에서 한정된 펀드 규모는 외국인과 기관의 물량을 소화하기 역부족이기 때문이다. 근본적인 체질 개선 없이 일시적 매수 지원만으로는 주가 하방 지지에 한계가 있다.\n- **Q. 증안펀드 조성 소식이 투자자 수급과 증시 심리에 미치는 파급 경로는 어떻게 작용하는가?**\n  A. 정부의 하방 지지 의지를 확인시켜 심리적 패닉 투매를 방지하는 1차 방어선 역할을 한다. 다만 실제 집행이 지연되거나 투입 규모가 기대에 미달할 경우 실망 매물이 쏟아지는 리스크도 존재한다.\n- **Q. 증안펀드가 증시 구원투수로 안착하기 위해 전제되어야 할 구체적 조건은 무엇인가?**\n  A. 충분한 펀드 규모 확보와 함께 상장사 밸류업 및 지배구조 개선 등 근본적인 정책적 뒷받침이 병행되어야 한다. 증시 체질 개선과 연계되지 않으면 일시적 반등 후 주가가 다시 제자리를 찾을 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 증시안정펀드의 최종 조성 규모 및 실투입 시점\n- 증시 체질 개선을 위한 정부의 제도 개편안 발표\n\n<sub>참고: [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE1OSHpnZzY0VVl1OWRaS3RwdlU5Si1HNi1pR1JXMmxVQzgyM3FYeGtzYWtLajBSSlMtdHprMWtCbWZRRHdTN081aUFSWnZWTy10RlF6V2NLS0NzN21tYWY0eU9TSFRNMUowQm1uc01rRHA?oc=5) / [주간조선](https://news.google.com/rss/articles/CBMia0FVX3lxTE9oOHRjU2YyYjJGSnEyeDlHaUlfUFJIdTY3NDRZSVFyM2xGd3owUHRQVGlRd0U2NjQ1MmltTXJqNlVySVNiRUtUV1RndWE0VFFFclEzUmI4bWd5bVVoS2FrTFlZQm5RcWpiR0xF?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE5WYTJsUWxZY1V0X1d4cFktblVhNUZZMUJvbWlPbWEwdWd0dkhDYU5RRnFBcmtHM214UENUc2tTSFFuT0FUNnJ2X0pITl9GOEp5NzZDOU1lQkRPbzZKSERoc1paYW5vWGtyQmg2eERXd0M?oc=5)</sub>\n\n---\n\n### 3. 반도체 호황 이익 가계 전이 미미…IT 성과급 편중\n> 키워드: 반도체 호황 성과급\n\n**📌 무슨 일이 있었나**\n- 576조 원에 달하는 반도체 호황으로 창출된 이익 중 가계 몫으로 돌아간 비중은 7% 수준에 불과한 것으로 나타났다.\n- 가계로 유입된 온기마저 대부분 IT 및 반도체 업종 종사자들의 대규모 성과급 형태로 집중되어 업종 간 양극화를 불렀다.\n- 반도체 기업들은 호황으로 확보한 자금 중 110조 원을 자사주 매입 및 배당 등 주주환원에 투입할 계획을 공개했다.\n- 글로벌 시장에서는 AI주 반등에 힘입어 필라델피아 반도체 지수가 4.7% 급등하는 등 반도체 업황 강세가 확인되었다.\n\n**💬 핵심 Q&A**\n- **Q. 반도체 호황으로 창출된 576조 원의 온기가 가계로 7%만 유입된 구조적 원인은 무엇인가?**\n  A. 반도체 산업이 자본 집약적 장비 산업으로 변모하면서 낙수효과와 고용 창출력이 과거보다 약화되었기 때문이다. 이익의 상당 부분이 가계 소득보다는 설비 재투자와 주주환원으로 분배되는 구조가 고착화되었다.\n- **Q. IT 업종에 집중된 성과급 지급이 전체 내수 소비 및 양극화에 미치는 영향은 무엇인가?**\n  A. 고액 성과급이 특정 고소득층과 자산 시장으로만 집중 유입되어 전체적인 내수 소비 진작으로 이어지지 않는다. 타 업종과의 소득 격차가 확대되면서 내수 양극화가 심화되는 결과로 이어진다.\n- **Q. 대규모 주주환원 110조 원 집행이 반도체 기업 밸류에이션 및 주가 추이에 미칠 분기점은 무엇인가?**\n  A. 단순 자사주 매입을 넘어 자사주 소각으로 연결되어 주당순이익을 실제로 끌어올리는지가 분기점이다. 주주환원 정책이 일회성 이벤트에 그치지 않고 지속 가능성을 증명해야 장기 주가 프리미엄이 유지된다.\n\n**👀 앞으로 볼 포인트**\n- 반도체 기업들의 110조 원 규모 주주환원 이행 실적\n- IT·반도체 성과급 유입에 따른 내수 소비 분출 여부\n\n<sub>참고: [한겨레](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44aWJBVzRZdzA5eXA0dTQtZFFOLU9EakdvYmpRSnNBRmlKb243R0ZoemVCdWZ0bmlza2IxUXNTc3dPeFc5emxKaFVHZDdNMEZVMUJJcWRVVnJzdWJCM1JHZU81WWhIZnM?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaZGE3LXJwNVpRSHFiOUJvYjBXalpCc2xaRmszNHZXQW9PZEZQeEJCaDdnMS1CLVlLUlIzR0R0TmZXX2p3dVNHaTdOMUttR0lQbEVXT2V6aWhudk0?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE00R0hnczVjS3UtTjdQdTF1RHVBdkNIc3NFeEp3aFFpRVJzMWNsXzAzbUpjQURuczNlN2tjckhvRW1hYmxJUnl0azBLRXZUWlkzMGJqM1ctLUdObEFYU2lsOFpMa3QyQktTZXdxRnRxeDc?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 젠슨 황 복귀에 엔비디아 31% 폭등하며 나스닥 급등\n> 키워드: 젠슨 황 복귀\n\n**📌 무슨 일이 있었나**\n- 젠슨 황 엔비디아 CEO의 복귀 소식이 전해지며 엔비디아 주가가 하루 만에 31.5% 폭등하는 기록적 상승세를 보였다.\n- 엔비디아의 폭등세에 힘입어 나스닥 지수는 장중 7%대까지 치솟은 끝에 6%대 급등으로 장을 마감했다.\n- 젠슨 황의 복귀는 리더십 부재 우려를 완벽히 해소하며 뉴욕 증시 전반의 테크주 투자 심리를 급격히 회복시켰다.\n- 다만 이후 트럼프의 추가 관세 방침과 복귀 효과의 조기 소진으로 인해 미국 증시는 다시 상승 폭을 반납하며 부진했다.\n\n**💬 핵심 Q&A**\n- **Q. 젠슨 황의 복귀가 엔비디아 주가를 단숨에 31.5% 폭등시킨 핵심 메커니즘은 무엇인가?**\n  A. AI 생태계를 이끄는 리더십 불확실성이 해소되면서 공매도 세력의 급격한 숏커버링과 매수세가 결합했기 때문이다. 최고경영자 부재로 억눌렸던 시장의 투자 심리가 한꺼번에 분출되며 기폭제로 작용했다.\n- **Q. 젠슨 황 복귀 호재 효과가 불과 며칠 만에 소진되고 증시가 다시 부진해진 파급 원인은 무엇인가?**\n  A. 트럼프의 추가 관세 부과 악재 등 거시적 불확실성이 개인의 복귀 호재를 압도했기 때문이다. 리더십 복귀라는 이벤트성 호재 이후 실제 실적 성장과 수익성을 증명해야 하는 냉정한 국면에 진입했다.\n- **Q. 엔비디아 주가와 AI 기술주 전체의 추가 상승을 결정지을 향후 분기점은 무엇인가?**\n  A. 경영 복귀 후 발표될 차세대 AI 칩 공급망의 정상 작동 여부와 분기 실적의 시장 전망치 상회 수준이다. 리더십 복귀가 실질적인 공급 확대와 매출 증가로 입증되어야 상승 추세가 유지된다.\n\n**👀 앞으로 볼 포인트**\n- 젠슨 황 복귀 후 엔비디아의 신규 AI 칩 출시 일정\n- 미국 관세 정책 변수가 테크주 주가에 미치는 영향\n\n<sub>참고: [MBC 뉴스](https://news.google.com/rss/articles/CBMidEFVX3lxTE9oZ1otQ3hPZGFLbHdHOTBfWkJHbUxIbmdQb1I5ZkdqdFFyaUVHRDhBNlpvU2lsbnVCVUFPMndKb0JzOUQ1bkZpRnMwRW1vWEt3Y0x3c1MtMG1xMzdJendsSGNFRlBFOXZ3YTU1eHllS1I3bXdF0gF0QVVfeXFMT3dfUnFEZnpjLUk1d21LdkVJMTBjOGlkTGQyeFAtVlc3aVB6NGoxMGRuTV9jT01iTWE0a2x3azQ4R3dRVG9TbDZQVTBybTVyWjRQbUNlNWRLLWtZMlotSmRVUGpHZmRqdTZwcEtmalR0Y1FMT2Q?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02RGJoY0tHd19xSDR6R3RsTE9kMzBHdFFiem5uVmpzWExDQ2IxN0RNMFd2VldQR3pMcmlhU1RLeXNDZXE3V1dNNWxxSVEtdEdLd3dWeHUzM0lQTTDSAWBBVV95cUxONFRFN0hSeV9wdVdJT1ZKaDJnUTFNeUViWTNfd280VURmSmpBMXpQd1l1U0dxc1RLd2pnYVVtNFNlRkJoUkdVNVZaWjR5bUU1ZWVBODNpWllyNzFhaFJXdHI?oc=5) / [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15N01tYjgwNnAtaGx5WUtQOVRKcGVNUi00Nk43WGNKcXQ0UlExV3JkbXpXVGtuajFqZ0szS2o2a18xRm9ibGk4cWR2dE9SLWp3N2Fld1ZkdUpsd9IBX0FVX3lxTE1vUGZVbGtOZG5RQUtkZWhja3Y2dTdxcGpSQlRyejVjYngzc1dhMFFlY0xxZ2dna3FfTm1ZYUNyVGFRSzJ5bXVYVXljbnhrZEVpRk8tOXRjeHpoYVk3Mi1z?oc=5)</sub>\n\n---\n\n### 2. AI 우려 딛고 뉴욕증시 기술주 반등…나스닥 2.3%↑\n> 키워드: 뉴욕증시 기술주 반등\n\n**📌 무슨 일이 있었나**\n- AI 투자 수익성에 대한 과도한 우려로 하락했던 뉴욕증시에서 저가 매수세가 유입되며 나스닥 지수가 2.31% 상승 마감했다.\n- AI 및 주요 기술주에 대한 매수 우위 환경이 조성되면서 3대 주요 지수가 일제히 상승 마감하는 강세를 나타냈다.\n- 필라델피아 반도체 지수가 4.7% 급등하며 반도체와 대형 테크주가 끌고 끌어주는 상승 동력을 제공했다.\n- 기술주 반등은 최근 장기화되던 뉴욕증시 하락에 따른 소비 위축 우려를 일시적으로 완화시키는 계기가 되었다.\n\n**💬 핵심 Q&A**\n- **Q. AI 투자 회의론 속에서 기술주 반등이 대규모로 일어난 결정적 매수 유인은 무엇인가?**\n  A. 주가 조정으로 인해 주요 테크 기업들의 밸류에이션 매력도가 한층 높아진 점을 노린 저가 매수세 유입 때문이다. AI 산업의 장기적 성장성 자체는 유효하다는 판단 아래 매수 물량이 빠르게 몰렸다.\n- **Q. 필라델피아 반도체 지수의 4.7% 급등이 국내 반도체 및 증시에 미치는 파급 경로는 무엇인가?**\n  A. 미 반도체주의 급등은 글로벌 위험선호 심리를 개선시켜 국내 반도체 대장주에 대한 외국인 순매수를 유입시킨다. 이는 코스피 지수의 하방을 지지하고 국내 증시 수급을 선순환으로 돌려놓는다.\n- **Q. 이번 기술주 반등이 일시적 반등에 그치지 않고 대세 상승으로 이어질 분기점은 무엇인가?**\n  A. 빅테크 기업들이 AI 투자를 지속하면서도 실질적인 매출 증대와 마진율 방어를 실적으로 입증하는 시점이다. 단순 투자 기대감을 넘어 실적으로 성과가 확인되어야 대세 상승이 지속된다.\n\n**👀 앞으로 볼 포인트**\n- 빅테크 기업들의 AI 투자를 통한 실질 수익성 검증\n- 필라델피아 반도체 지수의 추세적 상승선 유지 여부\n\n<sub>참고: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xYW9mcWlsZ085bm15STZVUzU2b0JGaThZcXFXazBtcUZFWmRyUlBjWWJWUU04Zi1iNm5zeHBZTTlGcko5UVdrU2FMamUtcXU2VUJoUg?oc=5) / [MBC 뉴스](https://news.google.com/rss/articles/CBMidEFVX3lxTE81RXk3eS11MnlVWnZPdGVmTHVRUGl3OW1qczBTNXU2RjBhRDVMOGZwN2xCanI2bXBYTUdIZENnRkF6V3RCN1JScFAwYkl0ZHVpQ2htSThILWF6ZDhtVW9GdGZ1aUZ3Sy1OTzVTUTRkb1pqcXg20gF0QVVfeXFMTmtUYm9XQlJ5RHp0Z001RGtiR0JKYXJMbl9yNWZkazBCM0FwektCUy1wbkxvbllObnhyYzdyR05WSUh2WWFuMEp1VXRiV3kxMDJHZS1tcW9nMzRSOWx2ZDY1R3VTVDRjZGQxX0VFWWFoVDlxcVQ?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mZG1nMXE3bzNwbDBXVjNUUXowZ1hsSTRpeHdaaDk2eVpwSU9sT0JRS0R2VE9GcXB6aDJ5d0dtdEJ1MkV0ZzJsWjFLRmlsSGVPbFZiOEFCeHhFLXPSAWBBVV95cUxPZ2FyY2RlY2pORXd3OWl3V3BHQi04QVFOcXJTOWdPZWNrUG8tLV82TmJXMFZCb0RlRjB2cnZZUnpRb0VNNVVPSnROa3otTDJxZXNoaEQ4RHYyVHVjZTlNbEY?oc=5)</sub>\n\n---\n\n### 3. 연준 긴축 우려에 시장 경계감 고조…과잉 긴축 비판 제기\n> 키워드: 연준 긴축 우려\n\n**📌 무슨 일이 있었나**\n- 미국 재무장관이 연준의 과잉 긴축 정책이 정책적 실수를 초래할 수 있다고 경고하며 증시 투매의 원인으로 지목했다.\n- 연준의 긴축 장기화 전망으로 글로벌 달러 강세가 유지되고 국제 금값이 약세를 보이는 등 자산 시장이 출렁였다.\n- 미국 가계 금융 자산 중 주식 비중이 역대 최대치를 기록한 상황에서 증시 하락 장기화 시 소비 위축 우려가 대두되었다.\n- 금융 시장 일각에서는 연준의 긴축 행보와 과잉 긴축에 대한 시장의 공포가 다소 과도하다는 분석도 제기되었다.\n\n**💬 핵심 Q&A**\n- **Q. 미국 재무장관이 연준의 과잉 긴축을 증시 투매와 정책 실수의 주요 원인으로 지목한 메커니즘은 무엇인가?**\n  A. 실물 경기 위축 위험에도 고금리를 고수할 경우 기업 금융 비용과 차입 부담이 극대화되기 때문이다. 경기 후퇴 공포가 자산 시장 심리를 붕괴시키며 증시 투매를 유발한다는 지적이다.\n- **Q. 미국 가계 자산 내 주식 비중이 역대 최대인 상황에서 긴축 장기화가 실물 경제에 미치는 영향은 무엇인가?**\n  A. 증시 하락이 가계의 부를 줄여 소비 심리를 정체시키는 역자산 효과를 유발한다. 미국 경제의 핵심 동력인 가계 소비가 위축되면 실물 경기 둔화로 직결될 수 있다.\n- **Q. 금값 약세와 달러 강세를 이끈 연준 긴축 우려가 완화될 수 있는 핵심 분기점은 무엇인가?**\n  A. 미국 인플레이션 지표의 확실한 둔화와 고용 시장 둔화 신호가 동시에 확인되는 시점이다. 연준이 금리 인하 또는 긴축 종료 신호를 공식화해야 달러 강세가 약화되고 자산 시장이 안정된다.\n\n**👀 앞으로 볼 포인트**\n- 연준의 향후 통화정책 금리 결정 및 피벗 가능성\n- 미국 가계 주식 자산 감소에 따른 실물 소비지표 변화\n\n<sub>참고: [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE0wSmwyb250YnNkNWU1aG1GS0tzVDFrTGhlMEIxQnQxWGlyTnpWVERjbjFYZlh2a3pUZ0pST05TMk9OdFQ5OXozR242aTlteTBKU3FfYW92SkRFazROOXpuVTJXZER3NXdMWEVuSDVvVW8?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE5YaF9OVUJDeWlwSWRHNWR4YnlIUzdQNkVKQ3daazJsUVNCSFhNZ2VHMDcwclVuRWVNV0VPVzhJRGcwRUZUUEJNNHFfT2VFWGVxMDJ2b2VibXYwcGRUZUl3OXNqeDNUbzd2NWZtSDdWbFU?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMidEFVX3lxTFBsZVBBZXdlSkY0VHRXejBMNFMyanBLWUxrMlhQNkRZZWNXc2o3TERsc2Rnd21FaFNMazZNVDdWUFFvaVE4N0Nuc196UjZqejdtclZlRVZ2aGt0cmxCenpKeWhzbW1TeWQtblJsV2dMYmpqYXV1?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
     "generation_mode": "gemini"
   },
-  "updated_at": "2026-11-30 08:45:09 KST",
+  "updated_at": "2026-11-30 13:10:07 KST",
   "macro_calendar": {
     "updatedAt": "2026-11-30T00:44:13.618219",
     "range": {
@@ -3102,7 +3078,7 @@
     ]
   },
   "market_snapshot": {
-    "updatedAt": "2026-11-30T08:45:09.067953",
+    "updatedAt": "2026-11-30T13:10:07.865623",
     "source": "github-4h-snapshot",
     "items": {
       "kospi": {
@@ -3111,21 +3087,13 @@
         "symbol": "^KS11",
         "unit": "",
         "decimals": 2,
-        "price": 4915.68,
-        "prevClose": 4711.21,
-        "change": 204.47000000000025,
-        "changePct": 4.340073993729854,
+        "price": 5139.04,
+        "prevClose": 4915.68,
+        "change": 223.35999999999967,
+        "changePct": 4.543827100218071,
         "high52w": 9385.59,
-        "low52w": 0.0,
+        "low52w": 3892.08,
         "history": [
-          [
-            "25-11-27",
-            3986.91
-          ],
-          [
-            "25-11-28",
-            3926.59
-          ],
           [
             "25-12-01",
             3920.37
@@ -4097,6 +4065,10 @@
           [
             "26-11-27",
             4915.68
+          ],
+          [
+            "26-11-30",
+            5139.04
           ]
         ]
       },
@@ -4106,21 +4078,13 @@
         "symbol": "^KQ11",
         "unit": "",
         "decimals": 2,
-        "price": 708.99,
-        "prevClose": 655.71,
-        "change": 53.27999999999997,
-        "changePct": 8.125543304204598,
+        "price": 734.36,
+        "prevClose": 708.99,
+        "change": 25.370000000000005,
+        "changePct": 3.578329736667655,
         "high52w": 1229.42,
-        "low52w": 0.0,
+        "low52w": 618.74,
         "history": [
-          [
-            "25-11-27",
-            880.06
-          ],
-          [
-            "25-11-28",
-            912.67
-          ],
           [
             "25-12-01",
             922.38
@@ -5092,6 +5056,10 @@
           [
             "26-11-27",
             708.99
+          ],
+          [
+            "26-11-30",
+            734.36
           ]
         ]
       },
@@ -7139,21 +7107,13 @@
         "symbol": "KRW=X",
         "unit": "원",
         "decimals": 1,
-        "price": 1333.57,
+        "price": 1329.98,
         "prevClose": 1343.53,
-        "change": -9.960000000000036,
-        "changePct": -0.7413306736730878,
+        "change": -13.549999999999955,
+        "changePct": -1.0085372116737217,
         "high52w": 1587.7,
         "low52w": 1319.52,
         "history": [
-          [
-            "25-11-27",
-            1470.59
-          ],
-          [
-            "25-11-28",
-            1461.4
-          ],
           [
             "25-12-01",
             1465.62
@@ -8187,8 +8147,8 @@
             1343.53
           ],
           [
-            "26-11-29",
-            1333.57
+            "26-11-30",
+            1329.98
           ]
         ]
       },
@@ -10248,17 +10208,13 @@
         "symbol": "BTC-USD",
         "unit": "$",
         "decimals": 0,
-        "price": 59843.64,
+        "price": 60332.36,
         "prevClose": 59321.42,
-        "change": 522.2200000000012,
-        "changePct": 0.8803228243693445,
+        "change": 1010.9400000000023,
+        "changePct": 1.7041736357626003,
         "high52w": 97860.6,
         "low52w": 55149.566,
         "history": [
-          [
-            "25-11-29",
-            90851.76
-          ],
           [
             "25-11-30",
             90394.31
@@ -11716,8 +11672,8 @@
             59321.42
           ],
           [
-            "26-11-29",
-            59843.64
+            "26-11-30",
+            60332.36
           ]
         ]
       }
