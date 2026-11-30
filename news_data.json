@@ -2952,12 +2952,25 @@
   },
   "updated_at": "2026-11-30 13:10:07 KST",
   "macro_calendar": {
-    "updatedAt": "2026-11-30T00:44:13.618219",
+    "updatedAt": "2026-11-30T16:40:29.950757",
     "range": {
       "start": "2026-11-23",
       "end": "2026-12-31"
     },
     "events": [
+      {
+        "date": "2026-11-26",
+        "timeKst": "10:00",
+        "region": "🇰🇷 한국",
+        "title": "한국은행 금융통화위원회 (기준금리 결정)",
+        "rawTitle": "Interest Rate Decision",
+        "importance": "최상",
+        "forecast": "3.25%",
+        "previous": "3%",
+        "actual": "3.25%",
+        "guide": "한은 기준금리 결정. 원/달러 환율 레벨과 내수 경기 부양 간 균형점 확인",
+        "source": "live-feed-kr"
+      },
       {
         "date": "2026-11-30",
         "timeKst": "10:05",
@@ -2970,6 +2983,32 @@
         "actual": "",
         "guide": "일본 금리 인상 시사 시 엔캐리 청산 경계로 글로벌 변동성 확대",
         "source": "live-feed"
+      },
+      {
+        "date": "2026-12-01",
+        "timeKst": "09:00",
+        "region": "🇰🇷 한국",
+        "title": "한국 월간 수출 동향 (전년비)",
+        "rawTitle": "Exports YoY",
+        "importance": "상",
+        "forecast": "96.8%",
+        "previous": "93.7%",
+        "actual": "",
+        "guide": "반도체·자동차 등 주력 수출 경기 체력 가늠자. 코스피 실적 기대와 직결",
+        "source": "live-feed-kr"
+      },
+      {
+        "date": "2026-12-02",
+        "timeKst": "08:00",
+        "region": "🇰🇷 한국",
+        "title": "한국 소비자물가지수 (CPI · 전년비)",
+        "rawTitle": "Inflation Rate YoY",
+        "importance": "최상",
+        "forecast": "2.85%",
+        "previous": "2.8%",
+        "actual": "",
+        "guide": "국내 인플레이션 둔화 여부에 따라 한은 금리 인하/동결 기대감 좌우",
+        "source": "live-feed-kr"
       },
       {
         "date": "2026-12-04",
@@ -3024,6 +3063,19 @@
         "source": "confirmed-schedule"
       },
       {
+        "date": "2026-12-09",
+        "timeKst": "08:00",
+        "region": "🇰🇷 한국",
+        "title": "한국 국내총생산 (GDP) 성장률",
+        "rawTitle": "GDP Growth Rate QoQ Final",
+        "importance": "최상",
+        "forecast": "",
+        "previous": "0.6%",
+        "actual": "",
+        "guide": "국내 경기 확장/둔화 확인. 예상 상회 시 코스피·원화 강세 우호",
+        "source": "live-feed-kr"
+      },
+      {
         "date": "2026-12-10",
         "timeKst": "22:30",
         "region": "🇺🇸 미국",
@@ -3035,6 +3087,19 @@
         "actual": "",
         "guide": "근원 CPI 예상 상회 시 인플레 경계(환율↑), 하회 시 기술주·채권 강세",
         "source": "confirmed-schedule"
+      },
+      {
+        "date": "2026-12-16",
+        "timeKst": "08:00",
+        "region": "🇰🇷 한국",
+        "title": "한국 실업률",
+        "rawTitle": "Unemployment Rate",
+        "importance": "상",
+        "forecast": "",
+        "previous": "2.5%",
+        "actual": "",
+        "guide": "국내 고용시장 안정 여부 확인",
+        "source": "live-feed-kr"
       },
       {
         "date": "2026-12-17",
@@ -3074,6 +3139,19 @@
         "actual": "",
         "guide": "연준이 가장 선호하는 물가 지표. 연말 소비 및 물가 안정 여부 확인",
         "source": "confirmed-schedule"
+      },
+      {
+        "date": "2026-12-31",
+        "timeKst": "08:00",
+        "region": "🇰🇷 한국",
+        "title": "한국 소비자물가지수 (CPI · 전년비)",
+        "rawTitle": "Inflation Rate YoY",
+        "importance": "최상",
+        "forecast": "",
+        "previous": "",
+        "actual": "",
+        "guide": "국내 인플레이션 둔화 여부에 따라 한은 금리 인하/동결 기대감 좌우",
+        "source": "live-feed-kr"
       }
     ]
   },

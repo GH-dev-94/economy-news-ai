@@ -498,6 +498,67 @@ def _fetch_macro_calendar(now: datetime) -> dict:
         except Exception:
             continue
 
+    # 1-2. 한국(KR) 핵심 거시 지표 자동 수집 (TradingView 공개 경제 캘린더 API — 수동 갱신 불필요)
+    kr_rules = [
+        ("Interest Rate Decision", "한국은행 금융통화위원회 (기준금리 결정)", "최상", "한은 기준금리 결정. 원/달러 환율 레벨과 내수 경기 부양 간 균형점 확인"),
+        ("GDP Growth", "한국 국내총생산 (GDP) 성장률", "최상", "국내 경기 확장/둔화 확인. 예상 상회 시 코스피·원화 강세 우호"),
+        ("Inflation Rate YoY", "한국 소비자물가지수 (CPI · 전년비)", "최상", "국내 인플레이션 둔화 여부에 따라 한은 금리 인하/동결 기대감 좌우"),
+        ("Exports YoY", "한국 월간 수출 동향 (전년비)", "상", "반도체·자동차 등 주력 수출 경기 체력 가늠자. 코스피 실적 기대와 직결"),
+        ("Unemployment Rate", "한국 실업률", "상", "국내 고용시장 안정 여부 확인"),
+    ]
+    try:
+        tv_from = f"{past_start:%Y-%m-%d}T00:00:00.000Z"
+        tv_to = f"{future_end:%Y-%m-%d}T23:59:59.000Z"
+        tv_url = f"https://economic-calendar.tradingview.com/events?from={tv_from}&to={tv_to}&countries=KR"
+        tv_req = urllib.request.Request(
+            tv_url,
+            headers={
+                "User-Agent": "Mozilla/5.0 (ZippyCalendar/1.0)",
+                "Origin": "https://www.tradingview.com",
+                "Referer": "https://www.tradingview.com/",
+            },
+        )
+        with urllib.request.urlopen(tv_req, timeout=8) as resp:
+            tv_data = json.loads(resp.read().decode("utf-8"))
+        for r in (tv_data.get("result") or []):
+            raw_title = str(r.get("title") or "").strip()
+            matched = next((rule for rule in kr_rules if rule[0].lower() in raw_title.lower()), None)
+            if not matched:
+                continue
+            _, ko_title, imp, guide = matched
+            raw_dt = str(r.get("date") or "").strip()
+            if not raw_dt:
+                continue
+            try:
+                dt_kst = datetime.fromisoformat(raw_dt.replace("Z", "+00:00")).astimezone(KST)
+            except Exception:
+                continue
+            ev_date = dt_kst.date()
+            if not (past_start <= ev_date <= future_end):
+                continue
+            date_str = f"{ev_date:%Y-%m-%d}"
+            dedup_key = (date_str, ko_title[:12])
+            unit_s = str(r.get("unit") or "").strip()
+            def _fmt_tv_val(v):
+                if v is None or v == "":
+                    return ""
+                return f"{v}{unit_s}"
+            events_by_key[dedup_key] = {
+                "date": date_str,
+                "timeKst": f"{dt_kst:%H:%M}",
+                "region": "🇰🇷 한국",
+                "title": ko_title,
+                "rawTitle": raw_title,
+                "importance": imp,
+                "forecast": _fmt_tv_val(r.get("forecast")),
+                "previous": _fmt_tv_val(r.get("previous")),
+                "actual": _fmt_tv_val(r.get("actual")),
+                "guide": guide,
+                "source": "live-feed-kr",
+            }
+    except Exception as e:
+        print(f"[경고] 한국 경제 캘린더 자동 수집 실패: {e}")
+
     # 2. 공식 확정 일정 (피드 범위 이후 2~4주 뒤까지 빈틈 보완)
     confirmed_schedule = [
         ("2026-12-04", "22:30", "🇺🇸 미국", "미국 11월 비농업고용·실업률 (고용보고서)", "최상", "고용 과열 시 금리인하 지연 우려(나스닥↓), 둔화 시 금리안정·증시 우호"),
