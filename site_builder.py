@@ -1338,6 +1338,19 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
         if fomc_dt_lbl
         else ""
     )
+    policy_rates = strategy.get("policy_rates") or {}
+    rate_parts = []
+    if policy_rates.get("us"):
+        rate_parts.append(f"🇺🇸 미국 현재 {_html.escape(str(policy_rates['us']))}")
+    if policy_rates.get("kr"):
+        rate_parts.append(f"🇰🇷 한국 {_html.escape(str(policy_rates['kr']))}")
+    policy_rates_html = (
+        f'<div style="margin-top:0.65rem;padding-top:0.55rem;border-top:1px solid var(--border);font-size:0.8rem;color:#cbd5e1;display:flex;flex-wrap:wrap;gap:0.75rem;">'
+        + "".join(f"<span>{p}</span>" for p in rate_parts)
+        + "</div>"
+        if rate_parts
+        else ""
+    )
 
     body_html = f"""
     <div class="page-head">
@@ -1354,6 +1367,7 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
         <span>예측시장 Kalshi Top 3{f" (기타 {fomc.get('other_pct')}%)" if fomc.get("other_pct") else ""}</span>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">{fomc_pills_html or '<span style="color:var(--text-muted);font-size:0.84rem;">데이터 수집 중...</span>'}</div>
+      {policy_rates_html}
     </div>
 
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1rem;padding-bottom:0.75rem;border-bottom:1px solid var(--border);">

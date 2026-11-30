@@ -498,18 +498,31 @@ def _fetch_macro_calendar(now: datetime) -> dict:
         except Exception:
             continue
 
-    # 1-2. 한국(KR) 핵심 거시 지표 자동 수집 (TradingView 공개 경제 캘린더 API — 수동 갱신 불필요)
-    kr_rules = [
-        ("Interest Rate Decision", "한국은행 금융통화위원회 (기준금리 결정)", "최상", "한은 기준금리 결정. 원/달러 환율 레벨과 내수 경기 부양 간 균형점 확인"),
-        ("GDP Growth", "한국 국내총생산 (GDP) 성장률", "최상", "국내 경기 확장/둔화 확인. 예상 상회 시 코스피·원화 강세 우호"),
-        ("Inflation Rate YoY", "한국 소비자물가지수 (CPI · 전년비)", "최상", "국내 인플레이션 둔화 여부에 따라 한은 금리 인하/동결 기대감 좌우"),
-        ("Exports YoY", "한국 월간 수출 동향 (전년비)", "상", "반도체·자동차 등 주력 수출 경기 체력 가늠자. 코스피 실적 기대와 직결"),
-        ("Unemployment Rate", "한국 실업률", "상", "국내 고용시장 안정 여부 확인"),
-    ]
+    # 1-2. 한국·미국·일본(KR, US, JP) 핵심 거시 지표 자동 수집 (TradingView 공개 경제 캘린더 API — 영구 자동화)
+    tv_rules = {
+        "KR": [
+            ("Interest Rate Decision", "한국은행 금융통화위원회 (기준금리 결정)", "최상", "한은 기준금리 결정. 원/달러 환율 레벨과 내수 경기 부양 간 균형점 확인", False),
+            ("GDP Growth", "한국 국내총생산 (GDP) 성장률", "최상", "국내 경기 확장/둔화 확인. 예상 상회 시 코스피·원화 강세 우호", False),
+            ("Inflation Rate YoY", "한국 소비자물가지수 (CPI · 전년비)", "최상", "국내 인플레이션 둔화 여부에 따라 한은 금리 인하/동결 기대감 좌우", False),
+            ("Exports YoY", "한국 월간 수출 동향 (전년비)", "상", "반도체·자동차 등 주력 수출 경기 체력 가늠자. 코스피 실적 기대와 직결", False),
+            ("Unemployment Rate", "한국 실업률", "상", "국내 고용시장 안정 여부 확인", False),
+        ],
+        "US": [
+            ("Interest Rate", "미 연준 FOMC 기준금리 결정", "최상", "연준 기준금리 결정 및 성명서·파월 기자회견이 글로벌 자산시장 분수령", True),
+            ("Non Farm Payrolls", "미국 비농업부문 고용자 수 (NFP)", "최상", "고용 과열 시 금리인상/동결 경계(나스닥↓), 둔화 시 금리안정·증시 우호", True),
+            ("Inflation Rate YoY", "미국 소비자물가지수 (CPI · 전년비)", "최상", "인플레이션 둔화 여부에 따라 채권금리·환율·증시 즉각 변동", True),
+            ("Core PCE Price Index MoM", "미국 근원 PCE 물가지수 (전월비)", "최상", "연준이 가장 중시하는 물가 지표. 예상 상회 시 금리↑·기술주↓ 주의", True),
+            ("GDP Growth", "미국 국내총생산 (GDP) 성장률", "최상", "미국 경기 침체 vs 연착륙 여부를 가늠하는 핵심 성장 지표", True),
+        ],
+        "JP": [
+            ("Interest Rate Decision", "일본은행(BOJ) 금융정책결정회의", "상", "일본 금리 인상 시사 시 엔캐리 청산 경계로 글로벌 단기 변동성 확대", True),
+        ],
+    }
+    tv_region_map = {"KR": "🇰🇷 한국", "US": "🇺🇸 미국", "JP": "🇯🇵 일본"}
     try:
         tv_from = f"{past_start:%Y-%m-%d}T00:00:00.000Z"
         tv_to = f"{future_end:%Y-%m-%d}T23:59:59.000Z"
-        tv_url = f"https://economic-calendar.tradingview.com/events?from={tv_from}&to={tv_to}&countries=KR"
+        tv_url = f"https://economic-calendar.tradingview.com/events?from={tv_from}&to={tv_to}&countries=KR,US,JP"
         tv_req = urllib.request.Request(
             tv_url,
             headers={
@@ -521,11 +534,24 @@ def _fetch_macro_calendar(now: datetime) -> dict:
         with urllib.request.urlopen(tv_req, timeout=8) as resp:
             tv_data = json.loads(resp.read().decode("utf-8"))
         for r in (tv_data.get("result") or []):
+            ctry = str(r.get("country") or "").upper()
+            if ctry not in tv_rules:
+                continue
             raw_title = str(r.get("title") or "").strip()
-            matched = next((rule for rule in kr_rules if rule[0].lower() in raw_title.lower()), None)
+            matched = None
+            for pat, ko_title, imp, guide, exact_or_high in tv_rules[ctry]:
+                if pat == "Interest Rate":
+                    if raw_title == "Interest Rate" and int(r.get("importance") or 0) >= 1:
+                        matched = (ko_title, imp, guide)
+                        break
+                elif pat.lower() in raw_title.lower():
+                    if exact_or_high and int(r.get("importance") or 0) < 0:
+                        continue
+                    matched = (ko_title, imp, guide)
+                    break
             if not matched:
                 continue
-            _, ko_title, imp, guide = matched
+            ko_title, imp, guide = matched
             raw_dt = str(r.get("date") or "").strip()
             if not raw_dt:
                 continue
@@ -546,7 +572,7 @@ def _fetch_macro_calendar(now: datetime) -> dict:
             events_by_key[dedup_key] = {
                 "date": date_str,
                 "timeKst": f"{dt_kst:%H:%M}",
-                "region": "🇰🇷 한국",
+                "region": tv_region_map.get(ctry, ctry),
                 "title": ko_title,
                 "rawTitle": raw_title,
                 "importance": imp,
@@ -554,10 +580,10 @@ def _fetch_macro_calendar(now: datetime) -> dict:
                 "previous": _fmt_tv_val(r.get("previous")),
                 "actual": _fmt_tv_val(r.get("actual")),
                 "guide": guide,
-                "source": "live-feed-kr",
+                "source": f"live-feed-{ctry.lower()}",
             }
     except Exception as e:
-        print(f"[경고] 한국 경제 캘린더 자동 수집 실패: {e}")
+        print(f"[경고] 글로벌/한국 경제 캘린더 자동 수집 실패: {e}")
 
     # 2. 공식 확정 일정 (피드 범위 이후 2~4주 뒤까지 빈틈 보완)
     confirmed_schedule = [
@@ -779,6 +805,49 @@ def _enrich_fomc_schedule(fomc_odds: dict, cal_events: list, now: datetime) -> d
     return out
 
 
+def _fetch_policy_rates(now: datetime) -> dict:
+    """TradingView 경제 캘린더에서 미국·한국 최신 공식 기준금리 조회."""
+    rates = {}
+    try:
+        from_dt = (now - timedelta(days=90)).strftime("%Y-%m-%dT00:00:00.000Z")
+        to_dt = now.strftime("%Y-%m-%dT23:59:59.000Z")
+        url = f"https://economic-calendar.tradingview.com/events?from={from_dt}&to={to_dt}&countries=US,KR"
+        req = urllib.request.Request(
+            url,
+            headers={
+                "User-Agent": "Mozilla/5.0 (ZippyCalendar/1.0)",
+                "Origin": "https://www.tradingview.com",
+                "Referer": "https://www.tradingview.com/",
+            },
+        )
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        us_vals = []
+        kr_vals = []
+        for r in (data.get("result") or []):
+            act = r.get("actual")
+            if act is None:
+                continue
+            c = str(r.get("country") or "").upper()
+            t = str(r.get("title") or "").strip()
+            d = str(r.get("date") or "")
+            if c == "US" and t == "Interest Rate" and int(r.get("importance") or 0) >= 1:
+                us_vals.append((d, float(act)))
+            elif c == "KR" and "Interest Rate Decision" in t:
+                kr_vals.append((d, float(act)))
+        if us_vals:
+            us_vals.sort(key=lambda x: x[0])
+            upper = us_vals[-1][1]
+            lower = max(0.0, upper - 0.25)
+            rates["us"] = f"{lower:.2f}~{upper:.2f}%"
+        if kr_vals:
+            kr_vals.sort(key=lambda x: x[0])
+            rates["kr"] = f"{kr_vals[-1][1]:.2f}%"
+    except Exception as e:
+        print(f"[경고] 한·미 기준금리 조회 실패: {e}")
+    return rates
+
+
 def _build_trend_table(core_items: dict, aux_indicators: dict) -> list[dict]:
     """화면 표(1주·1개월·3개월·6개월) 렌더링용 정돈된 데이터 생성."""
     rows = []
@@ -788,11 +857,13 @@ def _build_trend_table(core_items: dict, aux_indicators: dict) -> list[dict]:
         ("core", "sp500", "S&P 500", False),
         ("core", "us10y", "미 국채 10년", True),
         ("aux", "us2y", "미 국채 2년", True),
+        ("aux", "spread_10y2y", "10Y-2Y 금리차", True),
         ("core", "vix", "VIX 공포지수", False),
         ("core", "usdkrw", "원/달러", False),
         ("aux", "dxy", "달러인덱스", False),
         ("aux", "wti", "WTI 유가", False),
         ("aux", "gold", "금 (Gold)", False),
+        ("aux", "hyg", "하이일드(HYG)", False),
     ]
     for src, key, label, is_rate in specs:
         it = core_items.get(key) if src == "core" else aux_indicators.get(key)
@@ -841,6 +912,7 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
     cal_events = (output.get("macro_calendar") or {}).get("events") or []
     fomc_raw = _fetch_kalshi_fomc() or existing.get("fomc_odds") or {}
     fomc_odds = _enrich_fomc_schedule(fomc_raw, cal_events, now)
+    policy_rates = _fetch_policy_rates(now) or existing.get("policy_rates") or {}
     core_items = (output.get("market_snapshot") or {}).get("items") or {}
     aux_indicators = _fetch_macro_aux(now, core_items) or existing.get("aux_indicators") or {}
     trend_table = _build_trend_table(core_items, aux_indicators)
@@ -848,6 +920,7 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
     if not targets:
         print("-> 거시경제 투자 전략: 단기/중기/장기 모두 최신 상태 유지")
         existing["fomc_odds"] = fomc_odds
+        existing["policy_rates"] = policy_rates
         existing["aux_indicators"] = aux_indicators
         existing["trend_table"] = trend_table
         output["macro_strategy"] = existing
@@ -902,6 +975,7 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
         "regime_label": generated.get("regime_label") or existing.get("regime_label") or "거시 지표 점검",
         "regime_summary": generated.get("regime_summary") or existing.get("regime_summary") or "",
         "fomc_odds": fomc_odds,
+        "policy_rates": policy_rates,
         "aux_indicators": aux_indicators,
         "trend_table": trend_table,
         "horizons": new_horizons,
