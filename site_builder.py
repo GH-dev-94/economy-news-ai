@@ -1145,7 +1145,7 @@ def _build_main_prerendered_cards(today_data: dict) -> str:
 
 
 def build_strategy_page(output: dict, now: datetime | None = None) -> str:
-    """별도 탑메뉴 전용 페이지(strategy.html) 생성: 거시경제 투자 전략 리포트."""
+    """별도 탑메뉴 전용 페이지(strategy.html) 생성: 고가독성 거시경제 투자 전략 리포트."""
     if now is None:
         now = datetime.now(KST)
     strategy = output.get("macro_strategy") or {}
@@ -1153,21 +1153,28 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
     fomc = strategy.get("fomc_odds") or {}
     top3 = fomc.get("top3") or []
     aux_map = strategy.get("aux_indicators") or {}
+    trend_table = strategy.get("trend_table") or []
 
     fomc_pills_html = "".join(
-        f'<span style="display:inline-flex;align-items:center;gap:0.4rem;font-size:0.84rem;font-weight:700;padding:0.35rem 0.75rem;border-radius:8px;'
-        f'background:{"rgba(61,213,109,0.12)" if i == 0 else "rgba(255,255,255,0.04)"};'
-        f'border:1px solid {"rgba(61,213,109,0.42)" if i == 0 else "var(--border)"};'
+        f'<span style="display:inline-flex;align-items:center;gap:0.4rem;font-size:0.84rem;font-weight:700;padding:0.35rem 0.78rem;border-radius:8px;'
+        f'background:{"rgba(61,213,109,0.13)" if i == 0 else "rgba(255,255,255,0.04)"};'
+        f'border:1px solid {"rgba(61,213,109,0.45)" if i == 0 else "var(--border)"};'
         f'color:{"#86efac" if i == 0 else "var(--text-main)"};">'
         f'<span>{i+1}위 {_html.escape(str(o.get("label","")))}</span>'
         f'<strong>{float(o.get("pct",0)):.1f}%</strong></span>'
         for i, o in enumerate(top3)
     )
+
     def _fmt_aux_val(a: dict) -> str:
         dec = int(a.get("decimals", 2))
         val = format(float(a.get("price", 0)), f",.{dec}f")
         unit = str(a.get("unit", ""))
-        return f"${val}" if unit == "$" else f"{val}{unit}"
+        base = f"${val}" if unit == "$" else f"{val}{unit}"
+        d1m = (a.get("deltas") or {}).get("1m")
+        if d1m:
+            col = "#f87171" if str(d1m).startswith("+") else "#60a5fa"
+            return f'{base} <span style="color:{col};font-size:0.72rem;">(1M {d1m})</span>'
+        return base
 
     aux_order = ["us2y", "spread_10y2y", "dxy", "wti", "gold", "hyg"]
     aux_chips_html = "".join(
@@ -1175,6 +1182,49 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
         f'{_html.escape(str(aux_map[k].get("label", k)))} <strong>{_fmt_aux_val(aux_map[k])}</strong></span>'
         for k in aux_order
         if k in aux_map
+    )
+
+    def _fmt_delta_cell(val: str) -> str:
+        s = str(val or "-")
+        if s == "-":
+            return '<td style="padding:0.45rem 0.4rem;text-align:right;color:var(--text-muted);">-</td>'
+        col = "#f87171" if s.startswith("+") else ("#60a5fa" if s.startswith("-") else "#cbd5e1")
+        return f'<td style="padding:0.45rem 0.4rem;text-align:right;color:{col};font-weight:700;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">{_html.escape(s)}</td>'
+
+    trend_rows_html = "".join(
+        f'<tr style="border-top:1px solid var(--border);">'
+        f'<td style="padding:0.45rem 0.4rem;font-weight:700;color:#e2e8f0;white-space:nowrap;">{_html.escape(str(r.get("label","")))}</td>'
+        f'<td style="padding:0.45rem 0.4rem;text-align:right;color:#fafafa;font-weight:700;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">{_html.escape(str(r.get("price","")))}</td>'
+        f'{_fmt_delta_cell(r.get("d1w"))}'
+        f'{_fmt_delta_cell(r.get("d1m"))}'
+        f'{_fmt_delta_cell(r.get("d3m"))}'
+        f'{_fmt_delta_cell(r.get("d6m"))}'
+        f'</tr>'
+        for r in trend_table
+    )
+    trend_table_block = (
+        f"""
+        <details style="margin-top:0.8rem;background:rgba(15,23,42,0.45);border:1px solid var(--border);border-radius:8px;padding:0.55rem 0.8rem;">
+          <summary style="cursor:pointer;font-size:0.84rem;font-weight:700;color:#93c5fd;">📊 주요 지표 기간별 등락률 표 보기 (1주 · 1개월 · 3개월 · 6개월)</summary>
+          <div style="overflow-x:auto;margin-top:0.6rem;">
+            <table style="width:100%;border-collapse:collapse;font-size:0.8rem;">
+              <thead>
+                <tr style="color:var(--text-muted);font-size:0.74rem;">
+                  <th style="padding:0.35rem 0.4rem;text-align:left;">지표</th>
+                  <th style="padding:0.35rem 0.4rem;text-align:right;">현재</th>
+                  <th style="padding:0.35rem 0.4rem;text-align:right;">1주</th>
+                  <th style="padding:0.35rem 0.4rem;text-align:right;">1개월</th>
+                  <th style="padding:0.35rem 0.4rem;text-align:right;">3개월</th>
+                  <th style="padding:0.35rem 0.4rem;text-align:right;">6개월</th>
+                </tr>
+              </thead>
+              <tbody>{trend_rows_html}</tbody>
+            </table>
+          </div>
+        </details>
+        """
+        if trend_rows_html
+        else ""
     )
 
     tab_specs = [
@@ -1188,41 +1238,65 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
         cur = horizons.get(tier_key) or {}
         if not cur:
             return ""
-        ev_items = "".join(f"<li>{_html.escape(str(x))}</li>" for x in (cur.get("data_evidence") or []))
         disp = "block" if tier_key == initial_tier else "none"
         upd = f" ({_html.escape(str(cur.get('updated_label')))} 기준)" if cur.get("updated_label") else ""
+        stance = cur.get("stance_summary") or {}
+        diag_pts = cur.get("diagnosis_points") or ([cur["market_diagnosis"]] if cur.get("market_diagnosis") else [])
+        ev_items = cur.get("data_evidence") or []
+
+        diag_html = "".join(f'<li style="margin-bottom:0.4rem;">{_html.escape(str(x))}</li>' for x in diag_pts)
+        ev_html = "".join(f'<li style="margin-bottom:0.35rem;">{_html.escape(str(x))}</li>' for x in ev_items)
+
+        eq_do = cur.get("equity_do") or cur.get("equity_stance") or ""
+        eq_avoid = cur.get("equity_avoid") or ""
+        bf_do = cur.get("bond_fx_do") or cur.get("bond_fx_stance") or ""
+        bf_avoid = cur.get("bond_fx_avoid") or ""
+
         return f"""
         <div class="ms-panel" id="ms-panel-{tier_key}" style="display:{disp};">
-          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.9rem;">
-            <h2 style="font-size:1.18rem;font-weight:800;color:#fafafa;margin:0;">{_html.escape(str(cur.get("headline","")))}</h2>
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.85rem;">
+            <h2 style="font-size:1.15rem;font-weight:800;color:#fafafa;margin:0;line-height:1.4;">{_html.escape(str(cur.get("headline","")))}</h2>
             <span style="font-size:0.78rem;color:var(--text-muted);">{cycle_desc}{upd}</span>
           </div>
 
-          <div class="article-box" style="margin-bottom:0.95rem;">
-            <h3 style="font-size:0.96rem;color:#93c5fd;margin:0 0 0.45rem;">💡 지금 시장은 왜 이렇게 움직이나?</h3>
-            <p style="margin:0;line-height:1.72;color:#e2e8f0;font-size:0.92rem;">{_html.escape(str(cur.get("market_diagnosis") or cur.get("headline") or ""))}</p>
+          <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0.55rem;margin-bottom:1rem;">
+            <div style="background:rgba(59,130,246,0.1);border:1px solid rgba(59,130,246,0.3);border-radius:9px;padding:0.6rem 0.75rem;">
+              <div style="font-size:0.72rem;color:#93c5fd;font-weight:700;margin-bottom:0.2rem;">📈 주식 스탠스</div>
+              <div style="font-size:0.95rem;font-weight:800;color:#fafafa;">{_html.escape(str(stance.get("equity","분할 접근")))}</div>
+            </div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:9px;padding:0.6rem 0.75rem;">
+              <div style="font-size:0.72rem;color:#6ee7b7;font-weight:700;margin-bottom:0.2rem;">🛡️ 채권 · 달러</div>
+              <div style="font-size:0.95rem;font-weight:800;color:#fafafa;">{_html.escape(str(stance.get("bond_fx","단기채·달러")))}</div>
+            </div>
+            <div style="background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.3);border-radius:9px;padding:0.6rem 0.75rem;">
+              <div style="font-size:0.72rem;color:#fcd34d;font-weight:700;margin-bottom:0.2rem;">💵 권장 현금</div>
+              <div style="font-size:0.95rem;font-weight:800;color:#fafafa;">{_html.escape(str(stance.get("cash","20~30%")))}</div>
+            </div>
           </div>
 
-          <div class="article-box" style="margin-bottom:0.95rem;">
-            <h3 style="font-size:0.96rem;color:#93c5fd;margin:0 0 0.45rem;">📈 지난 추세로 본 현재 위치 &amp; 데이터 근거</h3>
-            {f'<p style="margin:0 0 0.6rem;line-height:1.72;color:#e2e8f0;font-size:0.92rem;">{_html.escape(str(cur.get("trend_analysis")))}</p>' if cur.get("trend_analysis") else ""}
-            {f'<ul style="margin:0 0 0 1.15rem;padding:0;color:#cbd5e1;font-size:0.86rem;line-height:1.65;">{ev_items}</ul>' if ev_items else ""}
+          <div class="article-box" style="margin-bottom:0.95rem;border-left:3px solid #3b82f6;">
+            <h3 style="font-size:0.96rem;color:#93c5fd;margin:0 0 0.55rem;">💡 지금 시장은 왜 이렇게 움직이나?</h3>
+            <ul style="margin:0 0 0.75rem 1.15rem;padding:0;color:#e2e8f0;font-size:0.9rem;line-height:1.68;">{diag_html}</ul>
+            {f'<div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin:0.4rem 0 0.35rem;">📌 주요 수치 근거</div><ul style="margin:0 0 0 1.15rem;padding:0;color:#cbd5e1;font-size:0.86rem;line-height:1.62;">{ev_html}</ul>' if ev_html else ""}
+            {trend_table_block}
           </div>
 
-          <div class="article-box" style="margin-bottom:0.95rem;">
-            <h3 style="font-size:0.96rem;color:#86efac;margin:0 0 0.65rem;">🎯 자산별 구체적 대응 방법</h3>
+          <div class="article-box" style="margin-bottom:0.95rem;border-left:3px solid #3dd56d;">
+            <h3 style="font-size:0.96rem;color:#86efac;margin:0 0 0.65rem;">🎯 자산별 실행 가이드</h3>
             <div style="display:grid;gap:0.75rem;">
               <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
-                <div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin-bottom:0.3rem;">📈 주식 · 위험자산</div>
-                <div style="font-size:0.9rem;line-height:1.68;color:#e2e8f0;">{_html.escape(str(cur.get("equity_stance","")))}</div>
+                <div style="font-size:0.84rem;font-weight:800;color:#fafafa;margin-bottom:0.4rem;">📈 주식 · 위험자산</div>
+                <div style="font-size:0.89rem;line-height:1.65;color:#e2e8f0;margin-bottom:0.35rem;"><strong style="color:#86efac;">✅ 이렇게 대응:</strong> {_html.escape(str(eq_do))}</div>
+                {f'<div style="font-size:0.86rem;line-height:1.6;color:#cbd5e1;"><strong style="color:#fca5a5;">⚠️ 피할 실수:</strong> {_html.escape(str(eq_avoid))}</div>' if eq_avoid else ""}
               </div>
               <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
-                <div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin-bottom:0.3rem;">🛡️ 채권 · 예금 · 환율 · 금</div>
-                <div style="font-size:0.9rem;line-height:1.68;color:#e2e8f0;">{_html.escape(str(cur.get("bond_fx_stance","")))}</div>
+                <div style="font-size:0.84rem;font-weight:800;color:#fafafa;margin-bottom:0.4rem;">🛡️ 채권 · 예금 · 환율 · 금</div>
+                <div style="font-size:0.89rem;line-height:1.65;color:#e2e8f0;margin-bottom:0.35rem;"><strong style="color:#86efac;">✅ 이렇게 대응:</strong> {_html.escape(str(bf_do))}</div>
+                {f'<div style="font-size:0.86rem;line-height:1.6;color:#cbd5e1;"><strong style="color:#fca5a5;">⚠️ 피할 실수:</strong> {_html.escape(str(bf_avoid))}</div>' if bf_avoid else ""}
               </div>
-              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
-                <div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin-bottom:0.3rem;">💵 현금 비중과 활용법</div>
-                <div style="font-size:0.9rem;line-height:1.68;color:#e2e8f0;">{_html.escape(str(cur.get("cash_hint","")))}</div>
+              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.75rem 0.95rem;">
+                <div style="font-size:0.84rem;font-weight:800;color:#fafafa;margin-bottom:0.25rem;">💵 현금 비중과 활용법</div>
+                <div style="font-size:0.89rem;line-height:1.65;color:#e2e8f0;">{_html.escape(str(cur.get("cash_hint","")))}</div>
               </div>
             </div>
           </div>
@@ -1239,7 +1313,7 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
             </div>
           </div>
 
-          <div style="background:rgba(245,158,11,0.09);border:1px solid rgba(245,158,11,0.3);border-radius:9px;padding:0.8rem 0.95rem;font-size:0.88rem;line-height:1.65;color:#fde68a;">
+          <div style="background:rgba(245,158,11,0.09);border:1px solid rgba(245,158,11,0.32);border-radius:9px;padding:0.8rem 0.95rem;font-size:0.88rem;line-height:1.65;color:#fde68a;">
             🚨 <strong>전략 수정 기준선:</strong> {_html.escape(str(cur.get("trigger","")))}
           </div>
         </div>
@@ -1255,6 +1329,16 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
     )
     panels_html = "".join(_render_tier_panel(k, l, c) for k, l, c in tab_specs)
 
+    fomc_title_ko = fomc.get("meeting_title_ko") or fomc.get("meeting_title") or "다음 FOMC 기준금리 발표"
+    fomc_dt_lbl = fomc.get("meeting_datetime_label") or ""
+    fomc_dday_lbl = fomc.get("dday_label") or ""
+    fomc_when_badge = (
+        f'<span style="font-size:0.76rem;font-weight:700;padding:0.18rem 0.55rem;border-radius:6px;background:rgba(59,130,246,0.16);border:1px solid rgba(59,130,246,0.35);color:#93c5fd;">'
+        f'📅 {_html.escape(fomc_dt_lbl)}{f" · {_html.escape(fomc_dday_lbl)}" if fomc_dday_lbl else ""}</span>'
+        if fomc_dt_lbl
+        else ""
+    )
+
     body_html = f"""
     <div class="page-head">
       <div class="meta-line" style="margin-bottom:0.45rem;">
@@ -1266,8 +1350,11 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
     </div>
 
     <div class="article-box" style="margin-bottom:1rem;">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.6rem;font-size:0.84rem;color:var(--text-muted);">
-        <span>🏛️ <strong style="color:#fafafa;">{_html.escape(str(fomc.get("meeting_title") or "다음 FOMC 기준금리 예측"))}</strong></span>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.45rem;margin-bottom:0.65rem;font-size:0.84rem;color:var(--text-muted);">
+        <span style="display:inline-flex;align-items:center;flex-wrap:wrap;gap:0.45rem;">
+          <span>🏛️ <strong style="color:#fafafa;">{_html.escape(str(fomc_title_ko))}</strong></span>
+          {fomc_when_badge}
+        </span>
         <span>예측시장 Kalshi Top 3{f" (기타 {fomc.get('other_pct')}%)" if fomc.get("other_pct") else ""}</span>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.8rem;">{fomc_pills_html or '<span style="color:var(--text-muted);font-size:0.84rem;">데이터 수집 중...</span>'}</div>

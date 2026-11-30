@@ -643,9 +643,11 @@ def _fetch_kalshi_fomc() -> dict:
         options.sort(key=lambda x: x["pct"], reverse=True)
         top3 = options[:3]
         other_pct = round(max(0.0, 100.0 - sum(o["pct"] for o in top3)), 1)
+        close_iso = min((m.get("close_time") or "") for m in (nearest.get("markets") or []) if m.get("close_time")) or ""
         return {
             "event_ticker": nearest.get("event_ticker", ""),
-            "meeting_title": nearest.get("title", "다음 FOMC 금리 결정"),
+            "meeting_title": nearest.get("title", "다음 FOMC 기준금리 결정"),
+            "close_time": close_iso,
             "top3": top3,
             "other_pct": other_pct,
             "source": "Kalshi",
@@ -728,6 +730,95 @@ def _fetch_macro_aux(now: datetime, core_items: dict) -> dict:
     return aux
 
 
+def _enrich_fomc_schedule(fomc_odds: dict, cal_events: list, now: datetime) -> dict:
+    """Kalshi FOMC 데이터에 한글 회의명, 정확한 KST 발표 일시, D-Day를 매칭."""
+    if not fomc_odds:
+        return {}
+    out = dict(fomc_odds)
+    today_d = now.date()
+    today_str = f"{today_d:%Y-%m-%d}"
+    weekday_ko = ["월", "화", "수", "목", "금", "토", "일"]
+
+    # 1. 경제 캘린더에서 가장 가까운 미국 FOMC 일정 탐색
+    fomc_ev = next(
+        (
+            ev for ev in cal_events
+            if "FOMC" in str(ev.get("title", "")).upper()
+            and "미국" in str(ev.get("region", ""))
+            and str(ev.get("date", "")) >= today_str
+        ),
+        None,
+    )
+    if fomc_ev:
+        ev_d = datetime.strptime(fomc_ev["date"], "%Y-%m-%d").date()
+        dday = (ev_d - today_d).days
+        dday_str = "D-DAY" if dday == 0 else f"D-{dday}"
+        wd = weekday_ko[ev_d.weekday()]
+        t_kst = fomc_ev.get("timeKst") or "04:00"
+        out["meeting_title_ko"] = f"{ev_d.year}년 {ev_d.month}월 FOMC 기준금리 발표"
+        out["meeting_datetime_label"] = f"{ev_d.month}월 {ev_d.day}일({wd}) {t_kst} KST"
+        out["dday_label"] = dday_str
+        return out
+
+    # 2. 캘린더에 없으면 Kalshi close_time(UTC) → KST 변환
+    close_iso = str(out.get("close_time") or "").strip()
+    if close_iso:
+        try:
+            dt_kst = datetime.fromisoformat(close_iso.replace("Z", "+00:00")).astimezone(KST)
+            dday = (dt_kst.date() - today_d).days
+            dday_str = "D-DAY" if dday == 0 else (f"D-{dday}" if dday > 0 else "")
+            wd = weekday_ko[dt_kst.weekday()]
+            out["meeting_title_ko"] = f"{dt_kst.year}년 {dt_kst.month}월 FOMC 기준금리 발표"
+            out["meeting_datetime_label"] = f"{dt_kst.month}월 {dt_kst.day}일({wd}) {dt_kst:%H:%M} KST"
+            out["dday_label"] = dday_str
+            return out
+        except Exception:
+            pass
+
+    out["meeting_title_ko"] = "다음 FOMC 기준금리 발표"
+    return out
+
+
+def _build_trend_table(core_items: dict, aux_indicators: dict) -> list[dict]:
+    """화면 표(1주·1개월·3개월·6개월) 렌더링용 정돈된 데이터 생성."""
+    rows = []
+    specs = [
+        ("core", "kospi", "코스피", False),
+        ("core", "nasdaq", "나스닥", False),
+        ("core", "sp500", "S&P 500", False),
+        ("core", "us10y", "미 국채 10년", True),
+        ("aux", "us2y", "미 국채 2년", True),
+        ("core", "vix", "VIX 공포지수", False),
+        ("core", "usdkrw", "원/달러", False),
+        ("aux", "dxy", "달러인덱스", False),
+        ("aux", "wti", "WTI 유가", False),
+        ("aux", "gold", "금 (Gold)", False),
+    ]
+    for src, key, label, is_rate in specs:
+        it = core_items.get(key) if src == "core" else aux_indicators.get(key)
+        if not it:
+            continue
+        dec = int(it.get("decimals", 2))
+        price = float(it.get("price") or 0)
+        unit = str(it.get("unit") or "")
+        val_str = f"{price:,.{dec}f}"
+        price_disp = f"${val_str}" if unit == "$" else f"{val_str}{unit}"
+        if src == "core":
+            deltas = _calc_horizon_deltas(it.get("history") or [], price, is_rate=is_rate)
+        else:
+            deltas = it.get("deltas") or {}
+        rows.append({
+            "key": key,
+            "label": label,
+            "price": price_disp,
+            "d1w": deltas.get("1w", "-"),
+            "d1m": deltas.get("1m", "-"),
+            "d3m": deltas.get("3m", "-"),
+            "d6m": deltas.get("6m", "-"),
+        })
+    return rows
+
+
 def _update_macro_strategy(output: dict, now: datetime, api_key: str):
     """단기(매일)·중기(매주 월요일)·장기(매월 1일) 주기에 맞춰 거시경제 투자 전략 갱신."""
     from pipeline import generate_macro_strategy
@@ -744,34 +835,34 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
     targets = []
     for tier, exp_key in expected_keys.items():
         cur = horizons_existing.get(tier) or {}
-        if not cur.get("headline") or cur.get("period_key") != exp_key or cur.get("is_fallback"):
+        if not cur.get("headline") or cur.get("period_key") != exp_key or cur.get("is_fallback") or not cur.get("stance_summary"):
             targets.append(tier)
 
-    fomc_odds = _fetch_kalshi_fomc() or existing.get("fomc_odds") or {}
+    cal_events = (output.get("macro_calendar") or {}).get("events") or []
+    fomc_raw = _fetch_kalshi_fomc() or existing.get("fomc_odds") or {}
+    fomc_odds = _enrich_fomc_schedule(fomc_raw, cal_events, now)
     core_items = (output.get("market_snapshot") or {}).get("items") or {}
     aux_indicators = _fetch_macro_aux(now, core_items) or existing.get("aux_indicators") or {}
+    trend_table = _build_trend_table(core_items, aux_indicators)
 
     if not targets:
         print("-> 거시경제 투자 전략: 단기/중기/장기 모두 최신 상태 유지")
         existing["fomc_odds"] = fomc_odds
         existing["aux_indicators"] = aux_indicators
+        existing["trend_table"] = trend_table
         output["macro_strategy"] = existing
         return
 
-    # 정량 근거 요약 생성 (핵심 8개 + 보조 6개)
+    # 정량 근거 요약 생성 (AI 프롬프트 입력 전용)
     metrics_summary = []
-    for k, is_rate in [("us10y", True), ("vix", False), ("usdkrw", False), ("sp500", False), ("nasdaq", False), ("kospi", False), ("btc", False)]:
-        it = core_items.get(k)
-        if not it:
-            continue
-        d = _calc_horizon_deltas(it.get("history") or [], float(it.get("price") or 0), is_rate=is_rate)
-        d_txt = ", ".join(f"{hk}:{hv}" for hk, hv in d.items())
-        metrics_summary.append(f"{it.get('label', k)}: {it.get('price')}{it.get('unit','')} ({d_txt})")
-    for k, a in aux_indicators.items():
-        d_txt = ", ".join(f"{hk}:{hv}" for hk, hv in (a.get("deltas") or {}).items())
-        metrics_summary.append(f"{a.get('label', k)}: {a.get('price')}{a.get('unit','')}" + (f" ({d_txt})" if d_txt else ""))
+    for row in trend_table:
+        metrics_summary.append(
+            f"{row['label']}: {row['price']} (1주 {row['d1w']}, 1개월 {row['d1m']}, 3개월 {row['d3m']}, 6개월 {row['d6m']})"
+        )
+    if "spread_10y2y" in aux_indicators:
+        sp = aux_indicators["spread_10y2y"]
+        metrics_summary.append(f"장단기 금리차(10Y-2Y): {sp.get('price')}%p")
 
-    cal_events = (output.get("macro_calendar") or {}).get("events") or []
     today_date_str = f"{now:%Y-%m-%d}"
     upcoming_events = [
         f"{ev.get('date')} {ev.get('region','')} {ev.get('title','')}"
@@ -788,6 +879,9 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
     macro_context = {
         "fomc_odds": fomc_odds,
         "metrics_summary": metrics_summary,
+        "trend_table": trend_table,
+        "core_items": core_items,
+        "aux_indicators": aux_indicators,
         "upcoming_events": upcoming_events,
         "news_themes": news_themes[:6],
     }
@@ -805,10 +899,11 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
 
     output["macro_strategy"] = {
         "updatedAt": now.isoformat(),
-        "regime_label": generated.get("regime_label") or existing.get("regime_label") or "거시 국면 점검",
+        "regime_label": generated.get("regime_label") or existing.get("regime_label") or "거시 지표 점검",
         "regime_summary": generated.get("regime_summary") or existing.get("regime_summary") or "",
         "fomc_odds": fomc_odds,
         "aux_indicators": aux_indicators,
+        "trend_table": trend_table,
         "horizons": new_horizons,
     }
     print(f"-> 거시경제 투자 전략 저장 완료 (국면: {output['macro_strategy']['regime_label']})")
