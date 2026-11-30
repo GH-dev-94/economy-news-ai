@@ -205,9 +205,9 @@ def _render_layout(
       <nav class="nav-links" aria-label="주요 메뉴">
         <a href="{rel_root}/index.html"{nav_cls("home")}>⚡ 경제 브리핑</a>
         <a href="{rel_root}/strategy.html"{nav_cls("strategy")}>📊 투자 전략</a>
-        <a href="{rel_root}/archive/index.html"{nav_cls("archive")}>🗂️ 브리핑 아카이브</a>
-        <a href="{rel_root}/guide/index.html"{nav_cls("guide")}>📘 경제·투자 가이드</a>
         <a href="{rel_root}/tools/dsr.html"{nav_cls("tools")}>🧮 금융 계산기</a>
+        <a href="{rel_root}/archive/index.html"{nav_cls("archive")}>🗂️ 지난 브리핑</a>
+        <a href="{rel_root}/guide/index.html"{nav_cls("guide")}>📘 경제·투자 가이드</a>
         <a href="{rel_root}/about.html"{nav_cls("about")}>ℹ️ 서비스 소개</a>
       </nav>
     </header>
@@ -229,9 +229,9 @@ def _render_layout(
       <div class="footer-links">
         <a href="{rel_root}/index.html">경제 브리핑</a>
         <a href="{rel_root}/strategy.html">거시경제 투자 전략</a>
-        <a href="{rel_root}/archive/index.html">브리핑 아카이브</a>
-        <a href="{rel_root}/guide/index.html">경제·투자 가이드</a>
         <a href="{rel_root}/tools/dsr.html">금융 계산기</a>
+        <a href="{rel_root}/archive/index.html">지난 브리핑</a>
+        <a href="{rel_root}/guide/index.html">경제·투자 가이드</a>
         <a href="{rel_root}/about.html">서비스 소개</a>
         <a href="{rel_root}/privacy.html">개인정보처리방침</a>
         <a href="{rel_root}/terms.html">이용약관 및 면책고지</a>
