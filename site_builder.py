@@ -204,6 +204,7 @@ def _render_layout(
       <a href="{rel_root}/index.html" class="brand-link">⚡ ZIPPY</a>
       <nav class="nav-links" aria-label="주요 메뉴">
         <a href="{rel_root}/index.html"{nav_cls("home")}>⚡ 경제 브리핑</a>
+        <a href="{rel_root}/strategy.html"{nav_cls("strategy")}>📊 투자 전략</a>
         <a href="{rel_root}/archive/index.html"{nav_cls("archive")}>🗂️ 브리핑 아카이브</a>
         <a href="{rel_root}/guide/index.html"{nav_cls("guide")}>📘 경제·투자 가이드</a>
         <a href="{rel_root}/tools/dsr.html"{nav_cls("tools")}>🧮 금융 계산기</a>
@@ -227,6 +228,7 @@ def _render_layout(
     <footer class="footer">
       <div class="footer-links">
         <a href="{rel_root}/index.html">경제 브리핑</a>
+        <a href="{rel_root}/strategy.html">거시경제 투자 전략</a>
         <a href="{rel_root}/archive/index.html">브리핑 아카이브</a>
         <a href="{rel_root}/guide/index.html">경제·투자 가이드</a>
         <a href="{rel_root}/tools/dsr.html">금융 계산기</a>
@@ -1142,6 +1144,175 @@ def _build_main_prerendered_cards(today_data: dict) -> str:
     return "\n      ".join(blocks)
 
 
+def build_strategy_page(output: dict, now: datetime | None = None) -> str:
+    """별도 탑메뉴 전용 페이지(strategy.html) 생성: 거시경제 투자 전략 리포트."""
+    if now is None:
+        now = datetime.now(KST)
+    strategy = output.get("macro_strategy") or {}
+    horizons = strategy.get("horizons") or {}
+    fomc = strategy.get("fomc_odds") or {}
+    top3 = fomc.get("top3") or []
+    aux_map = strategy.get("aux_indicators") or {}
+
+    fomc_pills_html = "".join(
+        f'<span style="display:inline-flex;align-items:center;gap:0.4rem;font-size:0.84rem;font-weight:700;padding:0.35rem 0.75rem;border-radius:8px;'
+        f'background:{"rgba(61,213,109,0.12)" if i == 0 else "rgba(255,255,255,0.04)"};'
+        f'border:1px solid {"rgba(61,213,109,0.42)" if i == 0 else "var(--border)"};'
+        f'color:{"#86efac" if i == 0 else "var(--text-main)"};">'
+        f'<span>{i+1}위 {_html.escape(str(o.get("label","")))}</span>'
+        f'<strong>{float(o.get("pct",0)):.1f}%</strong></span>'
+        for i, o in enumerate(top3)
+    )
+    def _fmt_aux_val(a: dict) -> str:
+        dec = int(a.get("decimals", 2))
+        val = format(float(a.get("price", 0)), f",.{dec}f")
+        unit = str(a.get("unit", ""))
+        return f"${val}" if unit == "$" else f"{val}{unit}"
+
+    aux_order = ["us2y", "spread_10y2y", "dxy", "wti", "gold", "hyg"]
+    aux_chips_html = "".join(
+        f'<span style="font-size:0.78rem;color:#cbd5e1;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:7px;padding:0.28rem 0.62rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">'
+        f'{_html.escape(str(aux_map[k].get("label", k)))} <strong>{_fmt_aux_val(aux_map[k])}</strong></span>'
+        for k in aux_order
+        if k in aux_map
+    )
+
+    tab_specs = [
+        ("short", "단기 · 일/주", "일간 갱신 (매일 00:05)"),
+        ("mid", "중기 · 월/분기", "주간 갱신 (매주 월요일)"),
+        ("long", "장기 · 반기/년", "월간 갱신 (매월 1일)"),
+    ]
+    initial_tier = next((k for k, _, _ in tab_specs if k in horizons), "short")
+
+    def _render_tier_panel(tier_key: str, label: str, cycle_desc: str) -> str:
+        cur = horizons.get(tier_key) or {}
+        if not cur:
+            return ""
+        ev_items = "".join(f"<li>{_html.escape(str(x))}</li>" for x in (cur.get("data_evidence") or []))
+        disp = "block" if tier_key == initial_tier else "none"
+        upd = f" ({_html.escape(str(cur.get('updated_label')))} 기준)" if cur.get("updated_label") else ""
+        return f"""
+        <div class="ms-panel" id="ms-panel-{tier_key}" style="display:{disp};">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.9rem;">
+            <h2 style="font-size:1.18rem;font-weight:800;color:#fafafa;margin:0;">{_html.escape(str(cur.get("headline","")))}</h2>
+            <span style="font-size:0.78rem;color:var(--text-muted);">{cycle_desc}{upd}</span>
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#93c5fd;margin:0 0 0.45rem;">💡 지금 시장은 왜 이렇게 움직이나?</h3>
+            <p style="margin:0;line-height:1.72;color:#e2e8f0;font-size:0.92rem;">{_html.escape(str(cur.get("market_diagnosis") or cur.get("headline") or ""))}</p>
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#93c5fd;margin:0 0 0.45rem;">📈 지난 추세로 본 현재 위치 &amp; 데이터 근거</h3>
+            {f'<p style="margin:0 0 0.6rem;line-height:1.72;color:#e2e8f0;font-size:0.92rem;">{_html.escape(str(cur.get("trend_analysis")))}</p>' if cur.get("trend_analysis") else ""}
+            {f'<ul style="margin:0 0 0 1.15rem;padding:0;color:#cbd5e1;font-size:0.86rem;line-height:1.65;">{ev_items}</ul>' if ev_items else ""}
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#86efac;margin:0 0 0.65rem;">🎯 자산별 구체적 대응 방법</h3>
+            <div style="display:grid;gap:0.75rem;">
+              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
+                <div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin-bottom:0.3rem;">📈 주식 · 위험자산</div>
+                <div style="font-size:0.9rem;line-height:1.68;color:#e2e8f0;">{_html.escape(str(cur.get("equity_stance","")))}</div>
+              </div>
+              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
+                <div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin-bottom:0.3rem;">🛡️ 채권 · 예금 · 환율 · 금</div>
+                <div style="font-size:0.9rem;line-height:1.68;color:#e2e8f0;">{_html.escape(str(cur.get("bond_fx_stance","")))}</div>
+              </div>
+              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
+                <div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin-bottom:0.3rem;">💵 현금 비중과 활용법</div>
+                <div style="font-size:0.9rem;line-height:1.68;color:#e2e8f0;">{_html.escape(str(cur.get("cash_hint","")))}</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#fafafa;margin:0 0 0.65rem;">🔀 상황별 시나리오 대응 (If-Then)</h3>
+            <div style="display:grid;gap:0.7rem;">
+              <div style="background:rgba(248,113,113,0.08);border:1px solid rgba(248,113,113,0.3);border-radius:8px;padding:0.8rem 0.95rem;font-size:0.89rem;line-height:1.68;color:#e2e8f0;">
+                <strong style="color:#fca5a5;">▲ 시장 우호적 전개 시:</strong> {_html.escape(str(cur.get("bull_case","")))}
+              </div>
+              <div style="background:rgba(96,165,250,0.08);border:1px solid rgba(96,165,250,0.3);border-radius:8px;padding:0.8rem 0.95rem;font-size:0.89rem;line-height:1.68;color:#e2e8f0;">
+                <strong style="color:#93c5fd;">▼ 리스크 현실화 시:</strong> {_html.escape(str(cur.get("bear_case","")))}
+              </div>
+            </div>
+          </div>
+
+          <div style="background:rgba(245,158,11,0.09);border:1px solid rgba(245,158,11,0.3);border-radius:9px;padding:0.8rem 0.95rem;font-size:0.88rem;line-height:1.65;color:#fde68a;">
+            🚨 <strong>전략 수정 기준선:</strong> {_html.escape(str(cur.get("trigger","")))}
+          </div>
+        </div>
+        """
+
+    tabs_html = "".join(
+        f'<button type="button" class="ms-tab-btn" data-tier="{k}" onclick="switchStrategyTier(\'{k}\')" '
+        f'style="padding:0.48rem 0.95rem;border-radius:8px;font-size:0.86rem;font-weight:700;cursor:pointer;'
+        f'border:1px solid {"var(--accent-blue)" if k == initial_tier else "var(--border)"};'
+        f'background:{"rgba(59,130,246,0.2)" if k == initial_tier else "rgba(255,255,255,0.04)"};'
+        f'color:{"#fafafa" if k == initial_tier else "var(--text-muted)"};">{l}</button>'
+        for k, l, _ in tab_specs if k in horizons
+    )
+    panels_html = "".join(_render_tier_panel(k, l, c) for k, l, c in tab_specs)
+
+    body_html = f"""
+    <div class="page-head">
+      <div class="meta-line" style="margin-bottom:0.45rem;">
+        <span class="tag">{_html.escape(str(strategy.get("regime_label") or "거시 국면 점검"))}</span>
+        <span>금리 · 물가 · 변동성 기반 기간별 대응 전략</span>
+      </div>
+      <h1>📊 거시경제 투자 전략</h1>
+      <p>{_html.escape(str(strategy.get("regime_summary") or "현재 거시 지표와 예측시장 확률을 바탕으로 단기·중기·장기 투자 호흡별 대응 전략을 정리했습니다."))}</p>
+    </div>
+
+    <div class="article-box" style="margin-bottom:1rem;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.6rem;font-size:0.84rem;color:var(--text-muted);">
+        <span>🏛️ <strong style="color:#fafafa;">{_html.escape(str(fomc.get("meeting_title") or "다음 FOMC 기준금리 예측"))}</strong></span>
+        <span>예측시장 Kalshi Top 3{f" (기타 {fomc.get('other_pct')}%)" if fomc.get("other_pct") else ""}</span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.8rem;">{fomc_pills_html or '<span style="color:var(--text-muted);font-size:0.84rem;">데이터 수집 중...</span>'}</div>
+      {f'<div style="display:flex;flex-wrap:wrap;gap:0.45rem;">{aux_chips_html}</div>' if aux_chips_html else ""}
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1rem;padding-bottom:0.75rem;border-bottom:1px solid var(--border);">
+      {tabs_html}
+    </div>
+
+    {panels_html or '<div class="article-box">거시경제 투자 전략 데이터를 준비 중입니다.</div>'}
+
+    <p style="font-size:0.78rem;color:var(--text-muted);margin-top:1.1rem;line-height:1.5;">
+      ※ 본 페이지의 내용은 거시경제 지표와 예측시장 데이터를 바탕으로 정리한 일반적 참고 자료이며, 특정 금융상품이나 종목에 대한 매수·매도 권유가 아닙니다. 최종 투자 판단과 책임은 투자자 본인에게 있습니다.
+    </p>
+
+    <script>
+      window.switchStrategyTier = function(tier) {{
+        document.querySelectorAll('.ms-panel').forEach(el => {{
+          el.style.display = el.id === 'ms-panel-' + tier ? 'block' : 'none';
+        }});
+        document.querySelectorAll('.ms-tab-btn').forEach(btn => {{
+          const active = btn.getAttribute('data-tier') === tier;
+          btn.style.borderColor = active ? 'var(--accent-blue)' : 'var(--border)';
+          btn.style.background = active ? 'rgba(59,130,246,0.2)' : 'rgba(255,255,255,0.04)';
+          btn.style.color = active ? '#fafafa' : 'var(--text-muted)';
+        }});
+      }};
+    </script>
+    """
+
+    html_out = _render_layout(
+        title="거시경제 투자 전략 (단기·중기·장기) | ZIPPY",
+        description="금리, 물가, 변동성(VIX), Kalshi FOMC 예측 확률과 1년 추세를 바탕으로 정리한 단기·중기·장기 거시경제 투자 전략 리포트",
+        canonical_path="strategy.html",
+        rel_root=".",
+        active_nav="strategy",
+        body_html=body_html,
+    )
+    out_path = os.path.join(BASE_DIR, "strategy.html")
+    with open(out_path, "w", encoding="utf-8") as f:
+        f.write(html_out)
+    return out_path
+
+
 def update_sitemap(now: datetime | None = None):
     """사이트 전체 정적 페이지(홈, 소개/정책 4종, 계산기 3종, 가이드 9종, 일자별 아카이브 전체)를 sitemap.xml에 기록."""
     if now is None:
@@ -1150,6 +1321,7 @@ def update_sitemap(now: datetime | None = None):
 
     urls = [
         ("https://zippy.kr/", today_str, "hourly", "1.0"),
+        ("https://zippy.kr/strategy.html", today_str, "daily", "0.95"),
         ("https://zippy.kr/tools/dsr.html", today_str, "weekly", "0.95"),
         ("https://zippy.kr/tools/real-estate-tax.html", today_str, "weekly", "0.95"),
         ("https://zippy.kr/tools/salary.html", today_str, "weekly", "0.95"),
@@ -1203,8 +1375,9 @@ def sync_all_static_pages(output: dict, now: datetime | None = None):
     if now is None:
         now = datetime.now(KST)
 
-    # 1. 상설 가이드 보장
+    # 1. 상설 가이드 및 거시경제 투자 전략 페이지 보장
     build_guides()
+    build_strategy_page(output, now)
 
     # 2. 오늘/어제 데이터를 아카이브에 반영 및 아카이브 리빌드
     extra = [output.get("yesterday"), output.get("today")]

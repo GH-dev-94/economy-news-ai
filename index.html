@@ -1334,6 +1334,7 @@
       <a href="./index.html" class="brand-link">⚡ ZIPPY</a>
       <nav class="nav-links" aria-label="주요 메뉴">
         <a href="./index.html" class="active">⚡ 경제 브리핑</a>
+        <a href="./strategy.html">📊 투자 전략</a>
         <a href="./archive/index.html">🗂️ 브리핑 아카이브</a>
         <a href="./guide/index.html">📘 경제·투자 가이드</a>
         <a href="./tools/dsr.html">🧮 금융 계산기</a>
@@ -1387,9 +1388,6 @@
       <div id="cal-accordion-body" style="display:none; margin-top: 0.55rem;"></div>
     </div>
 
-    <!-- 📊 거시경제 투자 전략 -->
-    <section id="macro-strategy-section" style="display:none; margin-bottom: 1.15rem;" aria-label="거시경제 투자 전략"></section>
-
     <!-- 기간 선택 탭 (오늘 / 어제 / 지난 일주일 / 스크랩 보관함) -->
     <nav class="tabs-bar" id="period-tabs">
       <button class="tab-btn active" data-period="today">📅 오늘</button>
@@ -1436,6 +1434,7 @@
     <footer class="footer">
       <div class="footer-links">
         <a href="./index.html">경제 브리핑</a>
+        <a href="./strategy.html">거시경제 투자 전략</a>
         <a href="./archive/index.html">브리핑 아카이브</a>
         <a href="./guide/index.html">경제·투자 가이드</a>
         <a href="./tools/dsr.html">금융 계산기</a>
@@ -1675,7 +1674,6 @@
         renderMarketDashboard(appData.market_snapshot);
       }
       renderCalendarPreview();
-      renderMacroStrategy(appData.macro_strategy);
       renderView();
       fetchLiveMarket(false);
     }

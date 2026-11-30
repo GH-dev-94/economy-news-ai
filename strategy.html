@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>거시경제 투자 전략 (단기·중기·장기) | ZIPPY</title>
+  <meta name="description" content="금리, 물가, 변동성(VIX), Kalshi FOMC 예측 확률과 1년 추세를 바탕으로 정리한 단기·중기·장기 거시경제 투자 전략 리포트" />
+  <link rel="canonical" href="https://zippy.kr/strategy.html" />
+  <meta property="og:title" content="거시경제 투자 전략 (단기·중기·장기) | ZIPPY" />
+  <meta property="og:description" content="금리, 물가, 변동성(VIX), Kalshi FOMC 예측 확률과 1년 추세를 바탕으로 정리한 단기·중기·장기 거시경제 투자 전략 리포트" />
+  <meta property="og:url" content="https://zippy.kr/strategy.html" />
+  <meta property="og:type" content="article" />
+  <meta name="theme-color" content="#0e1117" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
+  <meta name="google-adsense-account" content="ca-pub-8243997410078269" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8243997410078269" crossorigin="anonymous"></script>
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WRRVJQ8T"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  
+  <style>
+    :root {
+      --bg: #0e1117;
+      --bg-card: #161a23;
+      --bg-card-hover: #1c222e;
+      --text-main: #fafafa;
+      --text-muted: #94a3b8;
+      --border: rgba(250, 250, 250, 0.14);
+      --accent-blue: #3b82f6;
+      --accent-red: #ff4b4b;
+      --neon-green: #3dd56d;
+      --neon-green-bg: rgba(61, 213, 109, 0.14);
+      --quote-bg: rgba(255, 255, 255, 0.04);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 0;
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 1.4rem 1.25rem 3.5rem; }
+    .top-nav {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 0.75rem;
+      padding-bottom: 0.9rem; margin-bottom: 1.25rem;
+      border-bottom: 2px solid var(--accent-blue);
+    }
+    .brand-link {
+      text-decoration: none; color: var(--text-main);
+      font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 0.42rem; }
+    .nav-links a {
+      text-decoration: none; color: var(--text-muted);
+      font-size: 0.86rem; font-weight: 600;
+      padding: 0.38rem 0.72rem; border-radius: 7px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.03);
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--text-main);
+      background: rgba(59, 130, 246, 0.16);
+      border-color: var(--accent-blue);
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem 1.45rem;
+      margin-bottom: 1.15rem;
+    }
+    .badge {
+      display: inline-block; background: var(--neon-green-bg); color: var(--neon-green);
+      font-size: 0.78rem; font-weight: 700; padding: 0.15rem 0.55rem; border-radius: 5px; margin-bottom: 0.4rem;
+    }
+    .kw-badge {
+      display: inline-block; background: var(--neon-green-bg); color: var(--neon-green);
+      font-size: 0.8rem; font-weight: 600; padding: 0.18rem 0.58rem; border-radius: 5px;
+      margin-right: 0.35rem; margin-bottom: 0.25rem; text-decoration: none;
+    }
+    h1 { font-size: 1.6rem; margin: 0 0 0.55rem; line-height: 1.35; }
+    h2 { font-size: 1.22rem; margin: 1.55rem 0 0.65rem; color: #60a5fa; border-left: 3px solid var(--accent-blue); padding-left: 0.65rem; }
+    h3 { font-size: 1.06rem; margin: 1.15rem 0 0.45rem; color: var(--text-main); }
+    h4 { font-size: 0.98rem; margin: 0.95rem 0 0.4rem; color: #93c5fd; }
+    p, li { color: #e2e8f0; font-size: 0.95rem; }
+    ul, ol { padding-left: 1.3rem; margin: 0.45rem 0 0.85rem; }
+    li { margin-bottom: 0.4rem; }
+    .qna-item { margin-bottom: 0.95rem; }
+    .qna-q { font-weight: 700; color: var(--text-main); margin-bottom: 0.32rem; font-size: 0.95rem; }
+    .qna-a {
+      margin: 0; padding: 0.65rem 0.95rem;
+      background: var(--quote-bg); border-left: 3px solid var(--accent-blue);
+      border-radius: 4px; color: #cbd5e1; font-size: 0.92rem;
+    }
+    .table-wrap { overflow-x: auto; margin: 0.85rem 0; }
+    table.info-table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
+    table.info-table th, table.info-table td {
+      padding: 0.62rem 0.65rem; border: 1px solid var(--border); text-align: left;
+    }
+    table.info-table th { background: rgba(255, 255, 255, 0.04); color: #93c5fd; font-weight: 700; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+    .link-card {
+      display: block; text-decoration: none; color: inherit;
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 11px; padding: 1.2rem 1.25rem; transition: all 0.15s;
+    }
+    .link-card:hover { border-color: var(--accent-blue); background: var(--bg-card-hover); transform: translateY(-1px); }
+    .footer {
+      margin-top: 2.5rem; padding-top: 1.3rem;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted); font-size: 0.82rem; line-height: 1.65; text-align: center;
+    }
+    .footer-links {
+      display: flex; justify-content: center; flex-wrap: wrap; gap: 1.1rem; margin-bottom: 0.65rem;
+    }
+    .footer-links a { color: var(--text-muted); text-decoration: none; font-size: 0.84rem; }
+    .footer-links a:hover { color: var(--text-main); text-decoration: underline; }
+    @media (max-width: 640px) {
+      .container { padding: 0.95rem 0.85rem 2.8rem; }
+      .top-nav { gap: 0.55rem; padding-bottom: 0.7rem; margin-bottom: 0.95rem; }
+      .brand-link { font-size: 1.22rem; }
+      .nav-links {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        width: 100%;
+        gap: 0.35rem;
+        padding-bottom: 0.15rem;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+      }
+      .nav-links::-webkit-scrollbar { display: none; }
+      .nav-links a { font-size: 0.8rem; padding: 0.34rem 0.62rem; flex-shrink: 0; }
+      .card { padding: 1.05rem 0.95rem; margin-bottom: 0.9rem; }
+      h1 { font-size: 1.32rem; line-height: 1.32; }
+      h2 { font-size: 1.08rem; margin: 1.25rem 0 0.55rem; }
+      h3 { font-size: 0.98rem; }
+      p, li { font-size: 0.9rem; line-height: 1.65; }
+      ul, ol { padding-left: 1.1rem; }
+      .qna-q { font-size: 0.9rem; }
+      .qna-a { padding: 0.55rem 0.75rem; font-size: 0.87rem; }
+      .kw-badge { font-size: 0.76rem; padding: 0.14rem 0.45rem; white-space: nowrap; }
+      table.info-table { font-size: 0.8rem; }
+      table.info-table th, table.info-table td { padding: 0.48rem 0.5rem; }
+    }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header class="top-nav">
+      <a href="./index.html" class="brand-link">⚡ ZIPPY</a>
+      <nav class="nav-links" aria-label="주요 메뉴">
+        <a href="./index.html">⚡ 경제 브리핑</a>
+        <a href="./strategy.html" class="active">📊 투자 전략</a>
+        <a href="./archive/index.html">🗂️ 브리핑 아카이브</a>
+        <a href="./guide/index.html">📘 경제·투자 가이드</a>
+        <a href="./tools/dsr.html">🧮 금융 계산기</a>
+        <a href="./about.html">ℹ️ 서비스 소개</a>
+      </nav>
+    </header>
+
+    
+    <div class="page-head">
+      <div class="meta-line" style="margin-bottom:0.45rem;">
+        <span class="tag">거시 지표 점검 국면</span>
+        <span>금리 · 물가 · 변동성 기반 기간별 대응 전략</span>
+      </div>
+      <h1>📊 거시경제 투자 전략</h1>
+      <p>현재 시장은 다음 FOMC &#x27;25bp 인상&#x27; 확률 93.5% 기대감과 주요 채권 금리·변동성 지표의 방향성을 동시에 확인하는 구간입니다. 금리와 물가 지표 발표 전후로 단기 등락이 커질 수 있어, 공격적인 추격 매수보다 자산별 균형과 현금 여력을 챙기는 전략이 유리합니다.</p>
+    </div>
+
+    <div class="article-box" style="margin-bottom:1rem;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.6rem;font-size:0.84rem;color:var(--text-muted);">
+        <span>🏛️ <strong style="color:#fafafa;">Fed decision in Dec 2026?</strong></span>
+        <span>예측시장 Kalshi Top 3 (기타 0.5%)</span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.8rem;"><span style="display:inline-flex;align-items:center;gap:0.4rem;font-size:0.84rem;font-weight:700;padding:0.35rem 0.75rem;border-radius:8px;background:rgba(61,213,109,0.12);border:1px solid rgba(61,213,109,0.42);color:#86efac;"><span>1위 25bp 인상</span><strong>93.5%</strong></span><span style="display:inline-flex;align-items:center;gap:0.4rem;font-size:0.84rem;font-weight:700;padding:0.35rem 0.75rem;border-radius:8px;background:rgba(255,255,255,0.04);border:1px solid var(--border);color:var(--text-main);"><span>2위 동결</span><strong>3.5%</strong></span><span style="display:inline-flex;align-items:center;gap:0.4rem;font-size:0.84rem;font-weight:700;padding:0.35rem 0.75rem;border-radius:8px;background:rgba(255,255,255,0.04);border:1px solid var(--border);color:var(--text-main);"><span>3위 50bp+ 인상</span><strong>2.5%</strong></span></div>
+      <div style="display:flex;flex-wrap:wrap;gap:0.45rem;"><span style="font-size:0.78rem;color:#cbd5e1;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:7px;padding:0.28rem 0.62rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">미 국채 2년 <strong>4.75%</strong></span><span style="font-size:0.78rem;color:#cbd5e1;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:7px;padding:0.28rem 0.62rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">10Y-2Y 금리차 <strong>0.19%p</strong></span><span style="font-size:0.78rem;color:#cbd5e1;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:7px;padding:0.28rem 0.62rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">달러인덱스 <strong>104.19</strong></span><span style="font-size:0.78rem;color:#cbd5e1;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:7px;padding:0.28rem 0.62rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">WTI 유가 <strong>$83.84</strong></span><span style="font-size:0.78rem;color:#cbd5e1;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:7px;padding:0.28rem 0.62rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">금 (Gold) <strong>$3,683.3</strong></span><span style="font-size:0.78rem;color:#cbd5e1;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:7px;padding:0.28rem 0.62rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">하이일드(HYG) <strong>$76.61</strong></span></div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1rem;padding-bottom:0.75rem;border-bottom:1px solid var(--border);">
+      <button type="button" class="ms-tab-btn" data-tier="short" onclick="switchStrategyTier('short')" style="padding:0.48rem 0.95rem;border-radius:8px;font-size:0.86rem;font-weight:700;cursor:pointer;border:1px solid var(--accent-blue);background:rgba(59,130,246,0.2);color:#fafafa;">단기 · 일/주</button><button type="button" class="ms-tab-btn" data-tier="mid" onclick="switchStrategyTier('mid')" style="padding:0.48rem 0.95rem;border-radius:8px;font-size:0.86rem;font-weight:700;cursor:pointer;border:1px solid var(--border);background:rgba(255,255,255,0.04);color:var(--text-muted);">중기 · 월/분기</button><button type="button" class="ms-tab-btn" data-tier="long" onclick="switchStrategyTier('long')" style="padding:0.48rem 0.95rem;border-radius:8px;font-size:0.86rem;font-weight:700;cursor:pointer;border:1px solid var(--border);background:rgba(255,255,255,0.04);color:var(--text-muted);">장기 · 반기/년</button>
+    </div>
+
+    
+        <div class="ms-panel" id="ms-panel-short" style="display:block;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.9rem;">
+            <h2 style="font-size:1.18rem;font-weight:800;color:#fafafa;margin:0;">지표 발표 전후 변동성 장세, 추격 매수보다 분할 대응이 유리한 구간</h2>
+            <span style="font-size:0.78rem;color:var(--text-muted);">일간 갱신 (매일 00:05) (11.30 기준)</span>
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#93c5fd;margin:0 0 0.45rem;">💡 지금 시장은 왜 이렇게 움직이나?</h3>
+            <p style="margin:0;line-height:1.72;color:#e2e8f0;font-size:0.92rem;">현재 시장은 다음 FOMC &#x27;25bp 인상&#x27; 확률 93.5% 가능성이 가격에 반영되면서 금리 민감도가 높아진 상태입니다. 고용·물가 같은 핵심 지표 발표를 앞두면 기관과 외국인도 한쪽으로 크게 베팅하기보다 포지션을 줄이며 눈치 보기에 들어갑니다. 이 때문에 장중 뉴스 하나에도 지수가 크게 흔들리는 변동성 장세가 나타나기 쉽습니다.</p>
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#93c5fd;margin:0 0 0.45rem;">📈 지난 추세로 본 현재 위치 &amp; 데이터 근거</h3>
+            <p style="margin:0 0 0.6rem;line-height:1.72;color:#e2e8f0;font-size:0.92rem;">최근 1주~1개월 흐름을 보면 금리와 공포지수(VIX)가 안정되기 전까지는 하루 이틀 급등하더라도 다시 눌리는 패턴이 반복되는 경향이 있습니다. 따라서 단기 구간에서는 방향성을 단정 짓고 한 번에 매수하기보다, 지표 확인 후 분할로 대응하는 편이 손실 위험을 크게 낮춰줍니다.</p>
+            <ul style="margin:0 0 0 1.15rem;padding:0;color:#cbd5e1;font-size:0.86rem;line-height:1.65;"><li>미 국채 10년: 4.936% (1w:-0.11%p, 1m:-0.05%p, 3m:+0.28%p, 6m:+0.38%p, 1y:+0.92%p)</li><li>VIX 공포지수: 23.81 (1w:-33.7%, 1m:+40.8%, 3m:+65.0%, 6m:+46.2%, 1y:+48.1%)</li><li>원/달러: 1329.98원 (1w:-1.1%, 1m:-0.8%, 3m:-3.4%, 6m:-11.7%, 1y:-9.5%)</li></ul>
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#86efac;margin:0 0 0.65rem;">🎯 자산별 구체적 대응 방법</h3>
+            <div style="display:grid;gap:0.75rem;">
+              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
+                <div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin-bottom:0.3rem;">📈 주식 · 위험자산</div>
+                <div style="font-size:0.9rem;line-height:1.68;color:#e2e8f0;">장 초반 급등할 때 따라 사는 추격 매수는 피하는 것이 좋습니다. 실적이 탄탄한 대형주나 배당 성향이 높은 방어주 위주로 관심 종목을 추려두고, 지수가 눌릴 때마다 2~3차례에 나눠 소액씩 담는 전략이 안전합니다.</div>
+              </div>
+              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
+                <div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin-bottom:0.3rem;">🛡️ 채권 · 예금 · 환율 · 금</div>
+                <div style="font-size:0.9rem;line-height:1.68;color:#e2e8f0;">금리가 높은 수준에서 출렁일 때는 만기가 긴 장기채보다 만기가 짧은 단기채나 CMA·파킹통장이 마음 편한 대안이 됩니다. 환율 변동성도 함께 커질 수 있으므로 보유 자산의 일부를 달러 현금이나 달러 단기 상품으로 두면 국내 증시 하락 시 완충 역할을 해줍니다.</div>
+              </div>
+              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
+                <div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin-bottom:0.3rem;">💵 현금 비중과 활용법</div>
+                <div style="font-size:0.9rem;line-height:1.68;color:#e2e8f0;">전체 투자금 중 20~30% 정도는 현금으로 남겨두세요. 이 현금은 공포 심리로 주가가 과도하게 빠질 때 좋은 가격에 주워 담을 수 있는 소중한 여력이 됩니다.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#fafafa;margin:0 0 0.65rem;">🔀 상황별 시나리오 대응 (If-Then)</h3>
+            <div style="display:grid;gap:0.7rem;">
+              <div style="background:rgba(248,113,113,0.08);border:1px solid rgba(248,113,113,0.3);border-radius:8px;padding:0.8rem 0.95rem;font-size:0.89rem;line-height:1.68;color:#e2e8f0;">
+                <strong style="color:#fca5a5;">▲ 시장 우호적 전개 시:</strong> 예정된 물가(CPI)나 고용 지표가 시장 예상보다 차분하게 나오면 금리 부담이 누그러지며 눌려 있던 기술주와 성장주가 빠르게 반등할 수 있습니다. 이때는 확인된 상승 흐름에 맞춰 남겨둔 현금의 일부를 우량 성장주에 분할 투입하는 전략이 유효합니다.
+              </div>
+              <div style="background:rgba(96,165,250,0.08);border:1px solid rgba(96,165,250,0.3);border-radius:8px;padding:0.8rem 0.95rem;font-size:0.89rem;line-height:1.68;color:#e2e8f0;">
+                <strong style="color:#93c5fd;">▼ 리스크 현실화 시:</strong> 반대로 물가 재점화 신호나 금리 급등이 나타나면 주식과 코인 등 위험자산 전반이 동반 조정을 받을 수 있습니다. 이 경우 성급하게 물타기를 하기보다 추가 하락이 멈추고 공포지수가 진정될 때까지 현금과 단기채 비중을 유지하며 기다리는 것이 좋습니다.
+              </div>
+            </div>
+          </div>
+
+          <div style="background:rgba(245,158,11,0.09);border:1px solid rgba(245,158,11,0.3);border-radius:9px;padding:0.8rem 0.95rem;font-size:0.88rem;line-height:1.65;color:#fde68a;">
+            🚨 <strong>전략 수정 기준선:</strong> 공포지수(VIX)가 전일 대비 15% 이상 급등하거나 미 국채 10년물 금리가 단기간에 0.15%p 이상 튈 때는 공격적 매수를 멈추고 방어 모드로 전환하세요.
+          </div>
+        </div>
+        
+        <div class="ms-panel" id="ms-panel-mid" style="display:none;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.9rem;">
+            <h2 style="font-size:1.18rem;font-weight:800;color:#fafafa;margin:0;">1~3개월 금리·환율 추세를 따라 실적주와 안전자산의 균형을 맞추는 시기</h2>
+            <span style="font-size:0.78rem;color:var(--text-muted);">주간 갱신 (매주 월요일) (11.30 기준)</span>
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#93c5fd;margin:0 0 0.45rem;">💡 지금 시장은 왜 이렇게 움직이나?</h3>
+            <p style="margin:0;line-height:1.72;color:#e2e8f0;font-size:0.92rem;">월·분기 단위 흐름에서는 하루하루의 뉴스보다 기준금리 경로와 달러의 큰 방향이 시장 수익률을 좌우합니다. 금리가 쉽게 내려가지 않거나 다시 오를 조짐을 보이면 기업들의 이자 부담이 커지고 미래 이익 가치가 할인되면서, 적자 기업이나 고평가 테마주보다 지금 당장 돈을 잘 버는 기업으로 자금이 이동하는 특징이 나타납니다.</p>
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#93c5fd;margin:0 0 0.45rem;">📈 지난 추세로 본 현재 위치 &amp; 데이터 근거</h3>
+            <p style="margin:0 0 0.6rem;line-height:1.72;color:#e2e8f0;font-size:0.92rem;">최근 1~3개월간의 국채 금리, 달러 인덱스(DXY), 국제유가(WTI) 추세를 함께 살펴보면 자금이 위험자산과 안전자산 중 어디로 쏠리고 있는지 읽을 수 있습니다. 달러와 금리가 동반 강세를 보일 때는 신흥국 증시나 중소형주보다 미국 대형 우량주·달러 자산의 방어력이 상대적으로 높게 나타나는 경향이 있습니다.</p>
+            <ul style="margin:0 0 0 1.15rem;padding:0;color:#cbd5e1;font-size:0.86rem;line-height:1.65;"><li>미 국채 10년: 4.936% (1w:-0.11%p, 1m:-0.05%p, 3m:+0.28%p, 6m:+0.38%p, 1y:+0.92%p)</li><li>VIX 공포지수: 23.81 (1w:-33.7%, 1m:+40.8%, 3m:+65.0%, 6m:+46.2%, 1y:+48.1%)</li><li>원/달러: 1329.98원 (1w:-1.1%, 1m:-0.8%, 3m:-3.4%, 6m:-11.7%, 1y:-9.5%)</li></ul>
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#86efac;margin:0 0 0.65rem;">🎯 자산별 구체적 대응 방법</h3>
+            <div style="display:grid;gap:0.75rem;">
+              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
+                <div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin-bottom:0.3rem;">📈 주식 · 위험자산</div>
+                <div style="font-size:0.9rem;line-height:1.68;color:#e2e8f0;">꿈과 기대감만으로 오르는 고밸류 테마주 비중은 줄이고, 영업이익률과 현금흐름이 탄탄한 실적 우량주·배당주 중심으로 포트폴리오의 중심을 잡으세요. 월 단위 적립식 매수를 하더라도 한 섹터에 몰아넣기보다 경기 방어주와 주도주를 절반씩 섞어두면 분기 변동성을 훨씬 수월하게 버틸 수 있습니다.</div>
+              </div>
+              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
+                <div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin-bottom:0.3rem;">🛡️ 채권 · 예금 · 환율 · 금</div>
+                <div style="font-size:0.9rem;line-height:1.68;color:#e2e8f0;">미 국채 10년물과 2년물의 금리차, 그리고 달러 인덱스 흐름을 보며 중기 채권과 환헤지 비중을 조절하는 구간입니다. 고금리 환경이 이어질수록 이자 수익이 꾸준히 쌓이는 중·단기 우량 채권 ETF의 매력이 높아지며, 달러 자산은 원화 약세 위험을 막아주는 보험 역할을 합니다.</div>
+              </div>
+              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
+                <div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin-bottom:0.3rem;">💵 현금 비중과 활용법</div>
+                <div style="font-size:0.9rem;line-height:1.68;color:#e2e8f0;">중기 계좌에서도 15~25% 수준의 유동성 현금을 유지해 두면, 분기 실적 시즌이나 통화정책 회의 직후 발생하는 과매도 구간을 기회로 활용할 수 있습니다.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#fafafa;margin:0 0 0.65rem;">🔀 상황별 시나리오 대응 (If-Then)</h3>
+            <div style="display:grid;gap:0.7rem;">
+              <div style="background:rgba(248,113,113,0.08);border:1px solid rgba(248,113,113,0.3);border-radius:8px;padding:0.8rem 0.95rem;font-size:0.89rem;line-height:1.68;color:#e2e8f0;">
+                <strong style="color:#fca5a5;">▲ 시장 우호적 전개 시:</strong> 물가 둔화 추세가 2~3개월 연속 확인되고 시장 금리가 하향 안정세에 접어들면, 억눌렸던 성장주와 국내 수출주(반도체 등)로 외국인 수급이 강하게 들어올 수 있습니다. 이 흐름이 확인되면 방어주 일부를 덜어내어 주도 성장주 비중을 점진적으로 늘리는 것이 좋습니다.
+              </div>
+              <div style="background:rgba(96,165,250,0.08);border:1px solid rgba(96,165,250,0.3);border-radius:8px;padding:0.8rem 0.95rem;font-size:0.89rem;line-height:1.68;color:#e2e8f0;">
+                <strong style="color:#93c5fd;">▼ 리스크 현실화 시:</strong> 국제유가 상승으로 물가가 다시 튀거나 신용 스프레드(하이일드 채권 약세)가 벌어지면 경기 둔화 우려가 커질 수 있습니다. 이때는 주식 비중을 무리하게 늘리지 말고 배당주·중단기 채권·금(Gold) 등 방어 자산으로 무게 중심을 옮겨 원금을 지키는 데 집중해야 합니다.
+              </div>
+            </div>
+          </div>
+
+          <div style="background:rgba(245,158,11,0.09);border:1px solid rgba(245,158,11,0.3);border-radius:9px;padding:0.8rem 0.95rem;font-size:0.88rem;line-height:1.65;color:#fde68a;">
+            🚨 <strong>전략 수정 기준선:</strong> 미 국채 10년-2년 금리차가 급격히 역전 심화되거나 하이일드 채권(HYG) 가격이 1개월 추세선을 강하게 이탈하면 위험자산 비중을 한 단계 낮추세요.
+          </div>
+        </div>
+        
+        <div class="ms-panel" id="ms-panel-long" style="display:none;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.9rem;">
+            <h2 style="font-size:1.18rem;font-weight:800;color:#fafafa;margin:0;">반기~1년 거시 사이클을 보고 핵심 자산 분산과 꾸준한 적립을 이어가는 전략</h2>
+            <span style="font-size:0.78rem;color:var(--text-muted);">월간 갱신 (매월 1일) (11.30 기준)</span>
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#93c5fd;margin:0 0 0.45rem;">💡 지금 시장은 왜 이렇게 움직이나?</h3>
+            <p style="margin:0;line-height:1.72;color:#e2e8f0;font-size:0.92rem;">6개월~1년 이상의 긴 호흡에서는 단기 지표 발표나 일시적 공포보다 경기 사이클(확장·둔화·회복)과 중앙은행의 큰 통화정책 방향이 가장 중요합니다. 금리 인상 사이클의 막바지나 고점 유지 구간은 당장 주가가 답답해 보일 수 있지만, 장기 투자자 입장에서는 다음 완화 사이클을 대비해 우량 자산을 싸게 모을 수 있는 시기이기도 합니다.</p>
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#93c5fd;margin:0 0 0.45rem;">📈 지난 추세로 본 현재 위치 &amp; 데이터 근거</h3>
+            <p style="margin:0 0 0.6rem;line-height:1.72;color:#e2e8f0;font-size:0.92rem;">지난 6개월~1년간의 지수, 금리, 금(Gold) 가격 흐름을 돌아보면 단기 위기설이 나올 때마다 결국 기업 이익이 성장하는 핵심 지수와 인플레이션 헤지 자산이 장기적으로 가치를 방어해 왔습니다. 특정 한 자산에 올인하기보다 서로 다르게 움직이는 자산을 섞어두는 것이 반기~1년 수익률의 변동폭을 줄이는 가장 확실한 방법입니다.</p>
+            <ul style="margin:0 0 0 1.15rem;padding:0;color:#cbd5e1;font-size:0.86rem;line-height:1.65;"><li>미 국채 10년: 4.936% (1w:-0.11%p, 1m:-0.05%p, 3m:+0.28%p, 6m:+0.38%p, 1y:+0.92%p)</li><li>VIX 공포지수: 23.81 (1w:-33.7%, 1m:+40.8%, 3m:+65.0%, 6m:+46.2%, 1y:+48.1%)</li><li>원/달러: 1329.98원 (1w:-1.1%, 1m:-0.8%, 3m:-3.4%, 6m:-11.7%, 1y:-9.5%)</li></ul>
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#86efac;margin:0 0 0.65rem;">🎯 자산별 구체적 대응 방법</h3>
+            <div style="display:grid;gap:0.75rem;">
+              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
+                <div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin-bottom:0.3rem;">📈 주식 · 위험자산</div>
+                <div style="font-size:0.9rem;line-height:1.68;color:#e2e8f0;">단기 시황에 흔들려 장기 보유 중인 우량 지수(S&amp;P 500, 나스닥, 코스피 대표주 등)를 한꺼번에 투매하는 실수를 피해야 합니다. 매월 정해진 날짜에 일정 금액을 나누어 적립하는 방식을 유지하되, AI·전력 인프라·필수 소비재 등 장기 이익 성장이 이어지는 핵심 영역을 중심으로 가져가세요.</div>
+              </div>
+              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
+                <div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin-bottom:0.3rem;">🛡️ 채권 · 예금 · 환율 · 금</div>
+                <div style="font-size:0.9rem;line-height:1.68;color:#e2e8f0;">장기 포트폴리오에서는 주식 하락을 방어해 줄 안전판이 필수입니다. 금(Gold)은 화폐 가치 하락과 지정학 리스크를 막아주는 대표적인 장기 헤지 자산이며, 중장기 국채는 향후 금리 인하 사이클이 찾아올 때 이자 수익과 시세 차익을 동시에 노릴 수 있는 카드입니다.</div>
+              </div>
+              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
+                <div style="font-size:0.82rem;font-weight:800;color:#94a3b8;margin-bottom:0.3rem;">💵 현금 비중과 활용법</div>
+                <div style="font-size:0.9rem;line-height:1.68;color:#e2e8f0;">장기 포트폴리오에서는 현금 10~15%를 유지하며 반기·분기마다 목표 비중에서 벗어난 자산을 사고파는 리밸런싱 재원으로 활용하세요.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="article-box" style="margin-bottom:0.95rem;">
+            <h3 style="font-size:0.96rem;color:#fafafa;margin:0 0 0.65rem;">🔀 상황별 시나리오 대응 (If-Then)</h3>
+            <div style="display:grid;gap:0.7rem;">
+              <div style="background:rgba(248,113,113,0.08);border:1px solid rgba(248,113,113,0.3);border-radius:8px;padding:0.8rem 0.95rem;font-size:0.89rem;line-height:1.68;color:#e2e8f0;">
+                <strong style="color:#fca5a5;">▲ 시장 우호적 전개 시:</strong> 연준을 비롯한 주요 중앙은행이 금리 인하 또는 완화적 기조로 완전히 방향을 틀고 기업 실적 전망치가 상향되면, 주식과 장기 채권이 함께 오르는 본격적인 자산 상승장이 열릴 수 있습니다. 이 국면에서는 적립식 비중을 유지하며 수익을 길게 끌고 가는 것이 핵심입니다.
+              </div>
+              <div style="background:rgba(96,165,250,0.08);border:1px solid rgba(96,165,250,0.3);border-radius:8px;padding:0.8rem 0.95rem;font-size:0.89rem;line-height:1.68;color:#e2e8f0;">
+                <strong style="color:#93c5fd;">▼ 리스크 현실화 시:</strong> 물가는 높은데 경기만 식는 스태그플레이션 조짐이 6개월 이상 이어지면 주식과 채권이 동시에 부진할 수 있습니다. 이런 장기 침체 국면에서는 금(Gold)·원자재·달러 현금성 자산의 비중을 평소보다 높게 가져가며 구매력을 지키는 전략이 필요합니다.
+              </div>
+            </div>
+          </div>
+
+          <div style="background:rgba(245,158,11,0.09);border:1px solid rgba(245,158,11,0.3);border-radius:9px;padding:0.8rem 0.95rem;font-size:0.88rem;line-height:1.65;color:#fde68a;">
+            🚨 <strong>전략 수정 기준선:</strong> 연준의 통화정책 기조가 공식적으로 전환(인상→동결→인하)되거나 반기 기준 주요 경기 선행지표가 뚜렷이 꺾일 때 전체 자산 배분 비율을 재조정하세요.
+          </div>
+        </div>
+        
+
+    <p style="font-size:0.78rem;color:var(--text-muted);margin-top:1.1rem;line-height:1.5;">
+      ※ 본 페이지의 내용은 거시경제 지표와 예측시장 데이터를 바탕으로 정리한 일반적 참고 자료이며, 특정 금융상품이나 종목에 대한 매수·매도 권유가 아닙니다. 최종 투자 판단과 책임은 투자자 본인에게 있습니다.
+    </p>
+
+    <script>
+      window.switchStrategyTier = function(tier) {
+        document.querySelectorAll('.ms-panel').forEach(el => {
+          el.style.display = el.id === 'ms-panel-' + tier ? 'block' : 'none';
+        });
+        document.querySelectorAll('.ms-tab-btn').forEach(btn => {
+          const active = btn.getAttribute('data-tier') === tier;
+          btn.style.borderColor = active ? 'var(--accent-blue)' : 'var(--border)';
+          btn.style.background = active ? 'rgba(59,130,246,0.2)' : 'rgba(255,255,255,0.04)';
+          btn.style.color = active ? '#fafafa' : 'var(--text-muted)';
+        });
+      };
+    </script>
+    
+
+    <!-- zippy-하단 반응형 디스플레이 광고 -->
+    <div style="margin: 1.4rem 0; text-align: center; overflow: hidden;">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-8243997410078269"
+           data-ad-slot="7715549811"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="./index.html">경제 브리핑</a>
+        <a href="./strategy.html">거시경제 투자 전략</a>
+        <a href="./archive/index.html">브리핑 아카이브</a>
+        <a href="./guide/index.html">경제·투자 가이드</a>
+        <a href="./tools/dsr.html">금융 계산기</a>
+        <a href="./about.html">서비스 소개</a>
+        <a href="./privacy.html">개인정보처리방침</a>
+        <a href="./terms.html">이용약관 및 면책고지</a>
+        <a href="./contact.html">문의 및 정정요청</a>
+      </div>
+      <div>
+        ※ 본 서비스의 모든 브리핑 및 해설은 정보 제공 목적의 참고 자료이며, 특정 금융 상품이나 종목에 대한 투자 권유가 아닙니다.<br />
+        © ZIPPY Economy Briefing (zippy.kr). All rights reserved.
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
