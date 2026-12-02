@@ -703,7 +703,7 @@ def _calc_horizon_deltas(history: list, current_price: float, is_rate: bool = Fa
     return res
 
 
-def _fetch_macro_aux(now: datetime, core_items: dict) -> dict:
+def _fetch_macro_aux(now: datetime, core_items: dict, existing_aux: dict | None = None) -> dict:
     """거시경제 투자 전략용 보조 지표(DXY, WTI 유가, 금, 미 국채 2년물, HYG, 10Y-2Y 금리차) 수집."""
     aux_specs = [
         ("dxy", "DX-Y.NYB", "달러인덱스", "", 2, False),
@@ -712,6 +712,7 @@ def _fetch_macro_aux(now: datetime, core_items: dict) -> dict:
         ("us2y", "2YY=F", "미 국채 2년", "%", 2, True),
         ("hyg", "HYG", "하이일드(HYG)", "$", 2, False),
     ]
+    existing_aux = existing_aux or {}
     aux = {}
     us2y_bars_map = {}
     for key, symbol, label, unit, decimals, is_rate in aux_specs:
@@ -723,17 +724,22 @@ def _fetch_macro_aux(now: datetime, core_items: dict) -> dict:
             res_obj = data["chart"]["result"][0]
             meta = res_obj["meta"]
             price = float(meta["regularMarketPrice"])
+            gmtoff = int(meta.get("gmtoffset") or 0)
             ts = res_obj.get("timestamp") or []
             closes = ((res_obj.get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
             bars = []
             for i, c in enumerate(closes):
                 if isinstance(c, (int, float)) and i < len(ts):
-                    d_str = datetime.fromtimestamp(int(ts[i]), tz=timezone.utc).strftime("%y-%m-%d")
+                    d_str = datetime.fromtimestamp(int(ts[i]) + gmtoff, tz=timezone.utc).strftime("%y-%m-%d")
                     bars.append([d_str, round(float(c), max(2, decimals))])
-            if key == "us2y":
+            if len(bars) >= 20:
+                deltas = _calc_horizon_deltas(bars, price, is_rate=is_rate)
+            else:
+                # Yahoo가 일시적으로 1개 봉만 반환할 경우 기존 정상 등락률 보존
+                deltas = (existing_aux.get(key) or {}).get("deltas") or _calc_horizon_deltas(bars, price, is_rate=is_rate)
+            if key == "us2y" and len(bars) >= 20:
                 for d_str, c_val in bars:
                     us2y_bars_map[d_str] = c_val
-            deltas = _calc_horizon_deltas(bars, price, is_rate=is_rate)
             aux[key] = {
                 "key": key,
                 "label": label,
@@ -743,6 +749,8 @@ def _fetch_macro_aux(now: datetime, core_items: dict) -> dict:
                 "deltas": deltas,
             }
         except Exception:
+            if key in existing_aux:
+                aux[key] = existing_aux[key]
             continue
 
     us10y_val = (core_items.get("us10y") or {}).get("price")
@@ -754,11 +762,13 @@ def _fetch_macro_aux(now: datetime, core_items: dict) -> dict:
             if d_str in us2y_bars_map:
                 spread_bars.append([d_str, round(float(v10) - float(us2y_bars_map[d_str]), 2)])
         spread_deltas = {}
-        if spread_bars:
+        if len(spread_bars) >= 20:
             for k, back in {"1w": 5, "1m": 22, "3m": 65, "6m": 130, "1y": 250}.items():
                 idx = max(0, len(spread_bars) - 1 - back)
                 diff = spread - float(spread_bars[idx][1])
                 spread_deltas[k] = f"{diff:+.2f}%p"
+        elif (existing_aux.get("spread_10y2y") or {}).get("deltas"):
+            spread_deltas = existing_aux["spread_10y2y"]["deltas"]
         aux["spread_10y2y"] = {
             "key": "spread_10y2y",
             "label": "10Y-2Y 금리차",
@@ -934,7 +944,7 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
     fomc_odds = _enrich_fomc_schedule(fomc_raw, cal_events, now)
     policy_rates = _fetch_policy_rates(now) or existing.get("policy_rates") or {}
     core_items = (output.get("market_snapshot") or {}).get("items") or {}
-    aux_indicators = _fetch_macro_aux(now, core_items) or existing.get("aux_indicators") or {}
+    aux_indicators = _fetch_macro_aux(now, core_items, existing.get("aux_indicators")) or existing.get("aux_indicators") or {}
     trend_table = _build_trend_table(core_items, aux_indicators)
 
     if not targets:
