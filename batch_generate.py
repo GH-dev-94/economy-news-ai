@@ -1113,75 +1113,6 @@ def _compute_regime_backtest(core_items: dict, now: datetime) -> dict:
         return {}
 
 
-def _fetch_macro_surprises(now: datetime) -> list[dict]:
-    """최근 90일 미국 핵심 물가·고용 발표치의 예상치 대비 서프라이즈 추세 수집."""
-    specs = [
-        ("Non Farm Payrolls", "미국 비농업 고용", ""),
-        ("Inflation Rate YoY", "미국 CPI 물가 (전년비)", "%"),
-        ("Core PCE Price Index MoM", "미국 근원 PCE (전월비)", "%"),
-    ]
-    try:
-        from_dt = (now - timedelta(days=95)).strftime("%Y-%m-%dT00:00:00.000Z")
-        to_dt = now.strftime("%Y-%m-%dT23:59:59.000Z")
-        url = f"https://economic-calendar.tradingview.com/events?from={from_dt}&to={to_dt}&countries=US"
-        req = urllib.request.Request(
-            url,
-            headers={
-                "User-Agent": "Mozilla/5.0 (ZippyCalendar/1.0)",
-                "Origin": "https://www.tradingview.com",
-                "Referer": "https://www.tradingview.com/",
-            },
-        )
-        with urllib.request.urlopen(req, timeout=8) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-        rows = data.get("result") or []
-        out = []
-        for pat, ko_name, default_unit in specs:
-            matches = []
-            for r in rows:
-                t = str(r.get("title") or "").strip()
-                if pat.lower() not in t.lower():
-                    continue
-                act, fcst = r.get("actual"), r.get("forecast")
-                if act is None or fcst is None:
-                    continue
-                try:
-                    act_v = float(act)
-                    fcst_v = float(fcst)
-                except Exception:
-                    continue
-                matches.append({
-                    "date": str(r.get("date") or "")[:10],
-                    "actual": act_v,
-                    "forecast": fcst_v,
-                    "unit": str(r.get("unit") or default_unit),
-                })
-            if not matches:
-                continue
-            matches.sort(key=lambda x: x["date"])
-            recent = matches[-3:]
-            beats = sum(1 for m in recent if m["actual"] > m["forecast"])
-            misses = sum(1 for m in recent if m["actual"] < m["forecast"])
-            latest = recent[-1]
-            diff = latest["actual"] - latest["forecast"]
-            verdict = "예상 상회" if diff > 0 else ("예상 하회" if diff < 0 else "예상 부합")
-            u = latest["unit"]
-            out.append({
-                "label": ko_name,
-                "count": len(recent),
-                "beats": beats,
-                "misses": misses,
-                "latest_date": latest["date"],
-                "latest_actual": f"{latest['actual']:g}{u}",
-                "latest_forecast": f"{latest['forecast']:g}{u}",
-                "verdict": verdict,
-            })
-        return out
-    except Exception as e:
-        print(f"[경고] 서프라이즈 추세 수집 실패: {e}")
-        return []
-
-
 def _update_macro_strategy(output: dict, now: datetime, api_key: str):
     """단기(매일)·중기(매주 월요일)·장기(매월 1일) 주기에 맞춰 거시경제 투자 전략 갱신."""
     from pipeline import generate_macro_strategy
@@ -1221,12 +1152,6 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
     else:
         backtest = _compute_regime_backtest(core_items, now) or existing_bt
 
-    existing_surp = existing.get("surprises") or []
-    if existing.get("surprises_date") == day_key and existing_surp:
-        surprises = existing_surp
-    else:
-        surprises = _fetch_macro_surprises(now) or existing_surp
-
     if not targets:
         print("-> 거시경제 투자 전략: 단기/중기/장기 모두 최신 상태 유지")
         existing["fomc_odds"] = fomc_odds
@@ -1234,8 +1159,8 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
         existing["aux_indicators"] = aux_indicators
         existing["trend_table"] = trend_table
         existing["backtest"] = backtest
-        existing["surprises"] = surprises
-        existing["surprises_date"] = day_key
+        existing.pop("surprises", None)
+        existing.pop("surprises_date", None)
         output["macro_strategy"] = existing
         return
 
@@ -1269,7 +1194,6 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
         "core_items": core_items,
         "aux_indicators": aux_indicators,
         "backtest": backtest,
-        "surprises": surprises,
         "upcoming_events": upcoming_events,
         "news_themes": news_themes[:6],
     }
@@ -1294,8 +1218,6 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
         "aux_indicators": aux_indicators,
         "trend_table": trend_table,
         "backtest": backtest,
-        "surprises": surprises,
-        "surprises_date": day_key,
         "horizons": new_horizons,
     }
     print(f"-> 거시경제 투자 전략 저장 완료 (국면: {output['macro_strategy']['regime_label']})")

@@ -1401,25 +1401,6 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
         </div>
         """
 
-    surprises = strategy.get("surprises") or []
-    surp_html = ""
-    if surprises:
-        surp_rows = "".join(
-            f'<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.35rem;padding:0.42rem 0;border-top:1px solid var(--border);font-size:0.81rem;">'
-            f'<span style="color:#e2e8f0;font-weight:700;">{_html.escape(str(s["label"]))}</span>'
-            f'<span style="color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">'
-            f'최근 {int(s["count"])}회 중 <strong style="color:#fafafa;">{int(s["beats"])}회 상회</strong> · '
-            f'직전({_html.escape(str(s["latest_date"]))[5:]}) <strong style="color:{"#f87171" if s["verdict"]=="예상 상회" else ("#60a5fa" if s["verdict"]=="예상 하회" else "#cbd5e1")};">{_html.escape(str(s["latest_actual"]))}</strong> vs 예상 {_html.escape(str(s["latest_forecast"]))}'
-            f'</span></div>'
-            for s in surprises
-        )
-        surp_html = f"""
-        <div class="article-box" style="margin-bottom:1rem;">
-          <div style="font-size:0.9rem;font-weight:800;color:#fafafa;margin-bottom:0.45rem;">⚡ 최근 3개월 미국 물가·고용 서프라이즈 추세</div>
-          {surp_rows}
-        </div>
-        """
-
     body_html = f"""
     <style>
       .ms-stance-4grid {{ grid-template-columns: repeat(4, minmax(0, 1fr)); }}
@@ -1444,7 +1425,6 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
       {policy_rates_html}
     </div>
     {bt_html}
-    {surp_html}
 
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1rem;padding-bottom:0.75rem;border-bottom:1px solid var(--border);">
       {tabs_html}

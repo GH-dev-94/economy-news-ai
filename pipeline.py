@@ -1180,15 +1180,8 @@ def generate_macro_strategy(
     else:
         bt_block = "- 유사 국면 통계 없음"
 
-    surp_list = macro_context.get("surprises") or []
-    surp_block = "\n".join(
-        f"- {s['label']}: 최근 {s['count']}회 중 예상 상회 {s['beats']}회 / 하회 {s['misses']}회 "
-        f"(직전 {s['latest_date']}: 실제 {s['latest_actual']} vs 예상 {s['latest_forecast']} · {s['verdict']})"
-        for s in surp_list
-    ) or "- 서프라이즈 데이터 없음"
-
     prompt = f"""당신은 개인 투자자에게 거시경제 흐름을 쉽고 명확하게 풀어주는 수석 투자 전략가입니다.
-아래의 실제 정량 데이터, 과거 10년 유사 국면 통계, 최근 미국 지표 서프라이즈 추세, Kalshi FOMC 예측 확률, 경제 일정만을 근거로
+아래의 실제 정량 데이터, 과거 20년 유사 국면 통계, Kalshi FOMC 예측 확률, 경제 일정만을 근거로
 완전 초보는 아니지만 매크로 해석이 필요한 비기너~초중급 투자자가 한눈에 읽고 이해할 수 있는 '거시경제 투자 전략' 리포트를 JSON으로 작성하세요.
 
 [요청 생성 기간 키]
@@ -1198,11 +1191,8 @@ def generate_macro_strategy(
 - 회의 일시: {fomc_when}
 - 확률: {fomc_lines}
 
-[과거 10년 유사 국면 실제 수익률 통계]
+[과거 유사 국면 실제 수익률 통계]
 {bt_block}
-
-[최근 3개월 미국 물가·고용 발표 서프라이즈 추세]
-{surp_block}
 
 [실제 시장·거시 지표 변화율 (현재값 및 1주·1개월·3개월·6개월 추세)]
 {metrics_block}

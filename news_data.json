@@ -12229,39 +12229,6 @@
         "m3_win": 59,
         "m3_worst": -37.8
       }
-    },
-    "surprises": [
-      {
-        "label": "미국 비농업 고용",
-        "count": 3,
-        "beats": 2,
-        "misses": 1,
-        "latest_date": "2026-11-06",
-        "latest_actual": "165",
-        "latest_forecast": "65",
-        "verdict": "예상 상회"
-      },
-      {
-        "label": "미국 CPI 물가 (전년비)",
-        "count": 3,
-        "beats": 2,
-        "misses": 0,
-        "latest_date": "2026-10-14",
-        "latest_actual": "3.7%",
-        "latest_forecast": "3.6%",
-        "verdict": "예상 상회"
-      },
-      {
-        "label": "미국 근원 PCE (전월비)",
-        "count": 3,
-        "beats": 0,
-        "misses": 0,
-        "latest_date": "2026-11-25",
-        "latest_actual": "0.3%",
-        "latest_forecast": "0.3%",
-        "verdict": "예상 부합"
-      }
-    ],
-    "surprises_date": "2026-12-02"
+    }
   }
 }
