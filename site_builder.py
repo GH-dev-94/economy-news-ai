@@ -1253,6 +1253,8 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
         bond_avoid = cur.get("bond_avoid") or cur.get("bond_fx_avoid") or ""
         fx_gold_do = cur.get("fx_gold_do") or ""
         fx_gold_avoid = cur.get("fx_gold_avoid") or ""
+        cash_do = cur.get("cash_do") or cur.get("cash_hint") or ""
+        cash_avoid = cur.get("cash_avoid") or ""
 
         stance_bond = stance.get("bond") or stance.get("bond_fx") or "단기채 위주"
         stance_fx_gold = stance.get("fx_gold") or "달러·금 헤지"
@@ -1295,22 +1297,23 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
             <div style="display:grid;gap:0.75rem;">
               <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
                 <div style="font-size:0.84rem;font-weight:800;color:#fafafa;margin-bottom:0.4rem;">📈 주식 · 위험자산</div>
-                <div style="font-size:0.89rem;line-height:1.65;color:#e2e8f0;margin-bottom:0.35rem;"><strong style="color:#86efac;">✅ 이렇게 대응:</strong> {_html.escape(str(eq_do))}</div>
-                {f'<div style="font-size:0.86rem;line-height:1.6;color:#cbd5e1;"><strong style="color:#fca5a5;">⚠️ 피할 실수:</strong> {_html.escape(str(eq_avoid))}</div>' if eq_avoid else ""}
+                <div style="font-size:0.89rem;line-height:1.65;color:#e2e8f0;margin-bottom:0.35rem;"><strong style="color:#86efac;">• 핵심 전략:</strong> {_html.escape(str(eq_do))}</div>
+                {f'<div style="font-size:0.86rem;line-height:1.6;color:#cbd5e1;"><strong style="color:#fca5a5;">• 주의 포인트:</strong> {_html.escape(str(eq_avoid))}</div>' if eq_avoid else ""}
               </div>
               <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
                 <div style="font-size:0.84rem;font-weight:800;color:#fafafa;margin-bottom:0.4rem;">🏦 채권 (단기채 vs 장기채)</div>
-                <div style="font-size:0.89rem;line-height:1.65;color:#e2e8f0;margin-bottom:0.35rem;"><strong style="color:#86efac;">✅ 이렇게 대응:</strong> {_html.escape(str(bond_do))}</div>
-                {f'<div style="font-size:0.86rem;line-height:1.6;color:#cbd5e1;"><strong style="color:#fca5a5;">⚠️ 피할 실수:</strong> {_html.escape(str(bond_avoid))}</div>' if bond_avoid else ""}
+                <div style="font-size:0.89rem;line-height:1.65;color:#e2e8f0;margin-bottom:0.35rem;"><strong style="color:#86efac;">• 핵심 전략:</strong> {_html.escape(str(bond_do))}</div>
+                {f'<div style="font-size:0.86rem;line-height:1.6;color:#cbd5e1;"><strong style="color:#fca5a5;">• 주의 포인트:</strong> {_html.escape(str(bond_avoid))}</div>' if bond_avoid else ""}
               </div>
               {f'''<div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
                 <div style="font-size:0.84rem;font-weight:800;color:#fafafa;margin-bottom:0.4rem;">💱 달러(환율) · 금(실물)</div>
-                <div style="font-size:0.89rem;line-height:1.65;color:#e2e8f0;margin-bottom:0.35rem;"><strong style="color:#86efac;">✅ 이렇게 대응:</strong> {_html.escape(str(fx_gold_do))}</div>
-                {f'<div style="font-size:0.86rem;line-height:1.6;color:#cbd5e1;"><strong style="color:#fca5a5;">⚠️ 피할 실수:</strong> {_html.escape(str(fx_gold_avoid))}</div>' if fx_gold_avoid else ""}
+                <div style="font-size:0.89rem;line-height:1.65;color:#e2e8f0;margin-bottom:0.35rem;"><strong style="color:#86efac;">• 핵심 전략:</strong> {_html.escape(str(fx_gold_do))}</div>
+                {f'<div style="font-size:0.86rem;line-height:1.6;color:#cbd5e1;"><strong style="color:#fca5a5;">• 주의 포인트:</strong> {_html.escape(str(fx_gold_avoid))}</div>' if fx_gold_avoid else ""}
               </div>''' if fx_gold_do else ""}
-              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.75rem 0.95rem;">
-                <div style="font-size:0.84rem;font-weight:800;color:#fafafa;margin-bottom:0.25rem;">💵 현금 · 예금(파킹) 활용법</div>
-                <div style="font-size:0.89rem;line-height:1.65;color:#e2e8f0;">{_html.escape(str(cur.get("cash_hint","")))}</div>
+              <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
+                <div style="font-size:0.84rem;font-weight:800;color:#fafafa;margin-bottom:0.4rem;">💵 현금 · 예금(파킹)</div>
+                <div style="font-size:0.89rem;line-height:1.65;color:#e2e8f0;margin-bottom:0.35rem;"><strong style="color:#86efac;">• 핵심 전략:</strong> {_html.escape(str(cash_do))}</div>
+                {f'<div style="font-size:0.86rem;line-height:1.6;color:#cbd5e1;"><strong style="color:#fca5a5;">• 주의 포인트:</strong> {_html.escape(str(cash_avoid))}</div>' if cash_avoid else ""}
               </div>
             </div>
           </div>

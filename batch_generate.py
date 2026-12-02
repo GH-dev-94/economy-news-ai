@@ -925,6 +925,7 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
             or cur.get("period_key") != exp_key
             or cur.get("is_fallback")
             or not (cur.get("stance_summary") or {}).get("bond")
+            or not cur.get("cash_do")
         ):
             targets.append(tier)
 
