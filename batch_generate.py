@@ -704,9 +704,9 @@ def _calc_horizon_deltas(history: list, current_price: float, is_rate: bool = Fa
 
 
 def _fetch_yahoo_1y_bars(symbol: str, decimals: int, range_str: str = "1y") -> tuple[float | None, list]:
-    """query1(range=1y/10y) 조회 후 일봉 20개 미만이면 query2(period1/period2)로 1회 재조회."""
+    """query1(range=1y/10y/max) 조회 후 일봉 20개 미만이면 query2(period1/period2)로 1회 재조회."""
     now_ts = int(datetime.now(timezone.utc).timestamp())
-    days_back = 3655 if range_str == "10y" else 370
+    days_back = 9125 if range_str == "max" else (3655 if range_str == "10y" else 370)
     p1 = now_ts - days_back * 86400
     urls = [
         f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?range={range_str}&interval=1d",
@@ -966,76 +966,108 @@ def _build_trend_table(core_items: dict, aux_indicators: dict) -> list[dict]:
 
 
 def _compute_regime_backtest(core_items: dict, now: datetime) -> dict:
-    """과거 10년 일봉(^GSPC, ^KS11, ^VIX, ^TNX)에서 현재와 유사한 거시 국면의 1개월·3개월 뒤 수익률 통계 산출."""
+    """과거 최대 25년 일봉(^GSPC, ^KS11, ^VIX, ^TNX, DX-Y.NYB)에서 5개 거시 피처 KNN 유사도 Top 30(21일 독립 간격) 통계 산출."""
     try:
-        _, sp_bars = _fetch_yahoo_1y_bars("^GSPC", 2, "10y")
-        _, kp_bars = _fetch_yahoo_1y_bars("^KS11", 2, "10y")
-        _, vix_bars = _fetch_yahoo_1y_bars("^VIX", 2, "10y")
-        _, tnx_bars = _fetch_yahoo_1y_bars("^TNX", 2, "10y")
-        if len(sp_bars) < 250 or len(vix_bars) < 250 or len(tnx_bars) < 250:
+        _, sp_bars = _fetch_yahoo_1y_bars("^GSPC", 2, "max")
+        _, kp_bars = _fetch_yahoo_1y_bars("^KS11", 2, "max")
+        _, vix_bars = _fetch_yahoo_1y_bars("^VIX", 2, "max")
+        _, tnx_bars = _fetch_yahoo_1y_bars("^TNX", 2, "max")
+        _, dxy_bars = _fetch_yahoo_1y_bars("DX-Y.NYB", 2, "max")
+        if len(sp_bars) < 500 or len(vix_bars) < 500 or len(tnx_bars) < 500 or len(dxy_bars) < 500:
             return {}
 
         sp_map = {d: v for d, v in sp_bars}
         kp_map = {d: v for d, v in kp_bars}
         vix_map = {d: v for d, v in vix_bars}
         tnx_map = {d: v for d, v in tnx_bars}
+        dxy_map = {d: v for d, v in dxy_bars}
 
-        common_dates = [d for d, _ in sp_bars if d in vix_map and d in tnx_map]
-        if len(common_dates) < 250:
+        common_dates = [d for d, _ in sp_bars if d in vix_map and d in tnx_map and d in dxy_map]
+        if len(common_dates) < 500:
             return {}
 
-        cur_vix = float((core_items.get("vix") or {}).get("price") or vix_map[common_dates[-1]])
-        cur_tnx = float((core_items.get("us10y") or {}).get("price") or tnx_map[common_dates[-1]])
-        prev_tnx_3m = tnx_map[common_dates[max(0, len(common_dates) - 64)]]
-        rate_rising = (cur_tnx - prev_tnx_3m) > 0
+        # S&P 500 200일 이동평균선 계산
+        sp_vals = [sp_map[d] for d in common_dates]
+        ma200_list = [0.0] * len(common_dates)
+        running_sum = sum(sp_vals[:200])
+        ma200_list[199] = running_sum / 200.0
+        for idx in range(200, len(common_dates)):
+            running_sum += sp_vals[idx] - sp_vals[idx - 200]
+            ma200_list[idx] = running_sum / 200.0
 
-        if cur_vix >= 25:
-            vix_label = "VIX 25 이상 고변동성"
-            vix_fn = lambda v: v >= 25
-        elif cur_vix >= 18:
-            vix_label = "VIX 18~25 경계 구간"
-            vix_fn = lambda v: 18 <= v < 25
-        else:
-            vix_label = "VIX 18 미만 안정 구간"
-            vix_fn = lambda v: v < 18
+        # 피처 추출: [VIX, 10Y금리, 10Y 3M변화, S&P 200일선 괴리율(%), DXY 3M변화율(%)]
+        features = {}
+        for i in range(200, len(common_dates)):
+            d = common_dates[i]
+            d_63 = common_dates[i - 63]
+            ma = ma200_list[i]
+            dxy_63 = dxy_map[d_63]
+            if ma <= 0 or dxy_63 <= 0:
+                continue
+            f_vix = vix_map[d]
+            f_tnx = tnx_map[d]
+            f_tnx_3m = tnx_map[d] - tnx_map[d_63]
+            f_sp_ma = ((sp_map[d] - ma) / ma) * 100.0
+            f_dxy_3m = ((dxy_map[d] - dxy_63) / dxy_63) * 100.0
+            features[i] = [f_vix, f_tnx, f_tnx_3m, f_sp_ma, f_dxy_3m]
 
-        if cur_tnx >= 4.0 and rate_rising:
-            rate_label = "고금리(4%↑)·금리 상승기"
-            rate_fn = lambda r, r_prev: r >= 4.0 and (r - r_prev) > 0
-        elif cur_tnx >= 4.0:
-            rate_label = "고금리(4%↑)·금리 안정기"
-            rate_fn = lambda r, r_prev: r >= 4.0 and (r - r_prev) <= 0
-        elif rate_rising:
-            rate_label = "금리 상승기"
-            rate_fn = lambda r, r_prev: (r - r_prev) > 0
-        else:
-            rate_label = "저금리·완화기"
-            rate_fn = lambda r, r_prev: (r - r_prev) <= 0
-
-        def _collect_indices(use_rate_filter: bool) -> list[int]:
-            idxs = []
-            i = 63
-            while i < len(common_dates) - 64:
-                d = common_dates[i]
-                d_prev = common_dates[i - 63]
-                if vix_fn(vix_map[d]) and (not use_rate_filter or rate_fn(tnx_map[d], tnx_map[d_prev])):
-                    idxs.append(i)
-                    i += 10  # 독립성 확보를 위해 약 2주(10거래일) 간격 샘플링
-                else:
-                    i += 1
-            return idxs
-
-        matched_idxs = _collect_indices(use_rate_filter=True)
-        cond_label = f"{vix_label} + {rate_label}"
-        if len(matched_idxs) < 10:
-            matched_idxs = _collect_indices(use_rate_filter=False)
-            cond_label = vix_label
-        if len(matched_idxs) < 5:
+        valid_idxs = sorted(features.keys())
+        if len(valid_idxs) < 300:
             return {}
+
+        cur_idx = valid_idxs[-1]
+        cur_vec = list(features[cur_idx])
+        if (core_items.get("vix") or {}).get("price"):
+            cur_vec[0] = float(core_items["vix"]["price"])
+        if (core_items.get("us10y") or {}).get("price"):
+            cur_vec[1] = float(core_items["us10y"]["price"])
+
+        # Z-score 표준화
+        dim = 5
+        means = [sum(features[i][k] for i in valid_idxs) / len(valid_idxs) for k in range(dim)]
+        stds = []
+        for k in range(dim):
+            var = sum((features[i][k] - means[k]) ** 2 for i in valid_idxs) / len(valid_idxs)
+            stds.append(var ** 0.5 or 1.0)
+
+        def _norm(vec: list[float]) -> list[float]:
+            return [(vec[k] - means[k]) / stds[k] for k in range(dim)]
+
+        cur_z = _norm(cur_vec)
+
+        # 미래 63거래일 수익률 확인 가능한 과거 후보군에서 유클리드 거리 계산
+        candidates = []
+        for i in valid_idxs:
+            if i >= len(common_dates) - 64:
+                continue
+            z = _norm(features[i])
+            dist = sum((z[k] - cur_z[k]) ** 2 for k in range(dim)) ** 0.5
+            candidates.append((dist, i))
+
+        candidates.sort(key=lambda x: x[0])
+
+        # 독립 표본 확보 (서로 최소 21거래일 = 약 1개월 이상 떨어진 시점만 채택)
+        selected_idxs = []
+        for _, idx in candidates:
+            if all(abs(idx - prev) >= 21 for prev in selected_idxs):
+                selected_idxs.append(idx)
+                if len(selected_idxs) >= 30:
+                    break
+
+        if len(selected_idxs) < 10:
+            return {}
+
+        def _median(arr: list[float]) -> float:
+            s = sorted(arr)
+            n = len(s)
+            if n == 0:
+                return 0.0
+            mid = n // 2
+            return s[mid] if n % 2 == 1 else (s[mid - 1] + s[mid]) / 2.0
 
         def _calc_forward(price_map: dict) -> dict:
             m1_rets, m3_rets = [], []
-            for idx in matched_idxs:
+            for idx in selected_idxs:
                 d0 = common_dates[idx]
                 d1 = common_dates[idx + 21]
                 d3 = common_dates[idx + 63]
@@ -1044,16 +1076,27 @@ def _compute_regime_backtest(core_items: dict, now: datetime) -> dict:
                 if d0 in price_map and d3 in price_map and price_map[d0] > 0:
                     m3_rets.append(((price_map[d3] - price_map[d0]) / price_map[d0]) * 100.0)
             return {
+                "m1_med": round(_median(m1_rets), 1) if m1_rets else 0.0,
                 "m1_avg": round(sum(m1_rets) / len(m1_rets), 1) if m1_rets else 0.0,
                 "m1_win": round(sum(1 for x in m1_rets if x > 0) / len(m1_rets) * 100) if m1_rets else 0,
+                "m1_worst": round(min(m1_rets), 1) if m1_rets else 0.0,
+                "m3_med": round(_median(m3_rets), 1) if m3_rets else 0.0,
                 "m3_avg": round(sum(m3_rets) / len(m3_rets), 1) if m3_rets else 0.0,
                 "m3_win": round(sum(1 for x in m3_rets if x > 0) / len(m3_rets) * 100) if m3_rets else 0,
+                "m3_worst": round(min(m3_rets), 1) if m3_rets else 0.0,
             }
+
+        span_years = max(1, round(len(common_dates) / 252))
+        cond_label = (
+            f"VIX {cur_vec[0]:.1f} · 국채10Y {cur_vec[1]:.2f}% · "
+            f"S&P 200일선 {cur_vec[3]:+.1f}% · DXY 3M {cur_vec[4]:+.1f}%"
+        )
 
         return {
             "condition_label": cond_label,
-            "years": 10,
-            "sample_count": len(matched_idxs),
+            "method": "KNN 5지표 유사도 (21일 독립 간격)",
+            "years": span_years,
+            "sample_count": len(selected_idxs),
             "updated_date": f"{now:%Y-%m-%d}",
             "sp500": _calc_forward(sp_map),
             "kospi": _calc_forward(kp_map),

@@ -1171,11 +1171,11 @@ def generate_macro_strategy(
     if bt.get("sample_count"):
         sp, kp = bt.get("sp500") or {}, bt.get("kospi") or {}
         bt_block = (
-            f"- 유사 조건: {bt.get('condition_label')} (최근 10년 표본 {bt.get('sample_count')}회)\n"
-            f"- 1개월(+21일) 뒤 실제 평균 수익률: S&P 500 {sp.get('m1_avg',0):+.1f}% (상승확률 {sp.get('m1_win',0)}%), "
-            f"코스피 {kp.get('m1_avg',0):+.1f}% (상승확률 {kp.get('m1_win',0)}%)\n"
-            f"- 3개월(+63일) 뒤 실제 평균 수익률: S&P 500 {sp.get('m3_avg',0):+.1f}% (상승확률 {sp.get('m3_win',0)}%), "
-            f"코스피 {kp.get('m3_avg',0):+.1f}% (상승확률 {kp.get('m3_win',0)}%)"
+            f"- 유사 조건(KNN {bt.get('years',20)}년 Top {bt.get('sample_count')}): {bt.get('condition_label')}\n"
+            f"- 1개월(+21일) 뒤 중앙값/승률/최악: S&P 500 중앙값 {sp.get('m1_med', sp.get('m1_avg',0)):+.1f}% (승률 {sp.get('m1_win',0)}%, 최악 {sp.get('m1_worst',0):+.1f}%), "
+            f"코스피 중앙값 {kp.get('m1_med', kp.get('m1_avg',0)):+.1f}% (승률 {kp.get('m1_win',0)}%, 최악 {kp.get('m1_worst',0):+.1f}%)\n"
+            f"- 3개월(+63일) 뒤 중앙값/승률/최악: S&P 500 중앙값 {sp.get('m3_med', sp.get('m3_avg',0)):+.1f}% (승률 {sp.get('m3_win',0)}%, 최악 {sp.get('m3_worst',0):+.1f}%), "
+            f"코스피 중앙값 {kp.get('m3_med', kp.get('m3_avg',0)):+.1f}% (승률 {kp.get('m3_win',0)}%, 최악 {kp.get('m3_worst',0):+.1f}%)"
         )
     else:
         bt_block = "- 유사 국면 통계 없음"

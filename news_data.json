@@ -12203,24 +12203,7 @@
         "updated_label": "12.02"
       }
     },
-    "backtest": {
-      "condition_label": "VIX 18~25 경계 구간 + 고금리(4%↑)·금리 상승기",
-      "years": 10,
-      "sample_count": 26,
-      "updated_date": "2026-12-02",
-      "sp500": {
-        "m1_avg": 2.1,
-        "m1_win": 77,
-        "m3_avg": 6.4,
-        "m3_win": 85
-      },
-      "kospi": {
-        "m1_avg": 3.9,
-        "m1_win": 68,
-        "m3_avg": 8.2,
-        "m3_win": 70
-      }
-    },
+    "backtest": {},
     "surprises": [
       {
         "label": "미국 비농업 고용",
