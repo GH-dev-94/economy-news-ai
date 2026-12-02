@@ -703,21 +703,18 @@ def _calc_horizon_deltas(history: list, current_price: float, is_rate: bool = Fa
     return res
 
 
-def _fetch_macro_aux(now: datetime, core_items: dict, existing_aux: dict | None = None) -> dict:
-    """거시경제 투자 전략용 보조 지표(DXY, WTI 유가, 금, 미 국채 2년물, HYG, 10Y-2Y 금리차) 수집."""
-    aux_specs = [
-        ("dxy", "DX-Y.NYB", "달러인덱스", "", 2, False),
-        ("wti", "CL=F", "WTI 유가", "$", 2, False),
-        ("gold", "GC=F", "금 (Gold)", "$", 1, False),
-        ("us2y", "2YY=F", "미 국채 2년", "%", 2, True),
-        ("hyg", "HYG", "하이일드(HYG)", "$", 2, False),
+def _fetch_yahoo_1y_bars(symbol: str, decimals: int) -> tuple[float | None, list]:
+    """query1(range=1y) 조회 후 일봉 20개 미만이면 query2(period1/period2)로 1회 재조회."""
+    now_ts = int(datetime.now(timezone.utc).timestamp())
+    p1 = now_ts - 370 * 86400
+    urls = [
+        f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?range=1y&interval=1d",
+        f"https://query2.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?period1={p1}&period2={now_ts}&interval=1d",
     ]
-    existing_aux = existing_aux or {}
-    aux = {}
-    us2y_bars_map = {}
-    for key, symbol, label, unit, decimals, is_rate in aux_specs:
+    best_price = None
+    best_bars = []
+    for url in urls:
         try:
-            url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?range=1y&interval=1d"
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (ZippyMarket/1.0)"})
             with urllib.request.urlopen(req, timeout=8) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
@@ -732,26 +729,72 @@ def _fetch_macro_aux(now: datetime, core_items: dict, existing_aux: dict | None 
                 if isinstance(c, (int, float)) and i < len(ts):
                     d_str = datetime.fromtimestamp(int(ts[i]) + gmtoff, tz=timezone.utc).strftime("%y-%m-%d")
                     bars.append([d_str, round(float(c), max(2, decimals))])
-            if len(bars) >= 20:
-                deltas = _calc_horizon_deltas(bars, price, is_rate=is_rate)
-            else:
-                # Yahoo가 일시적으로 1개 봉만 반환할 경우 기존 정상 등락률 보존
-                deltas = (existing_aux.get(key) or {}).get("deltas") or _calc_horizon_deltas(bars, price, is_rate=is_rate)
-            if key == "us2y" and len(bars) >= 20:
-                for d_str, c_val in bars:
-                    us2y_bars_map[d_str] = c_val
-            aux[key] = {
-                "key": key,
-                "label": label,
-                "unit": unit,
-                "decimals": decimals,
-                "price": round(price, decimals),
-                "deltas": deltas,
-            }
+            if best_price is None:
+                best_price = price
+            if len(bars) > len(best_bars):
+                best_price = price
+                best_bars = bars
+            if len(best_bars) >= 20:
+                break
         except Exception:
-            if key in existing_aux:
-                aux[key] = existing_aux[key]
             continue
+    return best_price, best_bars
+
+
+def _is_within_24h(iso_ts: str | None, now: datetime) -> bool:
+    if not iso_ts:
+        return False
+    try:
+        dt = datetime.fromisoformat(str(iso_ts).replace("Z", "+00:00")).replace(tzinfo=None)
+        return 0 <= (now - dt).total_seconds() <= 24 * 3600
+    except Exception:
+        return False
+
+
+def _fetch_macro_aux(now: datetime, core_items: dict, existing_aux: dict | None = None) -> dict:
+    """거시경제 투자 전략용 보조 지표(DXY, WTI 유가, 금, 미 국채 2년물, HYG, 10Y-2Y 금리차) 수집."""
+    aux_specs = [
+        ("dxy", "DX-Y.NYB", "달러인덱스", "", 2, False),
+        ("wti", "CL=F", "WTI 유가", "$", 2, False),
+        ("gold", "GC=F", "금 (Gold)", "$", 1, False),
+        ("us2y", "2YY=F", "미 국채 2년", "%", 2, True),
+        ("hyg", "HYG", "하이일드(HYG)", "$", 2, False),
+    ]
+    existing_aux = existing_aux or {}
+    aux = {}
+    us2y_bars_map = {}
+    for key, symbol, label, unit, decimals, is_rate in aux_specs:
+        price, bars = _fetch_yahoo_1y_bars(symbol, decimals)
+        if price is None:
+            prev_item = existing_aux.get(key)
+            if prev_item and _is_within_24h(prev_item.get("deltas_updated_at"), now):
+                aux[key] = prev_item
+            continue
+
+        prev_item = existing_aux.get(key) or {}
+        if len(bars) >= 20:
+            deltas = _calc_horizon_deltas(bars, price, is_rate=is_rate)
+            deltas_ts = now.isoformat()
+        elif _is_within_24h(prev_item.get("deltas_updated_at"), now) and prev_item.get("deltas"):
+            deltas = prev_item["deltas"]
+            deltas_ts = prev_item["deltas_updated_at"]
+        else:
+            deltas = {}
+            deltas_ts = ""
+
+        if key == "us2y" and len(bars) >= 20:
+            for d_str, c_val in bars:
+                us2y_bars_map[d_str] = c_val
+
+        aux[key] = {
+            "key": key,
+            "label": label,
+            "unit": unit,
+            "decimals": decimals,
+            "price": round(price, decimals),
+            "deltas": deltas,
+            "deltas_updated_at": deltas_ts,
+        }
 
     us10y_val = (core_items.get("us10y") or {}).get("price")
     us2y_val = (aux.get("us2y") or {}).get("price")
@@ -761,14 +804,20 @@ def _fetch_macro_aux(now: datetime, core_items: dict, existing_aux: dict | None 
         for d_str, v10 in (core_items.get("us10y") or {}).get("history") or []:
             if d_str in us2y_bars_map:
                 spread_bars.append([d_str, round(float(v10) - float(us2y_bars_map[d_str]), 2)])
-        spread_deltas = {}
+        prev_sp = existing_aux.get("spread_10y2y") or {}
         if len(spread_bars) >= 20:
+            spread_deltas = {}
             for k, back in {"1w": 5, "1m": 22, "3m": 65, "6m": 130, "1y": 250}.items():
                 idx = max(0, len(spread_bars) - 1 - back)
                 diff = spread - float(spread_bars[idx][1])
                 spread_deltas[k] = f"{diff:+.2f}%p"
-        elif (existing_aux.get("spread_10y2y") or {}).get("deltas"):
-            spread_deltas = existing_aux["spread_10y2y"]["deltas"]
+            sp_ts = now.isoformat()
+        elif _is_within_24h(prev_sp.get("deltas_updated_at"), now) and prev_sp.get("deltas"):
+            spread_deltas = prev_sp["deltas"]
+            sp_ts = prev_sp["deltas_updated_at"]
+        else:
+            spread_deltas = {}
+            sp_ts = ""
         aux["spread_10y2y"] = {
             "key": "spread_10y2y",
             "label": "10Y-2Y 금리차",
@@ -776,6 +825,7 @@ def _fetch_macro_aux(now: datetime, core_items: dict, existing_aux: dict | None 
             "decimals": 2,
             "price": spread,
             "deltas": spread_deltas,
+            "deltas_updated_at": sp_ts,
         }
     return aux
 
