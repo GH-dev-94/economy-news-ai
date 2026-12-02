@@ -12203,7 +12203,33 @@
         "updated_label": "12.02"
       }
     },
-    "backtest": {},
+    "backtest": {
+      "condition_label": "VIX 19.8 · 국채10Y 5.05% · S&P 200일선 +1.7% · DXY 3M +5.1%",
+      "method": "KNN 5지표 유사도 (21일 독립 간격)",
+      "years": 17,
+      "sample_count": 30,
+      "updated_date": "2026-12-02",
+      "sp500": {
+        "m1_med": 1.3,
+        "m1_avg": 0.6,
+        "m1_win": 63,
+        "m1_worst": -11.4,
+        "m3_med": 3.7,
+        "m3_avg": 1.0,
+        "m3_win": 67,
+        "m3_worst": -34.3
+      },
+      "kospi": {
+        "m1_med": 3.3,
+        "m1_avg": 2.7,
+        "m1_win": 66,
+        "m1_worst": -31.8,
+        "m3_med": 2.3,
+        "m3_avg": 2.7,
+        "m3_win": 59,
+        "m3_worst": -37.8
+      }
+    },
     "surprises": [
       {
         "label": "미국 비농업 고용",

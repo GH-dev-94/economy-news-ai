@@ -704,14 +704,21 @@ def _calc_horizon_deltas(history: list, current_price: float, is_rate: bool = Fa
 
 
 def _fetch_yahoo_1y_bars(symbol: str, decimals: int, range_str: str = "1y") -> tuple[float | None, list]:
-    """query1(range=1y/10y/max) 조회 후 일봉 20개 미만이면 query2(period1/period2)로 1회 재조회."""
+    """query1(range=1y 또는 20y period1/period2) 조회 후 일봉 20개 미만이면 query2로 1회 재조회."""
     now_ts = int(datetime.now(timezone.utc).timestamp())
-    days_back = 9125 if range_str == "max" else (3655 if range_str == "10y" else 370)
+    days_back = 7305 if range_str == "20y" else (3655 if range_str == "10y" else 370)
     p1 = now_ts - days_back * 86400
-    urls = [
-        f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?range={range_str}&interval=1d",
-        f"https://query2.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?period1={p1}&period2={now_ts}&interval=1d",
-    ]
+    date_fmt = "%Y-%m-%d" if range_str in ("20y", "10y") else "%y-%m-%d"
+    if range_str == "20y":
+        urls = [
+            f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?period1={p1}&period2={now_ts}&interval=1d",
+            f"https://query2.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?period1={p1}&period2={now_ts}&interval=1d",
+        ]
+    else:
+        urls = [
+            f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?range={range_str}&interval=1d",
+            f"https://query2.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?period1={p1}&period2={now_ts}&interval=1d",
+        ]
     best_price = None
     best_bars = []
     for url in urls:
@@ -728,7 +735,7 @@ def _fetch_yahoo_1y_bars(symbol: str, decimals: int, range_str: str = "1y") -> t
             bars = []
             for i, c in enumerate(closes):
                 if isinstance(c, (int, float)) and i < len(ts):
-                    d_str = datetime.fromtimestamp(int(ts[i]) + gmtoff, tz=timezone.utc).strftime("%y-%m-%d")
+                    d_str = datetime.fromtimestamp(int(ts[i]) + gmtoff, tz=timezone.utc).strftime(date_fmt)
                     bars.append([d_str, round(float(c), max(2, decimals))])
             if best_price is None:
                 best_price = price
@@ -966,13 +973,13 @@ def _build_trend_table(core_items: dict, aux_indicators: dict) -> list[dict]:
 
 
 def _compute_regime_backtest(core_items: dict, now: datetime) -> dict:
-    """과거 최대 25년 일봉(^GSPC, ^KS11, ^VIX, ^TNX, DX-Y.NYB)에서 5개 거시 피처 KNN 유사도 Top 30(21일 독립 간격) 통계 산출."""
+    """과거 20년 일봉(^GSPC, ^KS11, ^VIX, ^TNX, DX-Y.NYB)에서 5개 거시 피처 KNN 유사도 Top 30(21일 독립 간격) 통계 산출."""
     try:
-        _, sp_bars = _fetch_yahoo_1y_bars("^GSPC", 2, "max")
-        _, kp_bars = _fetch_yahoo_1y_bars("^KS11", 2, "max")
-        _, vix_bars = _fetch_yahoo_1y_bars("^VIX", 2, "max")
-        _, tnx_bars = _fetch_yahoo_1y_bars("^TNX", 2, "max")
-        _, dxy_bars = _fetch_yahoo_1y_bars("DX-Y.NYB", 2, "max")
+        _, sp_bars = _fetch_yahoo_1y_bars("^GSPC", 2, "20y")
+        _, kp_bars = _fetch_yahoo_1y_bars("^KS11", 2, "20y")
+        _, vix_bars = _fetch_yahoo_1y_bars("^VIX", 2, "20y")
+        _, tnx_bars = _fetch_yahoo_1y_bars("^TNX", 2, "20y")
+        _, dxy_bars = _fetch_yahoo_1y_bars("DX-Y.NYB", 2, "20y")
         if len(sp_bars) < 500 or len(vix_bars) < 500 or len(tnx_bars) < 500 or len(dxy_bars) < 500:
             return {}
 
