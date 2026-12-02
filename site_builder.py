@@ -1206,10 +1206,10 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
         f"""
         <details style="margin-top:0.8rem;background:rgba(15,23,42,0.45);border:1px solid var(--border);border-radius:8px;padding:0.55rem 0.8rem;">
           <summary style="cursor:pointer;font-size:0.84rem;font-weight:700;color:#93c5fd;">📊 주요 지표 기간별 등락률 표 보기 (1주 · 1개월 · 3개월 · 6개월)</summary>
-          <div style="overflow-x:auto;margin-top:0.6rem;">
-            <table style="width:100%;border-collapse:collapse;font-size:0.8rem;">
+          <div style="overflow-x:auto;margin-top:0.6rem;-webkit-overflow-scrolling:touch;">
+            <table style="width:100%;border-collapse:collapse;font-size:0.78rem;white-space:nowrap;">
               <thead>
-                <tr style="color:var(--text-muted);font-size:0.74rem;">
+                <tr style="color:var(--text-muted);font-size:0.72rem;">
                   <th style="padding:0.35rem 0.4rem;text-align:left;">지표</th>
                   <th style="padding:0.35rem 0.4rem;text-align:right;">현재</th>
                   <th style="padding:0.35rem 0.4rem;text-align:right;">1주</th>
@@ -1377,25 +1377,28 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
             val = float(med_v if med_v is not None else (avg_v or 0))
             col = "#f87171" if val >= 0 else "#60a5fa"
             worst_txt = f" · 최악 {float(worst_v):+.1f}%" if worst_v is not None else ""
-            return f'<span style="color:{col};font-weight:800;">중앙 {val:+.1f}%</span> <span style="color:var(--text-muted);font-size:0.73rem;">(승률 {int(win_v or 0)}%{worst_txt})</span>'
+            return (
+                f'<span style="color:{col};font-weight:800;">중앙 {val:+.1f}%</span> '
+                f'<span style="color:var(--text-muted);font-size:0.74rem;">(승률 {int(win_v or 0)}%{worst_txt})</span>'
+            )
         bt_html = f"""
         <div class="article-box" style="margin-bottom:1rem;">
-          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.55rem;">
-            <span style="font-size:0.9rem;font-weight:800;color:#fafafa;">📐 과거 {int(bt.get('years',20))}년 5지표 유사 국면 통계 (Top {int(bt.get('sample_count',0))})</span>
-            <span style="font-size:0.73rem;padding:0.16rem 0.5rem;border-radius:6px;background:rgba(59,130,246,0.14);border:1px solid rgba(59,130,246,0.3);color:#93c5fd;">
-              {_html.escape(str(bt.get('condition_label','')))}
-            </span>
+          <div style="font-size:0.9rem;font-weight:800;color:#fafafa;margin-bottom:0.25rem;">
+            📐 과거 {int(bt.get('years',20))}년 5지표 유사 국면 통계 (Top {int(bt.get('sample_count',0))})
           </div>
-          <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0.55rem;font-size:0.82rem;">
-            <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.6rem 0.75rem;">
-              <div style="font-weight:800;color:#e2e8f0;margin-bottom:0.25rem;">🇺🇸 S&amp;P 500</div>
-              <div style="display:flex;justify-content:space-between;gap:0.35rem;margin-bottom:0.18rem;"><span style="color:var(--text-muted);">1개월 뒤</span><span>{_fmt_bt_cell(sp.get('m1_med'), sp.get('m1_avg'), sp.get('m1_win'), sp.get('m1_worst'))}</span></div>
-              <div style="display:flex;justify-content:space-between;gap:0.35rem;"><span style="color:var(--text-muted);">3개월 뒤</span><span>{_fmt_bt_cell(sp.get('m3_med'), sp.get('m3_avg'), sp.get('m3_win'), sp.get('m3_worst'))}</span></div>
+          <div style="font-size:0.75rem;color:#93c5fd;margin-bottom:0.6rem;line-height:1.45;">
+            기준: {_html.escape(str(bt.get('condition_label','')))}
+          </div>
+          <div class="ms-bt-grid" style="display:grid;gap:0.55rem;font-size:0.82rem;">
+            <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.65rem 0.8rem;">
+              <div style="font-weight:800;color:#e2e8f0;margin-bottom:0.35rem;">🇺🇸 S&amp;P 500</div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.22rem;"><span style="color:var(--text-muted);white-space:nowrap;">1개월 뒤</span><span style="text-align:right;">{_fmt_bt_cell(sp.get('m1_med'), sp.get('m1_avg'), sp.get('m1_win'), sp.get('m1_worst'))}</span></div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;"><span style="color:var(--text-muted);white-space:nowrap;">3개월 뒤</span><span style="text-align:right;">{_fmt_bt_cell(sp.get('m3_med'), sp.get('m3_avg'), sp.get('m3_win'), sp.get('m3_worst'))}</span></div>
             </div>
-            <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.6rem 0.75rem;">
-              <div style="font-weight:800;color:#e2e8f0;margin-bottom:0.25rem;">🇰🇷 코스피</div>
-              <div style="display:flex;justify-content:space-between;gap:0.35rem;margin-bottom:0.18rem;"><span style="color:var(--text-muted);">1개월 뒤</span><span>{_fmt_bt_cell(kp.get('m1_med'), kp.get('m1_avg'), kp.get('m1_win'), kp.get('m1_worst'))}</span></div>
-              <div style="display:flex;justify-content:space-between;gap:0.35rem;"><span style="color:var(--text-muted);">3개월 뒤</span><span>{_fmt_bt_cell(kp.get('m3_med'), kp.get('m3_avg'), kp.get('m3_win'), kp.get('m3_worst'))}</span></div>
+            <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.65rem 0.8rem;">
+              <div style="font-weight:800;color:#e2e8f0;margin-bottom:0.35rem;">🇰🇷 코스피</div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.22rem;"><span style="color:var(--text-muted);white-space:nowrap;">1개월 뒤</span><span style="text-align:right;">{_fmt_bt_cell(kp.get('m1_med'), kp.get('m1_avg'), kp.get('m1_win'), kp.get('m1_worst'))}</span></div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;"><span style="color:var(--text-muted);white-space:nowrap;">3개월 뒤</span><span style="text-align:right;">{_fmt_bt_cell(kp.get('m3_med'), kp.get('m3_avg'), kp.get('m3_win'), kp.get('m3_worst'))}</span></div>
             </div>
           </div>
         </div>
@@ -1404,8 +1407,10 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
     body_html = f"""
     <style>
       .ms-stance-4grid {{ grid-template-columns: repeat(4, minmax(0, 1fr)); }}
+      .ms-bt-grid {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
       @media (max-width: 640px) {{
         .ms-stance-4grid {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
+        .ms-bt-grid {{ grid-template-columns: 1fr; }}
       }}
     </style>
     <div class="page-head">
