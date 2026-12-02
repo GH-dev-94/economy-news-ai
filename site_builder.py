@@ -1249,8 +1249,13 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
 
         eq_do = cur.get("equity_do") or cur.get("equity_stance") or ""
         eq_avoid = cur.get("equity_avoid") or ""
-        bf_do = cur.get("bond_fx_do") or cur.get("bond_fx_stance") or ""
-        bf_avoid = cur.get("bond_fx_avoid") or ""
+        bond_do = cur.get("bond_do") or cur.get("bond_fx_do") or cur.get("bond_fx_stance") or ""
+        bond_avoid = cur.get("bond_avoid") or cur.get("bond_fx_avoid") or ""
+        fx_gold_do = cur.get("fx_gold_do") or ""
+        fx_gold_avoid = cur.get("fx_gold_avoid") or ""
+
+        stance_bond = stance.get("bond") or stance.get("bond_fx") or "단기채 위주"
+        stance_fx_gold = stance.get("fx_gold") or "달러·금 헤지"
 
         return f"""
         <div class="ms-panel" id="ms-panel-{tier_key}" style="display:{disp};">
@@ -1259,18 +1264,22 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
             <span style="font-size:0.78rem;color:var(--text-muted);">{cycle_desc}{upd}</span>
           </div>
 
-          <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0.55rem;margin-bottom:1rem;">
+          <div class="ms-stance-4grid" style="display:grid;gap:0.55rem;margin-bottom:1rem;">
             <div style="background:rgba(59,130,246,0.1);border:1px solid rgba(59,130,246,0.3);border-radius:9px;padding:0.6rem 0.75rem;">
-              <div style="font-size:0.72rem;color:#93c5fd;font-weight:700;margin-bottom:0.2rem;">📈 주식 스탠스</div>
-              <div style="font-size:0.95rem;font-weight:800;color:#fafafa;">{_html.escape(str(stance.get("equity","분할 접근")))}</div>
+              <div style="font-size:0.72rem;color:#93c5fd;font-weight:700;margin-bottom:0.2rem;">📈 주식</div>
+              <div style="font-size:0.9rem;font-weight:800;color:#fafafa;">{_html.escape(str(stance.get("equity","분할 접근")))}</div>
             </div>
             <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:9px;padding:0.6rem 0.75rem;">
-              <div style="font-size:0.72rem;color:#6ee7b7;font-weight:700;margin-bottom:0.2rem;">🛡️ 채권 · 달러</div>
-              <div style="font-size:0.95rem;font-weight:800;color:#fafafa;">{_html.escape(str(stance.get("bond_fx","단기채·달러")))}</div>
+              <div style="font-size:0.72rem;color:#6ee7b7;font-weight:700;margin-bottom:0.2rem;">🏦 채권</div>
+              <div style="font-size:0.9rem;font-weight:800;color:#fafafa;">{_html.escape(str(stance_bond))}</div>
+            </div>
+            <div style="background:rgba(168,85,247,0.1);border:1px solid rgba(168,85,247,0.3);border-radius:9px;padding:0.6rem 0.75rem;">
+              <div style="font-size:0.72rem;color:#d8b4fe;font-weight:700;margin-bottom:0.2rem;">💱 달러 · 금</div>
+              <div style="font-size:0.9rem;font-weight:800;color:#fafafa;">{_html.escape(str(stance_fx_gold))}</div>
             </div>
             <div style="background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.3);border-radius:9px;padding:0.6rem 0.75rem;">
-              <div style="font-size:0.72rem;color:#fcd34d;font-weight:700;margin-bottom:0.2rem;">💵 권장 현금</div>
-              <div style="font-size:0.95rem;font-weight:800;color:#fafafa;">{_html.escape(str(stance.get("cash","20~30%")))}</div>
+              <div style="font-size:0.72rem;color:#fcd34d;font-weight:700;margin-bottom:0.2rem;">💵 현금 · 예금</div>
+              <div style="font-size:0.9rem;font-weight:800;color:#fafafa;">{_html.escape(str(stance.get("cash","20~30%")))}</div>
             </div>
           </div>
 
@@ -1290,12 +1299,17 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
                 {f'<div style="font-size:0.86rem;line-height:1.6;color:#cbd5e1;"><strong style="color:#fca5a5;">⚠️ 피할 실수:</strong> {_html.escape(str(eq_avoid))}</div>' if eq_avoid else ""}
               </div>
               <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
-                <div style="font-size:0.84rem;font-weight:800;color:#fafafa;margin-bottom:0.4rem;">🛡️ 채권 · 예금 · 환율 · 금</div>
-                <div style="font-size:0.89rem;line-height:1.65;color:#e2e8f0;margin-bottom:0.35rem;"><strong style="color:#86efac;">✅ 이렇게 대응:</strong> {_html.escape(str(bf_do))}</div>
-                {f'<div style="font-size:0.86rem;line-height:1.6;color:#cbd5e1;"><strong style="color:#fca5a5;">⚠️ 피할 실수:</strong> {_html.escape(str(bf_avoid))}</div>' if bf_avoid else ""}
+                <div style="font-size:0.84rem;font-weight:800;color:#fafafa;margin-bottom:0.4rem;">🏦 채권 (단기채 vs 장기채)</div>
+                <div style="font-size:0.89rem;line-height:1.65;color:#e2e8f0;margin-bottom:0.35rem;"><strong style="color:#86efac;">✅ 이렇게 대응:</strong> {_html.escape(str(bond_do))}</div>
+                {f'<div style="font-size:0.86rem;line-height:1.6;color:#cbd5e1;"><strong style="color:#fca5a5;">⚠️ 피할 실수:</strong> {_html.escape(str(bond_avoid))}</div>' if bond_avoid else ""}
               </div>
+              {f'''<div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.8rem 0.95rem;">
+                <div style="font-size:0.84rem;font-weight:800;color:#fafafa;margin-bottom:0.4rem;">💱 달러(환율) · 금(실물)</div>
+                <div style="font-size:0.89rem;line-height:1.65;color:#e2e8f0;margin-bottom:0.35rem;"><strong style="color:#86efac;">✅ 이렇게 대응:</strong> {_html.escape(str(fx_gold_do))}</div>
+                {f'<div style="font-size:0.86rem;line-height:1.6;color:#cbd5e1;"><strong style="color:#fca5a5;">⚠️ 피할 실수:</strong> {_html.escape(str(fx_gold_avoid))}</div>' if fx_gold_avoid else ""}
+              </div>''' if fx_gold_do else ""}
               <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.75rem 0.95rem;">
-                <div style="font-size:0.84rem;font-weight:800;color:#fafafa;margin-bottom:0.25rem;">💵 현금 비중과 활용법</div>
+                <div style="font-size:0.84rem;font-weight:800;color:#fafafa;margin-bottom:0.25rem;">💵 현금 · 예금(파킹) 활용법</div>
                 <div style="font-size:0.89rem;line-height:1.65;color:#e2e8f0;">{_html.escape(str(cur.get("cash_hint","")))}</div>
               </div>
             </div>
@@ -1353,6 +1367,12 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
     )
 
     body_html = f"""
+    <style>
+      .ms-stance-4grid {{ grid-template-columns: repeat(4, minmax(0, 1fr)); }}
+      @media (max-width: 640px) {{
+        .ms-stance-4grid {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
+      }}
+    </style>
     <div class="page-head">
       <h1>📊 거시경제 투자 전략</h1>
       <p>{_html.escape(str(strategy.get("regime_summary") or "현재 거시 지표와 예측시장 확률을 바탕으로 단기·중기·장기 투자 호흡별 대응 전략을 정리했습니다."))}</p>

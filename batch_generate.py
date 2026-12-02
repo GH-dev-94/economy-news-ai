@@ -713,6 +713,7 @@ def _fetch_macro_aux(now: datetime, core_items: dict) -> dict:
         ("hyg", "HYG", "하이일드(HYG)", "$", 2, False),
     ]
     aux = {}
+    us2y_bars_map = {}
     for key, symbol, label, unit, decimals, is_rate in aux_specs:
         try:
             url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?range=1y&interval=1d"
@@ -729,6 +730,9 @@ def _fetch_macro_aux(now: datetime, core_items: dict) -> dict:
                 if isinstance(c, (int, float)) and i < len(ts):
                     d_str = datetime.fromtimestamp(int(ts[i]), tz=timezone.utc).strftime("%y-%m-%d")
                     bars.append([d_str, round(float(c), max(2, decimals))])
+            if key == "us2y":
+                for d_str, c_val in bars:
+                    us2y_bars_map[d_str] = c_val
             deltas = _calc_horizon_deltas(bars, price, is_rate=is_rate)
             aux[key] = {
                 "key": key,
@@ -745,13 +749,23 @@ def _fetch_macro_aux(now: datetime, core_items: dict) -> dict:
     us2y_val = (aux.get("us2y") or {}).get("price")
     if isinstance(us10y_val, (int, float)) and isinstance(us2y_val, (int, float)):
         spread = round(float(us10y_val) - float(us2y_val), 2)
+        spread_bars = []
+        for d_str, v10 in (core_items.get("us10y") or {}).get("history") or []:
+            if d_str in us2y_bars_map:
+                spread_bars.append([d_str, round(float(v10) - float(us2y_bars_map[d_str]), 2)])
+        spread_deltas = {}
+        if spread_bars:
+            for k, back in {"1w": 5, "1m": 22, "3m": 65, "6m": 130, "1y": 250}.items():
+                idx = max(0, len(spread_bars) - 1 - back)
+                diff = spread - float(spread_bars[idx][1])
+                spread_deltas[k] = f"{diff:+.2f}%p"
         aux["spread_10y2y"] = {
             "key": "spread_10y2y",
             "label": "10Y-2Y 금리차",
             "unit": "%p",
             "decimals": 2,
             "price": spread,
-            "deltas": {},
+            "deltas": spread_deltas,
         }
     return aux
 
@@ -906,7 +920,12 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
     targets = []
     for tier, exp_key in expected_keys.items():
         cur = horizons_existing.get(tier) or {}
-        if not cur.get("headline") or cur.get("period_key") != exp_key or cur.get("is_fallback") or not cur.get("stance_summary"):
+        if (
+            not cur.get("headline")
+            or cur.get("period_key") != exp_key
+            or cur.get("is_fallback")
+            or not (cur.get("stance_summary") or {}).get("bond")
+        ):
             targets.append(tier)
 
     cal_events = (output.get("macro_calendar") or {}).get("events") or []
