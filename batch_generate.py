@@ -703,12 +703,13 @@ def _calc_horizon_deltas(history: list, current_price: float, is_rate: bool = Fa
     return res
 
 
-def _fetch_yahoo_1y_bars(symbol: str, decimals: int) -> tuple[float | None, list]:
-    """query1(range=1y) 조회 후 일봉 20개 미만이면 query2(period1/period2)로 1회 재조회."""
+def _fetch_yahoo_1y_bars(symbol: str, decimals: int, range_str: str = "1y") -> tuple[float | None, list]:
+    """query1(range=1y/10y) 조회 후 일봉 20개 미만이면 query2(period1/period2)로 1회 재조회."""
     now_ts = int(datetime.now(timezone.utc).timestamp())
-    p1 = now_ts - 370 * 86400
+    days_back = 3655 if range_str == "10y" else 370
+    p1 = now_ts - days_back * 86400
     urls = [
-        f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?range=1y&interval=1d",
+        f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?range={range_str}&interval=1d",
         f"https://query2.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?period1={p1}&period2={now_ts}&interval=1d",
     ]
     best_price = None
@@ -964,6 +965,173 @@ def _build_trend_table(core_items: dict, aux_indicators: dict) -> list[dict]:
     return rows
 
 
+def _compute_regime_backtest(core_items: dict, now: datetime) -> dict:
+    """과거 10년 일봉(^GSPC, ^KS11, ^VIX, ^TNX)에서 현재와 유사한 거시 국면의 1개월·3개월 뒤 수익률 통계 산출."""
+    try:
+        _, sp_bars = _fetch_yahoo_1y_bars("^GSPC", 2, "10y")
+        _, kp_bars = _fetch_yahoo_1y_bars("^KS11", 2, "10y")
+        _, vix_bars = _fetch_yahoo_1y_bars("^VIX", 2, "10y")
+        _, tnx_bars = _fetch_yahoo_1y_bars("^TNX", 2, "10y")
+        if len(sp_bars) < 250 or len(vix_bars) < 250 or len(tnx_bars) < 250:
+            return {}
+
+        sp_map = {d: v for d, v in sp_bars}
+        kp_map = {d: v for d, v in kp_bars}
+        vix_map = {d: v for d, v in vix_bars}
+        tnx_map = {d: v for d, v in tnx_bars}
+
+        common_dates = [d for d, _ in sp_bars if d in vix_map and d in tnx_map]
+        if len(common_dates) < 250:
+            return {}
+
+        cur_vix = float((core_items.get("vix") or {}).get("price") or vix_map[common_dates[-1]])
+        cur_tnx = float((core_items.get("us10y") or {}).get("price") or tnx_map[common_dates[-1]])
+        prev_tnx_3m = tnx_map[common_dates[max(0, len(common_dates) - 64)]]
+        rate_rising = (cur_tnx - prev_tnx_3m) > 0
+
+        if cur_vix >= 25:
+            vix_label = "VIX 25 이상 고변동성"
+            vix_fn = lambda v: v >= 25
+        elif cur_vix >= 18:
+            vix_label = "VIX 18~25 경계 구간"
+            vix_fn = lambda v: 18 <= v < 25
+        else:
+            vix_label = "VIX 18 미만 안정 구간"
+            vix_fn = lambda v: v < 18
+
+        if cur_tnx >= 4.0 and rate_rising:
+            rate_label = "고금리(4%↑)·금리 상승기"
+            rate_fn = lambda r, r_prev: r >= 4.0 and (r - r_prev) > 0
+        elif cur_tnx >= 4.0:
+            rate_label = "고금리(4%↑)·금리 안정기"
+            rate_fn = lambda r, r_prev: r >= 4.0 and (r - r_prev) <= 0
+        elif rate_rising:
+            rate_label = "금리 상승기"
+            rate_fn = lambda r, r_prev: (r - r_prev) > 0
+        else:
+            rate_label = "저금리·완화기"
+            rate_fn = lambda r, r_prev: (r - r_prev) <= 0
+
+        def _collect_indices(use_rate_filter: bool) -> list[int]:
+            idxs = []
+            i = 63
+            while i < len(common_dates) - 64:
+                d = common_dates[i]
+                d_prev = common_dates[i - 63]
+                if vix_fn(vix_map[d]) and (not use_rate_filter or rate_fn(tnx_map[d], tnx_map[d_prev])):
+                    idxs.append(i)
+                    i += 10  # 독립성 확보를 위해 약 2주(10거래일) 간격 샘플링
+                else:
+                    i += 1
+            return idxs
+
+        matched_idxs = _collect_indices(use_rate_filter=True)
+        cond_label = f"{vix_label} + {rate_label}"
+        if len(matched_idxs) < 10:
+            matched_idxs = _collect_indices(use_rate_filter=False)
+            cond_label = vix_label
+        if len(matched_idxs) < 5:
+            return {}
+
+        def _calc_forward(price_map: dict) -> dict:
+            m1_rets, m3_rets = [], []
+            for idx in matched_idxs:
+                d0 = common_dates[idx]
+                d1 = common_dates[idx + 21]
+                d3 = common_dates[idx + 63]
+                if d0 in price_map and d1 in price_map and price_map[d0] > 0:
+                    m1_rets.append(((price_map[d1] - price_map[d0]) / price_map[d0]) * 100.0)
+                if d0 in price_map and d3 in price_map and price_map[d0] > 0:
+                    m3_rets.append(((price_map[d3] - price_map[d0]) / price_map[d0]) * 100.0)
+            return {
+                "m1_avg": round(sum(m1_rets) / len(m1_rets), 1) if m1_rets else 0.0,
+                "m1_win": round(sum(1 for x in m1_rets if x > 0) / len(m1_rets) * 100) if m1_rets else 0,
+                "m3_avg": round(sum(m3_rets) / len(m3_rets), 1) if m3_rets else 0.0,
+                "m3_win": round(sum(1 for x in m3_rets if x > 0) / len(m3_rets) * 100) if m3_rets else 0,
+            }
+
+        return {
+            "condition_label": cond_label,
+            "years": 10,
+            "sample_count": len(matched_idxs),
+            "updated_date": f"{now:%Y-%m-%d}",
+            "sp500": _calc_forward(sp_map),
+            "kospi": _calc_forward(kp_map),
+        }
+    except Exception as e:
+        print(f"[경고] 과거 유사 국면 통계 계산 실패: {e}")
+        return {}
+
+
+def _fetch_macro_surprises(now: datetime) -> list[dict]:
+    """최근 90일 미국 핵심 물가·고용 발표치의 예상치 대비 서프라이즈 추세 수집."""
+    specs = [
+        ("Non Farm Payrolls", "미국 비농업 고용", ""),
+        ("Inflation Rate YoY", "미국 CPI 물가 (전년비)", "%"),
+        ("Core PCE Price Index MoM", "미국 근원 PCE (전월비)", "%"),
+    ]
+    try:
+        from_dt = (now - timedelta(days=95)).strftime("%Y-%m-%dT00:00:00.000Z")
+        to_dt = now.strftime("%Y-%m-%dT23:59:59.000Z")
+        url = f"https://economic-calendar.tradingview.com/events?from={from_dt}&to={to_dt}&countries=US"
+        req = urllib.request.Request(
+            url,
+            headers={
+                "User-Agent": "Mozilla/5.0 (ZippyCalendar/1.0)",
+                "Origin": "https://www.tradingview.com",
+                "Referer": "https://www.tradingview.com/",
+            },
+        )
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        rows = data.get("result") or []
+        out = []
+        for pat, ko_name, default_unit in specs:
+            matches = []
+            for r in rows:
+                t = str(r.get("title") or "").strip()
+                if pat.lower() not in t.lower():
+                    continue
+                act, fcst = r.get("actual"), r.get("forecast")
+                if act is None or fcst is None:
+                    continue
+                try:
+                    act_v = float(act)
+                    fcst_v = float(fcst)
+                except Exception:
+                    continue
+                matches.append({
+                    "date": str(r.get("date") or "")[:10],
+                    "actual": act_v,
+                    "forecast": fcst_v,
+                    "unit": str(r.get("unit") or default_unit),
+                })
+            if not matches:
+                continue
+            matches.sort(key=lambda x: x["date"])
+            recent = matches[-3:]
+            beats = sum(1 for m in recent if m["actual"] > m["forecast"])
+            misses = sum(1 for m in recent if m["actual"] < m["forecast"])
+            latest = recent[-1]
+            diff = latest["actual"] - latest["forecast"]
+            verdict = "예상 상회" if diff > 0 else ("예상 하회" if diff < 0 else "예상 부합")
+            u = latest["unit"]
+            out.append({
+                "label": ko_name,
+                "count": len(recent),
+                "beats": beats,
+                "misses": misses,
+                "latest_date": latest["date"],
+                "latest_actual": f"{latest['actual']:g}{u}",
+                "latest_forecast": f"{latest['forecast']:g}{u}",
+                "verdict": verdict,
+            })
+        return out
+    except Exception as e:
+        print(f"[경고] 서프라이즈 추세 수집 실패: {e}")
+        return []
+
+
 def _update_macro_strategy(output: dict, now: datetime, api_key: str):
     """단기(매일)·중기(매주 월요일)·장기(매월 1일) 주기에 맞춰 거시경제 투자 전략 갱신."""
     from pipeline import generate_macro_strategy
@@ -997,12 +1165,27 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
     aux_indicators = _fetch_macro_aux(now, core_items, existing.get("aux_indicators")) or existing.get("aux_indicators") or {}
     trend_table = _build_trend_table(core_items, aux_indicators)
 
+    existing_bt = existing.get("backtest") or {}
+    if existing_bt.get("updated_date") == day_key and existing_bt.get("sample_count"):
+        backtest = existing_bt
+    else:
+        backtest = _compute_regime_backtest(core_items, now) or existing_bt
+
+    existing_surp = existing.get("surprises") or []
+    if existing.get("surprises_date") == day_key and existing_surp:
+        surprises = existing_surp
+    else:
+        surprises = _fetch_macro_surprises(now) or existing_surp
+
     if not targets:
         print("-> 거시경제 투자 전략: 단기/중기/장기 모두 최신 상태 유지")
         existing["fomc_odds"] = fomc_odds
         existing["policy_rates"] = policy_rates
         existing["aux_indicators"] = aux_indicators
         existing["trend_table"] = trend_table
+        existing["backtest"] = backtest
+        existing["surprises"] = surprises
+        existing["surprises_date"] = day_key
         output["macro_strategy"] = existing
         return
 
@@ -1035,6 +1218,8 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
         "trend_table": trend_table,
         "core_items": core_items,
         "aux_indicators": aux_indicators,
+        "backtest": backtest,
+        "surprises": surprises,
         "upcoming_events": upcoming_events,
         "news_themes": news_themes[:6],
     }
@@ -1058,6 +1243,9 @@ def _update_macro_strategy(output: dict, now: datetime, api_key: str):
         "policy_rates": policy_rates,
         "aux_indicators": aux_indicators,
         "trend_table": trend_table,
+        "backtest": backtest,
+        "surprises": surprises,
+        "surprises_date": day_key,
         "horizons": new_horizons,
     }
     print(f"-> 거시경제 투자 전략 저장 완료 (국면: {output['macro_strategy']['regime_label']})")

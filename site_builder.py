@@ -1369,6 +1369,55 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
         else ""
     )
 
+    bt = strategy.get("backtest") or {}
+    bt_html = ""
+    if bt.get("sample_count"):
+        sp, kp = bt.get("sp500") or {}, bt.get("kospi") or {}
+        def _fmt_bt_cell(avg_v, win_v):
+            col = "#f87171" if float(avg_v or 0) >= 0 else "#60a5fa"
+            return f'<span style="color:{col};font-weight:800;">{float(avg_v or 0):+.1f}%</span> <span style="color:var(--text-muted);font-size:0.74rem;">(상승 {int(win_v or 0)}%)</span>'
+        bt_html = f"""
+        <div class="article-box" style="margin-bottom:1rem;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.55rem;">
+            <span style="font-size:0.9rem;font-weight:800;color:#fafafa;">📐 과거 {int(bt.get('years',10))}년 유사 국면 통계</span>
+            <span style="font-size:0.74rem;padding:0.16rem 0.5rem;border-radius:6px;background:rgba(59,130,246,0.14);border:1px solid rgba(59,130,246,0.3);color:#93c5fd;">
+              {_html.escape(str(bt.get('condition_label','')))} · 표본 {int(bt.get('sample_count',0))}회
+            </span>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0.55rem;font-size:0.82rem;">
+            <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.6rem 0.75rem;">
+              <div style="font-weight:800;color:#e2e8f0;margin-bottom:0.25rem;">🇺🇸 S&amp;P 500</div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:0.15rem;"><span style="color:var(--text-muted);">1개월 뒤</span><span>{_fmt_bt_cell(sp.get('m1_avg'), sp.get('m1_win'))}</span></div>
+              <div style="display:flex;justify-content:space-between;"><span style="color:var(--text-muted);">3개월 뒤</span><span>{_fmt_bt_cell(sp.get('m3_avg'), sp.get('m3_win'))}</span></div>
+            </div>
+            <div style="background:rgba(15,23,42,0.5);border:1px solid var(--border);border-radius:8px;padding:0.6rem 0.75rem;">
+              <div style="font-weight:800;color:#e2e8f0;margin-bottom:0.25rem;">🇰🇷 코스피</div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:0.15rem;"><span style="color:var(--text-muted);">1개월 뒤</span><span>{_fmt_bt_cell(kp.get('m1_avg'), kp.get('m1_win'))}</span></div>
+              <div style="display:flex;justify-content:space-between;"><span style="color:var(--text-muted);">3개월 뒤</span><span>{_fmt_bt_cell(kp.get('m3_avg'), kp.get('m3_win'))}</span></div>
+            </div>
+          </div>
+        </div>
+        """
+
+    surprises = strategy.get("surprises") or []
+    surp_html = ""
+    if surprises:
+        surp_rows = "".join(
+            f'<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.35rem;padding:0.42rem 0;border-top:1px solid var(--border);font-size:0.81rem;">'
+            f'<span style="color:#e2e8f0;font-weight:700;">{_html.escape(str(s["label"]))}</span>'
+            f'<span style="color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">'
+            f'최근 {int(s["count"])}회 중 <strong style="color:#fafafa;">{int(s["beats"])}회 상회</strong> · '
+            f'직전({_html.escape(str(s["latest_date"]))[5:]}) <strong style="color:{"#f87171" if s["verdict"]=="예상 상회" else ("#60a5fa" if s["verdict"]=="예상 하회" else "#cbd5e1")};">{_html.escape(str(s["latest_actual"]))}</strong> vs 예상 {_html.escape(str(s["latest_forecast"]))}'
+            f'</span></div>'
+            for s in surprises
+        )
+        surp_html = f"""
+        <div class="article-box" style="margin-bottom:1rem;">
+          <div style="font-size:0.9rem;font-weight:800;color:#fafafa;margin-bottom:0.45rem;">⚡ 최근 3개월 미국 물가·고용 서프라이즈 추세</div>
+          {surp_rows}
+        </div>
+        """
+
     body_html = f"""
     <style>
       .ms-stance-4grid {{ grid-template-columns: repeat(4, minmax(0, 1fr)); }}
@@ -1392,6 +1441,8 @@ def build_strategy_page(output: dict, now: datetime | None = None) -> str:
       <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">{fomc_pills_html or '<span style="color:var(--text-muted);font-size:0.84rem;">데이터 수집 중...</span>'}</div>
       {policy_rates_html}
     </div>
+    {bt_html}
+    {surp_html}
 
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1rem;padding-bottom:0.75rem;border-bottom:1px solid var(--border);">
       {tabs_html}
