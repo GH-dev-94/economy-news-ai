@@ -2247,13 +2247,8 @@
         `<span class="kw-badge" onclick="jumpToKeyword('global', ${i + 1})">${escapeHtml(kw)}</span>`
       ).join(" ") || "선정 중";
 
-      const updatedTimeMatch = String(appData?.updated_at || "").match(/\b(\d{2}:\d{2})/);
-      const updatedSuffix = (currentPeriod === "today" && updatedTimeMatch)
-        ? ` <span style="color:var(--text-muted); font-size:0.82rem; font-weight:500;">· ${escapeHtml(updatedTimeMatch[1])} 갱신</span>`
-        : "";
-
       summaryEl.innerHTML = `
-        <div class="period-line"><strong>기준 기간:</strong> ${escapeHtml(periodLabel)}${updatedSuffix}</div>
+        <div class="period-line"><strong>기준 기간:</strong> ${escapeHtml(periodLabel)}</div>
         <div class="kw-summary-line">
           <span>🇰🇷 <strong>국내:</strong></span> ${domBadges}
         </div>
