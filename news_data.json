@@ -5,483 +5,517 @@
     "end_date": "2026-12-07",
     "domestic": {
       "keywords": [
-        "인터넷 암호체계 취약점",
-        "미국 주식 개인 투자 급증",
-        "엔비디아 악재 코스피"
+        "서울 아파트 상승거래 감소",
+        "반도체 수출 성장 전망",
+        "AI 보안 및 해킹 우려"
       ],
       "results": {
-        "인터넷 암호체계 취약점": {
-          "headline": "AI가 찾은 암호 취약점…보안체계 전환 속도",
+        "서울 아파트 상승거래 감소": {
+          "headline": "서울 아파트 상승거래 비중 50% 붕괴",
           "facts": [
-            "오픈AI와 앤트로픽이 공동 연구를 통해 인터넷 암호체계의 치명적 취약점을 AI로 발견했다고 전격 발표했다.",
-            "주요 AI 기업과 보안 당국은 내년 상반기까지 양자내성암호(QRC)를 포함한 차세대 보안체계로의 전환을 완료할 방침이다.",
-            "기존 인터넷 암호 무력화 우려가 번지면서 비트코인을 비롯한 주요 가상자산 가격이 급락하고 사이버 혼란 경고가 발령되었다.",
-            "전문가들은 AI 기술 발전으로 기존 암호화 체계가 빠르게 위협받고 있어 국가 차원의 조기 대비가 시급하다고 지적했다."
+            "11월 서울 아파트 상승거래 비중이 50%를 밑돌며 5개월 연속 감소세를 기록했다.",
+            "강남 3구와 한강벨트 지역의 거래가 주춤해진 가운데 강남 3구에서는 하락 거래 비중이 상승 거래를 앞질렀다.",
+            "경기도는 토지거래허가구역 내 아파트 실거주 여부를 확인하기 위해 전기, 수도 사용량과 카드 결제 내역까지 전수 점검에 나섰다.",
+            "매매 시장의 관망세와 달리 전셋값은 지속적으로 상승하고 있어 내년 수도권 전세난에 대한 우려가 커지고 있다.",
+            "세법 개정안 통과 이후에도 구체적인 시행령과 세부 규정이 확정되지 않아 부동산 시장의 불확실성이 해소되지 않고 있다."
           ],
           "watch": [
-            "내년 상반기 양자내성암호 전환 이행 실태",
-            "가상자산 및 암호화 네트워크 보안 점검 결과"
+            "강남 3구 하락 거래 비중 지속 확대 여부",
+            "수도권 전세가율 상승에 따른 매매가 압박",
+            "토지거래허가구역 실거주 점검 후속 조치"
           ],
           "qna": [
             {
-              "q": "AI 기술이 발굴한 인터넷 암호체계 취약점이 가상자산 급락과 사이버 혼란으로 이어진 메커니즘은 무엇인가?",
-              "a": "기존 비대칭 암호화 알고리즘이 AI 연산으로 해독될 수 있다는 공포가 가상자산의 지갑 보안과 블록체인 검증 체계 자체의 신뢰성을 흔들었기 때문이다. 이로 인해 암호화 기반 자산 전반에서 투매 물량이 쏟아지며 가격이 급락했다."
+              "q": "강남 3구에서 하락 거래가 상승 거래보다 더 많이 발생하는 이유는 무엇인가?",
+              "a": "대출 규제 강화와 금리 부담이 지속되면서 고가 아파트가 밀집한 강남권의 매수 심리가 급격히 위축되었다. 가격 상승에 대한 피로감이 누적된 상태에서 실거주 의무 점검 등 정부의 규제 압박이 더해지며 매수자가 관망세로 돌아섰기 때문이다."
             },
             {
-              "q": "빅테크 기업들이 내년 상반기까지 양자내성암호 체계로의 전환을 서두르는 배경은 무엇인가?",
-              "a": "AI가 암호 해독 능력을 갖추기 시작하면서 기존 보안 서버와 금융 네트워크가 탈취될 위험이 현실화했기 때문이다. 선제적으로 양자내성암호로 전환하지 않을 경우 모든 데이터 통신망의 안전성을 보장할 수 없다는 위기감이 반영되었다."
+              "q": "매매가 하락세 속에서도 전셋값이 들썩이는 역설적 현상은 왜 발생하는가?",
+              "a": "집값 하락 우려로 매수 수요가 전세로 유입되는 수요 쏠림 현상이 심화되고 있기 때문이다. 여기에 내년 수도권 신규 입주 물량 감소 전망까지 더해지며 전세 공급 부족에 따른 가격 상승 압력이 커지는 구조다."
             },
             {
-              "q": "암호체계 무력화 위기신호가 기존 보안 시장과 차세대 암호화 표준 도입에 가져올 파급효과는 무엇인가?",
-              "a": "레거시 보안 솔루션의 교체 수요가 폭발하면서 양자내성암호 및 AI 보안 관련 솔루션 기업으로 자금이 대거 이동할 전망이다. 반면 전환 속도가 늦은 보안 시스템은 대규모 해킹 리스크에 노출될 수 있다."
+              "q": "경기도의 실거주 점검 강화가 시장에 미칠 파급 효과는 무엇인가?",
+              "a": "전기 및 수도 사용량 등 구체적인 생활 지표를 통한 점검은 위장 전입이나 편법 거래를 차단하는 강력한 기제로 작용한다. 이는 토지거래허가구역 내 투기 수요를 억제하는 효과가 있으나 동시에 거래 절벽을 심화시키는 요인이 될 수 있다."
             }
           ]
         },
-        "미국 주식 개인 투자 급증": {
-          "headline": "코스피 이탈한 개미들…美 주식·채권 순매수",
+        "반도체 수출 성장 전망": {
+          "headline": "반도체 제외 시 한국 경제 성장률 1%대 추락",
           "facts": [
-            "국내 증시의 급락세가 이어지자 개인 투자자들이 미국 주식과 채권 시장으로 이동하며 역대 최대 매수세를 기록했다.",
-            "올해 7월부터 11월까지 개인 투자자의 미국 주식 및 채권 순매수 금액은 반기 기준 최대인 총 33조 원으로 집계되었다.",
-            "증권사들은 주간거래 서비스 확장과 미 주식 전용 앱 출시 등 서학개미를 잡기 위한 낮 시간 거래 서비스를 가속화하고 있다.",
-            "나스닥의 23시간 거래 체제 개시와 맞물려 국내 증시에서의 개인 자금 이탈 현상이 한층 심화될 것으로 전망된다."
+            "내년 한국 수출액은 반도체와 컴퓨터 품목의 30%대 성장에 힘입어 1조 4천억 달러를 기록할 전망이다.",
+            "내년 한국 경제 성장률 전망치는 3.9%이나 반도체 착시 효과를 제외하면 실제 성장률은 1.6% 수준에 그칠 것으로 분석된다.",
+            "반도체 수출 투톱인 대만의 내년 성장률 전망치는 13.2%로 한국의 3.9%를 크게 상회하며 격차가 벌어지고 있다.",
+            "한국 반도체 수출의 14%가 베트남으로 향하며 아세안 지역이 새로운 글로벌 공급망 거점으로 급부상하고 있다.",
+            "스타트업의 수출 기업화와 품목 다변화가 진행 중이나 여전히 특정 산업에 편중된 구조적 한계가 지적된다."
           ],
           "watch": [
-            "4분기 미 주식·채권 누적 순매수 자금 흐름",
-            "국내 증권사의 미국 주간거래 거래대금 비중"
+            "대만과의 반도체 수출 성장률 격차 추이",
+            "베트남 등 아세안 공급망 재편 속도",
+            "반도체 외 비IT 품목의 수출 회복 여부"
           ],
           "qna": [
             {
-              "q": "코스피 하락 속에서 개인 투자자의 미 주식·채권 순매수액이 33조 원으로 역대 최대를 기록한 원인은 무엇인가?",
-              "a": "국내 증시의 박스피 둔화와 기업 실적 우려로 상승 동력이 약화된 반면, 미국증시의 높은 수익률 기대감이 커졌기 때문이다. 이에 따라 안정성을 강화하기 위한 미국 채권과 기술주 중심의 자원 배분이 집중되었다."
+              "q": "반도체를 제외한 한국 경제 성장률이 1.6%에 불과한 이유는 무엇인가?",
+              "a": "한국 경제의 반도체 의존도가 지나치게 높아 타 산업군의 수출 경쟁력과 내수 회복세가 상대적으로 더디기 때문이다. 반도체 업황에 따라 국가 전체 성장률이 좌우되는 구조적 취약성이 심화되면서 산업 다변화의 필요성이 커지고 있다."
             },
             {
-              "q": "국내 증권사들의 미국 주간거래 경쟁 가속화가 증시 자금 유출을 자극하는 메커니즘은 무엇인가?",
-              "a": "시차 제약이 사라지면서 개인 투자자가 낮 시간에도 손쉽게 해외 주식을 거래할 수 있는 환경이 조성되었기 때문이다. 이로 인해 한국 증시 거래대금이 직접적으로 미국 증시로 흡수되는 결과로 이어졌다."
+              "q": "대만과 한국의 성장률 전망치가 3배 이상 차이 나는 결정적 요인은 무엇인가?",
+              "a": "대만은 파운드리 분야의 압도적 점유율을 바탕으로 AI 가속기 등 고부가가치 시장을 선점하며 폭발적인 성장을 기록하고 있다. 반면 한국은 메모리 반도체 가격 변동성에 민감하고 비메모리 분야의 성장이 상대적으로 더뎌 성장 탄력이 약화된 상태다."
             },
             {
-              "q": "급증하는 서학개미 자금이 국내 증시로 돌아오기 위해 필요한 거래 여건 및 증시 분기점은 무엇인가?",
-              "a": "국내 대형 기술주의 실적 반등과 함께 주주환원 정책 강화 등 제도적 매력도가 개선되어야 한다. 또한 환율 변동성 완화와 상장기업 밸류에이션 재평가가 이뤄져야 자금 환류가 본격화될 수 있다."
+              "q": "베트남이 한국 반도체 수출의 핵심 거점으로 떠오른 배경은 무엇인가?",
+              "a": "글로벌 IT 기업들의 제조 기지가 베트남으로 이전하면서 반도체 중간재 수요가 급증했기 때문이다. 미중 갈등에 따른 공급망 다변화 전략의 일환으로 베트남이 중국을 대체하는 조립 및 테스트 거점으로 자리 잡은 결과다."
             }
           ]
         },
-        "엔비디아 악재 코스피": {
-          "headline": "엔비디아 악재에 외국인 매도…코스피 시험대",
+        "AI 보안 및 해킹 우려": {
+          "headline": "AI 악용 해킹에 미 정부기관 잇따라 피격",
           "facts": [
-            "엔비디아가 젠슨 황 CEO 스캔들 영향으로 20년 만에 처음으로 분기보고서 제출을 연기하며 시장에 큰 충격을 주었다.",
-            "오픈AI의 암호 위약점 발표와 엔비디아의 경영 악재가 겹치면서 뉴욕증시에서 나스닥 지수가 2.37% 급락했다.",
-            "글로벌 AI 기술주 투심 악화 여파로 외국인 투자자들이 순매도로 돌아서며 코스피 5200선 지지 여부가 불투명해졌다.",
-            "시장은 연준의 FOMC 금리 발표와 AI 밸류체인 악재가 국내 반도체 대형주 수급에 미칠 파급효과에 주시하고 있다."
+            "중국 연계 해커 조직이 방어용 AI를 악용해 미국 CIA, FBI에 이어 농무부 전산망까지 침투한 정황이 포착되었다.",
+            "AI를 활용한 사이버 공격으로 암호 체계가 무력화될 수 있다는 우려가 확산되며 비트코인 가격이 급락하는 등 시장 혼란이 발생했다.",
+            "주요 은행권은 AI 보안 구축 비용 급증에 대해 방화범에게 소화기를 사는 격이라며 강한 불만을 제기하고 있다.",
+            "NHN클라우드 광주 데이터센터가 해킹 공격을 받았으며 현재 개인정보 유출 여부에 대한 확인 작업이 진행 중이다.",
+            "KAIST 연구진은 AI 악용을 무력화하기 위해 위조가 불가능한 물리적 보안 문지기 기술을 개발해 대응에 나섰다."
           ],
           "watch": [
-            "엔비디아 분기보고서 제출 재개 및 스캔들 해소",
-            "코스피 시장 내 외국인 순매도세 지속 여부"
+            "미 정부기관 추가 해킹 피해 규모 확인",
+            "금융권 AI 보안 인프라 투자 확대 추이",
+            "양자 암호 및 AI 위조 방지 기술 상용화"
           ],
           "qna": [
             {
-              "q": "엔비디아의 20년 만의 분기보고서 제출 연기와 수장 스캔들이 나스닥 급락을 유발한 메커니즘은 무엇인가?",
-              "a": "회계적 투명성과 최고경영자 리스크가 동시에 불거지며 AI 대장주에 대한 시장의 절대적 신뢰가 흔들렸기 때문이다. 회계 지연에 따른 상장 유지 불안감이 매도 물량을 자극해 기술주 전체로 하락세가 확산되었다."
+              "q": "중국 연계 해커들이 방어용 AI를 어떻게 악용하여 미 정부기관을 공격했는가?",
+              "a": "해커들은 보안 시스템의 허점을 찾는 데 AI를 활용하여 기존의 방어 체계를 우회하거나 무력화하는 정밀한 공격을 수행했다. 특히 방어용으로 설계된 AI 모델의 학습 데이터를 오염시키거나 취약점을 분석하는 방식으로 핵심 기관의 망을 뚫었다."
             },
             {
-              "q": "오픈AI와 엔비디아의 동시 악재가 코스피 시장 내 외국인 매도세로 전이된 경로는 무엇인가?",
-              "a": "글로벌 AI 밸류체인 핵심 기업들의 위험이 불거지면서 삼성전자와 SK하이닉스 등 국내 반도체 공급망 기업들의 실적 우려로 이어졌다. 이에 따라 외국인들이 위험 자산 비중을 줄이며 코스피에서 매물 폭탄을 쏟아냈다."
+              "q": "AI 보안 비용에 대해 은행권이 '방화범에게 소화기를 사는 꼴'이라며 반발하는 이유는 무엇인가?",
+              "a": "AI 기술의 발전이 공격자들에게는 저비용 고효율의 해킹 수단을 제공하는 반면, 방어하는 입장에서는 이를 막기 위해 천문학적인 비용을 지속적으로 투입해야 하기 때문이다. 보안 투자가 수익 창출이 아닌 리스크 방어에만 매몰되는 구조적 불균형에 대한 불만이다."
             },
             {
-              "q": "엔비디아 악재 여파 속에서 코스피 지수가 5000선 지지 여부를 가를 핵심 지표는 무엇인가?",
-              "a": "외국인 투자자의 반도체 종목 매도세가 둔화되는지와 국내 기관의 방어 매수세 유입 여부이다. 또한 엔비디아의 공식 해명과 분기보고서 정상 제출 여부가 수급 반전의 일차적 분기점이 된다."
+              "q": "AI 사이버 혼란 경고가 비트코인 등 가상자산 시장에 급락을 가져온 메커니즘은 무엇인가?",
+              "a": "가상자산의 핵심 기반인 블록체인 암호 체계가 고도화된 AI 공격에 의해 뚫릴 수 있다는 공포가 투자 심리를 자극했기 때문이다. 보안 무력화는 자산의 안전성 자체를 부정하는 요인이 되어 대규모 투매로 이어지는 결과를 초래했다."
             }
           ]
         }
       },
       "news": {
-        "인터넷 암호체계 취약점": [
+        "서울 아파트 상승거래 감소": [
           {
-            "title": "\"인터넷 암호체계 취약점 발견\"…오픈AI·앤트로픽 공동 발표 - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oWjVmVVpwdEhJeFViSVYySTlnVW9FTmgtYnJCd29PSkdaRWpxc3N4VkRxbDlKVS13bVMxV0RfdmdzR2FZU3REMlAxLVZQdkdSRVpBQ3JIMGdaa3hLRzROekk2TnpfVU5TSWJ6dHlrOE4?oc=5",
-            "source": "연합인포맥스",
-            "published": "12-06 14:54",
-            "snippet": "\"인터넷 암호체계 취약점 발견\"…오픈AI·앤트로픽 공동 발표 연합인포맥스 AI로 인터넷 암호 약점 찾아내고 ‘깜짝’···오픈AI·앤트로픽 “내년 초까지 암호체계 전환” 경향신문 [사설]오픈AI-앤스로픽도 보안 무력화 경고… 국가 생존의 문제 동아일보 최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명 GeekNews 비트코인 반토막 난 사이…오픈AI·앤트로픽의 '긴급 결단' 한국경제"
+            "title": "\"강남3구·한강벨트 주춤\"… 11월 서울 아파트 상승거래 비중 50% 하회 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HWXNFRzVtZDE1X2ZFYXBXR05IZXJTRWVNTWp2OERqbUE2b3ZfdlFyZ3V6dlFmeGRJelNLbW1fazhZeFAxQjdUTGowN3dNSGRXRTVFUk9EV0JiU3R4OUtTRUttN2dhRTZfR1HSAW9BVV95cUxOM0EyeE1kRzdDLVlfTERxZkR4enZpWHBfYkl3b2toQVNEWHl5VlYtSTN2SENjZ3lINlZMT21xdzRwLXR1WHhuTmtKdVpWMC1raDdwRjU3dGFpYmhGNTQzU2xkN1NWemI0LTdEQzBWMGM?oc=5",
+            "source": "머니투데이",
+            "published": "12-07 09:53",
+            "snippet": "\"강남3구·한강벨트 주춤\"… 11월 서울 아파트 상승거래 비중 50% 하회 머니투데이 강남3구 꺾였는데 금관구·서남권은 ‘꿋꿋’…서울 아파트 지역별 온도 차 뚜렷 매일경제 서울 집값 상승 멈췄지만…95주간 강남·서초 10%대, 한강벨트 20%대 올라 이데일리 \"대세 하락기와는 다르다\"…부동산 전문가 진단 이유 보니 [시장톡] 한국경제 11월 서울 아파트 상승거래 48.9%‥5개월 연속 줄어 MBC 뉴스"
           },
+          {
+            "title": "“전기·수도·카드 내역까지”…경기도, 토지거래허가구역 아파트 실거주 점검 - 경기일보",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wV25BYXJUYzR3VGNLVmNoeUJScGtxdEJxWllfYkUtYk5kR2lNdmpxcDdVdGdvT3dOWndrNmJ1Y2s4al9ERGY1VEZhUVRMczFhcmpwVnFoMUFaQVk?oc=5",
+            "source": "경기일보",
+            "published": "12-07 08:09",
+            "snippet": "“전기·수도·카드 내역까지”…경기도, 토지거래허가구역 아파트 실거주 점검 경기일보 경기도, 토허구역 아파트 실거주 조사…카드 내역 등 확인 연합뉴스 경기도, 토지거래허가구역 ‘실거주’ 전방위 점검 서울경제 \"위장전입 꼼짝 마\"…경기도, 토지거래허가 아파트 실거주 전기·수도·카드내역 '정밀 검증' 파이낸셜뉴스"
+          },
+          {
+            "title": "잘나가던 K방산 '고비'…수주 급감·시총 약 100조원 감소 - 한국무역협회-KITA.NET",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTEZPcjl2UmlsbmZJY3haeVU1dTM3dF91RTJlS2dkNXdXejlIVi1Hd2VQVi1FOS0zQnk3TlJQWmYzLWszRl9LWlV2c1lLYzdrX1lOeV8ySEM0ZzYzRFRUV0NtRXF0OEJEelI3bkJYc3JaNE5PM1pTT002eDFGOEI3dGlyTWJrVDFBVHp2REMyb1ZueGpLR2xFYkxKOFBPVmxvRjd4YllMckFsMGp6bU95ZWZnbldEeVd1WE5vdUhrYzY2cmZQQkhtYWt3U3d5OWpadjRHYTF3?oc=5",
+            "source": "한국무역협회-KITA.NET",
+            "published": "12-07 09:09",
+            "snippet": "잘나가던 K방산 '고비'…수주 급감·시총 약 100조원 감소 한국무역협회-KITA.NET Google 뉴스에서 헤드라인 및 의견 더보기"
+          },
+          {
+            "title": "집값 떨어지는데 전셋값은 들썩···내년 수도권 전세난 우려 - 시사저널e",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrVnJrbVRWYTNiWXVfTE9ndWxSYjg4elZSUG5wYjlxLXJWN2VIWlV3TU1vbkpvYXpzLXBpNTc4MDJ0NjYwSEZSOFRtQzN6QjhmalBrM05ESVNRaFNZSTJjbzdoQ29HYkE0OFFGNjVURVk5UdIBdkFVX3lxTE9samR5eTlfamQ3UmdreGhFODBSdXFwdVc3Z1ZHM2xsR2FCTXAyQncxNkIwdkZ6Vk5SYW9oZlBLNS0xbWtqcDVic0RGSlZ5eDc1b0U1Z0VwWl9mZEd0ZjRmRGxPcUt5WHpyeHpoSGd6T2lWUG5lTWc?oc=5",
+            "source": "시사저널e",
+            "published": "12-06 11:56",
+            "snippet": "집값 떨어지는데 전셋값은 들썩···내년 수도권 전세난 우려 시사저널e 5억 이하 30평대 전셋집, 서울에 도봉구만 남았다 조선일보 “전셋값 못버텨 서울 떠납니다”…경기권 핵심 벨트 ‘풍선효과’ 경고등 매일경제 서울 아파트값 하락 전환에도… 95주째 계속 오르는 전셋값 동아일보 서울 전세 3.4만건 내년 갱신 만료…세입자 부담 커진다 브릿지경제"
+          },
+          {
+            "title": "\"세법 전쟁 안 끝났다\" 세법 통과됐는데, 정해진 게 없다... 왜? - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00RThMaFdTSXNtZFlzT1AtaV96ZW8tNVFuODIwa2c5T1p1aVRmalI4TlNrLWNCZEZUR25nUndKbUtvVE1Dd28xVnF6dlpwYkZrNmhGcll3VjE2XzhSQmM0SXhIdU9TSlV5NHcw0gFwQVVfeXFMT0NkcGdvZHRSMmxKVjZfbUpwcmFSOWtpdGxMRE5Ra0JzQ1h3bzRNWjIzRXhBbVE5SWlBOG15YkZNS2V5Ujh3c3lOOFlHT1pXMHg1d2s2aDVsaEprQjI0bEhWUUVoU2trWFlzSmttRlBUNg?oc=5",
+            "source": "머니투데이",
+            "published": "12-07 05:00",
+            "snippet": "\"세법 전쟁 안 끝났다\" 세법 통과됐는데, 정해진 게 없다... 왜? 머니투데이 다주택자 양도세 완화…서울 아파트 '매물 잠김' 풀릴까 아이뉴스24 실거주 1주택 종부세 공제 14억, 비거주 12억…국회 본회의 통과 조세일보 \"12월 말 입금 vs 1월 초 입금, 하루 차이에 1만 1,000원 갈린다\" 국제뉴스 [뉴스 저격] 18억 한 채 실거주자는 종부세, 9억 두 채 갭투자 부부는 비과세? 조선일보"
+          },
+          {
+            "title": "서울 아파트 상승거래 5개월째 감소…강남 3구는 하락거래 더 많아 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1razQwZGREM2g2S1dRVEt4TS1MeFRCSU9mNzV5WTUzUFBZZHhVanVkVEF2alBnRG84a2dlYnh4MEZvWnNkSXlzdjF3RTNXZFZ5OXIwTDFuQXBTdzA?oc=5",
+            "source": "뉴스1",
+            "published": "12-07 08:38",
+            "snippet": "서울 아파트 상승거래 5개월째 감소…강남 3구는 하락거래 더 많아 뉴스1"
+          }
+        ],
+        "반도체 수출 성장 전망": [
+          {
+            "title": "[경제 포커스] 반도체 수출 투톱 ‘성장률 전망’ 대만 13.2% vs 한국 3.9% - Chosunbiz",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHdKdnlpcUd1ZEV2VnpwbUVoRklWYUVmWlIyTEZGQWZXRXZFdkpiRGZ3UnFrMU53OGhXVG9nNTlVYVVBRDRUUTFKQ0Jjb3RJblZGRzZGSEpMcnowV3g0b1p0ajMxQXdDMVZOWE5ZNGJwRmhuZ1A5X195UVhTUkpscl8yLXlEQdIBmgFBVV95cUxOTUxfclU5aTcwYmdPNXhCSS1ycmNOc2tMcmFkZFI2cUNxNjU1OVFzbkxFekFDalJXRkhtSzhCOGl2Vkt3TjNScGxubmpIY3RfY1hEZV9vZkhldXlSdUVlclh1cHUtRDFvakFRN2tyRHZfdHZHUFZNTUFVVS1HdXBqenlUY1pSMUVHVHVaSXF1TnRtNHlIdm5JZVdn?oc=5",
+            "source": "Chosunbiz",
+            "published": "12-07 06:00",
+            "snippet": "[경제 포커스] 반도체 수출 투톱 ‘성장률 전망’ 대만 13.2% vs 한국 3.9% Chosunbiz 경제협력위원회 개회사하는 김준 위원장 뉴스핌 \"韓 메모리·설계에 대만 제조 결합\"…양국 경제계, AI 밸류체인 동맹 모색 아시아경제 [황병성 칼럼] 반도체의 빛과 그늘 철강금속신문 “K-AI 반도체 설계 역량에 대만 첨단 패키징 결합…더 큰 시너지 기대” 헤럴드경제 미주판"
+          },
+          {
+            "title": "무협 \"내년 수출 1조4천억달러…반도체·컴퓨터 30%대 증가\" - 한국무역협회-KITA.NET",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUzE0bkR0WlNLRHRVT1FNa0JzRklaSGluTV84Sy1kNl9WNEFfT3N6bzR4Z01HdzJqOXNRVjBiS1FEVkhSQi1UQ0pfejJPdWdVRGVsbG1zYnROTW80b2pLTnpiLUFicHQ0N3F5OHZYbjFmSU4yQk9IYlFjZ1BzOVVwZ0RITkZuZXdkN0xXWFlYUUFnd1FZb2RnbThrdlNuTzZTQkVsT3hRNmV0MFF0SVRJemF4TGVzNXZRMVlmMmRzcFFMelFwZVU5NmppR2Y2TGZvUzRWa05R?oc=5",
+            "source": "한국무역협회-KITA.NET",
+            "published": "12-07 08:29",
+            "snippet": "무협 \"내년 수출 1조4천억달러…반도체·컴퓨터 30%대 증가\" 한국무역협회-KITA.NET 무협 “내년 수출 1조4000억달러”…반도체·조선 웃고 정유·석화·철강 울고 에너지경제신문 10명 중 7명 \"슈퍼사이클, 늦어도 내년엔 끝\" 이데일리 [기고] 수출 1조달러 빛낸 숨은 주역, 한국 해운에 박수를 조선일보 자화전자 '4억불 수출의 탑' 충청매일"
+          },
+          {
+            "title": "한국경제연구원 \"우리 경제 내년 3.9% 성장…반도체 빼면 1.6%\" - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tLVd0OWxBT2dxVlJyMUM3NVEwb0M4NDRpT3JPbm1QMy1IWDlsQmpXaWZBUTh5RTJsZ2VkWlgtRHVBZ2tZMkJQaGNJZDVZdzJ3MWg0OTNTRlNDT2J1aUNHSGJmbTRaRVdSWU4wcHhaWXA?oc=5",
+            "source": "연합인포맥스",
+            "published": "12-07 10:00",
+            "snippet": "한국경제연구원 \"우리 경제 내년 3.9% 성장…반도체 빼면 1.6%\" 연합인포맥스 [사설] OECD \"인플레\" 경고하는데 또 추경 짜 현금 뿌리겠다니 조선일보 한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 빼면 1.6%\" 연합뉴스 한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다 매일경제 마켓 삼전닉스가 끌어올린 잠재성장률 2.4%…’고령화·AI 둔화’ 경고등 By FinancialPost Investing.com 한국어"
+          },
+          {
+            "title": "한국 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상 - KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3bENueDRfRjZJVjVkMzdXMmxYcnRvN21EUk4xUk1lZ1l4STdmcml1QlFqRUsycTFYak0tRWRRNWdDTkt4VHJHSUl6TVZLUm83YU82S3JlMDhEdWs?oc=5",
+            "source": "KBS 뉴스",
+            "published": "12-06 10:46",
+            "snippet": "한국 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상 KBS 뉴스 韓 반도체 수출 20.7%, 베트남 등 아세안 3국과 인도로 IT조선 韓 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상 연합뉴스 FPT 그룹의 CEO는 회사의 실무 경험을 바탕으로 반도체 개발을 위한 세 가지 방향을 제시했습니다. Vietnam.vn 베트남 반도체 산업 매출, 올해 230억 달러 돌파 전망 VOV World"
+          },
+          {
+            "title": "[신윤우의 외환분석] 고용·반도체주·비트코인…나쁜 소식이 만들 소용돌이 - KB Think",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SNVpHcmlvMER4Ry1Cc2lLTU9QblJpd0JIX2VCaUhzOWEyZDVVTGRJc25ya2NGZDlpbmhWcWp3SmpucDhYWEZOVVk3aWxUTERzTE9SWlI1bnc2MzYycjU2UWtXeDh3bVZNdGJ3aEZLcFdxUQ?oc=5",
+            "source": "KB Think",
+            "published": "12-07 07:45",
+            "snippet": "[신윤우의 외환분석] 고용·반도체주·비트코인…나쁜 소식이 만들 소용돌이 KB Think Google 뉴스에서 헤드라인 및 의견 더보기"
+          },
+          {
+            "title": "스타트업의 단계별 수출기업화와 품목·시장 다변화 현황 및 시사점 - 한국무역협회-KITA.NET",
+            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUU12WHVaaGl4TUc1SWlmOXExdmlCS05rVEw1Y29GVWxveE9PRG1yS1dYNUZIaUl5N0swUVNtNWVNN29YVnRabU5YdF8wUktsQ0dkOU41enBxOFdSQkVqb29rME5XVU9iQl9jeDhyQ0ZXS3VYN0d1SFZnRjZ2bWRqNDMyNVQxTzE2cHE3bXVnNFR4dnBrbUZocWZKLWl0Tjg3MjlmSmh0ei1tRGxxekVFdGRKV0hNMUV0Rjl1emRkb01TU2tEZERIbG5pTUZWSTBa?oc=5",
+            "source": "한국무역협회-KITA.NET",
+            "published": "12-07 08:58",
+            "snippet": "스타트업의 단계별 수출기업화와 품목·시장 다변화 현황 및 시사점 한국무역협회-KITA.NET"
+          }
+        ],
+        "AI 보안 및 해킹 우려": [
           {
             "title": "암호체계 무력화 우려 비트코인 급락…‘AI 사이버 혼란’ 경고 - KBS 뉴스",
             "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IaGY5Z2V5NzVFSnc5TDljaHpiTHJkRmd4OFBsVUx0cGd3cXhwaHA0YzBGRlRCdUNlZE96dTFObEtnQjQ4cmlmTi10a2duZnQ4clpYUHNfTVJ6WVk?oc=5",
             "source": "KBS 뉴스",
             "published": "12-06 21:11",
-            "snippet": "암호체계 무력화 우려 비트코인 급락…‘AI 사이버 혼란’ 경고 KBS 뉴스 [씨줄날줄] AI發 암호 해독 공포 서울Pn 비트코인 한 달 새 반토막…AI·양자컴퓨터 공포에 4만달러 턱밑 [VISUAL] 매일경제 비트코인 6032만 원대 약보합, 암호체계 무력화에 따른 보안 우려 지속 비즈니스포스트 [사설] 비트코인 덮친 암호 쇼크… 새 ‘자물쇠’ 체계 서둘러야 한국일보"
+            "snippet": "암호체계 무력화 우려 비트코인 급락…‘AI 사이버 혼란’ 경고 KBS 뉴스 비트코인 흔든 ‘양자 공포’ 뭐길래…AI 암호 경고 사흘 만에 4만달러대로 경향신문 '양자컴' 공포에 비트코인 폭락…코인株 약세·보안株 급등 뉴시스 비트코인, 30% 급락→10% 반등 뒤 4만6천달러선 진정세 연합뉴스 암호화 보안 우려로 급락한 비트코인, 4만6,500달러대로 반등 Investing.com 한국어"
           },
           {
-            "title": "오픈AI·앤트로픽 “AI가 인터넷 암호체계 취약점 발견…내년 상반기까지 보안체계 전환” - 중앙일보",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15YXNoWTJqWE9qWlBDZkw0RXpWMVZ0QkxIWW5DQi1ncEh2SUFhcjhTVmJOQVZpUmRuVzR4R2g4dlZySm01MndEbm4zRmYteUVpYTBfOGpR?oc=5",
-            "source": "중앙일보",
-            "published": "12-06 13:00",
-            "snippet": "오픈AI·앤트로픽 “AI가 인터넷 암호체계 취약점 발견…내년 상반기까지 보안체계 전환” 중앙일보"
+            "title": "다이먼 \"방화범한테 소화기 사는 꼴\"…AI 보안 비용에 은행들 '부글' - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN09JR1NjYXhKM1lXTUpIVkl6bEtDcTZQVFh1RDc0amJFYVFMOW5qWTRfLUpOQlo0TGtLS2kwemowUmlHZ1FUR25mMHBFRWdFYmRyR092SDhlQXhCWnFtOFRNUDg3c0U0WHIwRHQ1Sjh1enBwUExQX1Bhd3Y1SGU2ZQ?oc=5",
+            "source": "이데일리",
+            "published": "12-07 08:20",
+            "snippet": "다이먼 \"방화범한테 소화기 사는 꼴\"…AI 보안 비용에 은행들 '부글' 이데일리 Google 뉴스에서 헤드라인 및 의견 더보기"
           },
           {
-            "title": "오픈AI·앤트로픽 “인터넷암호 취약점 발견 …내년 상반기 체계 전환” - 전자신문",
-            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hRF95YTl2X0pHZlhDMS1fN0FFS0MycURsSWl0ZUV2R0NvVHpSZUZPM0hBbDNmYmlsNzV1d0xRNXFLVXRZd0JXd2FrbUR6Zw?oc=5",
-            "source": "전자신문",
-            "published": "12-06 11:00",
-            "snippet": "오픈AI·앤트로픽 “인터넷암호 취약점 발견 …내년 상반기 체계 전환” 전자신문"
+            "title": "AI 악용 무력화하는 '보안 문지기'…KAIST, 위조방지 기술 개발 - 사이언스타임즈",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVGl5WFZzMmhkMG43N2ZUbjUwVkRNNTNKT2hCR0h6SktXSDJEWHJwSVdPckdpV3VYTlF4OFVaeFRhSXNqbGd0NnluQWp6Wl9PdHVkOHFsQTZmYmEtMHBtUkwwc01qR2k0TlNJb2JjVnVkbWl1dDFmZmdmSDJwZHFla1FGYU4xd0ZHOWR4a3EwUQ?oc=5",
+            "source": "사이언스타임즈",
+            "published": "12-07 07:01",
+            "snippet": "AI 악용 무력화하는 '보안 문지기'…KAIST, 위조방지 기술 개발 사이언스타임즈 KAIST, AI 속이는 보안 지문 구현...AI 복제 정확도 '10% 미만' 전자신문 KAIST, AI도 속이는 ‘숨은 지문’ 개발 금강일보 S급 짝퉁도 가려낼 숨은 지문…명품에 열 가하면 ‘스윽’ 한겨레 [신소재 신기술(241)] 액체금속이 만드는 '열 지문'⋯AI도 복제하기 어려운 보안 기술 개발 포커스온경제"
           },
           {
-            "title": "오픈AI·앤트로픽, 인터넷 암호체계 취약점 발견…양자내성암호 전환 속도 - 뉴스1",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VLThydkZNM3lPOGhZUjhCejd2dFV3Uk00VTJENGowY0Z1bDJBcDVYSGJQbmY3a3ZqN0k5UTlXejd5dUtIUjdYRS1IdHkwQllvanFyMmNKaWEydkxGTWtTMUEyVTVmcWFF?oc=5",
-            "source": "뉴스1",
-            "published": "12-06 16:58",
-            "snippet": "오픈AI·앤트로픽, 인터넷 암호체계 취약점 발견…양자내성암호 전환 속도 뉴스1"
+            "title": "“코스피, AI 수익성 우려 속 변동성 확대…美 FOMC·CPI 주목” - 뉴스투데이",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PajdKdDZUb29abW5UbTVubzhTUlFLaTZvZDlnbmo0ZHZMbzhUbXhmdGpBaXRlVWRGM1hlREhQUzJNWHFkc0FZdWZMamROeFo3Y1RtQk1FT18xOXF5T0E?oc=5",
+            "source": "뉴스투데이",
+            "published": "12-07 09:18",
+            "snippet": "“코스피, AI 수익성 우려 속 변동성 확대…美 FOMC·CPI 주목” 뉴스투데이"
           },
           {
-            "title": "[사설] AI가 몰고 온 암호체계 위기신호, 조기 대응해야 - 한겨레",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UZk1IVWk3TTU1T1VZRVdwLVY1eEtJR3d6R1NqWVlsVzZsOG9kc0k5TGlEUjVGdGdwaVA3c3ZfWlZ1R2RMSGV3VUNjRGNjVHpjNWxIYXlPV0ZjX2N6MFVCUzdqbkZHLUxENGc?oc=5",
-            "source": "한겨레",
-            "published": "12-06 18:22",
-            "snippet": "[사설] AI가 몰고 온 암호체계 위기신호, 조기 대응해야 한겨레"
-          }
-        ],
-        "미국 주식 개인 투자 급증": [
-          {
-            "title": "‘미국 주식·채권’ 개인 투자 급증…“반기 최대” - KBS 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Wd3ZxT0tGVnRJY3o5Wmc1SWNMVGE0M0NDNzVPRllBLXhnVnRHQnZ5N2hrei12Vm5wc0V0dmlmZUtYX1hnY2hOS2JpQ0lKRlhPVkRrTTRqUDdmeHc?oc=5",
-            "source": "KBS 뉴스",
-            "published": "12-06 19:06",
-            "snippet": "‘미국 주식·채권’ 개인 투자 급증…“반기 최대” KBS 뉴스 하반기 美 자산에 33조원 베팅한 개미…나스닥 23시간 거래 시대 개막 마켓인 고점 대비 '30% 뚝' 엔비디아 1조 넘게 사들인 서학개미…청문회 후 변동성은 예측 불가 전자신문 개인투자자, 하반기 美 '주식+채권' 역대 최대 33조원 매수 매일경제 마켓 국장에 지친 개미들 하반기 美 주식·채권 역대 최대 순매수 조선일보"
+            "title": "美 CIA·FBI 이어 농무부까지 뚫렸다…中 연계 해커, 방어용 AI 악용 정황 - 조선일보",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUjNyU05zN3NzMlRZdFF3azZWc1BPc3l4ZUxKeUk4T1dnOU44d0diZE9mY3FPeU0ya3QtdU8xWVBqRVNCOFRSWFJ5Ulh1Q25RbDJtZUNxQ2NCdWxIXzA3MmVLX3M4aFVTRWVxa1NjS2xQVDVuVndGRXhFQXp3Tm03aUhxQkw0MDE3R0liUjVFVkdybWpCNlRWN3FCVzNKUQ?oc=5",
+            "source": "조선일보",
+            "published": "12-06 07:47",
+            "snippet": "美 CIA·FBI 이어 농무부까지 뚫렸다…中 연계 해커, 방어용 AI 악용 정황 조선일보 美, AI 해킹에 AI로 맞선다…민관 공동 방어체계 구축 전자신문 “CIA·FBI 해킹 그 뒤엔 중국” 서울경제 AI 활용한 미국 정부망 사이버 공격에 보안 우려 확산 Investing.com 한국어 FBI, AI 공격 막으려면 방어도 자동화하라…IP 102개·수칙 6가지 공유 위키트리"
           },
           {
-            "title": "급락에 코스피 판 개미들, 미국 주식·채권 '역대 최대 매수' - 위키리크스한국",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SRzR4TzJGSWh3S255Rk9UeUZoZ0xzeHg2SFc5dVpFWEJhQXljTmN3YWNRdS1jMHljUDdvU3NSUW12bDBRcXpsZHZSOHVzV0pvc1lrT2dyczRCZTdRZXRlRnF0SWNHZEFHUlBnT083RGg?oc=5",
-            "source": "위키리크스한국",
-            "published": "12-06 18:02",
-            "snippet": "급락에 코스피 판 개미들, 미국 주식·채권 '역대 최대 매수' 위키리크스한국"
-          },
-          {
-            "title": "미국 주식 하세요? 이제 GMC 앱을 켜세요 - 중앙일보",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mQW5QOFU0eTFhcXhHMDdXOXlrUWJNTVlKc3ctdXQ4bGZudnpMQWRLY2RwSmVaWGZ5VFdVWjU3anhyQWMxajRfbXpXRVhRTmwtWnNaNllR?oc=5",
-            "source": "중앙일보",
-            "published": "12-07 00:04",
-            "snippet": "미국 주식 하세요? 이제 GMC 앱을 켜세요 중앙일보"
-          },
-          {
-            "title": "나스닥 23시간거래 개시…개인, 7~11월 미 주식·채권 33조원 순매수 - 한겨레",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTQnUwengtQVBJYlc2Sk1MME5HVEdBR2c2TUw4dGt5N2NjZmNacWVIaDRuNkxjTzF6S20tai1zd2tqTFRrY1h3NE8tZnZyR3R0YzA4VUMzcUQ2cEYxYXhQdFpXakpSckE?oc=5",
-            "source": "한겨레",
-            "published": "12-06 14:40",
-            "snippet": "나스닥 23시간거래 개시…개인, 7~11월 미 주식·채권 33조원 순매수 한겨레"
-          },
-          {
-            "title": "서학개미 낮에도 미국 주식 산다 - 매일일보",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kNUI4Zm01cXNLblNQRjJ2LVk3UGplNnhQbGtoTk9wLThVTVNlNXVFRVIzNUdxMzh0UnNHSUdnMlpFNXRvaHJlMWZObGhYVmxpQ25XMndlT1plUlp6c25qT2RYeVg?oc=5",
-            "source": "매일일보",
-            "published": "12-06 10:00",
-            "snippet": "서학개미 낮에도 미국 주식 산다 매일일보"
-          },
-          {
-            "title": "[기획] “낮에도 미국 주식 거래”...국내 증권사, 미국 주간거래 경쟁 가속 - 매일일보",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PU2JMblZ2Yl9yV3I1MXNKZ3dVNkJxbEQtRFV0ZHY4eVczN1RnQ3pHZFJPYm5Sei0yZXM3ZVFCV1l5MjdURV93RXVXN2VlY2V5LUNLYWJULXBCek5zcGRZcldnVHA?oc=5",
-            "source": "매일일보",
-            "published": "12-06 10:00",
-            "snippet": "[기획] “낮에도 미국 주식 거래”...국내 증권사, 미국 주간거래 경쟁 가속 매일일보"
-          }
-        ],
-        "엔비디아 악재 코스피": [
-          {
-            "title": "[주간증시전망] 엔비디아 악재, 외국인 매도 전환···코스피 5200선 지켜낼까 - 서울파이낸스",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lREdIa0lXQ3VwckRMWXQtX3VoRUdhQTFrN1phMVdvT2xpaWJPMXpWMUhCUmRCUTlQalhsMGNsU1k1SWNZazEzMkJDTEt3T0dXZG1vTm9OdmVCNGYzSmo2dUhBQm1TMWJEMHc?oc=5",
-            "source": "서울파이낸스",
-            "published": "12-06 20:00",
-            "snippet": "[주간증시전망] 엔비디아 악재, 외국인 매도 전환···코스피 5200선 지켜낼까 서울파이낸스"
-          },
-          {
-            "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는 - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84dmVuaW9EdzhKWDdLcV9VbmN4aTZDcVhHS0gwZGxKSWQ2Wkhmaks5eDRYUHFqVktEYnZVX3NlUWtQTnVPN04zbWNQa25kQ3RmZEw4b0JDZl9KNTDSAWBBVV95cUxQeHk2bkg3bVdsMmItOEcxOENVQkkwVW5ORGg3N2w1SVhmVWFEZ1RGdkFBV29ZbUdTaFVxM1Rnb2NWcHc5VS1BX1kxcEZrN1JEQTBEWTZpeExfQ0RCZzFhLVY?oc=5",
+            "title": "NHN클라우드 광주 데이터센터 해킹…\"개인정보 유출은 미확인\" - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fY3d1bUdHLUd1Qm5mMmprSm5NbmszM0JWR0lIMHlQTUI4TGhxRmRsZXo1a0tYaGo2YVRnbG1HMnhSM0ZwNHQ0OVItMkhua1dXNmhJeFdoZFprTm_SAWBBVV95cUxOSml2Yjl2N0s4NnVGZmdWblludm93VjVKelVlUTVhbGw1SkxtbVl4RmpvMDNpOWVHMUVJeFpRWXNrNG1RVmNYQkpjMEcyRkZncjdqVDlQdFRqeXhucEJ1T2U?oc=5",
             "source": "연합뉴스",
-            "published": "12-06 06:00",
-            "snippet": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는 연합뉴스"
-          },
-          {
-            "title": "엔비디아·오픈AI 겹악재에 비명…나스닥 2.37% 급락[뉴욕마감] - 머니투데이",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JRHdLUUx1WURNVGRZVTNKZTZUVXNjREwxaU9jUjFuRkxFcWp0QzhLa0xSWXlIQl9LQVlXdEFNek1JcjlWN2FyUlVMaFp6clV3SEhRRURTZlF5X2l5YjBydzZ0ZVZJbjE10gFuQVVfeXFMTUxyNExSOWhhaERKTjZPNF9zeXhPU3RlYTd4RE9xWnNsRm0wcE5vbGZOZVhBenRRajNuWUpaSzUySUdtanMxTnQwQnhWUElLekJnV2l3a0RGM2x3UDZEd1FFQ1J6ampDeGZGeGZjc1E?oc=5",
-            "source": "머니투데이",
-            "published": "12-06 10:07",
-            "snippet": "엔비디아·오픈AI 겹악재에 비명…나스닥 2.37% 급락[뉴욕마감] 머니투데이"
-          },
-          {
-            "title": "[증시 예보] 외국인 귀환에 살아났던 코스피…AI 악재·美 FOMC 주목해야 - 헤럴드경제",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JNXB3REZKaDd0eDgwNnpPRlVTY0cyRExLeExldDdReVBhSXRFZExaQkJvTGhVQVBEMzQwSkZib29CZVpTWGM1TnNWb2tZWWJmVDJ1VGVzVQ?oc=5",
-            "source": "헤럴드경제",
-            "published": "12-06 18:40",
-            "snippet": "[증시 예보] 외국인 귀환에 살아났던 코스피…AI 악재·美 FOMC 주목해야 헤럴드경제"
-          },
-          {
-            "title": "엔비디아, 20년만에 분기보고서 제출 연기…젠슨 황 스캔들 영향 - 조선일보",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0hnbjJxcVpkNmUxbEVmUlpPNWhTOHVjNDROZUZybnREOFpBNGVhajNPZWY5d01od3ROSUR0S1lmUVd3RnhzOXdoQkxRb01VQ0hic0JRRVk3UXRtNWcyb1h3R0dtUUF4SU4xc3hrN1ZiZXRsSTczRFVuMzc3OUJVYjFmYw?oc=5",
-            "source": "조선일보",
-            "published": "12-06 13:39",
-            "snippet": "엔비디아, 20년만에 분기보고서 제출 연기…젠슨 황 스캔들 영향 조선일보 엔비디아, 분기 보고서 제출 연기…\"보고 체계 중대한 결함\" 연합인포맥스 Nvidia, Megaspeed 거래 관련 재무제표 재작성 가능성 Investing.com 한국어 젠슨 황 불륜 캐다 ‘내부통제 구멍’…엔비디아, 20년 만에 분기보고서 지각 동아일보 엔비디아, 대만발 AI 반도체 공급망 재조사…중국 우회 수출 의혹에 공시 지연 제민일보"
-          },
-          {
-            "title": "5000선 유지할까? 코스피 심층 진단 - 조선일보",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQkxhbGZTb2FKZTQxbEw2NmRQeWdhdEpVaF9BcEF2aVVjM2xzMVlYcndqalB0Q3dkaDlmZGNIb25GamNlcjRhSV9kVWpJWmUyYVBDUzBYc3lWTjVqWnYtZHB3TDN0ZC1UY2VEbUFvb0w2STlscU45aHRWSlp4NUhDYQ?oc=5",
-            "source": "조선일보",
-            "published": "12-07 00:36",
-            "snippet": "5000선 유지할까? 코스피 심층 진단 조선일보"
+            "published": "12-07 08:05",
+            "snippet": "NHN클라우드 광주 데이터센터 해킹…\"개인정보 유출은 미확인\" 연합뉴스 단독 NHN 클라우드 해킹 피해...\"전남광주 데이터센터 침입\" YTN [속보]전남광주 국가 AI 데이터센터 해킹 사실 확인…당국 현황 파악 중 남도일보 NHN 계열사 잇따른 해킹…이번엔 클라우드 데이터센터 뚫렸다 경기일보 NHN클라우드, 국가 AIDC 첫 해킹 사고 … “현재까지 개인정보 유출 無” 뉴데일리 경제"
           }
         ]
       },
       "queries": {
-        "인터넷 암호체계 취약점": [],
-        "미국 주식 개인 투자 급증": [
-          "미국 주식",
-          "미국 주식시장 시간",
-          "미국 주식 실시간 시세",
-          "미국 주식 실시간 속보",
-          "미국 주식 전망",
-          "미국 주식 세금",
-          "미국 주식 실시간 차트",
-          "미국 주식 떨어지는 이유"
+        "서울 아파트 상승거래 감소": [
+          "서울 아파트 시세",
+          "서울 아파트",
+          "서울 아파트 가격",
+          "서울 아파트 월세",
+          "서울 아파트 평균가격",
+          "서울 아파트 매매",
+          "서울 아파트 사진",
+          "서울 아파트값"
         ],
-        "엔비디아 악재 코스피": [
-          "엔비디아 악재"
+        "반도체 수출 성장 전망": [
+          "반도체 수출",
+          "반도체 수출액",
+          "반도체 수출 통계",
+          "반도체 수출 비중",
+          "반도체 수출 국가 순위",
+          "반도체 수출 데이터",
+          "반도체 수출액 통계",
+          "반도체 수출 규제"
+        ],
+        "AI 보안 및 해킹 우려": [
+          "ai 보안 관련주",
+          "ai 보안",
+          "ai 보안 대장주",
+          "ai 보안주",
+          "ai 보안 가이드라인",
+          "ai 보안 가이드북",
+          "ai 보안 기업",
+          "ai 보안 위협 대응 매뉴얼"
         ]
       }
     },
     "global": {
       "keywords": [
-        "나스닥 23시간 거래 개시",
-        "미 연준 추가 긴축 전망",
-        "12월 FOMC 회의 주목"
+        "미국 주식 23시간 거래",
+        "트럼프 연준 금리 압박",
+        "12월 FOMC 금리 인상"
       ],
       "results": {
-        "나스닥 23시간 거래 개시": {
-          "headline": "나스닥 23시간 거래 개막…서학개미 자금 시선",
+        "미국 주식 23시간 거래": {
+          "headline": "서학개미 미국 주식 23시간 거래 시대 개막",
           "facts": [
-            "12월 7일부터 나스닥 증권거래소가 하루 23시간 동안 거래되는 초장시간 거래 체제를 공식 개시했다.",
-            "7월부터 11월까지 서학개미가 미국 주식과 채권을 33조 원 순매수한 상황에서 거래 편의성이 한층 더 강화되었다.",
-            "투자자의 시공간 제약이 해소되었으나 국내 증시 거래대금 감소 및 자금 이탈 가속화에 대한 우려도 동반 부상했다.",
-            "이번 주 연방공개시장위원회(FOMC) 금리 결정을 앞두고 23시간 거래 체제가 미칠 변동성 확대를 주시하는 분위기다."
+            "국내 주요 증권사들이 미국 주식 거래 시간을 하루 23시간으로 대폭 확대하고 실시간 시세를 무료로 제공하기 시작했다.",
+            "서학개미들은 이제 낮 시간에도 미국 주식을 자유롭게 매매할 수 있게 되어 투자 환경이 획기적으로 변화했다.",
+            "거래 시간은 늘어났으나 거래량이 적은 시간대의 호가 공백과 가격 변동성 관리가 투자자들의 새로운 과제로 떠올랐다.",
+            "미국 연준의 금리 결정과 중국의 주요 경제 지표 발표 등 글로벌 이벤트에 대한 실시간 대응이 가능해졌다.",
+            "증권사 간의 고객 유치 경쟁이 치열해지며 수수료 인하와 서비스 고도화 경쟁이 가속화되고 있다."
           ],
           "watch": [
-            "나스닥 23시간 거래 체제 적용 후 주간 시간대 거래량",
-            "FOMC 결과 발표 직후 23시간 거래 반응 속도"
+            "주간 거래 시간대 유동성 확보 여부",
+            "증권사별 실시간 시세 서비스 차별화",
+            "미국 정규장 외 시간대 변동성 확대 리스크"
           ],
           "qna": [
             {
-              "q": "나스닥의 23시간 거래 체제 공식 개막이 국내 서학개미의 투자 행태에 가져올 변화는 무엇인가?",
-              "a": "야간 개장 시간에 구애받지 않고 국내 주간 시간대에도 미국 실시간 이슈에 즉각 대응해 매매할 수 있게 되었다. 실시간 뉴스 대응력이 높아지면서 장기 보유보다 단기 실시간 트레이딩 비중이 증가할 수 있다."
+              "q": "23시간 거래 확대가 투자자의 호가 관리 측면에서 어떤 숙제를 안기는가?",
+              "a": "정규장 이외의 시간대에는 거래량이 적어 매수와 매도 호가 간의 차이가 벌어지는 유동성 부족 현상이 발생할 수 있다. 투자자가 원하는 가격에 즉시 체결되지 않거나 의도치 않은 가격에 매매될 위험이 있어 신중한 주문 관리가 필수적이다."
             },
             {
-              "q": "23시간 거래 개시가 국내 증시의 주간 거래대금 감소 및 자금 이탈을 심화시키는 경로는 무엇인가?",
-              "a": "국내 장중에도 나스닥 주식을 제한 없이 거래할 수 있게 되면서 국장 매수 여력이 해외 증시로 분산되기 때문이다. 국내 증시의 유동성 부족 현상이 가속화되며 상장 종목들의 주가 탄력이 약화될 수 있다."
+              "q": "낮 시간대 미국 주식 거래가 가능해짐에 따라 서학개미의 투자 전략은 어떻게 달라지는가?",
+              "a": "미국 현지 야간 시간대에 발생하는 뉴스나 실적 발표에 즉각 대응할 수 있어 리스크 관리 효율성이 높아진다. 또한 국내 증시와 미국 증시 간의 교차 매매가 실시간으로 가능해지며 자산 배분 전략을 더욱 유연하게 구사할 수 있게 된다."
             },
             {
-              "q": "FOMC 발표 등 주요 이벤트 발생 시 23시간 거래 체제가 가격 발견과 변동성에 미치는 영향은 무엇인가?",
-              "a": "통화정책 결과가 나오는 즉시 시장 가격에 반영되므로 정규장 개장 직후의 급격한 갭 상승이나 갭 하락 폭이 줄어들 수 있다. 반면 호가 얇은 시간대에는 소량 매물로도 변동성이 극대화되는 부작용이 존재한다."
+              "q": "증권사들이 실시간 시세를 무료로 제공하며 거래 시간을 늘리는 근거는 무엇인가?",
+              "a": "해외 주식 거래가 증권사의 핵심 수익원으로 자리 잡으면서 시장 점유율을 선점하기 위한 공격적인 마케팅 전략이다. 거래 편의성을 극대화해 신규 투자자를 유입시키고 기존 고객의 이탈을 막으려는 의도가 담겨 있다."
             }
           ]
         },
-        "미 연준 추가 긴축 전망": {
-          "headline": "연준 추가 긴축 관측…내년 금리 3회 인상 유력",
+        "트럼프 연준 금리 압박": {
+          "headline": "트럼프 금리 대폭 인하 요구하며 연준 압박",
           "facts": [
-            "미국 연방준비제도가 내년 3월까지 최대 3차례 기준금리를 추가 인상할 수 있다는 매파적 긴축 전망이 제기되었다.",
-            "이번 주 금리 인상이 유력시되는 가운데 고용 지표 변동성으로 인해 내년도 통화정책 경로가 안개속에 빠졌다.",
-            "연준의 빅스텝 추진 가능성이 거론되면서 한국은행의 기준금리 긴축 시계 역시 빨라질 것이라는 분석이 나온다.",
-            "연준의 지속적인 긴축 시사와 규제 발언 영향으로 국제 금값이 급락하는 등 자산시장의 자금 이동이 거세지고 있다."
+            "트럼프는 12월 FOMC를 앞두고 현재 미국의 금리가 너무 높다며 연준을 향해 대폭적인 금리 인하를 요구했다.",
+            "현재 미국 경제에 인플레이션이 아닌 디플레이션 징후가 나타나고 있다고 주장하며 연준의 판단 착오를 강하게 비판했다.",
+            "시장에서는 금리 인상 전망이 우세함에도 불구하고 트럼프는 연준이 경제 성장을 저해하고 있다며 전방위적인 압박을 가하고 있다.",
+            "연준 의장 지명 및 이사 선임 등 인사권을 매개로 한 트럼프의 영향력 행사가 중앙은행의 독립성 논란으로 번지고 있다.",
+            "트럼프의 발언 이후 시장 변동성이 확대되며 연준의 통화정책 결정에 대한 불확실성이 고조되고 있다."
           ],
           "watch": [
-            "연준의 내년 3월까지 추가 금리 인상 속도",
-            "한은의 한미 금리 차 확대로 인한 금리 인상 시점"
+            "트럼프의 차기 연준 의장 후보 지명 움직임",
+            "12월 FOMC 결과에 대한 트럼프의 반응",
+            "미국 국채 금리의 정치적 발언 민감도"
           ],
           "qna": [
             {
-              "q": "미 연준이 내년 3월까지 3차례 추가 금리 인상을 단행할 것이란 전망이 부상한 배경은 무엇인가?",
-              "a": "인플레이션 압력이 완전히 해소되지 않은 상태에서 고용 시장의 견조함이 유지되는 등 경제 과열 우려가 남아있기 때문이다. 연준이 목표 물가 안정세를 확정 짓기 위해 매파적 금리 경로를 재확인한 것으로 분석된다."
+              "q": "트럼프가 인플레이션이 아닌 디플레이션을 주장하며 금리 인하를 요구하는 근거는 무엇인가?",
+              "a": "트럼프는 현재의 고금리 정책이 경제 활동을 과도하게 위축시켜 물가 하락 압력으로 작용하고 있다고 판단한다. 연준의 긴축이 경기 침체를 유발할 수 있다는 우려를 부각하며 대폭적인 금리 인하를 통해 경기 부양을 꾀하려는 정치적 의도가 담겨 있다."
             },
             {
-              "q": "연준의 빅스텝 가능성 부각이 한국은행의 긴축 시계와 국내 금융 시장에 미치는 파급효과는 무엇인가?",
-              "a": "한미 금리 격차가 더욱 벌어지면서 원/달러 환율 상승 압력과 자본 유출 위험이 커지게 된다. 이에 따라 한국은행 역시 기준금리 추가 인상을 서두를 수밖에 없어 가계와 기업의 이자 부담이 급증할 수 있다."
+              "q": "트럼프의 압박이 실제 연준의 통화정책 결정에 영향을 미칠 수 있는가?",
+              "a": "연준은 독립성을 강조하며 데이터에 기반한 결정을 내린다는 입장이지만, 차기 의장 지명권 등 인사권을 가진 트럼프의 압박은 심리적 부담으로 작용할 수 있다. 특히 시장이 정치적 외압에 민감하게 반응할 경우 연준의 정책 신뢰도가 흔들릴 위험이 있다."
             },
             {
-              "q": "통화 긴축 기조 강화 속에 국제 금값 등 원자재 및 자산 시장 자금 이동이 가속화되는 분기점은 무엇인가?",
-              "a": "고금리 장기화로 무이자 자산인 금의 투자 매력도가 떨어지고 달러화 강세가 심화되는 시점이다. 연준의 최종 금리 수준이 시장 예상치를 상회할 경우 안전자산 자금이 채권과 달러 자산으로 대거 이동하게 된다."
+              "q": "정치적 압박에 따른 금리 인하가 단행될 경우 금융 시장에 어떤 파급 효과가 나타나는가?",
+              "a": "단기적으로는 유동성 공급으로 증시가 부양될 수 있으나, 장기적으로는 인플레이션 재발 우려와 달러 가치 하락을 초래할 수 있다. 중앙은행의 독립성 훼손에 따른 신뢰도 하락은 국채 금리 급등 등 시장의 구조적 불안정을 야기할 가능성이 크다."
             }
           ]
         },
-        "12월 FOMC 회의 주목": {
-          "headline": "12월 FOMC 회의 임박…점도표와 금리 경로 주목",
+        "12월 FOMC 금리 인상": {
+          "headline": "12월 FOMC 0.25%p 금리 인상 유력",
           "facts": [
-            "연말 증시의 산타랠리 향방을 가를 12월 FOMC 회의와 내년도 금리 전망을 담은 점도표 발표에 시선이 쏠리고 있다.",
-            "지난주 롤러코스터 장세를 보인 주식과 채권시장은 연준의 통화정책 기조 발표에 따라 변동성이 확대될 전망이다.",
-            "FOMC 회의 결과와 더불어 브로드컴 실적 발표, 소비자물가지수(CPI) 등 대형 연말 이벤트가 연이어 대기 중이다.",
-            "국고채 장기물 비중 조정과 나스닥 23시간 거래 체제가 맞물려 금융시장 전반의 투심에 직격탄을 미치고 있다."
+            "12월 FOMC에서 기준금리를 0.25%p 인상하는 안이 만장일치로 통과될 것이라는 전망이 지배적이다.",
+            "월가 전문가들은 최근의 고용 지표 부진에도 불구하고 연준이 물가 안정을 위해 금리 인상을 강행할 것으로 보고 있다.",
+            "이번 회의에서는 금리 인상 여부보다 내년도 금리 경로를 보여주는 점도표와 긴축 속도 조절 신호에 시장의 관심이 쏠려 있다.",
+            "연준이 생산성 향상 지표를 간과하고 금리를 올리는 실수를 범하고 있다는 비판이 제기되며 시장 변동성이 커지고 있다.",
+            "금리 인상 신호에 따라 원·달러 환율은 1300원에서 1350원 사이의 높은 변동 범위를 기록할 것으로 전망된다."
           ],
           "watch": [
-            "12월 FOMC 점도표 상의 내년 기준금리 목표치",
-            "FOMC 직후 발표되는 브로드컴 실적 및 CPI 수치"
+            "FOMC 점도표상 내년 최종 금리 수준",
+            "파월 의장의 기자회견 내 긴축 종료 시점 언급",
+            "금리 인상 발표 후 원·달러 환율 추이"
           ],
           "qna": [
             {
-              "q": "12월 FOMC 회의의 점도표와 금리 경로 공개가 연말 산타랠리 향방을 가르는 메커니즘은 무엇인가?",
-              "a": "점도표를 통해 연준 위원들의 내년 금리 인하 또는 추가 인상 의지가 확인되어 시장의 통화정책 불확실성이 해소되기 때문이다. 점도표가 비둘기파적으로 기울 경우 위험자산 선호 심리가 살아나며 연말 반등 장세가 전개된다."
+              "q": "고용 지표 부진에도 불구하고 연준이 12월 금리 인상을 강행하려는 배경은 무엇인가?",
+              "a": "연준은 일시적인 고용 쇼크보다는 여전히 목표치를 상회하는 물가 지표와 기대 인플레이션 억제에 더 큰 비중을 두고 있다. 금리 인상을 통해 긴축 기조를 유지함으로써 시장에 물가 안정 의지를 확고히 전달하려는 전략으로 풀이된다."
             },
             {
-              "q": "FOMC 금리 결정과 CPI 발표, 브로드컴 실적이 겹치며 채권·주식 시장에 미치는 파급 경로는 무엇인가?",
-              "a": "CPI 수치는 연준의 금리 인상 명분을 제공하고 브로드컴 실적은 AI 기술주 밸류에이션 정당성을 검증하는 시그널로 작용한다. 세가지 지표가 모두 악화될 경우 국채 금리 상승과 기술주 폭락이 동시에 일어날 위험이 있다."
+              "q": "이번 FOMC에서 금리 인상 자체보다 점도표가 더 중요하게 여겨지는 이유는 무엇인가?",
+              "a": "12월 인상은 이미 시장에 선반영되어 있으나, 내년 금리 인하 시점과 횟수에 대해서는 의견이 분분하기 때문이다. 점도표를 통해 연준 위원들의 향후 정책 방향을 확인해야만 내년도 투자 전략을 수립할 수 있다는 판단이 작용하고 있다."
             },
             {
-              "q": "롤러코스터 장세를 보이는 증시가 FOMC 이후 추세적 상승으로 전환하기 위해 필요한 조건은 무엇인가?",
-              "a": "연준의 금리 인상 기조 마무리가 확인되고 내년 금리 동결 또는 인하 시점이 명확히 제시되어야 한다. 동시에 CPI 완화와 펀더멘털 지표의 연착륙이 수반되어야 기관 및 외국인의 대규모 매수세가 유입될 수 있다."
+              "q": "연준이 생산성 향상을 간과하고 있다는 비판은 어떤 경제적 의미를 갖는가?",
+              "a": "기술 혁신 등으로 생산성이 높아지면 물가 상승 압력 없이도 경제가 성장할 수 있는데, 이를 무시하고 금리를 올리면 경기를 과도하게 위축시킬 수 있다는 뜻이다. 즉, 적정 금리 수준보다 높은 금리를 유지함으로써 경제에 불필요한 타격을 줄 수 있다는 우려다."
             }
           ]
         }
       },
       "news": {
-        "나스닥 23시간 거래 개시": [
+        "미국 주식 23시간 거래": [
           {
-            "title": "나스닥 23시간거래 개시…개인, 7~11월 미 주식·채권 33조원 순매수 - 한겨레",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTQnUwengtQVBJYlc2Sk1MME5HVEdBR2c2TUw4dGt5N2NjZmNacWVIaDRuNkxjTzF6S20tai1zd2tqTFRrY1h3NE8tZnZyR3R0YzA4VUMzcUQ2cEYxYXhQdFpXakpSckE?oc=5",
-            "source": "한겨레",
-            "published": "12-06 14:40",
-            "snippet": "나스닥 23시간거래 개시…개인, 7~11월 미 주식·채권 33조원 순매수 한겨레"
+            "title": "iM증권, 미국 주식 거래시간 23시간으로 확대…실시간 시세 무료 제공 - 브릿지경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rcjVDWDU0RHhCX25MUHpEczh0Q0ptQVVSdk83ZVEzSW1TUFhnb2hfRzRCN0cxN0VZODhDUnI3OWU0S2g5dFVHSmthTzNCNlFfZDRGV0VRcmliUQ?oc=5",
+            "source": "브릿지경제",
+            "published": "12-07 09:10",
+            "snippet": "iM증권, 미국 주식 거래시간 23시간으로 확대…실시간 시세 무료 제공 브릿지경제"
           },
           {
-            "title": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은 - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKNU43YU5XR3RiOVBHaUdfa2VWX3ExNjdUY1M0Tzc4OVo3enlqUHNQclduLVpkM2lQdldhNVFac1ZFVnhnTFhlOHpvTW1nTlNLQjl4V3MxM012MzTSAWBBVV95cUxNU0FCanZCMTc0bFZQUWxYaVdyb0RTaHVwS3lVSURMcU9mMzlrYnp6N3Vqb2oyTm5JbDRvTzJ4a2FsZVZXdmNYcnlxX0VYbGpqNTV4bVNETUFkNVlyZGZLano?oc=5",
-            "source": "연합뉴스",
-            "published": "12-06 06:25",
-            "snippet": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은 연합뉴스"
-          },
-          {
-            "title": "이번주부터 ‘나스닥 23시간 거래’ 개시…서학개미 편의성 증진으로 자금이탈 가능성도 - 자유일보",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHaS1KNXUzM0dHdFczX1NkS1kwczFkM0g2am5mZDYtcFU4eTNQZVRsaWQySnVDRTBlTGd2NHltYUpvb01GUmozU3pjcmFvdjBqZ0pWRmY4ZjdpQ3REelQ1Qk0yeU84YUlrcy1j0gFvQVVfeXFMTW9LMlctN1lqalp2S0NEa0N1NGlOdkhTYmpHYnd4cWVBSUF0bzFuQVpuR19iRklCdmF6bVFSZkZtZkdoRVQ4RThreWNhMmdKemViR2M4NnpNS3VhVkFnUXlMa0lSMVZ5Vi1SQ0EzQlhj?oc=5",
-            "source": "자유일보",
-            "published": "12-06 16:40",
-            "snippet": "이번주부터 ‘나스닥 23시간 거래’ 개시…서학개미 편의성 증진으로 자금이탈 가능성도 자유일보"
-          },
-          {
-            "title": "이번 주 FOMC 주목...나스닥 23시간 거래 영향은? - YTN",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HTzRubGNKNkVQbmdhX0dSMzFWbTQ0NGhmcl95N21rZEE4ZEFsQ1ppUy0yYThWWHJPcGNCWU9iTUJweWJGNU5TV1dhN002VnMxQURPUmF5bDRRQzZLQlRUaktnR1dIeUpmWnNMMXhscw?oc=5",
-            "source": "YTN",
-            "published": "12-06 23:04",
-            "snippet": "이번 주 FOMC 주목...나스닥 23시간 거래 영향은? YTN"
-          },
-          {
-            "title": "7일 `나스닥 23시간 거래` 시대 개막…서학개미 영향은 - 매일신문",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uajBxcEVsSmtMY0NYSlNoWVhVR0NOa2RrUHBULXU3dlNEVWRyb1FldjFkeG9GQnRha0hkYXZpNS02SzM1Mkc4VWdXaFFPV0dPX3JHcVBOdWI5ZENROEZSYzN3?oc=5",
-            "source": "매일신문",
-            "published": "12-06 18:38",
-            "snippet": "7일 `나스닥 23시간 거래` 시대 개막…서학개미 영향은 매일신문"
-          },
-          {
-            "title": "서학개미, 美 주식·채권 33조원 역대 최대…나스닥은 23시간 거래 시대 - https://www.moneystorm.kr/",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaYVJwNWp1SG9iOUtYNU5mTnFiQjRCdXRHZDA0cEtyVmZzV3h6MTBxZ0l1bjFXV21zT2FvRGdPQndUMThHUmctSzJ4VGNyOFVWVV9UdEhod3BZQ0QyU2J6Vm1CbER5QUFTbWc?oc=5",
-            "source": "https://www.moneystorm.kr/",
-            "published": "12-06 10:11",
-            "snippet": "서학개미, 美 주식·채권 33조원 역대 최대…나스닥은 23시간 거래 시대 https://www.moneystorm.kr/"
-          }
-        ],
-        "미 연준 추가 긴축 전망": [
-          {
-            "title": "미 연준 추가 긴축 전망…내년 3월까지 3차례 금리 인상 관측도 - KBS 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oQ3h3Mll6dFhyODhrdjI5UnBUOVRZU3Z5QXJQeXA1RU1XYjM1Y2Z2c2hVVUNzM25ReFdLNzhZeWpLV1ZlSDdxREo5MDd1V2Jqd01YU2hGWUFYLUtwejFsam5ncE4yQQ?oc=5",
-            "source": "KBS 뉴스",
-            "published": "12-06 05:37",
-            "snippet": "미 연준 추가 긴축 전망…내년 3월까지 3차례 금리 인상 관측도 KBS 뉴스"
-          },
-          {
-            "title": "미국 연준 추가 긴축 전망‥내년 3월까지 3차례 인상 관측도 - MBC 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fc3ZYbnJ4cGIza1F3RHkzX1M4a1N4WnFSOGdQWEF0SkY0Q0FMQUM4Z3RiYjlqYnRVZGo5R2VYUGc0S3IzOW9rT0FScE1vTE85WTR2TUh2NnFvOEZRTU9HaUgzRl9ZdmotaW9XOFJBZDlLZndV0gF0QVVfeXFMTnJaYldSZnhuRXp2UnNQVk5LLTJHS0lzRjExSjYzMVU3RG0ya21NSlIzZ1VidHBsMlQ1SmpKenlta0szN3lVM2k5bWpybFhxMVdwaXBhb1dxdXVuM09rYUl4WklHVGxpbFdkR1A4TTN1NmxpNVQ?oc=5",
-            "source": "MBC 뉴스",
-            "published": "12-06 06:21",
-            "snippet": "미국 연준 추가 긴축 전망‥내년 3월까지 3차례 인상 관측도 MBC 뉴스"
-          },
-          {
-            "title": "美 연준 추가 긴축 전망…3차례 추가 인상 관측도 - 연합뉴스 한민족센터",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nb2xjekpmN003WEllVFJXZS1hUzU5bkdCd2piSjYzZ1R6LVN4MnlMck9ncGtxMVVTZFlPQjRUSWFvWXRReGVmU1RLTjQtTmZjUVZ4UVBMT3JfcWNYRkUwaUlkbDlkamNUNzZOcEUwZGFXZGRp?oc=5",
-            "source": "연합뉴스 한민족센터",
-            "published": "12-06 08:45",
-            "snippet": "美 연준 추가 긴축 전망…3차례 추가 인상 관측도 연합뉴스 한민족센터"
-          },
-          {
-            "title": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도 - 연합뉴스TV",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RNEtmTlVnT3I3a2JhLU5xUE4tRjBzT3JhWE9td05LejQxRTBFRTJZR1RONUlUNUw4S25QczVMUEJ6M3p3TnVmeHJCTHlhdndrdHJVRkloY3p0akZPdEtOSUxveXh3MnM?oc=5",
-            "source": "연합뉴스TV",
-            "published": "12-06 03:14",
-            "snippet": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도 연합뉴스TV"
-          },
-          {
-            "title": "미 연준 '빅스텝'?…한은 긴축 시계 빨라질까 - 비즈워치",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUUGhrYnJIMXI5ZUJjamtyLXBieWVLTmZfZjdWN2dZMVZGYnM4cHNSYzNOOXc3YUtLQ2ZaT3hDRFJSZG9hUGRKOHhibUFBbXQ1Tlk5bi1YUU1ySXF5NXhWdkRqR2hwWlp5aHFj?oc=5",
-            "source": "비즈워치",
-            "published": "12-06 11:00",
-            "snippet": "미 연준 '빅스텝'?…한은 긴축 시계 빨라질까 비즈워치"
-          },
-          {
-            "title": "美 연준, 이번 주 금리 인상 유력…고용 충격에 내년 긴축 경로 안갯속 - 뉴스1",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4waENET1JjcEZLajVjTmRyN1lZc19Qdzd2V3VYVXpMdjZIdVhnay1nWVlLdHF1bU9pcWtTNjZLWWhlVzd5RllqRHBqZkRtdUlmU09zZWhXaDFZRGtTV1hPVmdCeG5EQmc?oc=5",
-            "source": "뉴스1",
-            "published": "12-06 09:49",
-            "snippet": "美 연준, 이번 주 금리 인상 유력…고용 충격에 내년 긴축 경로 안갯속 뉴스1"
-          }
-        ],
-        "12월 FOMC 회의 주목": [
-          {
-            "title": "[채권-주간] AI 투심에 출렁인 채권시장…FOMC·국고채 장기물 비중 주목 - KB Think",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ad3dBQUtfRWoxTnVSZUptZDB6elVIVk9UWDQ0WXNDRlA3dzRiNmdySEpqY21IeHNuVVB1RjF3QlBUZ1JQWmxackNRWDVWOXl3bDFaRzM4LUpHTmxwS0ZMc3I4NTJoaEh2ZmxaSy1sM1pEUQ?oc=5",
+            "title": "美주식 23시간 거래…매매 편해졌지만, 투자자 호가관리 숙제로 - KB Think",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MTUNiay01eTZyb01qOGFKMlpuWUdIOVdRZ0ZmU3RQb1RvN1VCelV4Z1VvQnVwMTV3QXlsYlIzR256X0E2M1dVbW9UaXdhdkwzUTRPTzBzM3VKeEhfc2VFOHFMa3dDNnZRV0dJdjZ0bVc3dw?oc=5",
             "source": "KB Think",
-            "published": "12-06 13:00",
-            "snippet": "[채권-주간] AI 투심에 출렁인 채권시장…FOMC·국고채 장기물 비중 주목 KB Think Google 뉴스에서 헤드라인 및 의견 더보기"
+            "published": "12-07 09:47",
+            "snippet": "美주식 23시간 거래…매매 편해졌지만, 투자자 호가관리 숙제로 KB Think 뉴욕증시 23시간 거래에 亞증시 긴장…6000조원 투자자금 쟁탈전 뉴스1 월가, 美증시 23시간 거래에 일단 '회의적' 시각 연합뉴스 美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥 조선일보"
           },
           {
-            "title": "이번 주 FOMC 주목...나스닥 23시간 거래 영향은? - YTN",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HTzRubGNKNkVQbmdhX0dSMzFWbTQ0NGhmcl95N21rZEE4ZEFsQ1ppUy0yYThWWHJPcGNCWU9iTUJweWJGNU5TV1dhN002VnMxQURPUmF5bDRRQzZLQlRUaktnR1dIeUpmWnNMMXhscw?oc=5",
+            "title": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등 - 뉴스핌",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSnQzX2dSS0RQU2MwOTJaY2lTSUdYODZyVS1vRTVScUZPY0Y5dlZTM3Q0M0hic2d1ZUVNYloxSFA3ZnZqdW83OGxtZ1psMjdmM2lmZmFkMHZGLWtZ?oc=5",
+            "source": "뉴스핌",
+            "published": "12-07 00:04",
+            "snippet": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등 뉴스핌"
+          },
+          {
+            "title": "오늘부터 미국 주식 '24시간 거래'…서학개미 투자 환경 바뀐다 - 글로벌이코노믹",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUVdqZDJrRWl5TlJOUW5JMGM5RlpaN09jeUVjQkhjSEoyeFBGUzI1X0sxU2pCVmZtX1h2ZTFFSDg4clBwVTU0b3VCN3ZibnBhTmRaQ0dZZG5zbllPMHlRTm5HUEtpWldtWER6aG9lYUZJMWJENGpQTG9yYS02ZWVfczJGOFI?oc=5",
+            "source": "글로벌이코노믹",
+            "published": "12-07 10:07",
+            "snippet": "오늘부터 미국 주식 '24시간 거래'…서학개미 투자 환경 바뀐다 글로벌이코노믹"
+          },
+          {
+            "title": "오늘부터 미국 증시 하루 23시간 거래…서학개미 뭐가 달라지나 - 더스쿠프",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rRmY2SmNIcjhRaVdGY3dqd0MzZFB6WmsxZ0J6SDd1VWpoeGJYa00ya2FNMkN5ZWlaNjVTVnFQU3BVbFBDN3Z2R0J4cUFGb21TaU9lOERiR3E0LTBUSTl2YXRJeG9aNk5Eb1FISVF3?oc=5",
+            "source": "더스쿠프",
+            "published": "12-07 04:45",
+            "snippet": "오늘부터 미국 증시 하루 23시간 거래…서학개미 뭐가 달라지나 더스쿠프"
+          },
+          {
+            "title": "미국 주식, 이제 낮에도 산다...투자자 유·불리는? [앵커리포트] - YTN",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WM1BmRmE0M1FqSHBUQlNVOGpDaHFtTFd5SVd2TWJuOVZFVXZ5bzRKWUxKNm95WnRYSjFadEpKNnFmLVZSZ3AtWExwYjNOeFgxNHhLQ3l2TnpjcmhiSXc?oc=5",
             "source": "YTN",
-            "published": "12-06 23:04",
-            "snippet": "이번 주 FOMC 주목...나스닥 23시간 거래 영향은? YTN"
+            "published": "12-07 09:46",
+            "snippet": "미국 주식, 이제 낮에도 산다...투자자 유·불리는? [앵커리포트] YTN"
+          }
+        ],
+        "트럼프 연준 금리 압박": [
+          {
+            "title": "\"금리 대폭 내려라\"…트럼프, FOMC 앞두고 또 연준 압박 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xM2dtQWM2cDU3MzlzU3ZLQzRUNDZhalprWklnOXQ0S21BMnVGcThtVTZLT0ZIYjJUb0FlZHJGaVlsQWt4dGtaanhSNEN0ZTRnbFZMZU9CdTdhcHRnT1o2VVo2QUgtSTlr0gFuQVVfeXFMT1BsNllDazJuQlpzUC0wTWpaSGI0dDIxTjZpaUpEZUxVdk83WWd4WXN0R2RxZ0FMSzVkaWZtT1hQU25EX1lNNkc2aDBaU1dlUTJhY0QwSEpVZklETnpxTjlPQWk0Y0t3OXZENVZrMUE?oc=5",
+            "source": "머니투데이",
+            "published": "12-07 08:13",
+            "snippet": "\"금리 대폭 내려라\"…트럼프, FOMC 앞두고 또 연준 압박 머니투데이"
           },
           {
-            "title": "[주말브리핑] FOMC 회의, CPI 등 연말 장세를 결정지을 핵심이벤트 대기중 - 네이버 프리미엄콘텐츠",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNajg5ejRmc2RpZFlCUXBLYjc3cFFXQ0d5ZTNOM3UxeUFSS2tUS2J5ZExmS2N4ckJYanVmWEl3V3ZtM2Nud3pvVWNsLXc1ZnppNzNMYlFMbG94S1ItQXpyeTB5MmRuazNkci0zT3lrcWQtMDMtenJSalVGT1ItQk5VeFBLUksxREN1cnc?oc=5",
-            "source": "네이버 프리미엄콘텐츠",
-            "published": "12-06 20:19",
-            "snippet": "[주말브리핑] FOMC 회의, CPI 등 연말 장세를 결정지을 핵심이벤트 대기중 네이버 프리미엄콘텐츠"
+            "title": "트럼프 \"금리 대폭 내려야\"…인상 전망 속 연준 압박 - 한국경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SS3pqZnh3X3d6LWMxUjhKSW9oMWxJSF94SmtILXpSZ2ZQcGl6Z092aWpEVDBGR1E0YXRaSEM1VHFzeklNd3ZDYnN1UXk5eDNwT1ByMjZqN19yZw?oc=5",
+            "source": "한국경제",
+            "published": "12-07 06:34",
+            "snippet": "트럼프 \"금리 대폭 내려야\"…인상 전망 속 연준 압박 한국경제"
           },
           {
-            "title": "[뉴욕증시-주간전망] 산타랠리 '분수령'···FOMC 점도표·브로드컴 실적 '주목' - 서울파이낸스",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zSTV4clJkSTVTWTYxbGZkdndvSGxPaW5VaW5CMHR1UnlJcmVtUmpaVkdaUkZNbFhzYXhCdUduaEk0WkV0S2FoQml2aVY3d1JtT1NVdHlhTDY1ejFaLXBLckFvc3pzT0FMWmc?oc=5",
-            "source": "서울파이낸스",
-            "published": "12-06 19:43",
-            "snippet": "[뉴욕증시-주간전망] 산타랠리 '분수령'···FOMC 점도표·브로드컴 실적 '주목' 서울파이낸스"
+            "title": "트럼프 \"금리 대폭 인하 필요\"…인상 전망 속 연준 압박 - 뉴스토마토",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50NUNNOUNPaEU0TV92TnF2R1ozVVZTOHRWLXd4bkVuYm1iVU9IMFFiNE9ZdU5CVE5RVE83SFhncUpVcGppbWlDaFhUcU8tNXRPMU1YVjc2MjNUalB1VU5hRg?oc=5",
+            "source": "뉴스토마토",
+            "published": "12-07 07:14",
+            "snippet": "트럼프 \"금리 대폭 인하 필요\"…인상 전망 속 연준 압박 뉴스토마토"
           },
           {
-            "title": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목 - YTN",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95d3J4dl9PaUhORldVeUNlZ0NDTVZhMXJFTTR2LUxOeVh5RVI0TkpVbjJqTUdoQ1NKQVNvMHdDb3JjT05BUWxuNmwyTTFVdW93T0dDaGdlMHh3TFQtTkE?oc=5",
-            "source": "YTN",
-            "published": "12-06 14:18",
-            "snippet": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목 YTN"
+            "title": "트럼프, FOMC 앞두고 연준에 '대폭 금리 인하' 압박 - 더팩트",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UY1hqR1F0Q2tmdUZpUEZIQ0I5b0I4SE1XZl9xbmdvcXpoNXU4LXNIUGViWm9UektCanBtTktYZFhVckdXTGRUZS00ZkZoZmJzSnRROG4yRdIBUkFVX3lxTE13bnNLclJsNWZ4S2ktWFIyazc2Q1ZfdkNKc1pTaXRSSjZNSVdORU43RmVSb2JfVmFQWEJyVUppWVNJLWZ6NnVIMm0zWlh4MWRBX3c?oc=5",
+            "source": "더팩트",
+            "published": "12-07 10:11",
+            "snippet": "트럼프, FOMC 앞두고 연준에 '대폭 금리 인하' 압박 더팩트"
           },
           {
-            "title": "[주간 증시 전망] 12월 FOMC 앞둔 증시…내년 금리 경로에 쏠린 눈 - 뉴스웍스",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDdzIteE44MTloQUFMME5OTDFQMmhNSTAxcXFjMUd2NFVReFliM0lfTzBqY3c3cjFuT1R0b2txR0htTTFNYUJCRnZab2p6NEFQeHB1d09LcTYyWHNCY1RGWjlYVWx2ME4xQWRkM3dmTdIBc0FVX3lxTE1LQno2QzRGa1BrU05GS1hLbnRtbnVLLWNPbnl3RFMtcXhqaU1IRndVeW90TmtMd3NhemNxR3VnTmtfaGhWaVRCWjh3amE4eG12Q0x1ZTZSRGt5YjJ4NjRSd01uN3Fna2tKbENpMGVUc0dNMDQ?oc=5",
-            "source": "뉴스웍스",
-            "published": "12-06 14:00",
-            "snippet": "[주간 증시 전망] 12월 FOMC 앞둔 증시…내년 금리 경로에 쏠린 눈 뉴스웍스"
+            "title": "트럼프 \"연준, 금리 대폭 인하해야…인플레 아닌 디플레 있어\" - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKTDNqS0ZkbHY3SEVyamVlRzhfV1JOOFpPVTBMWGZ1LS0xQVk4SkE4RmZ4dy1tV000NGJ2S3p5M1pjQnR5Tm5lUHJZMklIUEJHS3lvR2xyeGU0QzJwRFFBbDRfQnpWcnNWemtUS0dmUWw?oc=5",
+            "source": "연합인포맥스",
+            "published": "12-07 04:05",
+            "snippet": "트럼프 \"연준, 금리 대폭 인하해야…인플레 아닌 디플레 있어\" 연합인포맥스 트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\" 연합뉴스 트럼프 금리인하 압박과 운용사 순이익 급감까지 이시각 주요뉴스 연합인포맥스 트럼프 “금리 올리면 경제 죽어”…블랙아웃 기간에 워시 통화 폭로 서울경제 이번 주 연준 금리 결정, 트럼프 재차 압박 “대폭 인하 필요” KBS 뉴스"
+          },
+          {
+            "title": "트럼프 “美금리 너무 높은건 연준 잘못…대폭 내려야” - 동아일보",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90Q3dEUEZKaXhjOTc1WTBUVkFQWmpoX0J4Qi0zRFk3YjRWNkhjbHdvR2I2cGF6cmRNcmpwRjJoczBuNHMwMjc1SW1OMXRrOC1reWx3TldqQWwxenc2SWkzNWk0Y0hYQlItQ2g4N0hDSTFlZnfSAWZBVV95cUxOOEhyTmVGUXl5cVpvVnF4cG5PcVY4b216Vks3VlRoT3lDa0lXVnIzWV84eU9Td21rVXlzVjdPa29uODhsR18wNUFVRWoxeV9RZzFZaXc3VVI5anFyeVNBd1VSSkFoeVE?oc=5",
+            "source": "동아일보",
+            "published": "12-07 07:08",
+            "snippet": "트럼프 “美금리 너무 높은건 연준 잘못…대폭 내려야” 동아일보"
+          }
+        ],
+        "12월 FOMC 금리 인상": [
+          {
+            "title": "12월 FOMC, 금리 0.25%p 인상 유력 - 스트레이트뉴스",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fYmlvZGU5U0pqbDN1dGRxLW4tVF9OR2doX3c3UG9pS3AyUnE3Tk9tTUxUaVo3LXg1Rlhpd1liR1RZT1QzTkNhdmVfUENacDM0SEpvRmZpVHZCNmY3ZElvc0xWUDJiX1drVGk2RXFkYWFWVFnSAXdBVV95cUxOS2d3WmFMUWxfb1dWNnRIZHhzejZhbUhPcDFjVGVXcEg4MHFHeHBhX3Rkc216SjhpbFo5SDFTdmpFWjV0WXg2VUNDekVDTHR4Vzh3QVRlcTdCY3dCbWxpNHV6ZG8ybGExRWtoQnl2c1ZyOEtEaENjNA?oc=5",
+            "source": "스트레이트뉴스",
+            "published": "12-07 08:11",
+            "snippet": "12월 FOMC, 금리 0.25%p 인상 유력 스트레이트뉴스"
+          },
+          {
+            "title": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건 - 굿모닝경제",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdlhJMzVWZE1LRHBTajRzeUpvclZldGQ4NEplekpoZlhuMFlQOTB4d1RwNEJsYnRQNnRKVU4wVEh3VndsMFhHVHRXZ3ZLUzRObFJQR1JQYVVuSlVVNW9tczRBVHVwZXZJMEhFcA?oc=5",
+            "source": "굿모닝경제",
+            "published": "12-07 09:08",
+            "snippet": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건 굿모닝경제"
+          },
+          {
+            "title": "iM증권 \"이번주 환율 1300~1350원 전망, 12월 FOMC에서 추가 금리인상 신호 주목\" - 비즈니스포스트",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FNlNEaHBzVDRWTXhoYnBrWkp2OTdlR0dqNTJMTDJXZl94TWdWaGdDTnRsX05NbGl1NVBJcnJxUE5zU2RqLVBtZlAtdXdlMnNoUFpCSm5Scnh0M05zVzBEeVZDa2RQb3l3ZzRSWVlQU3hYQW8?oc=5",
+            "source": "비즈니스포스트",
+            "published": "12-07 09:03",
+            "snippet": "iM증권 \"이번주 환율 1300~1350원 전망, 12월 FOMC에서 추가 금리인상 신호 주목\" 비즈니스포스트"
+          },
+          {
+            "title": "[FOMC 폴] 12월 '25bp 인상' 만장일치…내년 인상은 1분기까지만 - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XajB6ODFCVFBrQURuREF5YzFKS1EydDZ1YkpkSUlDVWlGcTl2YWQtdFY4MGlFdlVYOWMzOGQyNjZYVHQxejNocjRBZHN6Uk9KZ2FtUnJ1YXA1Y3JKWTMwMURBYWxSNV9fSENCcGpUUlg?oc=5",
+            "source": "연합인포맥스",
+            "published": "12-07 10:00",
+            "snippet": "[FOMC 폴] 12월 '25bp 인상' 만장일치…내년 인상은 1분기까지만 연합인포맥스 [주말브리핑] FOMC 회의, CPI 등 연말 장세를 결정지을 핵심이벤트 대기중 네이버 프리미엄콘텐츠 5% 돌파 vs 4% 하회…내년 美금리 예측 2023년 이후 최대 격차 연합뉴스 워시가 쏜다, 브로드컴이 받는다 … 12월 10일 새벽 잠들면 안 되는 이유 매일경제 내년 미 금리 전망 대혼동…트럼프 “금리 낮춰야” 경향신문"
+          },
+          {
+            "title": "월가 \"美 고용 쇼크에도 12월 금리 인상…내년 긴축 속도 조절\" - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kM19wZjJaMDRkYTM2d1dFV0I2Q3JEZXA4S3FuVTBCNjBxdkZGT3dpWjdxNlNlMUFqc08zNnAwOXg2djBsM3ZjQnpsLXBOV2FGbjVNUDFsMTczYTRsbHB4NkRuTnItVXlRSGtQdURpc1g?oc=5",
+            "source": "연합인포맥스",
+            "published": "12-07 10:07",
+            "snippet": "월가 \"美 고용 쇼크에도 12월 금리 인상…내년 긴축 속도 조절\" 연합인포맥스"
+          },
+          {
+            "title": "월가 전문가 \"연준, 역사적 생산성 향상 간과…12월 금리 인상은 실수\" - KB Think",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YRXpYLWJsYzgzSjdVcVNIWmswMG43TjJ5QmswRWQ1U21PemhISmlJeXZmLWYydDMwZTc1WmpzSGdxLTNRSk5zNnJGU1p2SENvWEoxd0piSm9NQ0RIWi15WEl6ZEVzTzNJamt3d1lYUFhyZw?oc=5",
+            "source": "KB Think",
+            "published": "12-07 09:01",
+            "snippet": "월가 전문가 \"연준, 역사적 생산성 향상 간과…12월 금리 인상은 실수\" KB Think"
           }
         ]
       },
       "queries": {
-        "나스닥 23시간 거래 개시": [
-          "나스닥 23시간",
-          "나스닥 23시간 거래"
+        "미국 주식 23시간 거래": [
+          "미국 주식",
+          "미국 주식 전망",
+          "미국 주식시장 시간",
+          "미국 주식 실시간 시세",
+          "미국 주식 실시간 속보",
+          "미국 주식 세금",
+          "미국 주식 실시간 차트",
+          "미국 주식 떨어지는 이유"
         ],
-        "미 연준 추가 긴축 전망": [
-          "미 연준 금리",
-          "미 연준 금리 인상",
-          "미 연준의장",
-          "미 연준",
-          "미 연준 금리 발표일",
-          "미 연준 기준금리",
-          "미 연준의 12월 추가 금리 인상 예고에 국제 금값이 급락했습니다",
-          "미 연준 금리 인상 시사와 트럼프 규제 발언에 뉴욕 증시 폭락"
+        "트럼프 연준 금리 압박": [
+          "트럼프 연준",
+          "트럼프 연준 금리",
+          "트럼프 연준 압박",
+          "트럼프 연준 금리인하",
+          "트럼프 연준 의장",
+          "트럼프 연준 의장 지명",
+          "트럼프 연준 의장 후보",
+          "트럼프 연준이사"
         ],
-        "12월 FOMC 회의 주목": [
+        "12월 FOMC 금리 인상": [
           "12월 fomc 일정",
           "12월 fomc",
           "12월 fomc 날짜",
@@ -494,473 +528,507 @@
       }
     },
     "keywords": [
-      "인터넷 암호체계 취약점",
-      "미국 주식 개인 투자 급증",
-      "엔비디아 악재 코스피",
-      "나스닥 23시간 거래 개시",
-      "미 연준 추가 긴축 전망",
-      "12월 FOMC 회의 주목"
+      "서울 아파트 상승거래 감소",
+      "반도체 수출 성장 전망",
+      "AI 보안 및 해킹 우려",
+      "미국 주식 23시간 거래",
+      "트럼프 연준 금리 압박",
+      "12월 FOMC 금리 인상"
     ],
     "results": {
-      "인터넷 암호체계 취약점": {
-        "headline": "AI가 찾은 암호 취약점…보안체계 전환 속도",
+      "서울 아파트 상승거래 감소": {
+        "headline": "서울 아파트 상승거래 비중 50% 붕괴",
         "facts": [
-          "오픈AI와 앤트로픽이 공동 연구를 통해 인터넷 암호체계의 치명적 취약점을 AI로 발견했다고 전격 발표했다.",
-          "주요 AI 기업과 보안 당국은 내년 상반기까지 양자내성암호(QRC)를 포함한 차세대 보안체계로의 전환을 완료할 방침이다.",
-          "기존 인터넷 암호 무력화 우려가 번지면서 비트코인을 비롯한 주요 가상자산 가격이 급락하고 사이버 혼란 경고가 발령되었다.",
-          "전문가들은 AI 기술 발전으로 기존 암호화 체계가 빠르게 위협받고 있어 국가 차원의 조기 대비가 시급하다고 지적했다."
+          "11월 서울 아파트 상승거래 비중이 50%를 밑돌며 5개월 연속 감소세를 기록했다.",
+          "강남 3구와 한강벨트 지역의 거래가 주춤해진 가운데 강남 3구에서는 하락 거래 비중이 상승 거래를 앞질렀다.",
+          "경기도는 토지거래허가구역 내 아파트 실거주 여부를 확인하기 위해 전기, 수도 사용량과 카드 결제 내역까지 전수 점검에 나섰다.",
+          "매매 시장의 관망세와 달리 전셋값은 지속적으로 상승하고 있어 내년 수도권 전세난에 대한 우려가 커지고 있다.",
+          "세법 개정안 통과 이후에도 구체적인 시행령과 세부 규정이 확정되지 않아 부동산 시장의 불확실성이 해소되지 않고 있다."
         ],
         "watch": [
-          "내년 상반기 양자내성암호 전환 이행 실태",
-          "가상자산 및 암호화 네트워크 보안 점검 결과"
+          "강남 3구 하락 거래 비중 지속 확대 여부",
+          "수도권 전세가율 상승에 따른 매매가 압박",
+          "토지거래허가구역 실거주 점검 후속 조치"
         ],
         "qna": [
           {
-            "q": "AI 기술이 발굴한 인터넷 암호체계 취약점이 가상자산 급락과 사이버 혼란으로 이어진 메커니즘은 무엇인가?",
-            "a": "기존 비대칭 암호화 알고리즘이 AI 연산으로 해독될 수 있다는 공포가 가상자산의 지갑 보안과 블록체인 검증 체계 자체의 신뢰성을 흔들었기 때문이다. 이로 인해 암호화 기반 자산 전반에서 투매 물량이 쏟아지며 가격이 급락했다."
+            "q": "강남 3구에서 하락 거래가 상승 거래보다 더 많이 발생하는 이유는 무엇인가?",
+            "a": "대출 규제 강화와 금리 부담이 지속되면서 고가 아파트가 밀집한 강남권의 매수 심리가 급격히 위축되었다. 가격 상승에 대한 피로감이 누적된 상태에서 실거주 의무 점검 등 정부의 규제 압박이 더해지며 매수자가 관망세로 돌아섰기 때문이다."
           },
           {
-            "q": "빅테크 기업들이 내년 상반기까지 양자내성암호 체계로의 전환을 서두르는 배경은 무엇인가?",
-            "a": "AI가 암호 해독 능력을 갖추기 시작하면서 기존 보안 서버와 금융 네트워크가 탈취될 위험이 현실화했기 때문이다. 선제적으로 양자내성암호로 전환하지 않을 경우 모든 데이터 통신망의 안전성을 보장할 수 없다는 위기감이 반영되었다."
+            "q": "매매가 하락세 속에서도 전셋값이 들썩이는 역설적 현상은 왜 발생하는가?",
+            "a": "집값 하락 우려로 매수 수요가 전세로 유입되는 수요 쏠림 현상이 심화되고 있기 때문이다. 여기에 내년 수도권 신규 입주 물량 감소 전망까지 더해지며 전세 공급 부족에 따른 가격 상승 압력이 커지는 구조다."
           },
           {
-            "q": "암호체계 무력화 위기신호가 기존 보안 시장과 차세대 암호화 표준 도입에 가져올 파급효과는 무엇인가?",
-            "a": "레거시 보안 솔루션의 교체 수요가 폭발하면서 양자내성암호 및 AI 보안 관련 솔루션 기업으로 자금이 대거 이동할 전망이다. 반면 전환 속도가 늦은 보안 시스템은 대규모 해킹 리스크에 노출될 수 있다."
+            "q": "경기도의 실거주 점검 강화가 시장에 미칠 파급 효과는 무엇인가?",
+            "a": "전기 및 수도 사용량 등 구체적인 생활 지표를 통한 점검은 위장 전입이나 편법 거래를 차단하는 강력한 기제로 작용한다. 이는 토지거래허가구역 내 투기 수요를 억제하는 효과가 있으나 동시에 거래 절벽을 심화시키는 요인이 될 수 있다."
           }
         ]
       },
-      "미국 주식 개인 투자 급증": {
-        "headline": "코스피 이탈한 개미들…美 주식·채권 순매수",
+      "반도체 수출 성장 전망": {
+        "headline": "반도체 제외 시 한국 경제 성장률 1%대 추락",
         "facts": [
-          "국내 증시의 급락세가 이어지자 개인 투자자들이 미국 주식과 채권 시장으로 이동하며 역대 최대 매수세를 기록했다.",
-          "올해 7월부터 11월까지 개인 투자자의 미국 주식 및 채권 순매수 금액은 반기 기준 최대인 총 33조 원으로 집계되었다.",
-          "증권사들은 주간거래 서비스 확장과 미 주식 전용 앱 출시 등 서학개미를 잡기 위한 낮 시간 거래 서비스를 가속화하고 있다.",
-          "나스닥의 23시간 거래 체제 개시와 맞물려 국내 증시에서의 개인 자금 이탈 현상이 한층 심화될 것으로 전망된다."
+          "내년 한국 수출액은 반도체와 컴퓨터 품목의 30%대 성장에 힘입어 1조 4천억 달러를 기록할 전망이다.",
+          "내년 한국 경제 성장률 전망치는 3.9%이나 반도체 착시 효과를 제외하면 실제 성장률은 1.6% 수준에 그칠 것으로 분석된다.",
+          "반도체 수출 투톱인 대만의 내년 성장률 전망치는 13.2%로 한국의 3.9%를 크게 상회하며 격차가 벌어지고 있다.",
+          "한국 반도체 수출의 14%가 베트남으로 향하며 아세안 지역이 새로운 글로벌 공급망 거점으로 급부상하고 있다.",
+          "스타트업의 수출 기업화와 품목 다변화가 진행 중이나 여전히 특정 산업에 편중된 구조적 한계가 지적된다."
         ],
         "watch": [
-          "4분기 미 주식·채권 누적 순매수 자금 흐름",
-          "국내 증권사의 미국 주간거래 거래대금 비중"
+          "대만과의 반도체 수출 성장률 격차 추이",
+          "베트남 등 아세안 공급망 재편 속도",
+          "반도체 외 비IT 품목의 수출 회복 여부"
         ],
         "qna": [
           {
-            "q": "코스피 하락 속에서 개인 투자자의 미 주식·채권 순매수액이 33조 원으로 역대 최대를 기록한 원인은 무엇인가?",
-            "a": "국내 증시의 박스피 둔화와 기업 실적 우려로 상승 동력이 약화된 반면, 미국증시의 높은 수익률 기대감이 커졌기 때문이다. 이에 따라 안정성을 강화하기 위한 미국 채권과 기술주 중심의 자원 배분이 집중되었다."
+            "q": "반도체를 제외한 한국 경제 성장률이 1.6%에 불과한 이유는 무엇인가?",
+            "a": "한국 경제의 반도체 의존도가 지나치게 높아 타 산업군의 수출 경쟁력과 내수 회복세가 상대적으로 더디기 때문이다. 반도체 업황에 따라 국가 전체 성장률이 좌우되는 구조적 취약성이 심화되면서 산업 다변화의 필요성이 커지고 있다."
           },
           {
-            "q": "국내 증권사들의 미국 주간거래 경쟁 가속화가 증시 자금 유출을 자극하는 메커니즘은 무엇인가?",
-            "a": "시차 제약이 사라지면서 개인 투자자가 낮 시간에도 손쉽게 해외 주식을 거래할 수 있는 환경이 조성되었기 때문이다. 이로 인해 한국 증시 거래대금이 직접적으로 미국 증시로 흡수되는 결과로 이어졌다."
+            "q": "대만과 한국의 성장률 전망치가 3배 이상 차이 나는 결정적 요인은 무엇인가?",
+            "a": "대만은 파운드리 분야의 압도적 점유율을 바탕으로 AI 가속기 등 고부가가치 시장을 선점하며 폭발적인 성장을 기록하고 있다. 반면 한국은 메모리 반도체 가격 변동성에 민감하고 비메모리 분야의 성장이 상대적으로 더뎌 성장 탄력이 약화된 상태다."
           },
           {
-            "q": "급증하는 서학개미 자금이 국내 증시로 돌아오기 위해 필요한 거래 여건 및 증시 분기점은 무엇인가?",
-            "a": "국내 대형 기술주의 실적 반등과 함께 주주환원 정책 강화 등 제도적 매력도가 개선되어야 한다. 또한 환율 변동성 완화와 상장기업 밸류에이션 재평가가 이뤄져야 자금 환류가 본격화될 수 있다."
+            "q": "베트남이 한국 반도체 수출의 핵심 거점으로 떠오른 배경은 무엇인가?",
+            "a": "글로벌 IT 기업들의 제조 기지가 베트남으로 이전하면서 반도체 중간재 수요가 급증했기 때문이다. 미중 갈등에 따른 공급망 다변화 전략의 일환으로 베트남이 중국을 대체하는 조립 및 테스트 거점으로 자리 잡은 결과다."
           }
         ]
       },
-      "엔비디아 악재 코스피": {
-        "headline": "엔비디아 악재에 외국인 매도…코스피 시험대",
+      "AI 보안 및 해킹 우려": {
+        "headline": "AI 악용 해킹에 미 정부기관 잇따라 피격",
         "facts": [
-          "엔비디아가 젠슨 황 CEO 스캔들 영향으로 20년 만에 처음으로 분기보고서 제출을 연기하며 시장에 큰 충격을 주었다.",
-          "오픈AI의 암호 위약점 발표와 엔비디아의 경영 악재가 겹치면서 뉴욕증시에서 나스닥 지수가 2.37% 급락했다.",
-          "글로벌 AI 기술주 투심 악화 여파로 외국인 투자자들이 순매도로 돌아서며 코스피 5200선 지지 여부가 불투명해졌다.",
-          "시장은 연준의 FOMC 금리 발표와 AI 밸류체인 악재가 국내 반도체 대형주 수급에 미칠 파급효과에 주시하고 있다."
+          "중국 연계 해커 조직이 방어용 AI를 악용해 미국 CIA, FBI에 이어 농무부 전산망까지 침투한 정황이 포착되었다.",
+          "AI를 활용한 사이버 공격으로 암호 체계가 무력화될 수 있다는 우려가 확산되며 비트코인 가격이 급락하는 등 시장 혼란이 발생했다.",
+          "주요 은행권은 AI 보안 구축 비용 급증에 대해 방화범에게 소화기를 사는 격이라며 강한 불만을 제기하고 있다.",
+          "NHN클라우드 광주 데이터센터가 해킹 공격을 받았으며 현재 개인정보 유출 여부에 대한 확인 작업이 진행 중이다.",
+          "KAIST 연구진은 AI 악용을 무력화하기 위해 위조가 불가능한 물리적 보안 문지기 기술을 개발해 대응에 나섰다."
         ],
         "watch": [
-          "엔비디아 분기보고서 제출 재개 및 스캔들 해소",
-          "코스피 시장 내 외국인 순매도세 지속 여부"
+          "미 정부기관 추가 해킹 피해 규모 확인",
+          "금융권 AI 보안 인프라 투자 확대 추이",
+          "양자 암호 및 AI 위조 방지 기술 상용화"
         ],
         "qna": [
           {
-            "q": "엔비디아의 20년 만의 분기보고서 제출 연기와 수장 스캔들이 나스닥 급락을 유발한 메커니즘은 무엇인가?",
-            "a": "회계적 투명성과 최고경영자 리스크가 동시에 불거지며 AI 대장주에 대한 시장의 절대적 신뢰가 흔들렸기 때문이다. 회계 지연에 따른 상장 유지 불안감이 매도 물량을 자극해 기술주 전체로 하락세가 확산되었다."
+            "q": "중국 연계 해커들이 방어용 AI를 어떻게 악용하여 미 정부기관을 공격했는가?",
+            "a": "해커들은 보안 시스템의 허점을 찾는 데 AI를 활용하여 기존의 방어 체계를 우회하거나 무력화하는 정밀한 공격을 수행했다. 특히 방어용으로 설계된 AI 모델의 학습 데이터를 오염시키거나 취약점을 분석하는 방식으로 핵심 기관의 망을 뚫었다."
           },
           {
-            "q": "오픈AI와 엔비디아의 동시 악재가 코스피 시장 내 외국인 매도세로 전이된 경로는 무엇인가?",
-            "a": "글로벌 AI 밸류체인 핵심 기업들의 위험이 불거지면서 삼성전자와 SK하이닉스 등 국내 반도체 공급망 기업들의 실적 우려로 이어졌다. 이에 따라 외국인들이 위험 자산 비중을 줄이며 코스피에서 매물 폭탄을 쏟아냈다."
+            "q": "AI 보안 비용에 대해 은행권이 '방화범에게 소화기를 사는 꼴'이라며 반발하는 이유는 무엇인가?",
+            "a": "AI 기술의 발전이 공격자들에게는 저비용 고효율의 해킹 수단을 제공하는 반면, 방어하는 입장에서는 이를 막기 위해 천문학적인 비용을 지속적으로 투입해야 하기 때문이다. 보안 투자가 수익 창출이 아닌 리스크 방어에만 매몰되는 구조적 불균형에 대한 불만이다."
           },
           {
-            "q": "엔비디아 악재 여파 속에서 코스피 지수가 5000선 지지 여부를 가를 핵심 지표는 무엇인가?",
-            "a": "외국인 투자자의 반도체 종목 매도세가 둔화되는지와 국내 기관의 방어 매수세 유입 여부이다. 또한 엔비디아의 공식 해명과 분기보고서 정상 제출 여부가 수급 반전의 일차적 분기점이 된다."
+            "q": "AI 사이버 혼란 경고가 비트코인 등 가상자산 시장에 급락을 가져온 메커니즘은 무엇인가?",
+            "a": "가상자산의 핵심 기반인 블록체인 암호 체계가 고도화된 AI 공격에 의해 뚫릴 수 있다는 공포가 투자 심리를 자극했기 때문이다. 보안 무력화는 자산의 안전성 자체를 부정하는 요인이 되어 대규모 투매로 이어지는 결과를 초래했다."
           }
         ]
       },
-      "나스닥 23시간 거래 개시": {
-        "headline": "나스닥 23시간 거래 개막…서학개미 자금 시선",
+      "미국 주식 23시간 거래": {
+        "headline": "서학개미 미국 주식 23시간 거래 시대 개막",
         "facts": [
-          "12월 7일부터 나스닥 증권거래소가 하루 23시간 동안 거래되는 초장시간 거래 체제를 공식 개시했다.",
-          "7월부터 11월까지 서학개미가 미국 주식과 채권을 33조 원 순매수한 상황에서 거래 편의성이 한층 더 강화되었다.",
-          "투자자의 시공간 제약이 해소되었으나 국내 증시 거래대금 감소 및 자금 이탈 가속화에 대한 우려도 동반 부상했다.",
-          "이번 주 연방공개시장위원회(FOMC) 금리 결정을 앞두고 23시간 거래 체제가 미칠 변동성 확대를 주시하는 분위기다."
+          "국내 주요 증권사들이 미국 주식 거래 시간을 하루 23시간으로 대폭 확대하고 실시간 시세를 무료로 제공하기 시작했다.",
+          "서학개미들은 이제 낮 시간에도 미국 주식을 자유롭게 매매할 수 있게 되어 투자 환경이 획기적으로 변화했다.",
+          "거래 시간은 늘어났으나 거래량이 적은 시간대의 호가 공백과 가격 변동성 관리가 투자자들의 새로운 과제로 떠올랐다.",
+          "미국 연준의 금리 결정과 중국의 주요 경제 지표 발표 등 글로벌 이벤트에 대한 실시간 대응이 가능해졌다.",
+          "증권사 간의 고객 유치 경쟁이 치열해지며 수수료 인하와 서비스 고도화 경쟁이 가속화되고 있다."
         ],
         "watch": [
-          "나스닥 23시간 거래 체제 적용 후 주간 시간대 거래량",
-          "FOMC 결과 발표 직후 23시간 거래 반응 속도"
+          "주간 거래 시간대 유동성 확보 여부",
+          "증권사별 실시간 시세 서비스 차별화",
+          "미국 정규장 외 시간대 변동성 확대 리스크"
         ],
         "qna": [
           {
-            "q": "나스닥의 23시간 거래 체제 공식 개막이 국내 서학개미의 투자 행태에 가져올 변화는 무엇인가?",
-            "a": "야간 개장 시간에 구애받지 않고 국내 주간 시간대에도 미국 실시간 이슈에 즉각 대응해 매매할 수 있게 되었다. 실시간 뉴스 대응력이 높아지면서 장기 보유보다 단기 실시간 트레이딩 비중이 증가할 수 있다."
+            "q": "23시간 거래 확대가 투자자의 호가 관리 측면에서 어떤 숙제를 안기는가?",
+            "a": "정규장 이외의 시간대에는 거래량이 적어 매수와 매도 호가 간의 차이가 벌어지는 유동성 부족 현상이 발생할 수 있다. 투자자가 원하는 가격에 즉시 체결되지 않거나 의도치 않은 가격에 매매될 위험이 있어 신중한 주문 관리가 필수적이다."
           },
           {
-            "q": "23시간 거래 개시가 국내 증시의 주간 거래대금 감소 및 자금 이탈을 심화시키는 경로는 무엇인가?",
-            "a": "국내 장중에도 나스닥 주식을 제한 없이 거래할 수 있게 되면서 국장 매수 여력이 해외 증시로 분산되기 때문이다. 국내 증시의 유동성 부족 현상이 가속화되며 상장 종목들의 주가 탄력이 약화될 수 있다."
+            "q": "낮 시간대 미국 주식 거래가 가능해짐에 따라 서학개미의 투자 전략은 어떻게 달라지는가?",
+            "a": "미국 현지 야간 시간대에 발생하는 뉴스나 실적 발표에 즉각 대응할 수 있어 리스크 관리 효율성이 높아진다. 또한 국내 증시와 미국 증시 간의 교차 매매가 실시간으로 가능해지며 자산 배분 전략을 더욱 유연하게 구사할 수 있게 된다."
           },
           {
-            "q": "FOMC 발표 등 주요 이벤트 발생 시 23시간 거래 체제가 가격 발견과 변동성에 미치는 영향은 무엇인가?",
-            "a": "통화정책 결과가 나오는 즉시 시장 가격에 반영되므로 정규장 개장 직후의 급격한 갭 상승이나 갭 하락 폭이 줄어들 수 있다. 반면 호가 얇은 시간대에는 소량 매물로도 변동성이 극대화되는 부작용이 존재한다."
+            "q": "증권사들이 실시간 시세를 무료로 제공하며 거래 시간을 늘리는 근거는 무엇인가?",
+            "a": "해외 주식 거래가 증권사의 핵심 수익원으로 자리 잡으면서 시장 점유율을 선점하기 위한 공격적인 마케팅 전략이다. 거래 편의성을 극대화해 신규 투자자를 유입시키고 기존 고객의 이탈을 막으려는 의도가 담겨 있다."
           }
         ]
       },
-      "미 연준 추가 긴축 전망": {
-        "headline": "연준 추가 긴축 관측…내년 금리 3회 인상 유력",
+      "트럼프 연준 금리 압박": {
+        "headline": "트럼프 금리 대폭 인하 요구하며 연준 압박",
         "facts": [
-          "미국 연방준비제도가 내년 3월까지 최대 3차례 기준금리를 추가 인상할 수 있다는 매파적 긴축 전망이 제기되었다.",
-          "이번 주 금리 인상이 유력시되는 가운데 고용 지표 변동성으로 인해 내년도 통화정책 경로가 안개속에 빠졌다.",
-          "연준의 빅스텝 추진 가능성이 거론되면서 한국은행의 기준금리 긴축 시계 역시 빨라질 것이라는 분석이 나온다.",
-          "연준의 지속적인 긴축 시사와 규제 발언 영향으로 국제 금값이 급락하는 등 자산시장의 자금 이동이 거세지고 있다."
+          "트럼프는 12월 FOMC를 앞두고 현재 미국의 금리가 너무 높다며 연준을 향해 대폭적인 금리 인하를 요구했다.",
+          "현재 미국 경제에 인플레이션이 아닌 디플레이션 징후가 나타나고 있다고 주장하며 연준의 판단 착오를 강하게 비판했다.",
+          "시장에서는 금리 인상 전망이 우세함에도 불구하고 트럼프는 연준이 경제 성장을 저해하고 있다며 전방위적인 압박을 가하고 있다.",
+          "연준 의장 지명 및 이사 선임 등 인사권을 매개로 한 트럼프의 영향력 행사가 중앙은행의 독립성 논란으로 번지고 있다.",
+          "트럼프의 발언 이후 시장 변동성이 확대되며 연준의 통화정책 결정에 대한 불확실성이 고조되고 있다."
         ],
         "watch": [
-          "연준의 내년 3월까지 추가 금리 인상 속도",
-          "한은의 한미 금리 차 확대로 인한 금리 인상 시점"
+          "트럼프의 차기 연준 의장 후보 지명 움직임",
+          "12월 FOMC 결과에 대한 트럼프의 반응",
+          "미국 국채 금리의 정치적 발언 민감도"
         ],
         "qna": [
           {
-            "q": "미 연준이 내년 3월까지 3차례 추가 금리 인상을 단행할 것이란 전망이 부상한 배경은 무엇인가?",
-            "a": "인플레이션 압력이 완전히 해소되지 않은 상태에서 고용 시장의 견조함이 유지되는 등 경제 과열 우려가 남아있기 때문이다. 연준이 목표 물가 안정세를 확정 짓기 위해 매파적 금리 경로를 재확인한 것으로 분석된다."
+            "q": "트럼프가 인플레이션이 아닌 디플레이션을 주장하며 금리 인하를 요구하는 근거는 무엇인가?",
+            "a": "트럼프는 현재의 고금리 정책이 경제 활동을 과도하게 위축시켜 물가 하락 압력으로 작용하고 있다고 판단한다. 연준의 긴축이 경기 침체를 유발할 수 있다는 우려를 부각하며 대폭적인 금리 인하를 통해 경기 부양을 꾀하려는 정치적 의도가 담겨 있다."
           },
           {
-            "q": "연준의 빅스텝 가능성 부각이 한국은행의 긴축 시계와 국내 금융 시장에 미치는 파급효과는 무엇인가?",
-            "a": "한미 금리 격차가 더욱 벌어지면서 원/달러 환율 상승 압력과 자본 유출 위험이 커지게 된다. 이에 따라 한국은행 역시 기준금리 추가 인상을 서두를 수밖에 없어 가계와 기업의 이자 부담이 급증할 수 있다."
+            "q": "트럼프의 압박이 실제 연준의 통화정책 결정에 영향을 미칠 수 있는가?",
+            "a": "연준은 독립성을 강조하며 데이터에 기반한 결정을 내린다는 입장이지만, 차기 의장 지명권 등 인사권을 가진 트럼프의 압박은 심리적 부담으로 작용할 수 있다. 특히 시장이 정치적 외압에 민감하게 반응할 경우 연준의 정책 신뢰도가 흔들릴 위험이 있다."
           },
           {
-            "q": "통화 긴축 기조 강화 속에 국제 금값 등 원자재 및 자산 시장 자금 이동이 가속화되는 분기점은 무엇인가?",
-            "a": "고금리 장기화로 무이자 자산인 금의 투자 매력도가 떨어지고 달러화 강세가 심화되는 시점이다. 연준의 최종 금리 수준이 시장 예상치를 상회할 경우 안전자산 자금이 채권과 달러 자산으로 대거 이동하게 된다."
+            "q": "정치적 압박에 따른 금리 인하가 단행될 경우 금융 시장에 어떤 파급 효과가 나타나는가?",
+            "a": "단기적으로는 유동성 공급으로 증시가 부양될 수 있으나, 장기적으로는 인플레이션 재발 우려와 달러 가치 하락을 초래할 수 있다. 중앙은행의 독립성 훼손에 따른 신뢰도 하락은 국채 금리 급등 등 시장의 구조적 불안정을 야기할 가능성이 크다."
           }
         ]
       },
-      "12월 FOMC 회의 주목": {
-        "headline": "12월 FOMC 회의 임박…점도표와 금리 경로 주목",
+      "12월 FOMC 금리 인상": {
+        "headline": "12월 FOMC 0.25%p 금리 인상 유력",
         "facts": [
-          "연말 증시의 산타랠리 향방을 가를 12월 FOMC 회의와 내년도 금리 전망을 담은 점도표 발표에 시선이 쏠리고 있다.",
-          "지난주 롤러코스터 장세를 보인 주식과 채권시장은 연준의 통화정책 기조 발표에 따라 변동성이 확대될 전망이다.",
-          "FOMC 회의 결과와 더불어 브로드컴 실적 발표, 소비자물가지수(CPI) 등 대형 연말 이벤트가 연이어 대기 중이다.",
-          "국고채 장기물 비중 조정과 나스닥 23시간 거래 체제가 맞물려 금융시장 전반의 투심에 직격탄을 미치고 있다."
+          "12월 FOMC에서 기준금리를 0.25%p 인상하는 안이 만장일치로 통과될 것이라는 전망이 지배적이다.",
+          "월가 전문가들은 최근의 고용 지표 부진에도 불구하고 연준이 물가 안정을 위해 금리 인상을 강행할 것으로 보고 있다.",
+          "이번 회의에서는 금리 인상 여부보다 내년도 금리 경로를 보여주는 점도표와 긴축 속도 조절 신호에 시장의 관심이 쏠려 있다.",
+          "연준이 생산성 향상 지표를 간과하고 금리를 올리는 실수를 범하고 있다는 비판이 제기되며 시장 변동성이 커지고 있다.",
+          "금리 인상 신호에 따라 원·달러 환율은 1300원에서 1350원 사이의 높은 변동 범위를 기록할 것으로 전망된다."
         ],
         "watch": [
-          "12월 FOMC 점도표 상의 내년 기준금리 목표치",
-          "FOMC 직후 발표되는 브로드컴 실적 및 CPI 수치"
+          "FOMC 점도표상 내년 최종 금리 수준",
+          "파월 의장의 기자회견 내 긴축 종료 시점 언급",
+          "금리 인상 발표 후 원·달러 환율 추이"
         ],
         "qna": [
           {
-            "q": "12월 FOMC 회의의 점도표와 금리 경로 공개가 연말 산타랠리 향방을 가르는 메커니즘은 무엇인가?",
-            "a": "점도표를 통해 연준 위원들의 내년 금리 인하 또는 추가 인상 의지가 확인되어 시장의 통화정책 불확실성이 해소되기 때문이다. 점도표가 비둘기파적으로 기울 경우 위험자산 선호 심리가 살아나며 연말 반등 장세가 전개된다."
+            "q": "고용 지표 부진에도 불구하고 연준이 12월 금리 인상을 강행하려는 배경은 무엇인가?",
+            "a": "연준은 일시적인 고용 쇼크보다는 여전히 목표치를 상회하는 물가 지표와 기대 인플레이션 억제에 더 큰 비중을 두고 있다. 금리 인상을 통해 긴축 기조를 유지함으로써 시장에 물가 안정 의지를 확고히 전달하려는 전략으로 풀이된다."
           },
           {
-            "q": "FOMC 금리 결정과 CPI 발표, 브로드컴 실적이 겹치며 채권·주식 시장에 미치는 파급 경로는 무엇인가?",
-            "a": "CPI 수치는 연준의 금리 인상 명분을 제공하고 브로드컴 실적은 AI 기술주 밸류에이션 정당성을 검증하는 시그널로 작용한다. 세가지 지표가 모두 악화될 경우 국채 금리 상승과 기술주 폭락이 동시에 일어날 위험이 있다."
+            "q": "이번 FOMC에서 금리 인상 자체보다 점도표가 더 중요하게 여겨지는 이유는 무엇인가?",
+            "a": "12월 인상은 이미 시장에 선반영되어 있으나, 내년 금리 인하 시점과 횟수에 대해서는 의견이 분분하기 때문이다. 점도표를 통해 연준 위원들의 향후 정책 방향을 확인해야만 내년도 투자 전략을 수립할 수 있다는 판단이 작용하고 있다."
           },
           {
-            "q": "롤러코스터 장세를 보이는 증시가 FOMC 이후 추세적 상승으로 전환하기 위해 필요한 조건은 무엇인가?",
-            "a": "연준의 금리 인상 기조 마무리가 확인되고 내년 금리 동결 또는 인하 시점이 명확히 제시되어야 한다. 동시에 CPI 완화와 펀더멘털 지표의 연착륙이 수반되어야 기관 및 외국인의 대규모 매수세가 유입될 수 있다."
+            "q": "연준이 생산성 향상을 간과하고 있다는 비판은 어떤 경제적 의미를 갖는가?",
+            "a": "기술 혁신 등으로 생산성이 높아지면 물가 상승 압력 없이도 경제가 성장할 수 있는데, 이를 무시하고 금리를 올리면 경기를 과도하게 위축시킬 수 있다는 뜻이다. 즉, 적정 금리 수준보다 높은 금리를 유지함으로써 경제에 불필요한 타격을 줄 수 있다는 우려다."
           }
         ]
       }
     },
     "news": {
-      "인터넷 암호체계 취약점": [
+      "서울 아파트 상승거래 감소": [
         {
-          "title": "\"인터넷 암호체계 취약점 발견\"…오픈AI·앤트로픽 공동 발표 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oWjVmVVpwdEhJeFViSVYySTlnVW9FTmgtYnJCd29PSkdaRWpxc3N4VkRxbDlKVS13bVMxV0RfdmdzR2FZU3REMlAxLVZQdkdSRVpBQ3JIMGdaa3hLRzROekk2TnpfVU5TSWJ6dHlrOE4?oc=5",
-          "source": "연합인포맥스",
-          "published": "12-06 14:54",
-          "snippet": "\"인터넷 암호체계 취약점 발견\"…오픈AI·앤트로픽 공동 발표 연합인포맥스 AI로 인터넷 암호 약점 찾아내고 ‘깜짝’···오픈AI·앤트로픽 “내년 초까지 암호체계 전환” 경향신문 [사설]오픈AI-앤스로픽도 보안 무력화 경고… 국가 생존의 문제 동아일보 최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명 GeekNews 비트코인 반토막 난 사이…오픈AI·앤트로픽의 '긴급 결단' 한국경제"
+          "title": "\"강남3구·한강벨트 주춤\"… 11월 서울 아파트 상승거래 비중 50% 하회 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HWXNFRzVtZDE1X2ZFYXBXR05IZXJTRWVNTWp2OERqbUE2b3ZfdlFyZ3V6dlFmeGRJelNLbW1fazhZeFAxQjdUTGowN3dNSGRXRTVFUk9EV0JiU3R4OUtTRUttN2dhRTZfR1HSAW9BVV95cUxOM0EyeE1kRzdDLVlfTERxZkR4enZpWHBfYkl3b2toQVNEWHl5VlYtSTN2SENjZ3lINlZMT21xdzRwLXR1WHhuTmtKdVpWMC1raDdwRjU3dGFpYmhGNTQzU2xkN1NWemI0LTdEQzBWMGM?oc=5",
+          "source": "머니투데이",
+          "published": "12-07 09:53",
+          "snippet": "\"강남3구·한강벨트 주춤\"… 11월 서울 아파트 상승거래 비중 50% 하회 머니투데이 강남3구 꺾였는데 금관구·서남권은 ‘꿋꿋’…서울 아파트 지역별 온도 차 뚜렷 매일경제 서울 집값 상승 멈췄지만…95주간 강남·서초 10%대, 한강벨트 20%대 올라 이데일리 \"대세 하락기와는 다르다\"…부동산 전문가 진단 이유 보니 [시장톡] 한국경제 11월 서울 아파트 상승거래 48.9%‥5개월 연속 줄어 MBC 뉴스"
         },
+        {
+          "title": "“전기·수도·카드 내역까지”…경기도, 토지거래허가구역 아파트 실거주 점검 - 경기일보",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wV25BYXJUYzR3VGNLVmNoeUJScGtxdEJxWllfYkUtYk5kR2lNdmpxcDdVdGdvT3dOWndrNmJ1Y2s4al9ERGY1VEZhUVRMczFhcmpwVnFoMUFaQVk?oc=5",
+          "source": "경기일보",
+          "published": "12-07 08:09",
+          "snippet": "“전기·수도·카드 내역까지”…경기도, 토지거래허가구역 아파트 실거주 점검 경기일보 경기도, 토허구역 아파트 실거주 조사…카드 내역 등 확인 연합뉴스 경기도, 토지거래허가구역 ‘실거주’ 전방위 점검 서울경제 \"위장전입 꼼짝 마\"…경기도, 토지거래허가 아파트 실거주 전기·수도·카드내역 '정밀 검증' 파이낸셜뉴스"
+        },
+        {
+          "title": "잘나가던 K방산 '고비'…수주 급감·시총 약 100조원 감소 - 한국무역협회-KITA.NET",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTEZPcjl2UmlsbmZJY3haeVU1dTM3dF91RTJlS2dkNXdXejlIVi1Hd2VQVi1FOS0zQnk3TlJQWmYzLWszRl9LWlV2c1lLYzdrX1lOeV8ySEM0ZzYzRFRUV0NtRXF0OEJEelI3bkJYc3JaNE5PM1pTT002eDFGOEI3dGlyTWJrVDFBVHp2REMyb1ZueGpLR2xFYkxKOFBPVmxvRjd4YllMckFsMGp6bU95ZWZnbldEeVd1WE5vdUhrYzY2cmZQQkhtYWt3U3d5OWpadjRHYTF3?oc=5",
+          "source": "한국무역협회-KITA.NET",
+          "published": "12-07 09:09",
+          "snippet": "잘나가던 K방산 '고비'…수주 급감·시총 약 100조원 감소 한국무역협회-KITA.NET Google 뉴스에서 헤드라인 및 의견 더보기"
+        },
+        {
+          "title": "집값 떨어지는데 전셋값은 들썩···내년 수도권 전세난 우려 - 시사저널e",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrVnJrbVRWYTNiWXVfTE9ndWxSYjg4elZSUG5wYjlxLXJWN2VIWlV3TU1vbkpvYXpzLXBpNTc4MDJ0NjYwSEZSOFRtQzN6QjhmalBrM05ESVNRaFNZSTJjbzdoQ29HYkE0OFFGNjVURVk5UdIBdkFVX3lxTE9samR5eTlfamQ3UmdreGhFODBSdXFwdVc3Z1ZHM2xsR2FCTXAyQncxNkIwdkZ6Vk5SYW9oZlBLNS0xbWtqcDVic0RGSlZ5eDc1b0U1Z0VwWl9mZEd0ZjRmRGxPcUt5WHpyeHpoSGd6T2lWUG5lTWc?oc=5",
+          "source": "시사저널e",
+          "published": "12-06 11:56",
+          "snippet": "집값 떨어지는데 전셋값은 들썩···내년 수도권 전세난 우려 시사저널e 5억 이하 30평대 전셋집, 서울에 도봉구만 남았다 조선일보 “전셋값 못버텨 서울 떠납니다”…경기권 핵심 벨트 ‘풍선효과’ 경고등 매일경제 서울 아파트값 하락 전환에도… 95주째 계속 오르는 전셋값 동아일보 서울 전세 3.4만건 내년 갱신 만료…세입자 부담 커진다 브릿지경제"
+        },
+        {
+          "title": "\"세법 전쟁 안 끝났다\" 세법 통과됐는데, 정해진 게 없다... 왜? - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00RThMaFdTSXNtZFlzT1AtaV96ZW8tNVFuODIwa2c5T1p1aVRmalI4TlNrLWNCZEZUR25nUndKbUtvVE1Dd28xVnF6dlpwYkZrNmhGcll3VjE2XzhSQmM0SXhIdU9TSlV5NHcw0gFwQVVfeXFMT0NkcGdvZHRSMmxKVjZfbUpwcmFSOWtpdGxMRE5Ra0JzQ1h3bzRNWjIzRXhBbVE5SWlBOG15YkZNS2V5Ujh3c3lOOFlHT1pXMHg1d2s2aDVsaEprQjI0bEhWUUVoU2trWFlzSmttRlBUNg?oc=5",
+          "source": "머니투데이",
+          "published": "12-07 05:00",
+          "snippet": "\"세법 전쟁 안 끝났다\" 세법 통과됐는데, 정해진 게 없다... 왜? 머니투데이 다주택자 양도세 완화…서울 아파트 '매물 잠김' 풀릴까 아이뉴스24 실거주 1주택 종부세 공제 14억, 비거주 12억…국회 본회의 통과 조세일보 \"12월 말 입금 vs 1월 초 입금, 하루 차이에 1만 1,000원 갈린다\" 국제뉴스 [뉴스 저격] 18억 한 채 실거주자는 종부세, 9억 두 채 갭투자 부부는 비과세? 조선일보"
+        },
+        {
+          "title": "서울 아파트 상승거래 5개월째 감소…강남 3구는 하락거래 더 많아 - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1razQwZGREM2g2S1dRVEt4TS1MeFRCSU9mNzV5WTUzUFBZZHhVanVkVEF2alBnRG84a2dlYnh4MEZvWnNkSXlzdjF3RTNXZFZ5OXIwTDFuQXBTdzA?oc=5",
+          "source": "뉴스1",
+          "published": "12-07 08:38",
+          "snippet": "서울 아파트 상승거래 5개월째 감소…강남 3구는 하락거래 더 많아 뉴스1"
+        }
+      ],
+      "반도체 수출 성장 전망": [
+        {
+          "title": "[경제 포커스] 반도체 수출 투톱 ‘성장률 전망’ 대만 13.2% vs 한국 3.9% - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHdKdnlpcUd1ZEV2VnpwbUVoRklWYUVmWlIyTEZGQWZXRXZFdkpiRGZ3UnFrMU53OGhXVG9nNTlVYVVBRDRUUTFKQ0Jjb3RJblZGRzZGSEpMcnowV3g0b1p0ajMxQXdDMVZOWE5ZNGJwRmhuZ1A5X195UVhTUkpscl8yLXlEQdIBmgFBVV95cUxOTUxfclU5aTcwYmdPNXhCSS1ycmNOc2tMcmFkZFI2cUNxNjU1OVFzbkxFekFDalJXRkhtSzhCOGl2Vkt3TjNScGxubmpIY3RfY1hEZV9vZkhldXlSdUVlclh1cHUtRDFvakFRN2tyRHZfdHZHUFZNTUFVVS1HdXBqenlUY1pSMUVHVHVaSXF1TnRtNHlIdm5JZVdn?oc=5",
+          "source": "Chosunbiz",
+          "published": "12-07 06:00",
+          "snippet": "[경제 포커스] 반도체 수출 투톱 ‘성장률 전망’ 대만 13.2% vs 한국 3.9% Chosunbiz 경제협력위원회 개회사하는 김준 위원장 뉴스핌 \"韓 메모리·설계에 대만 제조 결합\"…양국 경제계, AI 밸류체인 동맹 모색 아시아경제 [황병성 칼럼] 반도체의 빛과 그늘 철강금속신문 “K-AI 반도체 설계 역량에 대만 첨단 패키징 결합…더 큰 시너지 기대” 헤럴드경제 미주판"
+        },
+        {
+          "title": "무협 \"내년 수출 1조4천억달러…반도체·컴퓨터 30%대 증가\" - 한국무역협회-KITA.NET",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUzE0bkR0WlNLRHRVT1FNa0JzRklaSGluTV84Sy1kNl9WNEFfT3N6bzR4Z01HdzJqOXNRVjBiS1FEVkhSQi1UQ0pfejJPdWdVRGVsbG1zYnROTW80b2pLTnpiLUFicHQ0N3F5OHZYbjFmSU4yQk9IYlFjZ1BzOVVwZ0RITkZuZXdkN0xXWFlYUUFnd1FZb2RnbThrdlNuTzZTQkVsT3hRNmV0MFF0SVRJemF4TGVzNXZRMVlmMmRzcFFMelFwZVU5NmppR2Y2TGZvUzRWa05R?oc=5",
+          "source": "한국무역협회-KITA.NET",
+          "published": "12-07 08:29",
+          "snippet": "무협 \"내년 수출 1조4천억달러…반도체·컴퓨터 30%대 증가\" 한국무역협회-KITA.NET 무협 “내년 수출 1조4000억달러”…반도체·조선 웃고 정유·석화·철강 울고 에너지경제신문 10명 중 7명 \"슈퍼사이클, 늦어도 내년엔 끝\" 이데일리 [기고] 수출 1조달러 빛낸 숨은 주역, 한국 해운에 박수를 조선일보 자화전자 '4억불 수출의 탑' 충청매일"
+        },
+        {
+          "title": "한국경제연구원 \"우리 경제 내년 3.9% 성장…반도체 빼면 1.6%\" - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tLVd0OWxBT2dxVlJyMUM3NVEwb0M4NDRpT3JPbm1QMy1IWDlsQmpXaWZBUTh5RTJsZ2VkWlgtRHVBZ2tZMkJQaGNJZDVZdzJ3MWg0OTNTRlNDT2J1aUNHSGJmbTRaRVdSWU4wcHhaWXA?oc=5",
+          "source": "연합인포맥스",
+          "published": "12-07 10:00",
+          "snippet": "한국경제연구원 \"우리 경제 내년 3.9% 성장…반도체 빼면 1.6%\" 연합인포맥스 [사설] OECD \"인플레\" 경고하는데 또 추경 짜 현금 뿌리겠다니 조선일보 한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 빼면 1.6%\" 연합뉴스 한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다 매일경제 마켓 삼전닉스가 끌어올린 잠재성장률 2.4%…’고령화·AI 둔화’ 경고등 By FinancialPost Investing.com 한국어"
+        },
+        {
+          "title": "한국 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3bENueDRfRjZJVjVkMzdXMmxYcnRvN21EUk4xUk1lZ1l4STdmcml1QlFqRUsycTFYak0tRWRRNWdDTkt4VHJHSUl6TVZLUm83YU82S3JlMDhEdWs?oc=5",
+          "source": "KBS 뉴스",
+          "published": "12-06 10:46",
+          "snippet": "한국 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상 KBS 뉴스 韓 반도체 수출 20.7%, 베트남 등 아세안 3국과 인도로 IT조선 韓 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상 연합뉴스 FPT 그룹의 CEO는 회사의 실무 경험을 바탕으로 반도체 개발을 위한 세 가지 방향을 제시했습니다. Vietnam.vn 베트남 반도체 산업 매출, 올해 230억 달러 돌파 전망 VOV World"
+        },
+        {
+          "title": "[신윤우의 외환분석] 고용·반도체주·비트코인…나쁜 소식이 만들 소용돌이 - KB Think",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SNVpHcmlvMER4Ry1Cc2lLTU9QblJpd0JIX2VCaUhzOWEyZDVVTGRJc25ya2NGZDlpbmhWcWp3SmpucDhYWEZOVVk3aWxUTERzTE9SWlI1bnc2MzYycjU2UWtXeDh3bVZNdGJ3aEZLcFdxUQ?oc=5",
+          "source": "KB Think",
+          "published": "12-07 07:45",
+          "snippet": "[신윤우의 외환분석] 고용·반도체주·비트코인…나쁜 소식이 만들 소용돌이 KB Think Google 뉴스에서 헤드라인 및 의견 더보기"
+        },
+        {
+          "title": "스타트업의 단계별 수출기업화와 품목·시장 다변화 현황 및 시사점 - 한국무역협회-KITA.NET",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUU12WHVaaGl4TUc1SWlmOXExdmlCS05rVEw1Y29GVWxveE9PRG1yS1dYNUZIaUl5N0swUVNtNWVNN29YVnRabU5YdF8wUktsQ0dkOU41enBxOFdSQkVqb29rME5XVU9iQl9jeDhyQ0ZXS3VYN0d1SFZnRjZ2bWRqNDMyNVQxTzE2cHE3bXVnNFR4dnBrbUZocWZKLWl0Tjg3MjlmSmh0ei1tRGxxekVFdGRKV0hNMUV0Rjl1emRkb01TU2tEZERIbG5pTUZWSTBa?oc=5",
+          "source": "한국무역협회-KITA.NET",
+          "published": "12-07 08:58",
+          "snippet": "스타트업의 단계별 수출기업화와 품목·시장 다변화 현황 및 시사점 한국무역협회-KITA.NET"
+        }
+      ],
+      "AI 보안 및 해킹 우려": [
         {
           "title": "암호체계 무력화 우려 비트코인 급락…‘AI 사이버 혼란’ 경고 - KBS 뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IaGY5Z2V5NzVFSnc5TDljaHpiTHJkRmd4OFBsVUx0cGd3cXhwaHA0YzBGRlRCdUNlZE96dTFObEtnQjQ4cmlmTi10a2duZnQ4clpYUHNfTVJ6WVk?oc=5",
           "source": "KBS 뉴스",
           "published": "12-06 21:11",
-          "snippet": "암호체계 무력화 우려 비트코인 급락…‘AI 사이버 혼란’ 경고 KBS 뉴스 [씨줄날줄] AI發 암호 해독 공포 서울Pn 비트코인 한 달 새 반토막…AI·양자컴퓨터 공포에 4만달러 턱밑 [VISUAL] 매일경제 비트코인 6032만 원대 약보합, 암호체계 무력화에 따른 보안 우려 지속 비즈니스포스트 [사설] 비트코인 덮친 암호 쇼크… 새 ‘자물쇠’ 체계 서둘러야 한국일보"
+          "snippet": "암호체계 무력화 우려 비트코인 급락…‘AI 사이버 혼란’ 경고 KBS 뉴스 비트코인 흔든 ‘양자 공포’ 뭐길래…AI 암호 경고 사흘 만에 4만달러대로 경향신문 '양자컴' 공포에 비트코인 폭락…코인株 약세·보안株 급등 뉴시스 비트코인, 30% 급락→10% 반등 뒤 4만6천달러선 진정세 연합뉴스 암호화 보안 우려로 급락한 비트코인, 4만6,500달러대로 반등 Investing.com 한국어"
         },
         {
-          "title": "오픈AI·앤트로픽 “AI가 인터넷 암호체계 취약점 발견…내년 상반기까지 보안체계 전환” - 중앙일보",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15YXNoWTJqWE9qWlBDZkw0RXpWMVZ0QkxIWW5DQi1ncEh2SUFhcjhTVmJOQVZpUmRuVzR4R2g4dlZySm01MndEbm4zRmYteUVpYTBfOGpR?oc=5",
-          "source": "중앙일보",
-          "published": "12-06 13:00",
-          "snippet": "오픈AI·앤트로픽 “AI가 인터넷 암호체계 취약점 발견…내년 상반기까지 보안체계 전환” 중앙일보"
+          "title": "다이먼 \"방화범한테 소화기 사는 꼴\"…AI 보안 비용에 은행들 '부글' - 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN09JR1NjYXhKM1lXTUpIVkl6bEtDcTZQVFh1RDc0amJFYVFMOW5qWTRfLUpOQlo0TGtLS2kwemowUmlHZ1FUR25mMHBFRWdFYmRyR092SDhlQXhCWnFtOFRNUDg3c0U0WHIwRHQ1Sjh1enBwUExQX1Bhd3Y1SGU2ZQ?oc=5",
+          "source": "이데일리",
+          "published": "12-07 08:20",
+          "snippet": "다이먼 \"방화범한테 소화기 사는 꼴\"…AI 보안 비용에 은행들 '부글' 이데일리 Google 뉴스에서 헤드라인 및 의견 더보기"
         },
         {
-          "title": "오픈AI·앤트로픽 “인터넷암호 취약점 발견 …내년 상반기 체계 전환” - 전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hRF95YTl2X0pHZlhDMS1fN0FFS0MycURsSWl0ZUV2R0NvVHpSZUZPM0hBbDNmYmlsNzV1d0xRNXFLVXRZd0JXd2FrbUR6Zw?oc=5",
-          "source": "전자신문",
-          "published": "12-06 11:00",
-          "snippet": "오픈AI·앤트로픽 “인터넷암호 취약점 발견 …내년 상반기 체계 전환” 전자신문"
+          "title": "AI 악용 무력화하는 '보안 문지기'…KAIST, 위조방지 기술 개발 - 사이언스타임즈",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVGl5WFZzMmhkMG43N2ZUbjUwVkRNNTNKT2hCR0h6SktXSDJEWHJwSVdPckdpV3VYTlF4OFVaeFRhSXNqbGd0NnluQWp6Wl9PdHVkOHFsQTZmYmEtMHBtUkwwc01qR2k0TlNJb2JjVnVkbWl1dDFmZmdmSDJwZHFla1FGYU4xd0ZHOWR4a3EwUQ?oc=5",
+          "source": "사이언스타임즈",
+          "published": "12-07 07:01",
+          "snippet": "AI 악용 무력화하는 '보안 문지기'…KAIST, 위조방지 기술 개발 사이언스타임즈 KAIST, AI 속이는 보안 지문 구현...AI 복제 정확도 '10% 미만' 전자신문 KAIST, AI도 속이는 ‘숨은 지문’ 개발 금강일보 S급 짝퉁도 가려낼 숨은 지문…명품에 열 가하면 ‘스윽’ 한겨레 [신소재 신기술(241)] 액체금속이 만드는 '열 지문'⋯AI도 복제하기 어려운 보안 기술 개발 포커스온경제"
         },
         {
-          "title": "오픈AI·앤트로픽, 인터넷 암호체계 취약점 발견…양자내성암호 전환 속도 - 뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VLThydkZNM3lPOGhZUjhCejd2dFV3Uk00VTJENGowY0Z1bDJBcDVYSGJQbmY3a3ZqN0k5UTlXejd5dUtIUjdYRS1IdHkwQllvanFyMmNKaWEydkxGTWtTMUEyVTVmcWFF?oc=5",
-          "source": "뉴스1",
-          "published": "12-06 16:58",
-          "snippet": "오픈AI·앤트로픽, 인터넷 암호체계 취약점 발견…양자내성암호 전환 속도 뉴스1"
+          "title": "“코스피, AI 수익성 우려 속 변동성 확대…美 FOMC·CPI 주목” - 뉴스투데이",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PajdKdDZUb29abW5UbTVubzhTUlFLaTZvZDlnbmo0ZHZMbzhUbXhmdGpBaXRlVWRGM1hlREhQUzJNWHFkc0FZdWZMamROeFo3Y1RtQk1FT18xOXF5T0E?oc=5",
+          "source": "뉴스투데이",
+          "published": "12-07 09:18",
+          "snippet": "“코스피, AI 수익성 우려 속 변동성 확대…美 FOMC·CPI 주목” 뉴스투데이"
         },
         {
-          "title": "[사설] AI가 몰고 온 암호체계 위기신호, 조기 대응해야 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UZk1IVWk3TTU1T1VZRVdwLVY1eEtJR3d6R1NqWVlsVzZsOG9kc0k5TGlEUjVGdGdwaVA3c3ZfWlZ1R2RMSGV3VUNjRGNjVHpjNWxIYXlPV0ZjX2N6MFVCUzdqbkZHLUxENGc?oc=5",
-          "source": "한겨레",
-          "published": "12-06 18:22",
-          "snippet": "[사설] AI가 몰고 온 암호체계 위기신호, 조기 대응해야 한겨레"
-        }
-      ],
-      "미국 주식 개인 투자 급증": [
-        {
-          "title": "‘미국 주식·채권’ 개인 투자 급증…“반기 최대” - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Wd3ZxT0tGVnRJY3o5Wmc1SWNMVGE0M0NDNzVPRllBLXhnVnRHQnZ5N2hrei12Vm5wc0V0dmlmZUtYX1hnY2hOS2JpQ0lKRlhPVkRrTTRqUDdmeHc?oc=5",
-          "source": "KBS 뉴스",
-          "published": "12-06 19:06",
-          "snippet": "‘미국 주식·채권’ 개인 투자 급증…“반기 최대” KBS 뉴스 하반기 美 자산에 33조원 베팅한 개미…나스닥 23시간 거래 시대 개막 마켓인 고점 대비 '30% 뚝' 엔비디아 1조 넘게 사들인 서학개미…청문회 후 변동성은 예측 불가 전자신문 개인투자자, 하반기 美 '주식+채권' 역대 최대 33조원 매수 매일경제 마켓 국장에 지친 개미들 하반기 美 주식·채권 역대 최대 순매수 조선일보"
-        },
-        {
-          "title": "급락에 코스피 판 개미들, 미국 주식·채권 '역대 최대 매수' - 위키리크스한국",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SRzR4TzJGSWh3S255Rk9UeUZoZ0xzeHg2SFc5dVpFWEJhQXljTmN3YWNRdS1jMHljUDdvU3NSUW12bDBRcXpsZHZSOHVzV0pvc1lrT2dyczRCZTdRZXRlRnF0SWNHZEFHUlBnT083RGg?oc=5",
-          "source": "위키리크스한국",
-          "published": "12-06 18:02",
-          "snippet": "급락에 코스피 판 개미들, 미국 주식·채권 '역대 최대 매수' 위키리크스한국"
-        },
-        {
-          "title": "미국 주식 하세요? 이제 GMC 앱을 켜세요 - 중앙일보",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mQW5QOFU0eTFhcXhHMDdXOXlrUWJNTVlKc3ctdXQ4bGZudnpMQWRLY2RwSmVaWGZ5VFdVWjU3anhyQWMxajRfbXpXRVhRTmwtWnNaNllR?oc=5",
-          "source": "중앙일보",
-          "published": "12-07 00:04",
-          "snippet": "미국 주식 하세요? 이제 GMC 앱을 켜세요 중앙일보"
-        },
-        {
-          "title": "나스닥 23시간거래 개시…개인, 7~11월 미 주식·채권 33조원 순매수 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTQnUwengtQVBJYlc2Sk1MME5HVEdBR2c2TUw4dGt5N2NjZmNacWVIaDRuNkxjTzF6S20tai1zd2tqTFRrY1h3NE8tZnZyR3R0YzA4VUMzcUQ2cEYxYXhQdFpXakpSckE?oc=5",
-          "source": "한겨레",
-          "published": "12-06 14:40",
-          "snippet": "나스닥 23시간거래 개시…개인, 7~11월 미 주식·채권 33조원 순매수 한겨레"
-        },
-        {
-          "title": "서학개미 낮에도 미국 주식 산다 - 매일일보",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kNUI4Zm01cXNLblNQRjJ2LVk3UGplNnhQbGtoTk9wLThVTVNlNXVFRVIzNUdxMzh0UnNHSUdnMlpFNXRvaHJlMWZObGhYVmxpQ25XMndlT1plUlp6c25qT2RYeVg?oc=5",
-          "source": "매일일보",
-          "published": "12-06 10:00",
-          "snippet": "서학개미 낮에도 미국 주식 산다 매일일보"
-        },
-        {
-          "title": "[기획] “낮에도 미국 주식 거래”...국내 증권사, 미국 주간거래 경쟁 가속 - 매일일보",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PU2JMblZ2Yl9yV3I1MXNKZ3dVNkJxbEQtRFV0ZHY4eVczN1RnQ3pHZFJPYm5Sei0yZXM3ZVFCV1l5MjdURV93RXVXN2VlY2V5LUNLYWJULXBCek5zcGRZcldnVHA?oc=5",
-          "source": "매일일보",
-          "published": "12-06 10:00",
-          "snippet": "[기획] “낮에도 미국 주식 거래”...국내 증권사, 미국 주간거래 경쟁 가속 매일일보"
-        }
-      ],
-      "엔비디아 악재 코스피": [
-        {
-          "title": "[주간증시전망] 엔비디아 악재, 외국인 매도 전환···코스피 5200선 지켜낼까 - 서울파이낸스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lREdIa0lXQ3VwckRMWXQtX3VoRUdhQTFrN1phMVdvT2xpaWJPMXpWMUhCUmRCUTlQalhsMGNsU1k1SWNZazEzMkJDTEt3T0dXZG1vTm9OdmVCNGYzSmo2dUhBQm1TMWJEMHc?oc=5",
-          "source": "서울파이낸스",
-          "published": "12-06 20:00",
-          "snippet": "[주간증시전망] 엔비디아 악재, 외국인 매도 전환···코스피 5200선 지켜낼까 서울파이낸스"
-        },
-        {
-          "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84dmVuaW9EdzhKWDdLcV9VbmN4aTZDcVhHS0gwZGxKSWQ2Wkhmaks5eDRYUHFqVktEYnZVX3NlUWtQTnVPN04zbWNQa25kQ3RmZEw4b0JDZl9KNTDSAWBBVV95cUxQeHk2bkg3bVdsMmItOEcxOENVQkkwVW5ORGg3N2w1SVhmVWFEZ1RGdkFBV29ZbUdTaFVxM1Rnb2NWcHc5VS1BX1kxcEZrN1JEQTBEWTZpeExfQ0RCZzFhLVY?oc=5",
-          "source": "연합뉴스",
-          "published": "12-06 06:00",
-          "snippet": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는 연합뉴스"
-        },
-        {
-          "title": "엔비디아·오픈AI 겹악재에 비명…나스닥 2.37% 급락[뉴욕마감] - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JRHdLUUx1WURNVGRZVTNKZTZUVXNjREwxaU9jUjFuRkxFcWp0QzhLa0xSWXlIQl9LQVlXdEFNek1JcjlWN2FyUlVMaFp6clV3SEhRRURTZlF5X2l5YjBydzZ0ZVZJbjE10gFuQVVfeXFMTUxyNExSOWhhaERKTjZPNF9zeXhPU3RlYTd4RE9xWnNsRm0wcE5vbGZOZVhBenRRajNuWUpaSzUySUdtanMxTnQwQnhWUElLekJnV2l3a0RGM2x3UDZEd1FFQ1J6ampDeGZGeGZjc1E?oc=5",
-          "source": "머니투데이",
-          "published": "12-06 10:07",
-          "snippet": "엔비디아·오픈AI 겹악재에 비명…나스닥 2.37% 급락[뉴욕마감] 머니투데이"
-        },
-        {
-          "title": "[증시 예보] 외국인 귀환에 살아났던 코스피…AI 악재·美 FOMC 주목해야 - 헤럴드경제",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JNXB3REZKaDd0eDgwNnpPRlVTY0cyRExLeExldDdReVBhSXRFZExaQkJvTGhVQVBEMzQwSkZib29CZVpTWGM1TnNWb2tZWWJmVDJ1VGVzVQ?oc=5",
-          "source": "헤럴드경제",
-          "published": "12-06 18:40",
-          "snippet": "[증시 예보] 외국인 귀환에 살아났던 코스피…AI 악재·美 FOMC 주목해야 헤럴드경제"
-        },
-        {
-          "title": "엔비디아, 20년만에 분기보고서 제출 연기…젠슨 황 스캔들 영향 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0hnbjJxcVpkNmUxbEVmUlpPNWhTOHVjNDROZUZybnREOFpBNGVhajNPZWY5d01od3ROSUR0S1lmUVd3RnhzOXdoQkxRb01VQ0hic0JRRVk3UXRtNWcyb1h3R0dtUUF4SU4xc3hrN1ZiZXRsSTczRFVuMzc3OUJVYjFmYw?oc=5",
+          "title": "美 CIA·FBI 이어 농무부까지 뚫렸다…中 연계 해커, 방어용 AI 악용 정황 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUjNyU05zN3NzMlRZdFF3azZWc1BPc3l4ZUxKeUk4T1dnOU44d0diZE9mY3FPeU0ya3QtdU8xWVBqRVNCOFRSWFJ5Ulh1Q25RbDJtZUNxQ2NCdWxIXzA3MmVLX3M4aFVTRWVxa1NjS2xQVDVuVndGRXhFQXp3Tm03aUhxQkw0MDE3R0liUjVFVkdybWpCNlRWN3FCVzNKUQ?oc=5",
           "source": "조선일보",
-          "published": "12-06 13:39",
-          "snippet": "엔비디아, 20년만에 분기보고서 제출 연기…젠슨 황 스캔들 영향 조선일보 엔비디아, 분기 보고서 제출 연기…\"보고 체계 중대한 결함\" 연합인포맥스 Nvidia, Megaspeed 거래 관련 재무제표 재작성 가능성 Investing.com 한국어 젠슨 황 불륜 캐다 ‘내부통제 구멍’…엔비디아, 20년 만에 분기보고서 지각 동아일보 엔비디아, 대만발 AI 반도체 공급망 재조사…중국 우회 수출 의혹에 공시 지연 제민일보"
+          "published": "12-06 07:47",
+          "snippet": "美 CIA·FBI 이어 농무부까지 뚫렸다…中 연계 해커, 방어용 AI 악용 정황 조선일보 美, AI 해킹에 AI로 맞선다…민관 공동 방어체계 구축 전자신문 “CIA·FBI 해킹 그 뒤엔 중국” 서울경제 AI 활용한 미국 정부망 사이버 공격에 보안 우려 확산 Investing.com 한국어 FBI, AI 공격 막으려면 방어도 자동화하라…IP 102개·수칙 6가지 공유 위키트리"
         },
         {
-          "title": "5000선 유지할까? 코스피 심층 진단 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQkxhbGZTb2FKZTQxbEw2NmRQeWdhdEpVaF9BcEF2aVVjM2xzMVlYcndqalB0Q3dkaDlmZGNIb25GamNlcjRhSV9kVWpJWmUyYVBDUzBYc3lWTjVqWnYtZHB3TDN0ZC1UY2VEbUFvb0w2STlscU45aHRWSlp4NUhDYQ?oc=5",
-          "source": "조선일보",
-          "published": "12-07 00:36",
-          "snippet": "5000선 유지할까? 코스피 심층 진단 조선일보"
-        }
-      ],
-      "나스닥 23시간 거래 개시": [
-        {
-          "title": "나스닥 23시간거래 개시…개인, 7~11월 미 주식·채권 33조원 순매수 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTQnUwengtQVBJYlc2Sk1MME5HVEdBR2c2TUw4dGt5N2NjZmNacWVIaDRuNkxjTzF6S20tai1zd2tqTFRrY1h3NE8tZnZyR3R0YzA4VUMzcUQ2cEYxYXhQdFpXakpSckE?oc=5",
-          "source": "한겨레",
-          "published": "12-06 14:40",
-          "snippet": "나스닥 23시간거래 개시…개인, 7~11월 미 주식·채권 33조원 순매수 한겨레"
-        },
-        {
-          "title": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKNU43YU5XR3RiOVBHaUdfa2VWX3ExNjdUY1M0Tzc4OVo3enlqUHNQclduLVpkM2lQdldhNVFac1ZFVnhnTFhlOHpvTW1nTlNLQjl4V3MxM012MzTSAWBBVV95cUxNU0FCanZCMTc0bFZQUWxYaVdyb0RTaHVwS3lVSURMcU9mMzlrYnp6N3Vqb2oyTm5JbDRvTzJ4a2FsZVZXdmNYcnlxX0VYbGpqNTV4bVNETUFkNVlyZGZLano?oc=5",
+          "title": "NHN클라우드 광주 데이터센터 해킹…\"개인정보 유출은 미확인\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fY3d1bUdHLUd1Qm5mMmprSm5NbmszM0JWR0lIMHlQTUI4TGhxRmRsZXo1a0tYaGo2YVRnbG1HMnhSM0ZwNHQ0OVItMkhua1dXNmhJeFdoZFprTm_SAWBBVV95cUxOSml2Yjl2N0s4NnVGZmdWblludm93VjVKelVlUTVhbGw1SkxtbVl4RmpvMDNpOWVHMUVJeFpRWXNrNG1RVmNYQkpjMEcyRkZncjdqVDlQdFRqeXhucEJ1T2U?oc=5",
           "source": "연합뉴스",
-          "published": "12-06 06:25",
-          "snippet": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은 연합뉴스"
-        },
-        {
-          "title": "이번주부터 ‘나스닥 23시간 거래’ 개시…서학개미 편의성 증진으로 자금이탈 가능성도 - 자유일보",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHaS1KNXUzM0dHdFczX1NkS1kwczFkM0g2am5mZDYtcFU4eTNQZVRsaWQySnVDRTBlTGd2NHltYUpvb01GUmozU3pjcmFvdjBqZ0pWRmY4ZjdpQ3REelQ1Qk0yeU84YUlrcy1j0gFvQVVfeXFMTW9LMlctN1lqalp2S0NEa0N1NGlOdkhTYmpHYnd4cWVBSUF0bzFuQVpuR19iRklCdmF6bVFSZkZtZkdoRVQ4RThreWNhMmdKemViR2M4NnpNS3VhVkFnUXlMa0lSMVZ5Vi1SQ0EzQlhj?oc=5",
-          "source": "자유일보",
-          "published": "12-06 16:40",
-          "snippet": "이번주부터 ‘나스닥 23시간 거래’ 개시…서학개미 편의성 증진으로 자금이탈 가능성도 자유일보"
-        },
-        {
-          "title": "이번 주 FOMC 주목...나스닥 23시간 거래 영향은? - YTN",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HTzRubGNKNkVQbmdhX0dSMzFWbTQ0NGhmcl95N21rZEE4ZEFsQ1ppUy0yYThWWHJPcGNCWU9iTUJweWJGNU5TV1dhN002VnMxQURPUmF5bDRRQzZLQlRUaktnR1dIeUpmWnNMMXhscw?oc=5",
-          "source": "YTN",
-          "published": "12-06 23:04",
-          "snippet": "이번 주 FOMC 주목...나스닥 23시간 거래 영향은? YTN"
-        },
-        {
-          "title": "7일 `나스닥 23시간 거래` 시대 개막…서학개미 영향은 - 매일신문",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uajBxcEVsSmtMY0NYSlNoWVhVR0NOa2RrUHBULXU3dlNEVWRyb1FldjFkeG9GQnRha0hkYXZpNS02SzM1Mkc4VWdXaFFPV0dPX3JHcVBOdWI5ZENROEZSYzN3?oc=5",
-          "source": "매일신문",
-          "published": "12-06 18:38",
-          "snippet": "7일 `나스닥 23시간 거래` 시대 개막…서학개미 영향은 매일신문"
-        },
-        {
-          "title": "서학개미, 美 주식·채권 33조원 역대 최대…나스닥은 23시간 거래 시대 - https://www.moneystorm.kr/",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaYVJwNWp1SG9iOUtYNU5mTnFiQjRCdXRHZDA0cEtyVmZzV3h6MTBxZ0l1bjFXV21zT2FvRGdPQndUMThHUmctSzJ4VGNyOFVWVV9UdEhod3BZQ0QyU2J6Vm1CbER5QUFTbWc?oc=5",
-          "source": "https://www.moneystorm.kr/",
-          "published": "12-06 10:11",
-          "snippet": "서학개미, 美 주식·채권 33조원 역대 최대…나스닥은 23시간 거래 시대 https://www.moneystorm.kr/"
+          "published": "12-07 08:05",
+          "snippet": "NHN클라우드 광주 데이터센터 해킹…\"개인정보 유출은 미확인\" 연합뉴스 단독 NHN 클라우드 해킹 피해...\"전남광주 데이터센터 침입\" YTN [속보]전남광주 국가 AI 데이터센터 해킹 사실 확인…당국 현황 파악 중 남도일보 NHN 계열사 잇따른 해킹…이번엔 클라우드 데이터센터 뚫렸다 경기일보 NHN클라우드, 국가 AIDC 첫 해킹 사고 … “현재까지 개인정보 유출 無” 뉴데일리 경제"
         }
       ],
-      "미 연준 추가 긴축 전망": [
+      "미국 주식 23시간 거래": [
         {
-          "title": "미 연준 추가 긴축 전망…내년 3월까지 3차례 금리 인상 관측도 - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oQ3h3Mll6dFhyODhrdjI5UnBUOVRZU3Z5QXJQeXA1RU1XYjM1Y2Z2c2hVVUNzM25ReFdLNzhZeWpLV1ZlSDdxREo5MDd1V2Jqd01YU2hGWUFYLUtwejFsam5ncE4yQQ?oc=5",
-          "source": "KBS 뉴스",
-          "published": "12-06 05:37",
-          "snippet": "미 연준 추가 긴축 전망…내년 3월까지 3차례 금리 인상 관측도 KBS 뉴스"
+          "title": "iM증권, 미국 주식 거래시간 23시간으로 확대…실시간 시세 무료 제공 - 브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rcjVDWDU0RHhCX25MUHpEczh0Q0ptQVVSdk83ZVEzSW1TUFhnb2hfRzRCN0cxN0VZODhDUnI3OWU0S2g5dFVHSmthTzNCNlFfZDRGV0VRcmliUQ?oc=5",
+          "source": "브릿지경제",
+          "published": "12-07 09:10",
+          "snippet": "iM증권, 미국 주식 거래시간 23시간으로 확대…실시간 시세 무료 제공 브릿지경제"
         },
         {
-          "title": "미국 연준 추가 긴축 전망‥내년 3월까지 3차례 인상 관측도 - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fc3ZYbnJ4cGIza1F3RHkzX1M4a1N4WnFSOGdQWEF0SkY0Q0FMQUM4Z3RiYjlqYnRVZGo5R2VYUGc0S3IzOW9rT0FScE1vTE85WTR2TUh2NnFvOEZRTU9HaUgzRl9ZdmotaW9XOFJBZDlLZndV0gF0QVVfeXFMTnJaYldSZnhuRXp2UnNQVk5LLTJHS0lzRjExSjYzMVU3RG0ya21NSlIzZ1VidHBsMlQ1SmpKenlta0szN3lVM2k5bWpybFhxMVdwaXBhb1dxdXVuM09rYUl4WklHVGxpbFdkR1A4TTN1NmxpNVQ?oc=5",
-          "source": "MBC 뉴스",
-          "published": "12-06 06:21",
-          "snippet": "미국 연준 추가 긴축 전망‥내년 3월까지 3차례 인상 관측도 MBC 뉴스"
-        },
-        {
-          "title": "美 연준 추가 긴축 전망…3차례 추가 인상 관측도 - 연합뉴스 한민족센터",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nb2xjekpmN003WEllVFJXZS1hUzU5bkdCd2piSjYzZ1R6LVN4MnlMck9ncGtxMVVTZFlPQjRUSWFvWXRReGVmU1RLTjQtTmZjUVZ4UVBMT3JfcWNYRkUwaUlkbDlkamNUNzZOcEUwZGFXZGRp?oc=5",
-          "source": "연합뉴스 한민족센터",
-          "published": "12-06 08:45",
-          "snippet": "美 연준 추가 긴축 전망…3차례 추가 인상 관측도 연합뉴스 한민족센터"
-        },
-        {
-          "title": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RNEtmTlVnT3I3a2JhLU5xUE4tRjBzT3JhWE9td05LejQxRTBFRTJZR1RONUlUNUw4S25QczVMUEJ6M3p3TnVmeHJCTHlhdndrdHJVRkloY3p0akZPdEtOSUxveXh3MnM?oc=5",
-          "source": "연합뉴스TV",
-          "published": "12-06 03:14",
-          "snippet": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도 연합뉴스TV"
-        },
-        {
-          "title": "미 연준 '빅스텝'?…한은 긴축 시계 빨라질까 - 비즈워치",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUUGhrYnJIMXI5ZUJjamtyLXBieWVLTmZfZjdWN2dZMVZGYnM4cHNSYzNOOXc3YUtLQ2ZaT3hDRFJSZG9hUGRKOHhibUFBbXQ1Tlk5bi1YUU1ySXF5NXhWdkRqR2hwWlp5aHFj?oc=5",
-          "source": "비즈워치",
-          "published": "12-06 11:00",
-          "snippet": "미 연준 '빅스텝'?…한은 긴축 시계 빨라질까 비즈워치"
-        },
-        {
-          "title": "美 연준, 이번 주 금리 인상 유력…고용 충격에 내년 긴축 경로 안갯속 - 뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4waENET1JjcEZLajVjTmRyN1lZc19Qdzd2V3VYVXpMdjZIdVhnay1nWVlLdHF1bU9pcWtTNjZLWWhlVzd5RllqRHBqZkRtdUlmU09zZWhXaDFZRGtTV1hPVmdCeG5EQmc?oc=5",
-          "source": "뉴스1",
-          "published": "12-06 09:49",
-          "snippet": "美 연준, 이번 주 금리 인상 유력…고용 충격에 내년 긴축 경로 안갯속 뉴스1"
-        }
-      ],
-      "12월 FOMC 회의 주목": [
-        {
-          "title": "[채권-주간] AI 투심에 출렁인 채권시장…FOMC·국고채 장기물 비중 주목 - KB Think",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ad3dBQUtfRWoxTnVSZUptZDB6elVIVk9UWDQ0WXNDRlA3dzRiNmdySEpqY21IeHNuVVB1RjF3QlBUZ1JQWmxackNRWDVWOXl3bDFaRzM4LUpHTmxwS0ZMc3I4NTJoaEh2ZmxaSy1sM1pEUQ?oc=5",
+          "title": "美주식 23시간 거래…매매 편해졌지만, 투자자 호가관리 숙제로 - KB Think",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MTUNiay01eTZyb01qOGFKMlpuWUdIOVdRZ0ZmU3RQb1RvN1VCelV4Z1VvQnVwMTV3QXlsYlIzR256X0E2M1dVbW9UaXdhdkwzUTRPTzBzM3VKeEhfc2VFOHFMa3dDNnZRV0dJdjZ0bVc3dw?oc=5",
           "source": "KB Think",
-          "published": "12-06 13:00",
-          "snippet": "[채권-주간] AI 투심에 출렁인 채권시장…FOMC·국고채 장기물 비중 주목 KB Think Google 뉴스에서 헤드라인 및 의견 더보기"
+          "published": "12-07 09:47",
+          "snippet": "美주식 23시간 거래…매매 편해졌지만, 투자자 호가관리 숙제로 KB Think 뉴욕증시 23시간 거래에 亞증시 긴장…6000조원 투자자금 쟁탈전 뉴스1 월가, 美증시 23시간 거래에 일단 '회의적' 시각 연합뉴스 美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥 조선일보"
         },
         {
-          "title": "이번 주 FOMC 주목...나스닥 23시간 거래 영향은? - YTN",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HTzRubGNKNkVQbmdhX0dSMzFWbTQ0NGhmcl95N21rZEE4ZEFsQ1ppUy0yYThWWHJPcGNCWU9iTUJweWJGNU5TV1dhN002VnMxQURPUmF5bDRRQzZLQlRUaktnR1dIeUpmWnNMMXhscw?oc=5",
+          "title": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSnQzX2dSS0RQU2MwOTJaY2lTSUdYODZyVS1vRTVScUZPY0Y5dlZTM3Q0M0hic2d1ZUVNYloxSFA3ZnZqdW83OGxtZ1psMjdmM2lmZmFkMHZGLWtZ?oc=5",
+          "source": "뉴스핌",
+          "published": "12-07 00:04",
+          "snippet": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등 뉴스핌"
+        },
+        {
+          "title": "오늘부터 미국 주식 '24시간 거래'…서학개미 투자 환경 바뀐다 - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUVdqZDJrRWl5TlJOUW5JMGM5RlpaN09jeUVjQkhjSEoyeFBGUzI1X0sxU2pCVmZtX1h2ZTFFSDg4clBwVTU0b3VCN3ZibnBhTmRaQ0dZZG5zbllPMHlRTm5HUEtpWldtWER6aG9lYUZJMWJENGpQTG9yYS02ZWVfczJGOFI?oc=5",
+          "source": "글로벌이코노믹",
+          "published": "12-07 10:07",
+          "snippet": "오늘부터 미국 주식 '24시간 거래'…서학개미 투자 환경 바뀐다 글로벌이코노믹"
+        },
+        {
+          "title": "오늘부터 미국 증시 하루 23시간 거래…서학개미 뭐가 달라지나 - 더스쿠프",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rRmY2SmNIcjhRaVdGY3dqd0MzZFB6WmsxZ0J6SDd1VWpoeGJYa00ya2FNMkN5ZWlaNjVTVnFQU3BVbFBDN3Z2R0J4cUFGb21TaU9lOERiR3E0LTBUSTl2YXRJeG9aNk5Eb1FISVF3?oc=5",
+          "source": "더스쿠프",
+          "published": "12-07 04:45",
+          "snippet": "오늘부터 미국 증시 하루 23시간 거래…서학개미 뭐가 달라지나 더스쿠프"
+        },
+        {
+          "title": "미국 주식, 이제 낮에도 산다...투자자 유·불리는? [앵커리포트] - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WM1BmRmE0M1FqSHBUQlNVOGpDaHFtTFd5SVd2TWJuOVZFVXZ5bzRKWUxKNm95WnRYSjFadEpKNnFmLVZSZ3AtWExwYjNOeFgxNHhLQ3l2TnpjcmhiSXc?oc=5",
           "source": "YTN",
-          "published": "12-06 23:04",
-          "snippet": "이번 주 FOMC 주목...나스닥 23시간 거래 영향은? YTN"
+          "published": "12-07 09:46",
+          "snippet": "미국 주식, 이제 낮에도 산다...투자자 유·불리는? [앵커리포트] YTN"
+        }
+      ],
+      "트럼프 연준 금리 압박": [
+        {
+          "title": "\"금리 대폭 내려라\"…트럼프, FOMC 앞두고 또 연준 압박 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xM2dtQWM2cDU3MzlzU3ZLQzRUNDZhalprWklnOXQ0S21BMnVGcThtVTZLT0ZIYjJUb0FlZHJGaVlsQWt4dGtaanhSNEN0ZTRnbFZMZU9CdTdhcHRnT1o2VVo2QUgtSTlr0gFuQVVfeXFMT1BsNllDazJuQlpzUC0wTWpaSGI0dDIxTjZpaUpEZUxVdk83WWd4WXN0R2RxZ0FMSzVkaWZtT1hQU25EX1lNNkc2aDBaU1dlUTJhY0QwSEpVZklETnpxTjlPQWk0Y0t3OXZENVZrMUE?oc=5",
+          "source": "머니투데이",
+          "published": "12-07 08:13",
+          "snippet": "\"금리 대폭 내려라\"…트럼프, FOMC 앞두고 또 연준 압박 머니투데이"
         },
         {
-          "title": "[주말브리핑] FOMC 회의, CPI 등 연말 장세를 결정지을 핵심이벤트 대기중 - 네이버 프리미엄콘텐츠",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNajg5ejRmc2RpZFlCUXBLYjc3cFFXQ0d5ZTNOM3UxeUFSS2tUS2J5ZExmS2N4ckJYanVmWEl3V3ZtM2Nud3pvVWNsLXc1ZnppNzNMYlFMbG94S1ItQXpyeTB5MmRuazNkci0zT3lrcWQtMDMtenJSalVGT1ItQk5VeFBLUksxREN1cnc?oc=5",
-          "source": "네이버 프리미엄콘텐츠",
-          "published": "12-06 20:19",
-          "snippet": "[주말브리핑] FOMC 회의, CPI 등 연말 장세를 결정지을 핵심이벤트 대기중 네이버 프리미엄콘텐츠"
+          "title": "트럼프 \"금리 대폭 내려야\"…인상 전망 속 연준 압박 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SS3pqZnh3X3d6LWMxUjhKSW9oMWxJSF94SmtILXpSZ2ZQcGl6Z092aWpEVDBGR1E0YXRaSEM1VHFzeklNd3ZDYnN1UXk5eDNwT1ByMjZqN19yZw?oc=5",
+          "source": "한국경제",
+          "published": "12-07 06:34",
+          "snippet": "트럼프 \"금리 대폭 내려야\"…인상 전망 속 연준 압박 한국경제"
         },
         {
-          "title": "[뉴욕증시-주간전망] 산타랠리 '분수령'···FOMC 점도표·브로드컴 실적 '주목' - 서울파이낸스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zSTV4clJkSTVTWTYxbGZkdndvSGxPaW5VaW5CMHR1UnlJcmVtUmpaVkdaUkZNbFhzYXhCdUduaEk0WkV0S2FoQml2aVY3d1JtT1NVdHlhTDY1ejFaLXBLckFvc3pzT0FMWmc?oc=5",
-          "source": "서울파이낸스",
-          "published": "12-06 19:43",
-          "snippet": "[뉴욕증시-주간전망] 산타랠리 '분수령'···FOMC 점도표·브로드컴 실적 '주목' 서울파이낸스"
+          "title": "트럼프 \"금리 대폭 인하 필요\"…인상 전망 속 연준 압박 - 뉴스토마토",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50NUNNOUNPaEU0TV92TnF2R1ozVVZTOHRWLXd4bkVuYm1iVU9IMFFiNE9ZdU5CVE5RVE83SFhncUpVcGppbWlDaFhUcU8tNXRPMU1YVjc2MjNUalB1VU5hRg?oc=5",
+          "source": "뉴스토마토",
+          "published": "12-07 07:14",
+          "snippet": "트럼프 \"금리 대폭 인하 필요\"…인상 전망 속 연준 압박 뉴스토마토"
         },
         {
-          "title": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목 - YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95d3J4dl9PaUhORldVeUNlZ0NDTVZhMXJFTTR2LUxOeVh5RVI0TkpVbjJqTUdoQ1NKQVNvMHdDb3JjT05BUWxuNmwyTTFVdW93T0dDaGdlMHh3TFQtTkE?oc=5",
-          "source": "YTN",
-          "published": "12-06 14:18",
-          "snippet": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목 YTN"
+          "title": "트럼프, FOMC 앞두고 연준에 '대폭 금리 인하' 압박 - 더팩트",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UY1hqR1F0Q2tmdUZpUEZIQ0I5b0I4SE1XZl9xbmdvcXpoNXU4LXNIUGViWm9UektCanBtTktYZFhVckdXTGRUZS00ZkZoZmJzSnRROG4yRdIBUkFVX3lxTE13bnNLclJsNWZ4S2ktWFIyazc2Q1ZfdkNKc1pTaXRSSjZNSVdORU43RmVSb2JfVmFQWEJyVUppWVNJLWZ6NnVIMm0zWlh4MWRBX3c?oc=5",
+          "source": "더팩트",
+          "published": "12-07 10:11",
+          "snippet": "트럼프, FOMC 앞두고 연준에 '대폭 금리 인하' 압박 더팩트"
         },
         {
-          "title": "[주간 증시 전망] 12월 FOMC 앞둔 증시…내년 금리 경로에 쏠린 눈 - 뉴스웍스",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDdzIteE44MTloQUFMME5OTDFQMmhNSTAxcXFjMUd2NFVReFliM0lfTzBqY3c3cjFuT1R0b2txR0htTTFNYUJCRnZab2p6NEFQeHB1d09LcTYyWHNCY1RGWjlYVWx2ME4xQWRkM3dmTdIBc0FVX3lxTE1LQno2QzRGa1BrU05GS1hLbnRtbnVLLWNPbnl3RFMtcXhqaU1IRndVeW90TmtMd3NhemNxR3VnTmtfaGhWaVRCWjh3amE4eG12Q0x1ZTZSRGt5YjJ4NjRSd01uN3Fna2tKbENpMGVUc0dNMDQ?oc=5",
-          "source": "뉴스웍스",
-          "published": "12-06 14:00",
-          "snippet": "[주간 증시 전망] 12월 FOMC 앞둔 증시…내년 금리 경로에 쏠린 눈 뉴스웍스"
+          "title": "트럼프 \"연준, 금리 대폭 인하해야…인플레 아닌 디플레 있어\" - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKTDNqS0ZkbHY3SEVyamVlRzhfV1JOOFpPVTBMWGZ1LS0xQVk4SkE4RmZ4dy1tV000NGJ2S3p5M1pjQnR5Tm5lUHJZMklIUEJHS3lvR2xyeGU0QzJwRFFBbDRfQnpWcnNWemtUS0dmUWw?oc=5",
+          "source": "연합인포맥스",
+          "published": "12-07 04:05",
+          "snippet": "트럼프 \"연준, 금리 대폭 인하해야…인플레 아닌 디플레 있어\" 연합인포맥스 트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\" 연합뉴스 트럼프 금리인하 압박과 운용사 순이익 급감까지 이시각 주요뉴스 연합인포맥스 트럼프 “금리 올리면 경제 죽어”…블랙아웃 기간에 워시 통화 폭로 서울경제 이번 주 연준 금리 결정, 트럼프 재차 압박 “대폭 인하 필요” KBS 뉴스"
+        },
+        {
+          "title": "트럼프 “美금리 너무 높은건 연준 잘못…대폭 내려야” - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90Q3dEUEZKaXhjOTc1WTBUVkFQWmpoX0J4Qi0zRFk3YjRWNkhjbHdvR2I2cGF6cmRNcmpwRjJoczBuNHMwMjc1SW1OMXRrOC1reWx3TldqQWwxenc2SWkzNWk0Y0hYQlItQ2g4N0hDSTFlZnfSAWZBVV95cUxOOEhyTmVGUXl5cVpvVnF4cG5PcVY4b216Vks3VlRoT3lDa0lXVnIzWV84eU9Td21rVXlzVjdPa29uODhsR18wNUFVRWoxeV9RZzFZaXc3VVI5anFyeVNBd1VSSkFoeVE?oc=5",
+          "source": "동아일보",
+          "published": "12-07 07:08",
+          "snippet": "트럼프 “美금리 너무 높은건 연준 잘못…대폭 내려야” 동아일보"
+        }
+      ],
+      "12월 FOMC 금리 인상": [
+        {
+          "title": "12월 FOMC, 금리 0.25%p 인상 유력 - 스트레이트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fYmlvZGU5U0pqbDN1dGRxLW4tVF9OR2doX3c3UG9pS3AyUnE3Tk9tTUxUaVo3LXg1Rlhpd1liR1RZT1QzTkNhdmVfUENacDM0SEpvRmZpVHZCNmY3ZElvc0xWUDJiX1drVGk2RXFkYWFWVFnSAXdBVV95cUxOS2d3WmFMUWxfb1dWNnRIZHhzejZhbUhPcDFjVGVXcEg4MHFHeHBhX3Rkc216SjhpbFo5SDFTdmpFWjV0WXg2VUNDekVDTHR4Vzh3QVRlcTdCY3dCbWxpNHV6ZG8ybGExRWtoQnl2c1ZyOEtEaENjNA?oc=5",
+          "source": "스트레이트뉴스",
+          "published": "12-07 08:11",
+          "snippet": "12월 FOMC, 금리 0.25%p 인상 유력 스트레이트뉴스"
+        },
+        {
+          "title": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건 - 굿모닝경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdlhJMzVWZE1LRHBTajRzeUpvclZldGQ4NEplekpoZlhuMFlQOTB4d1RwNEJsYnRQNnRKVU4wVEh3VndsMFhHVHRXZ3ZLUzRObFJQR1JQYVVuSlVVNW9tczRBVHVwZXZJMEhFcA?oc=5",
+          "source": "굿모닝경제",
+          "published": "12-07 09:08",
+          "snippet": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건 굿모닝경제"
+        },
+        {
+          "title": "iM증권 \"이번주 환율 1300~1350원 전망, 12월 FOMC에서 추가 금리인상 신호 주목\" - 비즈니스포스트",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FNlNEaHBzVDRWTXhoYnBrWkp2OTdlR0dqNTJMTDJXZl94TWdWaGdDTnRsX05NbGl1NVBJcnJxUE5zU2RqLVBtZlAtdXdlMnNoUFpCSm5Scnh0M05zVzBEeVZDa2RQb3l3ZzRSWVlQU3hYQW8?oc=5",
+          "source": "비즈니스포스트",
+          "published": "12-07 09:03",
+          "snippet": "iM증권 \"이번주 환율 1300~1350원 전망, 12월 FOMC에서 추가 금리인상 신호 주목\" 비즈니스포스트"
+        },
+        {
+          "title": "[FOMC 폴] 12월 '25bp 인상' 만장일치…내년 인상은 1분기까지만 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XajB6ODFCVFBrQURuREF5YzFKS1EydDZ1YkpkSUlDVWlGcTl2YWQtdFY4MGlFdlVYOWMzOGQyNjZYVHQxejNocjRBZHN6Uk9KZ2FtUnJ1YXA1Y3JKWTMwMURBYWxSNV9fSENCcGpUUlg?oc=5",
+          "source": "연합인포맥스",
+          "published": "12-07 10:00",
+          "snippet": "[FOMC 폴] 12월 '25bp 인상' 만장일치…내년 인상은 1분기까지만 연합인포맥스 [주말브리핑] FOMC 회의, CPI 등 연말 장세를 결정지을 핵심이벤트 대기중 네이버 프리미엄콘텐츠 5% 돌파 vs 4% 하회…내년 美금리 예측 2023년 이후 최대 격차 연합뉴스 워시가 쏜다, 브로드컴이 받는다 … 12월 10일 새벽 잠들면 안 되는 이유 매일경제 내년 미 금리 전망 대혼동…트럼프 “금리 낮춰야” 경향신문"
+        },
+        {
+          "title": "월가 \"美 고용 쇼크에도 12월 금리 인상…내년 긴축 속도 조절\" - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kM19wZjJaMDRkYTM2d1dFV0I2Q3JEZXA4S3FuVTBCNjBxdkZGT3dpWjdxNlNlMUFqc08zNnAwOXg2djBsM3ZjQnpsLXBOV2FGbjVNUDFsMTczYTRsbHB4NkRuTnItVXlRSGtQdURpc1g?oc=5",
+          "source": "연합인포맥스",
+          "published": "12-07 10:07",
+          "snippet": "월가 \"美 고용 쇼크에도 12월 금리 인상…내년 긴축 속도 조절\" 연합인포맥스"
+        },
+        {
+          "title": "월가 전문가 \"연준, 역사적 생산성 향상 간과…12월 금리 인상은 실수\" - KB Think",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YRXpYLWJsYzgzSjdVcVNIWmswMG43TjJ5QmswRWQ1U21PemhISmlJeXZmLWYydDMwZTc1WmpzSGdxLTNRSk5zNnJGU1p2SENvWEoxd0piSm9NQ0RIWi15WEl6ZEVzTzNJamt3d1lYUFhyZw?oc=5",
+          "source": "KB Think",
+          "published": "12-07 09:01",
+          "snippet": "월가 전문가 \"연준, 역사적 생산성 향상 간과…12월 금리 인상은 실수\" KB Think"
         }
       ]
     },
     "queries": {
-      "인터넷 암호체계 취약점": [],
-      "미국 주식 개인 투자 급증": [
+      "서울 아파트 상승거래 감소": [
+        "서울 아파트 시세",
+        "서울 아파트",
+        "서울 아파트 가격",
+        "서울 아파트 월세",
+        "서울 아파트 평균가격",
+        "서울 아파트 매매",
+        "서울 아파트 사진",
+        "서울 아파트값"
+      ],
+      "반도체 수출 성장 전망": [
+        "반도체 수출",
+        "반도체 수출액",
+        "반도체 수출 통계",
+        "반도체 수출 비중",
+        "반도체 수출 국가 순위",
+        "반도체 수출 데이터",
+        "반도체 수출액 통계",
+        "반도체 수출 규제"
+      ],
+      "AI 보안 및 해킹 우려": [
+        "ai 보안 관련주",
+        "ai 보안",
+        "ai 보안 대장주",
+        "ai 보안주",
+        "ai 보안 가이드라인",
+        "ai 보안 가이드북",
+        "ai 보안 기업",
+        "ai 보안 위협 대응 매뉴얼"
+      ],
+      "미국 주식 23시간 거래": [
         "미국 주식",
+        "미국 주식 전망",
         "미국 주식시장 시간",
         "미국 주식 실시간 시세",
         "미국 주식 실시간 속보",
-        "미국 주식 전망",
         "미국 주식 세금",
         "미국 주식 실시간 차트",
         "미국 주식 떨어지는 이유"
       ],
-      "엔비디아 악재 코스피": [
-        "엔비디아 악재"
+      "트럼프 연준 금리 압박": [
+        "트럼프 연준",
+        "트럼프 연준 금리",
+        "트럼프 연준 압박",
+        "트럼프 연준 금리인하",
+        "트럼프 연준 의장",
+        "트럼프 연준 의장 지명",
+        "트럼프 연준 의장 후보",
+        "트럼프 연준이사"
       ],
-      "나스닥 23시간 거래 개시": [
-        "나스닥 23시간",
-        "나스닥 23시간 거래"
-      ],
-      "미 연준 추가 긴축 전망": [
-        "미 연준 금리",
-        "미 연준 금리 인상",
-        "미 연준의장",
-        "미 연준",
-        "미 연준 금리 발표일",
-        "미 연준 기준금리",
-        "미 연준의 12월 추가 금리 인상 예고에 국제 금값이 급락했습니다",
-        "미 연준 금리 인상 시사와 트럼프 규제 발언에 뉴욕 증시 폭락"
-      ],
-      "12월 FOMC 회의 주목": [
+      "12월 FOMC 금리 인상": [
         "12월 fomc 일정",
         "12월 fomc",
         "12월 fomc 날짜",
@@ -971,7 +1039,7 @@
         "12월 fomc 발표 시간"
       ]
     },
-    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-07 이슈 · 발행 2026-12-07_\n\n🇰🇷 **국내 경제:** `인터넷 암호체계 취약점` · `미국 주식 개인 투자 급증` · `엔비디아 악재 코스피`\n🌐 **해외 경제:** `나스닥 23시간 거래 개시` · `미 연준 추가 긴축 전망` · `12월 FOMC 회의 주목`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. AI가 찾은 암호 취약점…보안체계 전환 속도\n> 키워드: 인터넷 암호체계 취약점\n\n**📌 무슨 일이 있었나**\n- 오픈AI와 앤트로픽이 공동 연구를 통해 인터넷 암호체계의 치명적 취약점을 AI로 발견했다고 전격 발표했다.\n- 주요 AI 기업과 보안 당국은 내년 상반기까지 양자내성암호(QRC)를 포함한 차세대 보안체계로의 전환을 완료할 방침이다.\n- 기존 인터넷 암호 무력화 우려가 번지면서 비트코인을 비롯한 주요 가상자산 가격이 급락하고 사이버 혼란 경고가 발령되었다.\n- 전문가들은 AI 기술 발전으로 기존 암호화 체계가 빠르게 위협받고 있어 국가 차원의 조기 대비가 시급하다고 지적했다.\n\n**💬 핵심 Q&A**\n- **Q. AI 기술이 발굴한 인터넷 암호체계 취약점이 가상자산 급락과 사이버 혼란으로 이어진 메커니즘은 무엇인가?**\n  A. 기존 비대칭 암호화 알고리즘이 AI 연산으로 해독될 수 있다는 공포가 가상자산의 지갑 보안과 블록체인 검증 체계 자체의 신뢰성을 흔들었기 때문이다. 이로 인해 암호화 기반 자산 전반에서 투매 물량이 쏟아지며 가격이 급락했다.\n- **Q. 빅테크 기업들이 내년 상반기까지 양자내성암호 체계로의 전환을 서두르는 배경은 무엇인가?**\n  A. AI가 암호 해독 능력을 갖추기 시작하면서 기존 보안 서버와 금융 네트워크가 탈취될 위험이 현실화했기 때문이다. 선제적으로 양자내성암호로 전환하지 않을 경우 모든 데이터 통신망의 안전성을 보장할 수 없다는 위기감이 반영되었다.\n- **Q. 암호체계 무력화 위기신호가 기존 보안 시장과 차세대 암호화 표준 도입에 가져올 파급효과는 무엇인가?**\n  A. 레거시 보안 솔루션의 교체 수요가 폭발하면서 양자내성암호 및 AI 보안 관련 솔루션 기업으로 자금이 대거 이동할 전망이다. 반면 전환 속도가 늦은 보안 시스템은 대규모 해킹 리스크에 노출될 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 내년 상반기 양자내성암호 전환 이행 실태\n- 가상자산 및 암호화 네트워크 보안 점검 결과\n\n<sub>참고: [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE1oWjVmVVpwdEhJeFViSVYySTlnVW9FTmgtYnJCd29PSkdaRWpxc3N4VkRxbDlKVS13bVMxV0RfdmdzR2FZU3REMlAxLVZQdkdSRVpBQ3JIMGdaa3hLRzROekk2TnpfVU5TSWJ6dHlrOE4?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IaGY5Z2V5NzVFSnc5TDljaHpiTHJkRmd4OFBsVUx0cGd3cXhwaHA0YzBGRlRCdUNlZE96dTFObEtnQjQ4cmlmTi10a2duZnQ4clpYUHNfTVJ6WVk?oc=5) / [중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15YXNoWTJqWE9qWlBDZkw0RXpWMVZ0QkxIWW5DQi1ncEh2SUFhcjhTVmJOQVZpUmRuVzR4R2g4dlZySm01MndEbm4zRmYteUVpYTBfOGpR?oc=5)</sub>\n\n---\n\n### 2. 코스피 이탈한 개미들…美 주식·채권 순매수\n> 키워드: 미국 주식 개인 투자 급증\n\n**📌 무슨 일이 있었나**\n- 국내 증시의 급락세가 이어지자 개인 투자자들이 미국 주식과 채권 시장으로 이동하며 역대 최대 매수세를 기록했다.\n- 올해 7월부터 11월까지 개인 투자자의 미국 주식 및 채권 순매수 금액은 반기 기준 최대인 총 33조 원으로 집계되었다.\n- 증권사들은 주간거래 서비스 확장과 미 주식 전용 앱 출시 등 서학개미를 잡기 위한 낮 시간 거래 서비스를 가속화하고 있다.\n- 나스닥의 23시간 거래 체제 개시와 맞물려 국내 증시에서의 개인 자금 이탈 현상이 한층 심화될 것으로 전망된다.\n\n**💬 핵심 Q&A**\n- **Q. 코스피 하락 속에서 개인 투자자의 미 주식·채권 순매수액이 33조 원으로 역대 최대를 기록한 원인은 무엇인가?**\n  A. 국내 증시의 박스피 둔화와 기업 실적 우려로 상승 동력이 약화된 반면, 미국증시의 높은 수익률 기대감이 커졌기 때문이다. 이에 따라 안정성을 강화하기 위한 미국 채권과 기술주 중심의 자원 배분이 집중되었다.\n- **Q. 국내 증권사들의 미국 주간거래 경쟁 가속화가 증시 자금 유출을 자극하는 메커니즘은 무엇인가?**\n  A. 시차 제약이 사라지면서 개인 투자자가 낮 시간에도 손쉽게 해외 주식을 거래할 수 있는 환경이 조성되었기 때문이다. 이로 인해 한국 증시 거래대금이 직접적으로 미국 증시로 흡수되는 결과로 이어졌다.\n- **Q. 급증하는 서학개미 자금이 국내 증시로 돌아오기 위해 필요한 거래 여건 및 증시 분기점은 무엇인가?**\n  A. 국내 대형 기술주의 실적 반등과 함께 주주환원 정책 강화 등 제도적 매력도가 개선되어야 한다. 또한 환율 변동성 완화와 상장기업 밸류에이션 재평가가 이뤄져야 자금 환류가 본격화될 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 4분기 미 주식·채권 누적 순매수 자금 흐름\n- 국내 증권사의 미국 주간거래 거래대금 비중\n\n<sub>참고: [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Wd3ZxT0tGVnRJY3o5Wmc1SWNMVGE0M0NDNzVPRllBLXhnVnRHQnZ5N2hrei12Vm5wc0V0dmlmZUtYX1hnY2hOS2JpQ0lKRlhPVkRrTTRqUDdmeHc?oc=5) / [위키리크스한국](https://news.google.com/rss/articles/CBMicEFVX3lxTE5SRzR4TzJGSWh3S255Rk9UeUZoZ0xzeHg2SFc5dVpFWEJhQXljTmN3YWNRdS1jMHljUDdvU3NSUW12bDBRcXpsZHZSOHVzV0pvc1lrT2dyczRCZTdRZXRlRnF0SWNHZEFHUlBnT083RGg?oc=5) / [중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mQW5QOFU0eTFhcXhHMDdXOXlrUWJNTVlKc3ctdXQ4bGZudnpMQWRLY2RwSmVaWGZ5VFdVWjU3anhyQWMxajRfbXpXRVhRTmwtWnNaNllR?oc=5)</sub>\n\n---\n\n### 3. 엔비디아 악재에 외국인 매도…코스피 시험대\n> 키워드: 엔비디아 악재 코스피\n\n**📌 무슨 일이 있었나**\n- 엔비디아가 젠슨 황 CEO 스캔들 영향으로 20년 만에 처음으로 분기보고서 제출을 연기하며 시장에 큰 충격을 주었다.\n- 오픈AI의 암호 위약점 발표와 엔비디아의 경영 악재가 겹치면서 뉴욕증시에서 나스닥 지수가 2.37% 급락했다.\n- 글로벌 AI 기술주 투심 악화 여파로 외국인 투자자들이 순매도로 돌아서며 코스피 5200선 지지 여부가 불투명해졌다.\n- 시장은 연준의 FOMC 금리 발표와 AI 밸류체인 악재가 국내 반도체 대형주 수급에 미칠 파급효과에 주시하고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 엔비디아의 20년 만의 분기보고서 제출 연기와 수장 스캔들이 나스닥 급락을 유발한 메커니즘은 무엇인가?**\n  A. 회계적 투명성과 최고경영자 리스크가 동시에 불거지며 AI 대장주에 대한 시장의 절대적 신뢰가 흔들렸기 때문이다. 회계 지연에 따른 상장 유지 불안감이 매도 물량을 자극해 기술주 전체로 하락세가 확산되었다.\n- **Q. 오픈AI와 엔비디아의 동시 악재가 코스피 시장 내 외국인 매도세로 전이된 경로는 무엇인가?**\n  A. 글로벌 AI 밸류체인 핵심 기업들의 위험이 불거지면서 삼성전자와 SK하이닉스 등 국내 반도체 공급망 기업들의 실적 우려로 이어졌다. 이에 따라 외국인들이 위험 자산 비중을 줄이며 코스피에서 매물 폭탄을 쏟아냈다.\n- **Q. 엔비디아 악재 여파 속에서 코스피 지수가 5000선 지지 여부를 가를 핵심 지표는 무엇인가?**\n  A. 외국인 투자자의 반도체 종목 매도세가 둔화되는지와 국내 기관의 방어 매수세 유입 여부이다. 또한 엔비디아의 공식 해명과 분기보고서 정상 제출 여부가 수급 반전의 일차적 분기점이 된다.\n\n**👀 앞으로 볼 포인트**\n- 엔비디아 분기보고서 제출 재개 및 스캔들 해소\n- 코스피 시장 내 외국인 순매도세 지속 여부\n\n<sub>참고: [서울파이낸스](https://news.google.com/rss/articles/CBMiakFVX3lxTE5lREdIa0lXQ3VwckRMWXQtX3VoRUdhQTFrN1phMVdvT2xpaWJPMXpWMUhCUmRCUTlQalhsMGNsU1k1SWNZazEzMkJDTEt3T0dXZG1vTm9OdmVCNGYzSmo2dUhBQm1TMWJEMHc?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE84dmVuaW9EdzhKWDdLcV9VbmN4aTZDcVhHS0gwZGxKSWQ2Wkhmaks5eDRYUHFqVktEYnZVX3NlUWtQTnVPN04zbWNQa25kQ3RmZEw4b0JDZl9KNTDSAWBBVV95cUxQeHk2bkg3bVdsMmItOEcxOENVQkkwVW5ORGg3N2w1SVhmVWFEZ1RGdkFBV29ZbUdTaFVxM1Rnb2NWcHc5VS1BX1kxcEZrN1JEQTBEWTZpeExfQ0RCZzFhLVY?oc=5) / [머니투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JRHdLUUx1WURNVGRZVTNKZTZUVXNjREwxaU9jUjFuRkxFcWp0QzhLa0xSWXlIQl9LQVlXdEFNek1JcjlWN2FyUlVMaFp6clV3SEhRRURTZlF5X2l5YjBydzZ0ZVZJbjE10gFuQVVfeXFMTUxyNExSOWhhaERKTjZPNF9zeXhPU3RlYTd4RE9xWnNsRm0wcE5vbGZOZVhBenRRajNuWUpaSzUySUdtanMxTnQwQnhWUElLekJnV2l3a0RGM2x3UDZEd1FFQ1J6ampDeGZGeGZjc1E?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 나스닥 23시간 거래 개막…서학개미 자금 시선\n> 키워드: 나스닥 23시간 거래 개시\n\n**📌 무슨 일이 있었나**\n- 12월 7일부터 나스닥 증권거래소가 하루 23시간 동안 거래되는 초장시간 거래 체제를 공식 개시했다.\n- 7월부터 11월까지 서학개미가 미국 주식과 채권을 33조 원 순매수한 상황에서 거래 편의성이 한층 더 강화되었다.\n- 투자자의 시공간 제약이 해소되었으나 국내 증시 거래대금 감소 및 자금 이탈 가속화에 대한 우려도 동반 부상했다.\n- 이번 주 연방공개시장위원회(FOMC) 금리 결정을 앞두고 23시간 거래 체제가 미칠 변동성 확대를 주시하는 분위기다.\n\n**💬 핵심 Q&A**\n- **Q. 나스닥의 23시간 거래 체제 공식 개막이 국내 서학개미의 투자 행태에 가져올 변화는 무엇인가?**\n  A. 야간 개장 시간에 구애받지 않고 국내 주간 시간대에도 미국 실시간 이슈에 즉각 대응해 매매할 수 있게 되었다. 실시간 뉴스 대응력이 높아지면서 장기 보유보다 단기 실시간 트레이딩 비중이 증가할 수 있다.\n- **Q. 23시간 거래 개시가 국내 증시의 주간 거래대금 감소 및 자금 이탈을 심화시키는 경로는 무엇인가?**\n  A. 국내 장중에도 나스닥 주식을 제한 없이 거래할 수 있게 되면서 국장 매수 여력이 해외 증시로 분산되기 때문이다. 국내 증시의 유동성 부족 현상이 가속화되며 상장 종목들의 주가 탄력이 약화될 수 있다.\n- **Q. FOMC 발표 등 주요 이벤트 발생 시 23시간 거래 체제가 가격 발견과 변동성에 미치는 영향은 무엇인가?**\n  A. 통화정책 결과가 나오는 즉시 시장 가격에 반영되므로 정규장 개장 직후의 급격한 갭 상승이나 갭 하락 폭이 줄어들 수 있다. 반면 호가 얇은 시간대에는 소량 매물로도 변동성이 극대화되는 부작용이 존재한다.\n\n**👀 앞으로 볼 포인트**\n- 나스닥 23시간 거래 체제 적용 후 주간 시간대 거래량\n- FOMC 결과 발표 직후 23시간 거래 반응 속도\n\n<sub>참고: [한겨레](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTQnUwengtQVBJYlc2Sk1MME5HVEdBR2c2TUw4dGt5N2NjZmNacWVIaDRuNkxjTzF6S20tai1zd2tqTFRrY1h3NE8tZnZyR3R0YzA4VUMzcUQ2cEYxYXhQdFpXakpSckE?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKNU43YU5XR3RiOVBHaUdfa2VWX3ExNjdUY1M0Tzc4OVo3enlqUHNQclduLVpkM2lQdldhNVFac1ZFVnhnTFhlOHpvTW1nTlNLQjl4V3MxM012MzTSAWBBVV95cUxNU0FCanZCMTc0bFZQUWxYaVdyb0RTaHVwS3lVSURMcU9mMzlrYnp6N3Vqb2oyTm5JbDRvTzJ4a2FsZVZXdmNYcnlxX0VYbGpqNTV4bVNETUFkNVlyZGZLano?oc=5) / [자유일보](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHaS1KNXUzM0dHdFczX1NkS1kwczFkM0g2am5mZDYtcFU4eTNQZVRsaWQySnVDRTBlTGd2NHltYUpvb01GUmozU3pjcmFvdjBqZ0pWRmY4ZjdpQ3REelQ1Qk0yeU84YUlrcy1j0gFvQVVfeXFMTW9LMlctN1lqalp2S0NEa0N1NGlOdkhTYmpHYnd4cWVBSUF0bzFuQVpuR19iRklCdmF6bVFSZkZtZkdoRVQ4RThreWNhMmdKemViR2M4NnpNS3VhVkFnUXlMa0lSMVZ5Vi1SQ0EzQlhj?oc=5)</sub>\n\n---\n\n### 2. 연준 추가 긴축 관측…내년 금리 3회 인상 유력\n> 키워드: 미 연준 추가 긴축 전망\n\n**📌 무슨 일이 있었나**\n- 미국 연방준비제도가 내년 3월까지 최대 3차례 기준금리를 추가 인상할 수 있다는 매파적 긴축 전망이 제기되었다.\n- 이번 주 금리 인상이 유력시되는 가운데 고용 지표 변동성으로 인해 내년도 통화정책 경로가 안개속에 빠졌다.\n- 연준의 빅스텝 추진 가능성이 거론되면서 한국은행의 기준금리 긴축 시계 역시 빨라질 것이라는 분석이 나온다.\n- 연준의 지속적인 긴축 시사와 규제 발언 영향으로 국제 금값이 급락하는 등 자산시장의 자금 이동이 거세지고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 미 연준이 내년 3월까지 3차례 추가 금리 인상을 단행할 것이란 전망이 부상한 배경은 무엇인가?**\n  A. 인플레이션 압력이 완전히 해소되지 않은 상태에서 고용 시장의 견조함이 유지되는 등 경제 과열 우려가 남아있기 때문이다. 연준이 목표 물가 안정세를 확정 짓기 위해 매파적 금리 경로를 재확인한 것으로 분석된다.\n- **Q. 연준의 빅스텝 가능성 부각이 한국은행의 긴축 시계와 국내 금융 시장에 미치는 파급효과는 무엇인가?**\n  A. 한미 금리 격차가 더욱 벌어지면서 원/달러 환율 상승 압력과 자본 유출 위험이 커지게 된다. 이에 따라 한국은행 역시 기준금리 추가 인상을 서두를 수밖에 없어 가계와 기업의 이자 부담이 급증할 수 있다.\n- **Q. 통화 긴축 기조 강화 속에 국제 금값 등 원자재 및 자산 시장 자금 이동이 가속화되는 분기점은 무엇인가?**\n  A. 고금리 장기화로 무이자 자산인 금의 투자 매력도가 떨어지고 달러화 강세가 심화되는 시점이다. 연준의 최종 금리 수준이 시장 예상치를 상회할 경우 안전자산 자금이 채권과 달러 자산으로 대거 이동하게 된다.\n\n**👀 앞으로 볼 포인트**\n- 연준의 내년 3월까지 추가 금리 인상 속도\n- 한은의 한미 금리 차 확대로 인한 금리 인상 시점\n\n<sub>참고: [KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oQ3h3Mll6dFhyODhrdjI5UnBUOVRZU3Z5QXJQeXA1RU1XYjM1Y2Z2c2hVVUNzM25ReFdLNzhZeWpLV1ZlSDdxREo5MDd1V2Jqd01YU2hGWUFYLUtwejFsam5ncE4yQQ?oc=5) / [MBC 뉴스](https://news.google.com/rss/articles/CBMidEFVX3lxTE5fc3ZYbnJ4cGIza1F3RHkzX1M4a1N4WnFSOGdQWEF0SkY0Q0FMQUM4Z3RiYjlqYnRVZGo5R2VYUGc0S3IzOW9rT0FScE1vTE85WTR2TUh2NnFvOEZRTU9HaUgzRl9ZdmotaW9XOFJBZDlLZndV0gF0QVVfeXFMTnJaYldSZnhuRXp2UnNQVk5LLTJHS0lzRjExSjYzMVU3RG0ya21NSlIzZ1VidHBsMlQ1SmpKenlta0szN3lVM2k5bWpybFhxMVdwaXBhb1dxdXVuM09rYUl4WklHVGxpbFdkR1A4TTN1NmxpNVQ?oc=5) / [연합뉴스 한민족센터](https://news.google.com/rss/articles/CBMidEFVX3lxTE1nb2xjekpmN003WEllVFJXZS1hUzU5bkdCd2piSjYzZ1R6LVN4MnlMck9ncGtxMVVTZFlPQjRUSWFvWXRReGVmU1RLTjQtTmZjUVZ4UVBMT3JfcWNYRkUwaUlkbDlkamNUNzZOcEUwZGFXZGRp?oc=5)</sub>\n\n---\n\n### 3. 12월 FOMC 회의 임박…점도표와 금리 경로 주목\n> 키워드: 12월 FOMC 회의 주목\n\n**📌 무슨 일이 있었나**\n- 연말 증시의 산타랠리 향방을 가를 12월 FOMC 회의와 내년도 금리 전망을 담은 점도표 발표에 시선이 쏠리고 있다.\n- 지난주 롤러코스터 장세를 보인 주식과 채권시장은 연준의 통화정책 기조 발표에 따라 변동성이 확대될 전망이다.\n- FOMC 회의 결과와 더불어 브로드컴 실적 발표, 소비자물가지수(CPI) 등 대형 연말 이벤트가 연이어 대기 중이다.\n- 국고채 장기물 비중 조정과 나스닥 23시간 거래 체제가 맞물려 금융시장 전반의 투심에 직격탄을 미치고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 12월 FOMC 회의의 점도표와 금리 경로 공개가 연말 산타랠리 향방을 가르는 메커니즘은 무엇인가?**\n  A. 점도표를 통해 연준 위원들의 내년 금리 인하 또는 추가 인상 의지가 확인되어 시장의 통화정책 불확실성이 해소되기 때문이다. 점도표가 비둘기파적으로 기울 경우 위험자산 선호 심리가 살아나며 연말 반등 장세가 전개된다.\n- **Q. FOMC 금리 결정과 CPI 발표, 브로드컴 실적이 겹치며 채권·주식 시장에 미치는 파급 경로는 무엇인가?**\n  A. CPI 수치는 연준의 금리 인상 명분을 제공하고 브로드컴 실적은 AI 기술주 밸류에이션 정당성을 검증하는 시그널로 작용한다. 세가지 지표가 모두 악화될 경우 국채 금리 상승과 기술주 폭락이 동시에 일어날 위험이 있다.\n- **Q. 롤러코스터 장세를 보이는 증시가 FOMC 이후 추세적 상승으로 전환하기 위해 필요한 조건은 무엇인가?**\n  A. 연준의 금리 인상 기조 마무리가 확인되고 내년 금리 동결 또는 인하 시점이 명확히 제시되어야 한다. 동시에 CPI 완화와 펀더멘털 지표의 연착륙이 수반되어야 기관 및 외국인의 대규모 매수세가 유입될 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 12월 FOMC 점도표 상의 내년 기준금리 목표치\n- FOMC 직후 발표되는 브로드컴 실적 및 CPI 수치\n\n<sub>참고: [KB Think](https://news.google.com/rss/articles/CBMickFVX3lxTE9ad3dBQUtfRWoxTnVSZUptZDB6elVIVk9UWDQ0WXNDRlA3dzRiNmdySEpqY21IeHNuVVB1RjF3QlBUZ1JQWmxackNRWDVWOXl3bDFaRzM4LUpHTmxwS0ZMc3I4NTJoaEh2ZmxaSy1sM1pEUQ?oc=5) / [YTN](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HTzRubGNKNkVQbmdhX0dSMzFWbTQ0NGhmcl95N21rZEE4ZEFsQ1ppUy0yYThWWHJPcGNCWU9iTUJweWJGNU5TV1dhN002VnMxQURPUmF5bDRRQzZLQlRUaktnR1dIeUpmWnNMMXhscw?oc=5) / [네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMiigFBVV95cUxNajg5ejRmc2RpZFlCUXBLYjc3cFFXQ0d5ZTNOM3UxeUFSS2tUS2J5ZExmS2N4ckJYanVmWEl3V3ZtM2Nud3pvVWNsLXc1ZnppNzNMYlFMbG94S1ItQXpyeTB5MmRuazNkci0zT3lrcWQtMDMtenJSalVGT1ItQk5VeFBLUksxREN1cnc?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
+    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-07 이슈 · 발행 2026-12-07_\n\n🇰🇷 **국내 경제:** `서울 아파트 상승거래 감소` · `반도체 수출 성장 전망` · `AI 보안 및 해킹 우려`\n🌐 **해외 경제:** `미국 주식 23시간 거래` · `트럼프 연준 금리 압박` · `12월 FOMC 금리 인상`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 서울 아파트 상승거래 비중 50% 붕괴\n> 키워드: 서울 아파트 상승거래 감소\n\n**📌 무슨 일이 있었나**\n- 11월 서울 아파트 상승거래 비중이 50%를 밑돌며 5개월 연속 감소세를 기록했다.\n- 강남 3구와 한강벨트 지역의 거래가 주춤해진 가운데 강남 3구에서는 하락 거래 비중이 상승 거래를 앞질렀다.\n- 경기도는 토지거래허가구역 내 아파트 실거주 여부를 확인하기 위해 전기, 수도 사용량과 카드 결제 내역까지 전수 점검에 나섰다.\n- 매매 시장의 관망세와 달리 전셋값은 지속적으로 상승하고 있어 내년 수도권 전세난에 대한 우려가 커지고 있다.\n- 세법 개정안 통과 이후에도 구체적인 시행령과 세부 규정이 확정되지 않아 부동산 시장의 불확실성이 해소되지 않고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 강남 3구에서 하락 거래가 상승 거래보다 더 많이 발생하는 이유는 무엇인가?**\n  A. 대출 규제 강화와 금리 부담이 지속되면서 고가 아파트가 밀집한 강남권의 매수 심리가 급격히 위축되었다. 가격 상승에 대한 피로감이 누적된 상태에서 실거주 의무 점검 등 정부의 규제 압박이 더해지며 매수자가 관망세로 돌아섰기 때문이다.\n- **Q. 매매가 하락세 속에서도 전셋값이 들썩이는 역설적 현상은 왜 발생하는가?**\n  A. 집값 하락 우려로 매수 수요가 전세로 유입되는 수요 쏠림 현상이 심화되고 있기 때문이다. 여기에 내년 수도권 신규 입주 물량 감소 전망까지 더해지며 전세 공급 부족에 따른 가격 상승 압력이 커지는 구조다.\n- **Q. 경기도의 실거주 점검 강화가 시장에 미칠 파급 효과는 무엇인가?**\n  A. 전기 및 수도 사용량 등 구체적인 생활 지표를 통한 점검은 위장 전입이나 편법 거래를 차단하는 강력한 기제로 작용한다. 이는 토지거래허가구역 내 투기 수요를 억제하는 효과가 있으나 동시에 거래 절벽을 심화시키는 요인이 될 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 강남 3구 하락 거래 비중 지속 확대 여부\n- 수도권 전세가율 상승에 따른 매매가 압박\n- 토지거래허가구역 실거주 점검 후속 조치\n\n<sub>참고: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE1HWXNFRzVtZDE1X2ZFYXBXR05IZXJTRWVNTWp2OERqbUE2b3ZfdlFyZ3V6dlFmeGRJelNLbW1fazhZeFAxQjdUTGowN3dNSGRXRTVFUk9EV0JiU3R4OUtTRUttN2dhRTZfR1HSAW9BVV95cUxOM0EyeE1kRzdDLVlfTERxZkR4enZpWHBfYkl3b2toQVNEWHl5VlYtSTN2SENjZ3lINlZMT21xdzRwLXR1WHhuTmtKdVpWMC1raDdwRjU3dGFpYmhGNTQzU2xkN1NWemI0LTdEQzBWMGM?oc=5) / [경기일보](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wV25BYXJUYzR3VGNLVmNoeUJScGtxdEJxWllfYkUtYk5kR2lNdmpxcDdVdGdvT3dOWndrNmJ1Y2s4al9ERGY1VEZhUVRMczFhcmpwVnFoMUFaQVk?oc=5) / [한국무역협회-KITA.NET](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTEZPcjl2UmlsbmZJY3haeVU1dTM3dF91RTJlS2dkNXdXejlIVi1Hd2VQVi1FOS0zQnk3TlJQWmYzLWszRl9LWlV2c1lLYzdrX1lOeV8ySEM0ZzYzRFRUV0NtRXF0OEJEelI3bkJYc3JaNE5PM1pTT002eDFGOEI3dGlyTWJrVDFBVHp2REMyb1ZueGpLR2xFYkxKOFBPVmxvRjd4YllMckFsMGp6bU95ZWZnbldEeVd1WE5vdUhrYzY2cmZQQkhtYWt3U3d5OWpadjRHYTF3?oc=5)</sub>\n\n---\n\n### 2. 반도체 제외 시 한국 경제 성장률 1%대 추락\n> 키워드: 반도체 수출 성장 전망\n\n**📌 무슨 일이 있었나**\n- 내년 한국 수출액은 반도체와 컴퓨터 품목의 30%대 성장에 힘입어 1조 4천억 달러를 기록할 전망이다.\n- 내년 한국 경제 성장률 전망치는 3.9%이나 반도체 착시 효과를 제외하면 실제 성장률은 1.6% 수준에 그칠 것으로 분석된다.\n- 반도체 수출 투톱인 대만의 내년 성장률 전망치는 13.2%로 한국의 3.9%를 크게 상회하며 격차가 벌어지고 있다.\n- 한국 반도체 수출의 14%가 베트남으로 향하며 아세안 지역이 새로운 글로벌 공급망 거점으로 급부상하고 있다.\n- 스타트업의 수출 기업화와 품목 다변화가 진행 중이나 여전히 특정 산업에 편중된 구조적 한계가 지적된다.\n\n**💬 핵심 Q&A**\n- **Q. 반도체를 제외한 한국 경제 성장률이 1.6%에 불과한 이유는 무엇인가?**\n  A. 한국 경제의 반도체 의존도가 지나치게 높아 타 산업군의 수출 경쟁력과 내수 회복세가 상대적으로 더디기 때문이다. 반도체 업황에 따라 국가 전체 성장률이 좌우되는 구조적 취약성이 심화되면서 산업 다변화의 필요성이 커지고 있다.\n- **Q. 대만과 한국의 성장률 전망치가 3배 이상 차이 나는 결정적 요인은 무엇인가?**\n  A. 대만은 파운드리 분야의 압도적 점유율을 바탕으로 AI 가속기 등 고부가가치 시장을 선점하며 폭발적인 성장을 기록하고 있다. 반면 한국은 메모리 반도체 가격 변동성에 민감하고 비메모리 분야의 성장이 상대적으로 더뎌 성장 탄력이 약화된 상태다.\n- **Q. 베트남이 한국 반도체 수출의 핵심 거점으로 떠오른 배경은 무엇인가?**\n  A. 글로벌 IT 기업들의 제조 기지가 베트남으로 이전하면서 반도체 중간재 수요가 급증했기 때문이다. 미중 갈등에 따른 공급망 다변화 전략의 일환으로 베트남이 중국을 대체하는 조립 및 테스트 거점으로 자리 잡은 결과다.\n\n**👀 앞으로 볼 포인트**\n- 대만과의 반도체 수출 성장률 격차 추이\n- 베트남 등 아세안 공급망 재편 속도\n- 반도체 외 비IT 품목의 수출 회복 여부\n\n<sub>참고: [Chosunbiz](https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHdKdnlpcUd1ZEV2VnpwbUVoRklWYUVmWlIyTEZGQWZXRXZFdkpiRGZ3UnFrMU53OGhXVG9nNTlVYVVBRDRUUTFKQ0Jjb3RJblZGRzZGSEpMcnowV3g0b1p0ajMxQXdDMVZOWE5ZNGJwRmhuZ1A5X195UVhTUkpscl8yLXlEQdIBmgFBVV95cUxOTUxfclU5aTcwYmdPNXhCSS1ycmNOc2tMcmFkZFI2cUNxNjU1OVFzbkxFekFDalJXRkhtSzhCOGl2Vkt3TjNScGxubmpIY3RfY1hEZV9vZkhldXlSdUVlclh1cHUtRDFvakFRN2tyRHZfdHZHUFZNTUFVVS1HdXBqenlUY1pSMUVHVHVaSXF1TnRtNHlIdm5JZVdn?oc=5) / [한국무역협회-KITA.NET](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUzE0bkR0WlNLRHRVT1FNa0JzRklaSGluTV84Sy1kNl9WNEFfT3N6bzR4Z01HdzJqOXNRVjBiS1FEVkhSQi1UQ0pfejJPdWdVRGVsbG1zYnROTW80b2pLTnpiLUFicHQ0N3F5OHZYbjFmSU4yQk9IYlFjZ1BzOVVwZ0RITkZuZXdkN0xXWFlYUUFnd1FZb2RnbThrdlNuTzZTQkVsT3hRNmV0MFF0SVRJemF4TGVzNXZRMVlmMmRzcFFMelFwZVU5NmppR2Y2TGZvUzRWa05R?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE5tLVd0OWxBT2dxVlJyMUM3NVEwb0M4NDRpT3JPbm1QMy1IWDlsQmpXaWZBUTh5RTJsZ2VkWlgtRHVBZ2tZMkJQaGNJZDVZdzJ3MWg0OTNTRlNDT2J1aUNHSGJmbTRaRVdSWU4wcHhaWXA?oc=5)</sub>\n\n---\n\n### 3. AI 악용 해킹에 미 정부기관 잇따라 피격\n> 키워드: AI 보안 및 해킹 우려\n\n**📌 무슨 일이 있었나**\n- 중국 연계 해커 조직이 방어용 AI를 악용해 미국 CIA, FBI에 이어 농무부 전산망까지 침투한 정황이 포착되었다.\n- AI를 활용한 사이버 공격으로 암호 체계가 무력화될 수 있다는 우려가 확산되며 비트코인 가격이 급락하는 등 시장 혼란이 발생했다.\n- 주요 은행권은 AI 보안 구축 비용 급증에 대해 방화범에게 소화기를 사는 격이라며 강한 불만을 제기하고 있다.\n- NHN클라우드 광주 데이터센터가 해킹 공격을 받았으며 현재 개인정보 유출 여부에 대한 확인 작업이 진행 중이다.\n- KAIST 연구진은 AI 악용을 무력화하기 위해 위조가 불가능한 물리적 보안 문지기 기술을 개발해 대응에 나섰다.\n\n**💬 핵심 Q&A**\n- **Q. 중국 연계 해커들이 방어용 AI를 어떻게 악용하여 미 정부기관을 공격했는가?**\n  A. 해커들은 보안 시스템의 허점을 찾는 데 AI를 활용하여 기존의 방어 체계를 우회하거나 무력화하는 정밀한 공격을 수행했다. 특히 방어용으로 설계된 AI 모델의 학습 데이터를 오염시키거나 취약점을 분석하는 방식으로 핵심 기관의 망을 뚫었다.\n- **Q. AI 보안 비용에 대해 은행권이 '방화범에게 소화기를 사는 꼴'이라며 반발하는 이유는 무엇인가?**\n  A. AI 기술의 발전이 공격자들에게는 저비용 고효율의 해킹 수단을 제공하는 반면, 방어하는 입장에서는 이를 막기 위해 천문학적인 비용을 지속적으로 투입해야 하기 때문이다. 보안 투자가 수익 창출이 아닌 리스크 방어에만 매몰되는 구조적 불균형에 대한 불만이다.\n- **Q. AI 사이버 혼란 경고가 비트코인 등 가상자산 시장에 급락을 가져온 메커니즘은 무엇인가?**\n  A. 가상자산의 핵심 기반인 블록체인 암호 체계가 고도화된 AI 공격에 의해 뚫릴 수 있다는 공포가 투자 심리를 자극했기 때문이다. 보안 무력화는 자산의 안전성 자체를 부정하는 요인이 되어 대규모 투매로 이어지는 결과를 초래했다.\n\n**👀 앞으로 볼 포인트**\n- 미 정부기관 추가 해킹 피해 규모 확인\n- 금융권 AI 보안 인프라 투자 확대 추이\n- 양자 암호 및 AI 위조 방지 기술 상용화\n\n<sub>참고: [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IaGY5Z2V5NzVFSnc5TDljaHpiTHJkRmd4OFBsVUx0cGd3cXhwaHA0YzBGRlRCdUNlZE96dTFObEtnQjQ4cmlmTi10a2duZnQ4clpYUHNfTVJ6WVk?oc=5) / [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPN09JR1NjYXhKM1lXTUpIVkl6bEtDcTZQVFh1RDc0amJFYVFMOW5qWTRfLUpOQlo0TGtLS2kwemowUmlHZ1FUR25mMHBFRWdFYmRyR092SDhlQXhCWnFtOFRNUDg3c0U0WHIwRHQ1Sjh1enBwUExQX1Bhd3Y1SGU2ZQ?oc=5) / [사이언스타임즈](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVGl5WFZzMmhkMG43N2ZUbjUwVkRNNTNKT2hCR0h6SktXSDJEWHJwSVdPckdpV3VYTlF4OFVaeFRhSXNqbGd0NnluQWp6Wl9PdHVkOHFsQTZmYmEtMHBtUkwwc01qR2k0TlNJb2JjVnVkbWl1dDFmZmdmSDJwZHFla1FGYU4xd0ZHOWR4a3EwUQ?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 서학개미 미국 주식 23시간 거래 시대 개막\n> 키워드: 미국 주식 23시간 거래\n\n**📌 무슨 일이 있었나**\n- 국내 주요 증권사들이 미국 주식 거래 시간을 하루 23시간으로 대폭 확대하고 실시간 시세를 무료로 제공하기 시작했다.\n- 서학개미들은 이제 낮 시간에도 미국 주식을 자유롭게 매매할 수 있게 되어 투자 환경이 획기적으로 변화했다.\n- 거래 시간은 늘어났으나 거래량이 적은 시간대의 호가 공백과 가격 변동성 관리가 투자자들의 새로운 과제로 떠올랐다.\n- 미국 연준의 금리 결정과 중국의 주요 경제 지표 발표 등 글로벌 이벤트에 대한 실시간 대응이 가능해졌다.\n- 증권사 간의 고객 유치 경쟁이 치열해지며 수수료 인하와 서비스 고도화 경쟁이 가속화되고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 23시간 거래 확대가 투자자의 호가 관리 측면에서 어떤 숙제를 안기는가?**\n  A. 정규장 이외의 시간대에는 거래량이 적어 매수와 매도 호가 간의 차이가 벌어지는 유동성 부족 현상이 발생할 수 있다. 투자자가 원하는 가격에 즉시 체결되지 않거나 의도치 않은 가격에 매매될 위험이 있어 신중한 주문 관리가 필수적이다.\n- **Q. 낮 시간대 미국 주식 거래가 가능해짐에 따라 서학개미의 투자 전략은 어떻게 달라지는가?**\n  A. 미국 현지 야간 시간대에 발생하는 뉴스나 실적 발표에 즉각 대응할 수 있어 리스크 관리 효율성이 높아진다. 또한 국내 증시와 미국 증시 간의 교차 매매가 실시간으로 가능해지며 자산 배분 전략을 더욱 유연하게 구사할 수 있게 된다.\n- **Q. 증권사들이 실시간 시세를 무료로 제공하며 거래 시간을 늘리는 근거는 무엇인가?**\n  A. 해외 주식 거래가 증권사의 핵심 수익원으로 자리 잡으면서 시장 점유율을 선점하기 위한 공격적인 마케팅 전략이다. 거래 편의성을 극대화해 신규 투자자를 유입시키고 기존 고객의 이탈을 막으려는 의도가 담겨 있다.\n\n**👀 앞으로 볼 포인트**\n- 주간 거래 시간대 유동성 확보 여부\n- 증권사별 실시간 시세 서비스 차별화\n- 미국 정규장 외 시간대 변동성 확대 리스크\n\n<sub>참고: [브릿지경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rcjVDWDU0RHhCX25MUHpEczh0Q0ptQVVSdk83ZVEzSW1TUFhnb2hfRzRCN0cxN0VZODhDUnI3OWU0S2g5dFVHSmthTzNCNlFfZDRGV0VRcmliUQ?oc=5) / [KB Think](https://news.google.com/rss/articles/CBMickFVX3lxTE1MTUNiay01eTZyb01qOGFKMlpuWUdIOVdRZ0ZmU3RQb1RvN1VCelV4Z1VvQnVwMTV3QXlsYlIzR256X0E2M1dVbW9UaXdhdkwzUTRPTzBzM3VKeEhfc2VFOHFMa3dDNnZRV0dJdjZ0bVc3dw?oc=5) / [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSnQzX2dSS0RQU2MwOTJaY2lTSUdYODZyVS1vRTVScUZPY0Y5dlZTM3Q0M0hic2d1ZUVNYloxSFA3ZnZqdW83OGxtZ1psMjdmM2lmZmFkMHZGLWtZ?oc=5)</sub>\n\n---\n\n### 2. 트럼프 금리 대폭 인하 요구하며 연준 압박\n> 키워드: 트럼프 연준 금리 압박\n\n**📌 무슨 일이 있었나**\n- 트럼프는 12월 FOMC를 앞두고 현재 미국의 금리가 너무 높다며 연준을 향해 대폭적인 금리 인하를 요구했다.\n- 현재 미국 경제에 인플레이션이 아닌 디플레이션 징후가 나타나고 있다고 주장하며 연준의 판단 착오를 강하게 비판했다.\n- 시장에서는 금리 인상 전망이 우세함에도 불구하고 트럼프는 연준이 경제 성장을 저해하고 있다며 전방위적인 압박을 가하고 있다.\n- 연준 의장 지명 및 이사 선임 등 인사권을 매개로 한 트럼프의 영향력 행사가 중앙은행의 독립성 논란으로 번지고 있다.\n- 트럼프의 발언 이후 시장 변동성이 확대되며 연준의 통화정책 결정에 대한 불확실성이 고조되고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 트럼프가 인플레이션이 아닌 디플레이션을 주장하며 금리 인하를 요구하는 근거는 무엇인가?**\n  A. 트럼프는 현재의 고금리 정책이 경제 활동을 과도하게 위축시켜 물가 하락 압력으로 작용하고 있다고 판단한다. 연준의 긴축이 경기 침체를 유발할 수 있다는 우려를 부각하며 대폭적인 금리 인하를 통해 경기 부양을 꾀하려는 정치적 의도가 담겨 있다.\n- **Q. 트럼프의 압박이 실제 연준의 통화정책 결정에 영향을 미칠 수 있는가?**\n  A. 연준은 독립성을 강조하며 데이터에 기반한 결정을 내린다는 입장이지만, 차기 의장 지명권 등 인사권을 가진 트럼프의 압박은 심리적 부담으로 작용할 수 있다. 특히 시장이 정치적 외압에 민감하게 반응할 경우 연준의 정책 신뢰도가 흔들릴 위험이 있다.\n- **Q. 정치적 압박에 따른 금리 인하가 단행될 경우 금융 시장에 어떤 파급 효과가 나타나는가?**\n  A. 단기적으로는 유동성 공급으로 증시가 부양될 수 있으나, 장기적으로는 인플레이션 재발 우려와 달러 가치 하락을 초래할 수 있다. 중앙은행의 독립성 훼손에 따른 신뢰도 하락은 국채 금리 급등 등 시장의 구조적 불안정을 야기할 가능성이 크다.\n\n**👀 앞으로 볼 포인트**\n- 트럼프의 차기 연준 의장 후보 지명 움직임\n- 12월 FOMC 결과에 대한 트럼프의 반응\n- 미국 국채 금리의 정치적 발언 민감도\n\n<sub>참고: [머니투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xM2dtQWM2cDU3MzlzU3ZLQzRUNDZhalprWklnOXQ0S21BMnVGcThtVTZLT0ZIYjJUb0FlZHJGaVlsQWt4dGtaanhSNEN0ZTRnbFZMZU9CdTdhcHRnT1o2VVo2QUgtSTlr0gFuQVVfeXFMT1BsNllDazJuQlpzUC0wTWpaSGI0dDIxTjZpaUpEZUxVdk83WWd4WXN0R2RxZ0FMSzVkaWZtT1hQU25EX1lNNkc2aDBaU1dlUTJhY0QwSEpVZklETnpxTjlPQWk0Y0t3OXZENVZrMUE?oc=5) / [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SS3pqZnh3X3d6LWMxUjhKSW9oMWxJSF94SmtILXpSZ2ZQcGl6Z092aWpEVDBGR1E0YXRaSEM1VHFzeklNd3ZDYnN1UXk5eDNwT1ByMjZqN19yZw?oc=5) / [뉴스토마토](https://news.google.com/rss/articles/CBMiYEFVX3lxTE50NUNNOUNPaEU0TV92TnF2R1ozVVZTOHRWLXd4bkVuYm1iVU9IMFFiNE9ZdU5CVE5RVE83SFhncUpVcGppbWlDaFhUcU8tNXRPMU1YVjc2MjNUalB1VU5hRg?oc=5)</sub>\n\n---\n\n### 3. 12월 FOMC 0.25%p 금리 인상 유력\n> 키워드: 12월 FOMC 금리 인상\n\n**📌 무슨 일이 있었나**\n- 12월 FOMC에서 기준금리를 0.25%p 인상하는 안이 만장일치로 통과될 것이라는 전망이 지배적이다.\n- 월가 전문가들은 최근의 고용 지표 부진에도 불구하고 연준이 물가 안정을 위해 금리 인상을 강행할 것으로 보고 있다.\n- 이번 회의에서는 금리 인상 여부보다 내년도 금리 경로를 보여주는 점도표와 긴축 속도 조절 신호에 시장의 관심이 쏠려 있다.\n- 연준이 생산성 향상 지표를 간과하고 금리를 올리는 실수를 범하고 있다는 비판이 제기되며 시장 변동성이 커지고 있다.\n- 금리 인상 신호에 따라 원·달러 환율은 1300원에서 1350원 사이의 높은 변동 범위를 기록할 것으로 전망된다.\n\n**💬 핵심 Q&A**\n- **Q. 고용 지표 부진에도 불구하고 연준이 12월 금리 인상을 강행하려는 배경은 무엇인가?**\n  A. 연준은 일시적인 고용 쇼크보다는 여전히 목표치를 상회하는 물가 지표와 기대 인플레이션 억제에 더 큰 비중을 두고 있다. 금리 인상을 통해 긴축 기조를 유지함으로써 시장에 물가 안정 의지를 확고히 전달하려는 전략으로 풀이된다.\n- **Q. 이번 FOMC에서 금리 인상 자체보다 점도표가 더 중요하게 여겨지는 이유는 무엇인가?**\n  A. 12월 인상은 이미 시장에 선반영되어 있으나, 내년 금리 인하 시점과 횟수에 대해서는 의견이 분분하기 때문이다. 점도표를 통해 연준 위원들의 향후 정책 방향을 확인해야만 내년도 투자 전략을 수립할 수 있다는 판단이 작용하고 있다.\n- **Q. 연준이 생산성 향상을 간과하고 있다는 비판은 어떤 경제적 의미를 갖는가?**\n  A. 기술 혁신 등으로 생산성이 높아지면 물가 상승 압력 없이도 경제가 성장할 수 있는데, 이를 무시하고 금리를 올리면 경기를 과도하게 위축시킬 수 있다는 뜻이다. 즉, 적정 금리 수준보다 높은 금리를 유지함으로써 경제에 불필요한 타격을 줄 수 있다는 우려다.\n\n**👀 앞으로 볼 포인트**\n- FOMC 점도표상 내년 최종 금리 수준\n- 파월 의장의 기자회견 내 긴축 종료 시점 언급\n- 금리 인상 발표 후 원·달러 환율 추이\n\n<sub>참고: [스트레이트뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE5fYmlvZGU5U0pqbDN1dGRxLW4tVF9OR2doX3c3UG9pS3AyUnE3Tk9tTUxUaVo3LXg1Rlhpd1liR1RZT1QzTkNhdmVfUENacDM0SEpvRmZpVHZCNmY3ZElvc0xWUDJiX1drVGk2RXFkYWFWVFnSAXdBVV95cUxOS2d3WmFMUWxfb1dWNnRIZHhzejZhbUhPcDFjVGVXcEg4MHFHeHBhX3Rkc216SjhpbFo5SDFTdmpFWjV0WXg2VUNDekVDTHR4Vzh3QVRlcTdCY3dCbWxpNHV6ZG8ybGExRWtoQnl2c1ZyOEtEaENjNA?oc=5) / [굿모닝경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdlhJMzVWZE1LRHBTajRzeUpvclZldGQ4NEplekpoZlhuMFlQOTB4d1RwNEJsYnRQNnRKVU4wVEh3VndsMFhHVHRXZ3ZLUzRObFJQR1JQYVVuSlVVNW9tczRBVHVwZXZJMEhFcA?oc=5) / [비즈니스포스트](https://news.google.com/rss/articles/CBMic0FVX3lxTE5FNlNEaHBzVDRWTXhoYnBrWkp2OTdlR0dqNTJMTDJXZl94TWdWaGdDTnRsX05NbGl1NVBJcnJxUE5zU2RqLVBtZlAtdXdlMnNoUFpCSm5Scnh0M05zVzBEeVZDa2RQb3l3ZzRSWVlQU3hYQW8?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
     "generation_mode": "gemini"
   },
   "yesterday": {
@@ -2922,7 +2990,7 @@
     "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-11-30 ~ 2026-12-06 이슈 · 발행 2026-12-07_\n\n🇰🇷 **국내 경제:** `인터넷 암호체계 취약점 발견` · `직장인 처분가능소득 첫 감소` · `정기예금 금리 줄줄이 인상`\n🌐 **해외 경제:** `나스닥 23시간 거래 개시` · `연준 추가 긴축 전망` · `엔비디아 오픈AI 겹악재`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 오픈AI·앤트로픽, 인터넷 암호 취약점 공동 발표…비트코인 급락\n> 키워드: 인터넷 암호체계 취약점 발견\n\n**📌 무슨 일이 있었나**\n- 오픈AI와 앤트로픽이 AI를 통해 기존 인터넷 암호체계의 심각한 취약점을 발견했다고 공동 발표했다.\n- 양사는 사이버 혼란을 막기 위해 내년 상반기까지 새로운 보안체계로의 전면 전환을 완료할 계획이다.\n- 기존 인터넷 암호체계의 무력화 우려가 제기되면서 글로벌 사이버 보안 대란에 대한 경고가 이어졌다.\n- 공식 발표 직후 가상자산 시장에서 비트코인 가격이 다시 급락세를 보이며 강한 불안감을 반영했다.\n\n**💬 핵심 Q&A**\n- **Q. AI가 발견한 인터넷 암호체계 취약점이 왜 암호화폐 시장의 급락으로 이어졌는가?**\n  A. 블록체인 네트워크 역시 기존 암호화 기술에 기반을 두고 있어 보안체계 무력화 가능성이 제기되었기 때문이다. 가상자산 거래 및 보유에 대한 근본적인 신뢰가 흔들리면서 투매 물량이 급증했다.\n- **Q. 오픈AI와 앤트로픽이 제시한 내년 상반기 보안 전환은 산업계에 어떤 파급 효과를 가져오는가?**\n  A. 전 세계 주요 기업과 금융권이 차세대 암호 솔루션 도입을 조기에 서두를 것으로 전망된다. 관련 보안 시스템 구축 수요가 급증하는 동시에 전환 과정에서 서비스 병목 현상이 일어날 수 있다.\n- **Q. AI를 활용한 보안 취약점 탐지가 향후 사이버 보안 시장의 분기점이 되는가?**\n  A. AI가 기존 암호 알고리즘의 약점을 스스로 찾아냄으로써 수동적 보안 방어의 수명이 대폭 단축되는 계기가 되었다. 향후 AI 기반 능동적 보안 솔루션을 확보했는지 여부가 시장 주도권을 결정짓는다.\n\n**👀 앞으로 볼 포인트**\n- 내년 상반기 글로벌 IT·금융 기관의 암호체계 전환 이행 속도\n- 가상자산 시장의 보안 우려 해소 여부 및 추가 변동성\n\n<sub>참고: [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE1oWjVmVVpwdEhJeFViSVYySTlnVW9FTmgtYnJCd29PSkdaRWpxc3N4VkRxbDlKVS13bVMxV0RfdmdzR2FZU3REMlAxLVZQdkdSRVpBQ3JIMGdaa3hLRzROekk2TnpfVU5TSWJ6dHlrOE4?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IaGY5Z2V5NzVFSnc5TDljaHpiTHJkRmd4OFBsVUx0cGd3cXhwaHA0YzBGRlRCdUNlZE96dTFObEtnQjQ4cmlmTi10a2duZnQ4clpYUHNfTVJ6WVk?oc=5) / [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hRF95YTl2X0pHZlhDMS1fN0FFS0MycURsSWl0ZUV2R0NvVHpSZUZPM0hBbDNmYmlsNzV1d0xRNXFLVXRZd0JXd2FrbUR6Zw?oc=5)</sub>\n\n---\n\n### 2. 직장인 가구 처분가능소득 첫 감소…벌어들인 돈 24% 세금·이자 소모\n> 키워드: 직장인 처분가능소득 첫 감소\n\n**📌 무슨 일이 있었나**\n- 상용근로자 가구의 처분가능소득이 관련 통계 작성 이후 처음으로 감소세를 나타냈다.\n- 직장인 가구는 월평균 719만 원의 소득을 올렸으나, 세금과 이자 등 비소비지출로 173만 원(24%)이 빠져나갔다.\n- 고금리 장기화 여파로 가계가 부담하는 이자 비용이 전년 대비 17.5% 급증하며 소득 감소의 결정적 원인이 됐다.\n- 월급 인상 폭보다 세금과 이자 부담 증가 폭이 훨씬 더 크게 늘어나면서 실질적으로 쓸 수 있는 돈이 축소됐다.\n\n**💬 핵심 Q&A**\n- **Q. 소득 상승에도 불구하고 직장인 가구의 처분가능소득이 사상 처음 감소한 원인은 무엇인가?**\n  A. 명목 임금이 소폭 증가했음에도 이자 비용(17.5% 증가)과 세금 부담이 가파르게 늘어났기 때문이다. 비소비지출의 가목한 증가세가 소득 상승분을 상쇄하면서 실질적 지출 여력이 깎였다.\n- **Q. 이자 부담 급증이 가계 소비 구조와 내수 경기 전반에 어떤 영향을 미치는가?**\n  A. 소득의 24%가 비소비지출로 고정 지출되면서 의류, 외식, 내구재 등 가계의 가변적 소비가 위축된다. 이는 자영업자와 내수 기업의 매출 부진으로 이어져 전체 경기를 침체시키는 원인이 된다.\n- **Q. 직장인 처분가능소득이 다시 반등세로 돌아서기 위한 주요 조건은 무엇인가?**\n  A. 가계대출 금리 인하를 통한 이자 비용 절감과 실질 임금 상승률의 회복이 선행되어야 한다. 통화정책 완화로 이자 지출 증가율이 꺾이는 시점이 가계 소득 구조 개선의 분기점이 된다.\n\n**👀 앞으로 볼 포인트**\n- 가계대출 이자 부담 완화 여부 및 연준·한국은행의 금리 행보\n- 내수 소비 위축에 따른 유통·서비스 산업의 실적 변화\n\n<sub>참고: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeHpVSFc3NV9GZ0hEdWxMTnVSbWprSnM1RmhtTTRVbGpVd3hDZnNNdjVsT1lFT2xIMWlaSms0UG1rOVJCdmNZcVdkbUdHRkFCUUQtUlFKWmllbXM5V1hraVNCaVhVZzhteWF1dDA2bi04VW5ONlgwSlBGSmktanRGeEJFbXlfV3duQjRPaTRR?oc=5) / [네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMilAFBVV95cUxOOE9BWW5CemoyY2daZGItTGF2cHM1enRVNDVyZFBMaEVWZnhYV3Q0UG9vNXk2cVNrb2NzWERxcHMySmhZNTFPM2pHeXF5YVlkNnY3Ylh6RVlZRHUxVlRpWGcyTnpYVENSM3lYT1lfSzRGWF9vcFMyZ2ZZaWJGZ0NGRDBJeVV4LWsxSDdoN3VqOVNYLXNR?oc=5) / [마켓인](https://news.google.com/rss/articles/CBMic0FVX3lxTE1RNURzZHBqNlZtRHlfb1Z2MFJjYjlOR285TVBhajlnX2ZHWXJKaGFtUVEyVlVHbTdqMHhseHMwalhYekIwQjR4Z1ZZMk9WcGRyYkdETHM4eHg3Y3VPVnJZNVhxLTR0Z1FFYWxTYWVWalNNb1U?oc=5)</sub>\n\n---\n\n### 3. 정기예금 금리 줄줄이 인상…증시 불안 속 예금 잔액 7개월 연속 증가\n> 키워드: 정기예금 금리 줄줄이 인상\n\n**📌 무슨 일이 있었나**\n- 시중은행의 정기예금 금리가 줄줄이 인상되면서 안전자산으로 자금이 대거 이동하고 있다.\n- 증시 불안과 글로벌 통화 긴축 경계감 속에 정기예금 잔액은 7달 연속 증가세를 기록했다.\n- 미 연준의 추가 긴축 전망과 일본은행의 금리 1.5% 인상 방침 등 글로벌 긴축 기조가 금리 인상을 부추겼다.\n- 주식시장 불확실성이 지속되면서 위험자산에서 이탈한 자금이 고금리 예금 상품으로 쏠리는 현상이 심화됐다.\n\n**💬 핵심 Q&A**\n- **Q. 글로벌 긴축 움직임 속에서 정기예금 잔액이 7개월 연속 늘어난 이유는 무엇인가?**\n  A. 증시 변동성이 커진 상황에서 예금 금리 인상으로 안정적인 확정 수익을 얻을 수 있게 되었기 때문이다. 위험자산 투자의 매력도가 감소하자 투자자들이 확실한 이자를 제공하는 예금으로 이동했다.\n- **Q. 정기예금 금리 인상이 은행 대출 금리와 가계 부채 부담에는 어떤 경로로 작용하는가?**\n  A. 예금 금리 상승은 은행의 수신 조달 비용을 높여 코픽스(COFIX) 등 대출 기준금리를 올리는 요인이 된다. 이에 따라 변동금리 대출을 보유한 가계와 기업의 이자 상환 부담이 가중된다.\n- **Q. 예금 쏠림 현상이 정점을 찍고 주식 등 위험자산으로 자금이 재유입될 분기점은 언제인가?**\n  A. 주요국 중앙은행의 긴축 종료 신호와 함께 예금 금리의 상단이 확인되는 시점이다. 금리 매력도가 낮아지고 증시 리스크가 해소되어 위험자산 선호 심리가 살아나야 자금 이동이 재개된다.\n\n**👀 앞으로 볼 포인트**\n- 주요 시중은행의 정기예금 금리 추가 인상 여부 및 자금 이동 추이\n- 미 연준의 12월 금리 결정 및 점도표 발표 내용\n\n<sub>참고: [KBC광주방송](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3YkNCMjJxWFNCenJwZTJQVXhWTWctWXZzVko5VzZMOWRxWk9BSFZKdTEtUFp2Y1BNMVcwaFpDT21USlJ6OGItZGVGMlloOU8zaEtMdmw1SGRqM2FvaThGWHhB?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE5rdEd1azhTTFFXU21Ia0NINXprX1pkME5qdzhXTzRIMGFUSkdyaE50ODQ2N3VPX09pN2xrWHdOMWNFWENjWE01U3V0TGxobE9CSTk5Z2pxNkRoUTZWMmM1NjRCdDFUOUoxTEhkelFPZUE?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oQ3h3Mll6dFhyODhrdjI5UnBUOVRZU3Z5QXJQeXA1RU1XYjM1Y2Z2c2hVVUNzM25ReFdLNzhZeWpLV1ZlSDdxREo5MDd1V2Jqd01YU2hGWUFYLUtwejFsam5ncE4yQQ?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 美 나스닥 하루 23시간 거래 개시…한국 낮 시간대에도 미국 주식 매매\n> 키워드: 나스닥 23시간 거래 개시\n\n**📌 무슨 일이 있었나**\n- 미국 나스닥을 포함한 5개 주요 거래소가 하루 23시간 거래 체제를 전격 개시했다.\n- 이번 조치로 한국 시각 기준 낮 시간대에도 미국 주식과 채권을 실시간으로 거래할 수 있게 됐다.\n- 올해 7월부터 11월까지 개인 투자자가 미국 주식과 채권을 33조 원 넘게 순매수하며 역대 최대를 기록했다.\n- 거래 시간 확대로 인해 글로벌 변수 발생 시 국내 투자자들의 대응 속도가 크게 향상될 것으로 보인다.\n\n**💬 핵심 Q&A**\n- **Q. 나스닥 23시간 거래 개시가 글로벌 개인 투자자들의 매매 환경을 어떻게 바꾸는가?**\n  A. 정규장 개장까지 기다리지 않고 실시간 이슈나 기업 공시에 즉각 대응할 수 있는 매매 환경이 갖춰진다. 시차 제약이 소멸하면서 야간뿐만 아니라 낮 시간대의 미국 주식 거래량이 증대된다.\n- **Q. 23시간 거래 도입이 국내 증시 유동성과 서학개미의 자금 흐름에 미치는 파급 효과는 무엇인가?**\n  A. 한국 거래시간에도 미국 주식 직접 투자 매매가 용이해져 국내 증시에 묶여 있던 자금이 이탈할 가능성이 커진다. 이는 국내 주식시장 유동성을 약화시키는 요인으로 작용할 수 있다.\n- **Q. 주간 거래 시간대에서 일어날 수 있는 리스크와 거래 안착의 조건은 무엇인가?**\n  A. 정규장에 비해 유동성이 부족한 시간대에는 적은 물량으로도 호가 변동성이 극대화될 수 있다. 주간 거래 시간대에도 충분한 매수·매도 유동성이 공급되고 증권사 장애가 없는 것이 안착의 핵심이다.\n\n**👀 앞으로 볼 포인트**\n- 23시간 거래 개시 이후 국내 증시 거래대금 이탈 여부\n- 한국 시간 낮 동안 형성되는 나스닥 주간 거래의 유동성과 변동성\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKNU43YU5XR3RiOVBHaUdfa2VWX3ExNjdUY1M0Tzc4OVo3enlqUHNQclduLVpkM2lQdldhNVFac1ZFVnhnTFhlOHpvTW1nTlNLQjl4V3MxM012MzTSAWBBVV95cUxNU0FCanZCMTc0bFZQUWxYaVdyb0RTaHVwS3lVSURMcU9mMzlrYnp6N3Vqb2oyTm5JbDRvTzJ4a2FsZVZXdmNYcnlxX0VYbGpqNTV4bVNETUFkNVlyZGZLano?oc=5) / [한겨레](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTQnUwengtQVBJYlc2Sk1MME5HVEdBR2c2TUw4dGt5N2NjZmNacWVIaDRuNkxjTzF6S20tai1zd2tqTFRrY1h3NE8tZnZyR3R0YzA4VUMzcUQ2cEYxYXhQdFpXakpSckE?oc=5) / [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5)</sub>\n\n---\n\n### 2. 미 연준 내년 3월까지 3차례 금리 인상 전망…추가 긴축 우려 확산\n> 키워드: 연준 추가 긴축 전망\n\n**📌 무슨 일이 있었나**\n- 미국 연방준비제도가 내년 3월까지 3차례에 걸쳐 금리를 추가 인상할 수 있다는 관측이 제기됐다.\n- 고용 지표 둔화 신호에도 불구하고 연준이 통화 긴축 기조를 지속할 것이라는 전망이 시장을 압박했다.\n- 정치권에서는 연준의 잘못된 사고방식을 비판하며 즉각적인 금리 인하를 강하게 촉구했다.\n- 추가 긴축 경계감에 뉴욕증시 주요 지수가 약세를 보이며 투자 심리가 냉각됐다.\n\n**💬 핵심 Q&A**\n- **Q. 고용 지표 악화 신호에도 불구하고 연준의 추가 금리 인상 전망이 강화되는 이유는 무엇인가?**\n  A. 서비스 물가 상승세 등 끈질긴 인플레이션 압력이 완벽히 제어되지 않았다고 판단하기 때문이다. 연준이 2% 물가 목표치를 달성하기 위해 당분간 긴축 고삐를 죄는 정책을 유지할 것이란 분석이다.\n- **Q. 정치권의 금리 인하 요구와 연준의 추가 긴축 전망이 충돌할 때 발생하는 시장 리스크는 무엇인가?**\n  A. 통화정책의 독립성과 예측 가능성에 의문이 생기면서 금융시장의 정책 불확실성이 커진다. 연준과의 갈등이 심화될 경우 미국 국채 금리가 급변동하며 자산 시장 전반의 투심을 위축시킨다.\n- **Q. 연준의 추가 긴축 기조가 멈추고 금리 인하로 전환될 구체적인 분기점은 무엇인가?**\n  A. 소비자물가지수(CPI)의 뚜렷한 하향 안정세와 뚜렷한 실질 경기 둔화 지표가 연속해서 확인되어야 한다. 물가 상승 압력이 완전히 소멸되었다는 데이터가 입증될 때 통화정책 기조 전환이 일어난다.\n\n**👀 앞으로 볼 포인트**\n- 12월 연방공개시장위원회(FOMC) 금리 결정 및 향후 금리 전망치 점도표\n- 미국 물가 상승률(CPI) 및 서비스업 고용 지표 발표\n\n<sub>참고: [KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oQ3h3Mll6dFhyODhrdjI5UnBUOVRZU3Z5QXJQeXA1RU1XYjM1Y2Z2c2hVVUNzM25ReFdLNzhZeWpLV1ZlSDdxREo5MDd1V2Jqd01YU2hGWUFYLUtwejFsam5ncE4yQQ?oc=5) / [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RNEtmTlVnT3I3a2JhLU5xUE4tRjBzT3JhWE9td05LejQxRTBFRTJZR1RONUlUNUw4S25QczVMUEJ6M3p3TnVmeHJCTHlhdndrdHJVRkloY3p0akZPdEtOSUxveXh3MnM?oc=5) / [MBC 뉴스](https://news.google.com/rss/articles/CBMidEFVX3lxTE5fc3ZYbnJ4cGIza1F3RHkzX1M4a1N4WnFSOGdQWEF0SkY0Q0FMQUM4Z3RiYjlqYnRVZGo5R2VYUGc0S3IzOW9rT0FScE1vTE85WTR2TUh2NnFvOEZRTU9HaUgzRl9ZdmotaW9XOFJBZDlLZndV0gF0QVVfeXFMTnJaYldSZnhuRXp2UnNQVk5LLTJHS0lzRjExSjYzMVU3RG0ya21NSlIzZ1VidHBsMlQ1SmpKenlta0szN3lVM2k5bWpybFhxMVdwaXBhb1dxdXVuM09rYUl4WklHVGxpbFdkR1A4TTN1NmxpNVQ?oc=5)</sub>\n\n---\n\n### 3. 엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4% 폭락\n> 키워드: 엔비디아 오픈AI 겹악재\n\n**📌 무슨 일이 있었나**\n- 뉴욕증시가 AI 핵심 기업인 엔비디아와 오픈AI의 겹악재 소식에 급격한 하락세를 나타냈다.\n- AI 기술주를 중심으로 강한 투매 물량이 쏟아지며 나스닥 지수가 2.4% 폭락했다.\n- 증시 급락과 함께 위험자산 기피 현상이 확산되며 비트코인 5만 달러 선이 깨졌다.\n- 그동안 랠리를 이끌던 AI 분야의 불확실성이 커지면서 시장 전반의 모멘텀이 크게 둔화됐다.\n\n**💬 핵심 Q&A**\n- **Q. 엔비디아와 오픈AI의 악재가 뉴욕증시와 나스닥 2.4% 폭락으로 이어진 메커니즘은 무엇인가?**\n  A. AI 생태계를 이끄는 두 중심축의 불안 요소가 AI 벨류체인 전반의 수익성 우려로 확대되었기 때문이다. 기술주 비중이 높은 나스닥 시장 전반으로 매도세가 전이되며 지수를 급락시켰다.\n- **Q. AI 대표주의 악재가 암호화폐 시장까지 침투해 비트코인 5만 달러선을 무너뜨린 이유는 무엇인가?**\n  A. 글로벌 위험자산 전반에 걸쳐 레버리지 청산과 위험 회피 성향이 강해졌기 때문이다. 증시 하락으로 거대 자금이 안전자산으로 도피하면서 위험자산으로 묶이는 암호화폐 시장도 동반 폭락했다.\n- **Q. 겹악재에 처한 AI 기술주가 반등하기 위한 핵심적인 시장 분기점은 무엇인가?**\n  A. 오픈AI 등 주요 기업의 AI 투자가 실질적인 매출과 이익으로 이어짐을 입증하는 것이다. 또한 엔비디아의 차세대 제품 공급 차질 해소와 강한 수요 확인이 수반되어야 반등이 가능하다.\n\n**👀 앞으로 볼 포인트**\n- 엔비디아 칩 공급망 문제 및 AI 수익성 관련 후속 데이터 발표\n- 비트코인 등 암호화폐 시장의 5만 달러 복귀 및 지지선 형성 여부\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYQ24wZl9qZkFCNjVWSkZhMzFxbE9UQkpaQll0MDV6cmtGWS1JcTNNNDgxVWUwVjRuRUNjWGFJRnpaaThJVlFXSFg4T19veUxzUS11TVNVQkdYWVnSAWBBVV95cUxPRVRWeDAzdE5JVml2WExTVU8yNkNNWi10eGFraGE1aWtVYjlSZzd0MTJtRjZ1cUlZbHpsSWx2ckdRYjhYcXVzQUxVME1QeWhUbldZWWZqMDRWazVQTURaY0M?oc=5) / [YTN](https://news.google.com/rss/articles/CBMib0FVX3lxTFBTSXRiYjQ3eXZYWkVKOGI4RWt5bkN2VjNBS3pkQnJ4NnVqdHZ1ekQxbmo4TWlIRGRFTkR6ZkN5eklBd0swc0NkeGxoZ3A2WDVWNXd2MGhBOW9WVE1wS1RpQWp2dERvS1RSbnlUZEg4bw?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEUGxCaHk2bWtNVlotVHRnaGxyZThWNUJDYWhnZjdrNmJPbUZGUlhRajB5OW9DM3pxT0szRGtaQk5hb0ZtTmlwVmhpYnQ3RlVMYjl3VWR1UXNsWXPSAWBBVV95cUxNVS1fZDh2WUY2Sm8zMUdEdzVsZjJFNHBfek1NRGxCWjdyQTJZV0gzZi1BSVhOTkxpbE50ODh2dHVGbnVBZnRuX0txMDh6bmlBMHBhNlU5TjdTOUdfZ25TNU0?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
     "generation_mode": "gemini"
   },
-  "updated_at": "2026-12-07 01:33:56 KST",
+  "updated_at": "2026-12-07 10:27:42 KST",
   "macro_calendar": {
     "updatedAt": "2026-12-07T01:33:56.617508",
     "range": {
@@ -3167,7 +3235,7 @@
     ]
   },
   "market_snapshot": {
-    "updatedAt": "2026-12-07T01:33:56.617508",
+    "updatedAt": "2026-12-07T10:27:42.466943",
     "source": "github-4h-snapshot",
     "items": {
       "kospi": {
@@ -3176,21 +3244,13 @@
         "symbol": "^KS11",
         "unit": "",
         "decimals": 2,
-        "price": 5241.55,
-        "prevClose": 5518.27,
-        "change": -276.72000000000025,
-        "changePct": -5.014615087699592,
+        "price": 5142.9,
+        "prevClose": 5241.55,
+        "change": -98.65000000000055,
+        "changePct": -1.882076866575737,
         "high52w": 9385.59,
         "low52w": 3975.5,
         "history": [
-          [
-            "25-12-04",
-            4028.51
-          ],
-          [
-            "25-12-05",
-            4100.05
-          ],
           [
             "25-12-08",
             4154.85
@@ -4162,6 +4222,10 @@
           [
             "26-12-04",
             5241.55
+          ],
+          [
+            "26-12-07",
+            5142.9
           ]
         ]
       },
@@ -4171,21 +4235,13 @@
         "symbol": "^KQ11",
         "unit": "",
         "decimals": 2,
-        "price": 711.39,
-        "prevClose": 756.13,
-        "change": -44.74000000000001,
-        "changePct": -5.916971949267984,
+        "price": 702.08,
+        "prevClose": 711.39,
+        "change": -9.309999999999945,
+        "changePct": -1.3087054920648231,
         "high52w": 1229.42,
         "low52w": 618.74,
         "history": [
-          [
-            "25-12-04",
-            929.83
-          ],
-          [
-            "25-12-05",
-            924.74
-          ],
           [
             "25-12-08",
             927.79
@@ -5157,6 +5213,10 @@
           [
             "26-12-04",
             711.39
+          ],
+          [
+            "26-12-07",
+            702.08
           ]
         ]
       },
@@ -7204,21 +7264,13 @@
         "symbol": "KRW=X",
         "unit": "원",
         "decimals": 1,
-        "price": 1318.08,
+        "price": 1315.35,
         "prevClose": 1316.39,
-        "change": 1.6899999999998272,
-        "changePct": 0.12838140672595713,
+        "change": -1.040000000000191,
+        "changePct": -0.07900394260061158,
         "high52w": 1587.7,
         "low52w": 1313.04,
         "history": [
-          [
-            "25-12-04",
-            1465.03
-          ],
-          [
-            "25-12-05",
-            1472.38
-          ],
           [
             "25-12-08",
             1471.81
@@ -8252,8 +8304,8 @@
             1316.39
           ],
           [
-            "26-12-06",
-            1318.08
+            "26-12-07",
+            1315.35
           ]
         ]
       },
@@ -10321,17 +10373,13 @@
         "symbol": "BTC-USD",
         "unit": "$",
         "decimals": 0,
-        "price": 46648.84,
+        "price": 46174.33,
         "prevClose": 43018.34,
-        "change": 3630.5,
-        "changePct": 8.439423743454537,
+        "change": 3155.9900000000052,
+        "changePct": 7.336382575431793,
         "high52w": 97860.6,
         "low52w": 40863.93,
         "history": [
-          [
-            "25-12-06",
-            89272.38
-          ],
           [
             "25-12-07",
             90405.64
@@ -11789,8 +11837,8 @@
             43018.34
           ],
           [
-            "26-12-06",
-            46648.84
+            "26-12-07",
+            46174.33
           ]
         ]
       }
@@ -11813,7 +11861,7 @@
         {
           "key": "KXFEDDECISION-26DEC-H0",
           "label": "동결",
-          "pct": 2.5
+          "pct": 1.5
         },
         {
           "key": "KXFEDDECISION-26DEC-H26",
@@ -11821,7 +11869,7 @@
           "pct": 1.5
         }
       ],
-      "other_pct": 0.0,
+      "other_pct": 0.5,
       "source": "Kalshi",
       "meeting_title_ko": "2026년 12월 FOMC 기준금리 발표",
       "meeting_datetime_label": "12월 10일(목) 04:00 KST",
@@ -11837,45 +11885,45 @@
         "label": "달러인덱스",
         "unit": "",
         "decimals": 2,
-        "price": 104.94,
+        "price": 104.92,
         "deltas": {
-          "1w": "+0.9%",
-          "1m": "+3.0%",
-          "3m": "+5.4%",
-          "6m": "+5.8%",
+          "1w": "+0.5%",
+          "1m": "+3.4%",
+          "3m": "+6.0%",
+          "6m": "+5.7%",
           "1y": "+5.9%"
         },
-        "deltas_updated_at": "2026-12-07T01:33:56.617508"
+        "deltas_updated_at": "2026-12-07T10:27:42.466943"
       },
       "wti": {
         "key": "wti",
         "label": "WTI 유가",
         "unit": "$",
         "decimals": 2,
-        "price": 83.15,
+        "price": 83.64,
         "deltas": {
-          "1w": "+0.1%",
-          "1m": "-13.5%",
-          "3m": "-8.6%",
-          "6m": "-9.8%",
-          "1y": "+41.2%"
+          "1w": "+1.5%",
+          "1m": "-5.1%",
+          "3m": "-8.4%",
+          "6m": "-10.8%",
+          "1y": "+42.1%"
         },
-        "deltas_updated_at": "2026-12-07T01:33:56.617508"
+        "deltas_updated_at": "2026-12-07T10:27:42.466943"
       },
       "gold": {
         "key": "gold",
         "label": "금 (Gold)",
         "unit": "$",
         "decimals": 1,
-        "price": 3783.3,
+        "price": 3801.4,
         "deltas": {
-          "1w": "+3.9%",
-          "1m": "-4.0%",
-          "3m": "-14.3%",
-          "6m": "-16.0%",
-          "1y": "-10.3%"
+          "1w": "+3.7%",
+          "1m": "-6.7%",
+          "3m": "-16.3%",
+          "6m": "-15.9%",
+          "1y": "-9.9%"
         },
-        "deltas_updated_at": "2026-12-07T01:33:56.617508"
+        "deltas_updated_at": "2026-12-07T10:27:42.466943"
       },
       "us2y": {
         "key": "us2y",
@@ -11899,7 +11947,7 @@
           "6m": "-4.4%",
           "1y": "-5.4%"
         },
-        "deltas_updated_at": "2026-12-07T01:33:56.617508"
+        "deltas_updated_at": "2026-12-07T10:27:42.466943"
       },
       "spread_10y2y": {
         "key": "spread_10y2y",
@@ -11915,11 +11963,11 @@
       {
         "key": "kospi",
         "label": "코스피",
-        "price": "5,241.55",
-        "d1w": "+6.6%",
-        "d1m": "-7.8%",
-        "d3m": "-23.1%",
-        "d6m": "-36.3%"
+        "price": "5,142.90",
+        "d1w": "-1.5%",
+        "d1m": "-4.5%",
+        "d3m": "-24.8%",
+        "d6m": "-37.2%"
       },
       {
         "key": "nasdaq",
@@ -11978,38 +12026,38 @@
       {
         "key": "usdkrw",
         "label": "원/달러",
-        "price": "1,318.1원",
-        "d1w": "-1.0%",
-        "d1m": "-1.6%",
-        "d3m": "-2.0%",
-        "d6m": "-15.2%"
+        "price": "1,315.3원",
+        "d1w": "-1.2%",
+        "d1m": "-1.8%",
+        "d3m": "-2.2%",
+        "d6m": "-15.4%"
       },
       {
         "key": "dxy",
         "label": "달러인덱스",
-        "price": "104.94",
-        "d1w": "+0.9%",
-        "d1m": "+3.0%",
-        "d3m": "+5.4%",
-        "d6m": "+5.8%"
+        "price": "104.92",
+        "d1w": "+0.5%",
+        "d1m": "+3.4%",
+        "d3m": "+6.0%",
+        "d6m": "+5.7%"
       },
       {
         "key": "wti",
         "label": "WTI 유가",
-        "price": "$83.15",
-        "d1w": "+0.1%",
-        "d1m": "-13.5%",
-        "d3m": "-8.6%",
-        "d6m": "-9.8%"
+        "price": "$83.64",
+        "d1w": "+1.5%",
+        "d1m": "-5.1%",
+        "d3m": "-8.4%",
+        "d6m": "-10.8%"
       },
       {
         "key": "gold",
         "label": "금 (Gold)",
-        "price": "$3,783.3",
-        "d1w": "+3.9%",
-        "d1m": "-4.0%",
-        "d3m": "-14.3%",
-        "d6m": "-16.0%"
+        "price": "$3,801.4",
+        "d1w": "+3.7%",
+        "d1m": "-6.7%",
+        "d3m": "-16.3%",
+        "d6m": "-15.9%"
       },
       {
         "key": "hyg",
