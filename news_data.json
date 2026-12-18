@@ -5,347 +5,371 @@
     "end_date": "2026-12-18",
     "domestic": {
       "keywords": [
-        "서울 전셋값 고공행진",
-        "외국인 K주식 매도세",
-        "삼성전자 반도체 투자 확대"
+        "아파트값 하락 및 전월세 상승",
+        "AI 보안 위협 및 해킹 대응",
+        "일자리 감소 및 고용 불황"
       ],
       "results": {
-        "서울 전셋값 고공행진": {
-          "headline": "집값 하락에도 서울 전셋값 97주 연속 상승",
+        "아파트값 하락 및 전월세 상승": {
+          "headline": "서울 아파트값 3주째 하락 속 전월세 고공행진",
           "facts": [
-            "서울 아파트 매매가격이 3주 연속 하락세를 보이고 있음에도 불구하고 전월세 가격은 이사철을 앞두고 고공행진을 이어가고 있다.",
-            "서울 전셋값은 97주 연속 상승이라는 기록적인 흐름을 보이고 있으며 강남 등 주요 지역에서도 매매가와 전세가가 따로 노는 엇박자 현상이 뚜렷하다.",
-            "현장에서는 전세 매물 구경조차 힘들다는 목소리가 나오고 있으며 주택 매매가 상승폭이 4개월 연속 둔화되는 것과 대조적인 양상을 띤다.",
-            "전세뿐만 아니라 월세 가격까지 동반 상승하면서 내년도 가계의 주거비 부담이 폭발적으로 늘어날 것이라는 우려가 현실화되고 있다."
+            "서울 아파트 매매가격이 3주 연속 하락세를 이어가고 있으나, 이사철을 앞두고 전월세 가격은 오히려 상승하는 디커플링 현상이 나타나고 있다.",
+            "통계청은 소비자물가지수 개편을 통해 전월세 가중치를 상향 조정하고 AI 구독료와 마라탕 등 최신 소비 트렌드를 지표에 포함하기로 결정했다.",
+            "코스피는 전일 대비 소폭 하락하며 5,150선에서 마감한 반면, 코스닥은 0.5% 상승하며 시장별로 엇갈린 행보를 보였다.",
+            "부동산 시장의 매수 심리 위축으로 인해 매매 수요가 임대차 시장으로 옮겨가면서 전세 수급 불균형이 심화되는 양상이다."
           ],
           "watch": [
-            "서울 아파트 입주 물량 및 전세 수급 지수",
-            "매매가 하락세 지속 여부와 전세가 전환율",
-            "정부의 전월세 시장 안정화 추가 대책 발표"
+            "서울 아파트 전월세 가격 변동률 추이",
+            "개편된 소비자물가지수의 공식 적용 시점",
+            "이사철 전세 수급 지수 및 매물 적체 수준"
           ],
           "qna": [
             {
-              "q": "매매가는 떨어지는데 전셋값만 97주째 오르는 기현상의 원인은 무엇인가?",
-              "a": "집값 하락 전망이 우세해지면서 내 집 마련 수요가 전세로 대거 유입된 결과이다. 매수 대기자들이 관망세로 돌아서며 전세 시장에 머무는 기간이 길어지고 이사철 수요까지 겹치면서 매물 부족 현상이 심화되었기 때문이다."
+              "q": "매매가 하락세에도 전월세 가격이 오르는 역설적 상황의 원인은 무엇인가?",
+              "a": "금리 부담과 가격 하락 기대감으로 매수 대기자들이 구매를 미루고 임대차 시장에 머물면서 전월세 수요가 급증했기 때문이다. 여기에 본격적인 이사철 수요가 겹치며 공급보다 수요가 많은 수급 불균형이 심화되었다."
             },
             {
-              "q": "강남 지역 부동산 시장에서 나타나는 매매가와 전세가의 엇박자는 어떤 신호인가?",
-              "a": "고가 주택이 밀집한 강남에서도 매매가는 대출 규제와 금리 부담으로 꺾였으나 실거주 수요가 뒷받침되는 전세가는 여전히 강세를 보이고 있다. 이는 자산 가치 하락 우려 속에서도 특정 지역의 주거 선호도는 여전히 견고함을 증명하는 지표이다."
+              "q": "물가지수 개편에서 전월세 가중치를 높인 조치는 가계에 어떤 영향을 미치는가?",
+              "a": "실제 가계 지출에서 주거비가 차지하는 비중이 커진 현실을 반영하여 지표 물가와 체감 물가 사이의 괴리를 줄이는 효과가 있다. 다만 전월세 가격 상승 시 전체 물가 상승률을 더 가파르게 끌어올리는 요인이 될 수 있다."
             },
             {
-              "q": "내년도 주거비 폭탄 우려가 실물 경제에 미칠 파급 경로는 어떻게 되는가?",
-              "a": "전월세 가격의 동반 상승은 가계의 가처분 소득을 감소시켜 내수 소비 위축으로 이어질 가능성이 크다. 특히 전세 자금 대출 이자 부담과 월세 지출이 동시에 늘어나면서 서민층의 주거비 지출 비중이 한계치에 다다를 것으로 분석된다."
+              "q": "AI 구독료와 마라탕이 물가 품목에 포함된 것은 어떤 시장 변화를 시사하는가?",
+              "a": "디지털 서비스 소비와 외식 문화의 변화를 국가 통계가 공식적으로 인정한 것이며, 이는 향후 서비스 물가 변동성이 전체 물가에 미치는 영향력이 커짐을 의미한다. 가계의 고정 지출 항목이 하드웨어 중심에서 소프트웨어 및 특정 외식 품목으로 다변화되었음을 보여준다."
             }
           ]
         },
-        "외국인 K주식 매도세": {
-          "headline": "외국인 11월 K주식 20조 투매...3개월째 팔자",
+        "AI 보안 위협 및 해킹 대응": {
+          "headline": "AI 악용 해킹 위협에 보안 특화 모델 조기 투입",
           "facts": [
-            "외국인 투자자들이 지난 11월 한 달 동안 국내 주식 시장에서 약 20조 원 규모의 주식을 순매도하며 3개월 연속 매도 우위를 기록했다.",
-            "올해 누적 순매도 규모는 260조 원에 달하며 최근 9일 동안에만 삼성전자를 비롯한 주요 종목에서 6조 원 이상을 팔아치웠다.",
-            "미국 나스닥과 필라델피아 반도체 지수의 급등에도 불구하고 국내 증시에서 외국인 수급이 개선될지는 여전히 불투명한 상황이다.",
-            "외국인의 이탈 가속화로 인해 코스피 지수의 하방 압력이 커지고 있으며 국내 대장주들에 대한 투자 심리 위축이 심화되고 있다."
+            "내년 1월부터 AI 해킹 공격을 방어하기 위한 보안 특화 AI 모델이 현장에 조기 투입되어 고도화된 사이버 위협에 대응할 예정이다.",
+            "우리은행장은 AI가 2차 인증까지 우회하여 금융 전산망을 공격하는 사례를 경고하며 보안 체계를 원점에서 재점검하겠다고 발표했다.",
+            "상상인플러스저축은행에서 해킹 사고가 발생하여 고객의 소중한 개인정보가 외부로 유출되는 사태가 벌어졌다.",
+            "월가에서는 한국과 대만 등 아시아 국가들이 AI 기술 오남용으로 인한 금융위기 위협에 노출될 수 있다는 우려를 제기했다."
           ],
           "watch": [
-            "외국인 순매도세 진정 및 순매수 전환 시점",
-            "원달러 환율 변동에 따른 환차손 우려 해소 여부",
-            "삼성전자 등 반도체 대형주에 대한 수급 변화"
+            "보안 특화 AI 모델의 실제 방어 성공률",
+            "금융권 2차 인증 보안 강화 대책 수립 여부",
+            "아시아 AI 금융 리스크 관련 국제 보고서"
           ],
           "qna": [
             {
-              "q": "외국인이 11월에만 20조 원을 던지며 3개월 연속 순매도한 배경은 무엇인가?",
-              "a": "글로벌 금리 환경과 달러 강세 기조 속에서 신흥국 자산에 대한 위험 회피 심리가 강해졌기 때문이다. 특히 한국 증시의 이익 모멘텀 둔화와 반도체 업황에 대한 불확실성이 외국인 자금의 급격한 이탈을 부추긴 것으로 보인다."
+              "q": "AI가 금융권의 2차 인증을 우회하는 메커니즘은 어떻게 작동하는가?",
+              "a": "딥페이크 기술로 사용자의 생체 정보를 위조하거나, 정교한 피싱 AI를 통해 실시간으로 인증 번호를 가로채는 방식을 사용한다. 이는 기존의 논리적 보안 절차를 무력화할 만큼 지능화된 공격 형태이다."
             },
             {
-              "q": "최근 9일간 6조 원을 매도한 타깃이 특정 종목에 집중된 이유는 무엇인가?",
-              "a": "삼성전자와 같은 시가총액 상위 반도체 종목이 외국인 포트폴리오 조정의 1순위가 되었기 때문이다. 글로벌 AI 반도체 경쟁 구도 변화 속에서 국내 기업의 경쟁력 우려가 반영되며 비중 축소 압력이 집중된 결과이다."
+              "q": "내년 1월 투입되는 보안 특화 AI 모델은 기존 시스템과 무엇이 다른가?",
+              "a": "공격용 AI의 변칙적인 패턴을 실시간으로 학습하여 사전에 차단하는 예측 방어 기능을 갖추고 있다. 단순한 규칙 기반 탐지를 넘어 AI 대 AI의 대결 구도로 보안 수위를 높인 것이 특징이다."
             },
             {
-              "q": "미국 증시의 훈풍이 국내 증시 외국인 수급 개선으로 이어질 분기점은 어디인가?",
-              "a": "나스닥과 필라델피아 반도체 지수의 반등이 지속되면서 국내 반도체 기업들의 실적 가시성이 확보되는 시점이 분기점이 될 것이다. 또한 환율이 안정세로 돌아서며 외국인의 환차손 우려가 불식되어야 본격적인 자금 유입을 기대할 수 있다."
+              "q": "월가가 한국과 대만의 AI발 금융위기 가능성을 경고하는 근거는 무엇인가?",
+              "a": "두 국가 모두 반도체 및 IT 의존도가 매우 높아 AI 보안 사고가 발생할 경우 산업 전반과 금융 시스템의 신뢰가 동시에 붕괴될 위험이 크기 때문이다. 기술적 고도화에 비해 보안 거버넌스가 이를 따라가지 못할 경우 리스크가 증폭될 수 있다."
             }
           ]
         },
-        "삼성전자 반도체 투자 확대": {
-          "headline": "삼성전자 텍사스 180조 투자...첨단 팹 3개 증설",
+        "일자리 감소 및 고용 불황": {
+          "headline": "건설·부동산 업계 직격탄에 일자리 16만개 증발",
           "facts": [
-            "삼성전자가 한미 정상회담을 앞두고 미국 텍사스주에 총 180조 원 규모의 반도체 투자를 단행하며 첨단 팹 3개를 추가 증설하기로 했다.",
-            "이번 투자는 AI 반도체 수요 폭증에 대응하기 위한 전략으로 뉴욕증시 내 AI 투자 심리 재점화와 맞물려 반도체주 급등의 촉매제가 되었다.",
-            "트럼프 전 대통령은 시진핑 주석과의 회담 이후 최첨단이 아닌 반도체라면 중국에 판매할 의사가 있음을 시사하며 시장의 이목을 끌었다.",
-            "미 상무부는 반도체 기술의 중국 유출 의혹과 관련하여 앨리스 황에 대한 기소 방침을 밝히는 등 기술 안보 규제를 강화하고 있다."
+            "지난해 건설업 매출이 49조 원 감소하며 1999년 이후 최대 감소율을 기록했고, 이로 인해 고용 시장에 심각한 충격이 가해졌다.",
+            "부동산 개발업 매출이 8조 원 이상 증발하고 관련 일자리 6,999개가 사라지는 등 부동산업계 전반에 최악의 불황이 닥쳤다.",
+            "자영업계는 손님이 반토막 나며 코로나19 시기보다 더한 고통을 호소하고 있으며, 이는 중소기업의 부실 리스크로 전이되고 있다.",
+            "특정 산업군에서는 1년 사이 일자리 16만 개가 사라지며 26년 만에 가장 낮은 고용 지표를 기록한 것으로 나타났다."
           ],
           "watch": [
-            "한미 정상회담을 통한 반도체 보조금 확정 여부",
-            "텍사스 신규 팹의 가동 시점 및 양산 로드맵",
-            "미중 반도체 무역 규제의 세부 품목 변화"
+            "건설업 및 부동산 개발업 매출 회복 여부",
+            "자영업자 대출 연체율 및 폐업률 추이",
+            "중소기업 부실 위험 지수 변동"
           ],
           "qna": [
             {
-              "q": "삼성전자가 텍사스에 180조 원이라는 천문학적 투자를 결정한 결정적 이유는 무엇인가?",
-              "a": "미국 내 AI 반도체 공급망을 선점하고 현지 빅테크 고객사들과의 밀착 협력을 강화하기 위한 포석이다. 또한 한미 정상회담을 앞두고 전략적 파트너십을 공고히 하여 보조금 혜택 및 규제 리스크를 최소화하려는 의도가 담겨 있다."
+              "q": "건설업 매출 49조 원 증발이 고용 시장에 미치는 파급 경로는 무엇인가?",
+              "a": "신규 수주 중단이 현장 일용직부터 설계, 감리 등 전문직까지 전방위적인 인력 감축으로 이어졌다. 이는 연관 산업인 건자재 및 운송업의 고용 부진으로 확산되는 연쇄 반응을 일으킨다."
             },
             {
-              "q": "트럼프가 언급한 '비첨단 반도체의 대중국 판매 허용'은 시장에 어떤 영향을 주는가?",
-              "a": "범용 반도체 분야에서 중국 시장이라는 거대 판로가 유지될 수 있다는 기대감을 주어 레거시 공정 비중이 높은 기업들에게 숨통을 틔워줄 수 있다. 다만 첨단 기술 통제는 지속될 것이므로 반도체 업계 내 기술 격차에 따른 실적 양극화는 심화될 전망이다."
+              "q": "자영업 불황이 중소기업 부실을 유도하는 구체적인 연결 고리는 무엇인가?",
+              "a": "자영업자의 소득 감소가 내수 소비 위축으로 이어져 중소 제조사의 매출을 깎아먹고 대금 결제 지연을 야기한다. 결국 공급망 하단에 위치한 중소기업들의 자금난을 심화시켜 연쇄 도산 위험을 높인다."
             },
             {
-              "q": "미 상무부의 기술 유출 기소 방침이 삼성전자의 글로벌 전략에 미치는 파급 효과는 무엇인가?",
-              "a": "반도체 공급망 전반에 걸친 보안 검수와 인력 관리가 더욱 엄격해지는 계기가 될 것이다. 삼성전자는 미국 내 대규모 투자를 진행하는 만큼 미국의 기술 안보 가이드라인을 철저히 준수해야 하는 운영 리스크와 비용 부담이 증가할 수 있다."
+              "q": "부동산 서비스업의 경영 성과 악화가 향후 주택 시장에 주는 신호는 무엇인가?",
+              "a": "중개 및 개발업체의 매출 급감은 시장 거래 절벽과 신규 공급 프로젝트의 중단을 의미한다. 이는 단기적으로는 고용 감소를 초래하고 장기적으로는 주택 공급 부족에 따른 가격 불안정을 야기할 수 있다."
             }
           ]
         }
       },
       "news": {
-        "서울 전셋값 고공행진": [
+        "아파트값 하락 및 전월세 상승": [
           {
             "title": "[스타트 경제] 서울 아파트값, 3주 연속 하락 중인데...이사철 앞두고 전월세값 고공행진 - YTN",
             "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WTm0yZExmWnV2R0JYZXRtNkg4TlNmc1U1RE80Q080cmVpRVdVRG9fZHVlbDhFOXBhRi12TnhaWVBZei1rbHpmZmIyUmZwQW5HXzFHR3pkX2lxdUVKN1E?oc=5",
             "source": "YTN",
             "published": "12-18 07:19",
-            "snippet": "[스타트 경제] 서울 아파트값, 3주 연속 하락 중인데...이사철 앞두고 전월세값 고공행진 YTN 112억 넘던 압구정 아파트마저…5개월 만에 무슨 일이? 한국경제 토허제 만료 앞두고 서울 하락세 심화…전세도 68주 만 최저 상승폭 KBS 뉴스 강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’ 에너지경제신문 서울 아파트값, 민간 통계서도 하락 전환…96주 연속 상승 끝 뉴시스"
+            "snippet": "[스타트 경제] 서울 아파트값, 3주 연속 하락 중인데...이사철 앞두고 전월세값 고공행진 YTN 서울 아파트값 3주 연속 떨어져… 낙폭도 44개월만에 최대 동아일보 서울 아파트 월세, 전세 첫 추월… ‘월세 50%’ 시대 에너지경제신문 [시론] 흔들리는 ‘전세난의 매매가 견인’ 공식 이투데이 월급 빼고 다 오른다…전국 아파트 월세 100만원 첫 돌파 뉴시스"
           },
           {
-            "title": "\"집값 꺾였는데 전셋값은 계속 오르네\"…서울 전세, 97주 연속 상승 - 머니투데이",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GdFFjRFVFaEdpRFg1U2RsWjVRMkk3MmRWR0ViTlR3aGNpWGRDeDhZdFpsS25KTmF2dW9aUlJKemVGNHR4Uk9fX3E1akIxeDdZRHRpM2UxYV9BZHo0b1g2bDFOb3ZkNEVzbkHSAW9BVV95cUxOY1h3OW9UTGd1cm1DQWlGVmZxSHptTTJZUDgzNmZzUjNySm9lU1otMDZuTnhMNUx4SV9sby1CSWJBa2FDZE9qOTlFXzB6eTZPa0FCTE05YVpvQk56Qm52c2NsaGF1ZHBNTWZTU3ZGaFE?oc=5",
-            "source": "머니투데이",
-            "published": "12-18 05:50",
-            "snippet": "\"집값 꺾였는데 전셋값은 계속 오르네\"…서울 전세, 97주 연속 상승 머니투데이 임대차 절반이 월세…서울 국평 월세 보증금 2억→3억 뉴시스 서울 아파트 전세 25% 급감…월세 비중 절반 넘고 노도강 매매 48% 증가 이투데이 매물 사라진 전월세 시장...월세 폭등에 세입자 '비명' [굿모닝경제] YTN 서울 84㎡ 월세 10건 중 8건 ‘200만원 이상’…노도강도 4건 중 1건 경향신문"
-          },
-          {
-            "title": "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’ - 에너지경제신문",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VEoyVnRQQmpKU1YtSGd0NGU0UDBxSmwzZVhhZElqQUhuQkpXMXpTekk2MFBUdnJka0R2TlExUURwWTJxUFZYaDlvYjZCQUhBOEdITUZ0MkxZcEU?oc=5",
-            "source": "에너지경제신문",
-            "published": "12-17 16:00",
-            "snippet": "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’ 에너지경제신문"
-          },
-          {
-            "title": "(현장+)\"매물 구경도 힘들어\"…집값 하락에도 전셋값 '고공행진' - 뉴스토마토",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qMmJPWUU2aWlxVzFMU1NJbnh4RmNXTEFnOVlyQ3VfS0otSFc2SUY4WVhrMHFoSE9JWUVXMk85b2JQMXNIdFNyVFNXaDFQV0lUMlk3MjF4dWZWWjNPQUVILQ?oc=5",
-            "source": "뉴스토마토",
-            "published": "12-17 14:54",
-            "snippet": "(현장+)\"매물 구경도 힘들어\"…집값 하락에도 전셋값 '고공행진' 뉴스토마토"
-          },
-          {
-            "title": "[요즘 부동산+/㊲]전세도 월세도 '고공행진'…내년 '주거비 폭탄 곡소리' 현실화하나 - 비즈니스플러스",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CTGtEeXhCLXlPbkl6VktoczJTdGxxQVZIaUp0bU9sQ1RCQ0F4ZlFKY1BiVVJCWnc2SlJCSHptbDctQXpIZ3NJNldoWFpkNV9xZ2pSYTY1UFNOWC03Smc1Z3N4dUlZT0VLVmNQWk43aw?oc=5",
-            "source": "비즈니스플러스",
-            "published": "12-18 07:45",
-            "snippet": "[요즘 부동산+/㊲]전세도 월세도 '고공행진'…내년 '주거비 폭탄 곡소리' 현실화하나 비즈니스플러스"
-          },
-          {
-            "title": "서울 주택 매매가 4개월 연속 둔화…전월세는 고공행진 - nbn 시사경제",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NN0huLTFrVHN3MkpUWV9qQUdsOHlLWmN2bG91V1RxSGJTbWNXcU10azg1R2N0UUNBaGZwYkwtSkhkWDI4Z2tVcDAtZ05JN3U3SUhnTFdtekszSUNqdE5pR3B6V0JKODZ1QVE?oc=5",
-            "source": "nbn 시사경제",
-            "published": "12-18 11:15",
-            "snippet": "서울 주택 매매가 4개월 연속 둔화…전월세는 고공행진 nbn 시사경제"
-          }
-        ],
-        "외국인 K주식 매도세": [
-          {
-            "title": "외국인, 11월 K주식 20조 던졌다…석 달째 '팔자' - 한국경제",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SOURrWV9abGx1N0dlR1RLLTVDSlg0a2ZnRmZ4aG9RQnZtQmEtTl9ocTZnZi1yOWphRzNzVE9SbjR6OWRnMkdfZ2RWeVVPWURCcE9jYzhUeGlYQQ?oc=5",
-            "source": "한국경제",
-            "published": "12-18 06:00",
-            "snippet": "외국인, 11월 K주식 20조 던졌다…석 달째 '팔자' 한국경제 외국인, 우리나라서 석 달 연속 주식 순매도‥20조 원 '팔자' MBC 뉴스 외국인, 11월에만 K주식 20조 팔았다…올해 누적 260조 머니투데이 외인, 석 달간 국내 주식 65조 순매도 스트레이트뉴스 국내 주식 20조 원 가까이 판 외국인… 채권 시장선 2920억 원 순투자 세계일보"
-          },
-          {
-            "title": "나스닥 4% 필반 8% 급등에 코스피 훈풍 부나 '외국인 매도세 진정 여부가 관건' - 베이비타임즈",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zYVFzS25mcERUUGdBWFNzZGZWSmVYV2JYMWlpMGRNV0p1VVZGZEozTjJBMS03UUIwaHhJSXo1cUlPdnhMMzkwSnRYXzk4S2pUS0t0bE1GZktReDVCRE11aEpWSExSMEpyMEJkeg?oc=5",
-            "source": "베이비타임즈",
-            "published": "12-18 08:59",
-            "snippet": "나스닥 4% 필반 8% 급등에 코스피 훈풍 부나 '외국인 매도세 진정 여부가 관건' 베이비타임즈"
-          },
-          {
-            "title": "9일 동안 6조원 팔아치웠다…외국인 등 돌린 '국민주' [종목+] - 한국경제",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KNWptX29IVG5Da2dLRHpsZkNTekZxSHl2ME9YRXJVc2FuejN3TERNa0JRSnlNeVRrWkRLcHlKeHJQNDRTSnc2WDNnMl8tQjdSc3lKOW9FbHZYQQ?oc=5",
-            "source": "한국경제",
-            "published": "12-17 09:03",
-            "snippet": "9일 동안 6조원 팔아치웠다…외국인 등 돌린 '국민주' [종목+] 한국경제 \"삼전닉스, 지금이 내년 고점, 회복 30년 걸릴 수도\"…이주완의 잿빛 전망 뉴시스 “지금이 마지막 탈출 기회?”… 삼성전자·SK하이닉스 주가 30년간 못 돌아올 수도 전자신문 ‘18만 전자·120만 닉스’ 다시 보려면 30년? 반도체 전문가의 경고 주간조선 자사주 매입 진심인 SK하이닉스…내년 추가 매수 시나리오 한국경제"
-          },
-          {
-            "title": "외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도 - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oc3otMXZTSWhxUW16Rmg5bkctbl83S3JKS2NKaGpfV2c1VWxoSHhac19qejFGOVRLcVlpTTFyNXA2d2RLdUs2VEI2enZwUldaUzVDdVpVOF9QTzTSAWBBVV95cUxPb1ViMXZ0c0l1eVRFTk1nYjQyQXpaLUdOODh1cDhSc3FILVoyMFNIbGpVc2hEYVhaWjJlaUZjOC13RS1sTUwyVTlLRzZLLU4zQ1ZUMjQtUjdCTVNNdUI1c0Y?oc=5",
-            "source": "연합뉴스",
-            "published": "12-18 06:00",
-            "snippet": "외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도 연합뉴스"
-          },
-          {
-            "title": "외국인, 11월 국내주식 19.9조원 순매도…3개월 연속 ’팔자’ - 연합뉴스TV",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jaU1fdllQRFRvZnk5M1RodWdobmF6M3NQaWp5RnBsMFBhZFlKZE1jMWhnbEpkR1E0eVVCVkFDX3NCN3ZvYVFnODc3SDA5bFoyQVVVUVVkMV9jdFZManBMajZaOUk1Njg?oc=5",
-            "source": "연합뉴스TV",
-            "published": "12-18 06:26",
-            "snippet": "외국인, 11월 국내주식 19.9조원 순매도…3개월 연속 ’팔자’ 연합뉴스TV"
-          },
-          {
-            "title": "외국인, 11월에만 K주식 20조 팔았다…올해 누적 260조 - 머니투데이",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUczJHbTh2N3Ayd194MFNXQnVvMmNYVVZDOS1XUVp0Y0F5aTdfa0Y4eldqT1c2ZGlweG1NY1A4dkNROHVoU1lCc0FMNjlMMDVNc0V0TXRXRTRrWjJxRUVTV01hREFGWEpi0gFuQVVfeXFMUEpXbzJxejNicjhnRmVIM1QzQ3NINXZDYXd6WnBscjFlM3p2U2psb1p2ekl3ak1fOGZoT3o3VUJQWDZtNWx2My1vUUMxd0V0YjVOdkRjYUphVXNuQWhEMUNiNzM5MklPaGowcTYtNlE?oc=5",
-            "source": "머니투데이",
-            "published": "12-18 11:19",
-            "snippet": "외국인, 11월에만 K주식 20조 팔았다…올해 누적 260조 머니투데이"
-          }
-        ],
-        "삼성전자 반도체 투자 확대": [
-          {
-            "title": "삼성전자, 한-미 정상회담 앞 텍사스에 180조로 투자 확대…첨단 팹 3개 증설 - 한겨레",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CamtKYnExMnNhRzVkd21zSUozYkE4c0hQUWdIQ1EzaHJyU1EwRndYY2c3dDlMVndnNk5KZEtYT3FGRWEwdW10MzhaRnZLZ1M0RW5ackp1b1I1STNMMW5FeWRRUUZZczlrMEE?oc=5",
-            "source": "한겨레",
-            "published": "12-17 19:23",
-            "snippet": "삼성전자, 한-미 정상회담 앞 텍사스에 180조로 투자 확대…첨단 팹 3개 증설 한겨레 ‘러트닉, 삼전 15% 지분 요구’ FT 보도 몇시간 뒤 ‘삼전 180조 미국 투자’ JTBC 삼성, 美 테일러에 130조 베팅…한미 분업으로 주문형 HBM 선점 서울경제 삼성·TSMC 투자 업은 美, AI 칩 설계 이어 생산까지 움켜쥔다 조선일보 매경이 전하는 세상의 지식 (매-세-지, 12월 18일) 매일경제"
-          },
-          {
-            "title": "AI 투자심리 재점화?…반도체주 힘입어 뉴욕증시 이틀째 급등 - KBS 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OeHZyN3Q1bjdCdUxieWdJS2ZPNllISVFXSXB3eU5lWlNNajhzYjVOSWI3Uzc1aGxCYlZxNmZza0hZaHc2cXBoWjhIaWQ5VUNxWS1PR1dBSldIM1VoakRTQ0RpajgyZw?oc=5",
+            "title": "코스피 소폭 하락해 5,150선 마감…코스닥 0.5% 상승 - KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZDN1TUJkYXFLVThwUE9JMGJwcFVkeS0wcEg5ckRBaUR2N1dNWEdXcVZuZ3JfdC02eU0ycGVVOVBxakpyOU9ianA3aU15cnpnWlpXbkxNQ1k4MUk?oc=5",
             "source": "KBS 뉴스",
-            "published": "12-18 07:11",
-            "snippet": "AI 투자심리 재점화?…반도체주 힘입어 뉴욕증시 이틀째 급등 KBS 뉴스"
+            "published": "12-18 16:02",
+            "snippet": "코스피 소폭 하락해 5,150선 마감…코스닥 0.5% 상승 KBS 뉴스"
           },
           {
-            "title": "[뉴욕증시] AI 투자 불안 완화에 반도체주 급등…나스닥 4.14%↑ - 신아일보",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LNXQ5TF9EM2t2dGs5R2NZSTh4bHNDRzdyOHVuTHpia0tzcTE4bUx3a1FQTmdmTDBLNENhLTYtQTFiZlh0WVh3ZnlsLTBwRDNINkMxNkNJNko0UG1LSU4weTZsRWIzT1A5aEM3ODFHUTE?oc=5",
-            "source": "신아일보",
-            "published": "12-18 08:12",
-            "snippet": "[뉴욕증시] AI 투자 불안 완화에 반도체주 급등…나스닥 4.14%↑ 신아일보"
+            "title": "\"AI구독료·마라탕 넣고 전월세 가중치 올리고\"…물가지수 대개편 - KBC광주방송",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MOHktSDRXZUxLQlp5dGs0UkhzWlloZVFKNzgxSG1uVDA4ajFCMzYyenh0cHJKaUpBMVp6T2VjTjZEOHBISVJwaDhHcE1vNkk0UXc4aEpSNzFuME5SWXpzWQ?oc=5",
+            "source": "KBC광주방송",
+            "published": "12-18 17:32",
+            "snippet": "\"AI구독료·마라탕 넣고 전월세 가중치 올리고\"…물가지수 대개편 KBC광주방송 소비자물가지수 개편, 달라지는 점 바로알기! - 영상 | 멀티미디어 대한민국 정책브리핑 소비자물가 조사에 AI 구독료 추가...전월세 가중치 확대 YTN 사이언스 마라탕·챗GPT 구독료 넣고 유치원 납입금 뺐다…물가 조사 5년 만에 개편 마켓인 물가지수 5년 만에 개편했더니… 집세 상승률 1.1→1.4% 서울경제"
           },
           {
-            "title": "트럼프 “최첨단 아닌 반도체라면 중국에 팔고 싶다”…시진핑과 회담 뒤 - 한겨레",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIQkR5RGFDcVVCNW1lNTFkWmN0b0xmbU03c21vaWtUa1FveFJzUXZqLVM2amlkamFQQkt6M3prUVlsT1h6c1VocFR0dmhvUzU4TkFxbDkyemdHNFdWXy1aenpFZ2VGclhLd2Y0OGJZWQ?oc=5",
-            "source": "한겨레",
-            "published": "12-17 19:23",
-            "snippet": "트럼프 “최첨단 아닌 반도체라면 중국에 팔고 싶다”…시진핑과 회담 뒤 한겨레 베선트 \"미 기업, 중국에 저사양 반도체 팔아 재투자하면 좋은 일\" YTN 사이언스 미, 대중 반도체 수출 확대 신호…K-메모리 수혜는 '제한적' 매일경제 마켓 베선트 “美, 中에 범용 칩 팔아 성능 개발에 쓰면 좋은 일” 서울경제 베선트 “미국, 중국에 Nvidia H200보다 첨단 AI 칩 판매 안 해” Investing.com 한국어"
+            "title": "마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DQkQ3SWt2UnUwRXhpUUx2bDZaQUdUT09LaXByMkY0MzhKTlM1RlpiMEFTR3ZycjROU21VWm1LZjVQVEdBT2xMRmVhUkVNN290LXk3UVJKQ1lHVkF5a2RaTVlFLXNoTy1f0gFuQVVfeXFMTl9pM2ZFU0VVcHNCXzNvRkY1Z0Npb3pSMlZ3Y0ZXSV9GYXN5eWhmM3JCSHN3eGt6cTlQUGRhd0ZZZ2FKLTQzajNJaXVkU3NfdHVHZXRyVXVCZTVnSy1RS0pTdnRxRzR4Rm9xeGw3T1E?oc=5",
+            "source": "머니투데이",
+            "published": "12-18 07:07",
+            "snippet": "마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락 머니투데이 마이크론도 예고한 HBM發 메모리 공급난…삼전닉스 실적 '청신호' 머니투데이 마이크론 테크놀로지 전망치 실망·일본은행 금리 인상…시장 움직이는 요인 Investing.com 한국어 마이크론 호실적 속 급락, 엔비디아 랠리와 삼성전자 기대 네이버페이 머니스토리 마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보) 연합인포맥스"
           },
           {
-            "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합) - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84VFdDbVZNRUdhRVRoeDlRNGNMLUw4M185NVZraF8wVWNZbV9ETWlUZFkwOGM1NDVSeURyVXNlNFIxcm8zcGxTak9pRDRELUV6MjJMOV9wUFlOWFHSAWBBVV95cUxPcDEzNjBSUDZDRGE2Rjc5bTRISjAtejd3QkE4dmw0VjFtdmtIekdlRzd5clhWcHF0ZzQ3QjI1dy15dDJ5aEkwY0t1SXZmeEpfY09Nakhja3E3OFFpVWtpNWU?oc=5",
+            "title": "코스피, 종일 등락 반복하다 약보합 마감‥코스닥은 소폭 상승 - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02UFBuT0N0U0ZObWl4bGVPUHZxNUJsaERHa0NocF91R0Q0SUZuWHhnMEFoZnloQzExU2FWSzVfZzUzcDNUYWxjWHNManpXSkxJNVhxY2dJWTRTR1V5MXhueExyalpGUkFjbE0xNmZJaXE3Z3F3MHfSAXZBVV95cUxNTlN1SmhDd3VtWk5nVzQxQTJkbTUtdmY1UUdweFk2Vks3LThuZjJSU3dVV0xNYms5Tm4xbEJoMVo0VjY1LUdLeElNWWVEVFExbTg0NzRUUVlsc2dNZG8yRFZ0VFQyYWVHVHZremtUVE9ZOTdaR3N3?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-18 16:19",
+            "snippet": "코스피, 종일 등락 반복하다 약보합 마감‥코스닥은 소폭 상승 MBC 뉴스"
+          },
+          {
+            "title": "코스피, 0.06% 내려 5,150선 마감…코스닥 0.5% 상승 - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5saUxNckRXX3g2T3VjX1dqcG1XT0UxaG40VkExWDBGYmVLQkNCc0Z3SzZ2Ynlqdi1Jb044Tzg0VkJEbExsb3ZSNGU3NmVEX1Z2dlVMYWZnam41Uk3SAWBBVV95cUxOdGh3WlQ3aTJmYnlVOXFsZ0lnSXl3SGtab2YtZGdlTWtxNGNWUGt0XzYxZUVpRGozRFJFV19DUG1RS001Z3BfWWRMVjNHQ2FSUms1Sy1nUDRsaXo0clBNc1A?oc=5",
             "source": "연합뉴스",
-            "published": "12-18 06:56",
-            "snippet": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합) 연합뉴스 엔비디아 11.9% 급등…시총 MS 제치고 3위 탈환 연합뉴스 [글로벌 마켓 리포트 12월 18일] 뉴스핌 AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑ 네이버페이 머니스토리 애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산 지디넷코리아"
+            "published": "12-18 15:37",
+            "snippet": "코스피, 0.06% 내려 5,150선 마감…코스닥 0.5% 상승 연합뉴스"
+          }
+        ],
+        "AI 보안 위협 및 해킹 대응": [
+          {
+            "title": "\"AI 해킹, 더 강력한 AI로 막겠다\" 내년 1월 보안 특화 AI모델 조기 투입 - JTBC",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TbnVndFVlVC1EUkRrckdvS3lPNHhHVzlDNU9MbnR0a21mV3lxU0lmQl9QMFBOZmNNMUdSZ1FRMmVvVkRTcl96bHBaaHZWR3o2OC02dw?oc=5",
+            "source": "JTBC",
+            "published": "12-18 14:29",
+            "snippet": "\"AI 해킹, 더 강력한 AI로 막겠다\" 내년 1월 보안 특화 AI모델 조기 투입 JTBC AI 공격에 AI로 대응…사이버보안 '상시 예방·능동 방어'로 전환 대한민국 정책브리핑 “해킹당한 것도 모자라 증거까지 숨겼다간”…매출 3% 과징금 추진 매일경제 올해 개인정보 유출 사고 3배 껑충... 정부, 침해 신고·유출 신고 드디어 통합 보안뉴스 AI 해킹은 AI로 막는다…해킹 처벌 두 배 높이고, 상시 예방체계 구축 경향신문"
           },
           {
-            "title": "속보 미 상무, 반도체 中유출 의혹 앨리스 황에 \"곧 기소될 것\" - YTN",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HS05hN1lwNFZCb2NrSmI3Y3h0NDMwZWMyTXo5a19ORGlBRHpNamo3M2VIZlVNY1NiVGY4TG5nVUVvSEpGaVlZbXNEblRjc05ENDFFRVdCTk5MMUdaNGloaDJDSmRsX0NRMEFDVGF6Zm54dUNucUE?oc=5",
-            "source": "YTN",
-            "published": "12-17 23:45",
-            "snippet": "속보 미 상무, 반도체 中유출 의혹 앨리스 황에 \"곧 기소될 것\" YTN 러트닉 \"앨리스 황 곧 기소될 것…'상무부 책임' 베선트 틀렸다\" 연합뉴스 뉴욕검찰, 트럼프 겨냥 젠슨황·백악관 접촉 기록 요구 매일경제 마켓 뉴욕주 검찰도 엔비디아 조사…젠슨황 불륜 인지 여부 등 추궁 KBS 뉴스 젠슨 황 감싸던 러트닉, 거듭된 추궁에 \"수사해야\" 마켓인"
+            "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\" - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JYWVOUzY1OXZ1Vk1PYUludzdWa2FKQ2tmYURSLUtGc0dZMkcxTncwclFRV1BQaDJUZ1dRSHFOYmVyd0FOVVAyODNSS2gyUkNwWnIzNWctQzRDdTTSAWBBVV95cUxQMXlHbU1Wcjh2WWphZ01iamdFbDhLdlZ2NjZnSWpjTS1MeXg1YTAtWFpvOVQ0NEFhTXF6YzdLcFhMN21ZaFYtWVlZeWdZZ2JtNXlxd2ltRndoYTUwSVZVdUw?oc=5",
+            "source": "연합뉴스",
+            "published": "12-17 17:47",
+            "snippet": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\" 연합뉴스 우리은행도 해킹 공격...개인정보 1만4천 건 유출 YTN 사이언스 은행권 개인정보 유출 확산…금융위, 5대 금융지주 긴급 보안 점검 제민일보 “AI가 뚫었다” 우리은행 1만4000건 유출…금융권 해킹 8곳 확산 서울경제 SC제일은행 고객 236명 계좌번호 등 유출 연합뉴스"
+          },
+          {
+            "title": "월가 \"아시아, AI發 금융위기 위협…韓·대만 우려\" - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QbGR5SHZxbGNIU1lFc2dVNVUtLXVrNTJ5OTJkY3ZtWHN2STJXMF9pUnBlLXhpVGx3a2x2MnY0UjBqcXpjNFo4dVdHQmN2SERKbWI0SjdOeTBFRjZNTG94cllhOGZHV3FDQVBaWmVxMWk?oc=5",
+            "source": "연합인포맥스",
+            "published": "12-18 11:07",
+            "snippet": "월가 \"아시아, AI發 금융위기 위협…韓·대만 우려\" 연합인포맥스"
+          },
+          {
+            "title": "상상인플러스저축銀, 해킹으로 고객 개인정보 유출 - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vVUJ5bUd3Z2xkZzlLU0xfMXVBUVZoeS1UNUFBamhHS1FYdFdXSWdMOW5lS3IxTUM1eUFuczdlVjhJMFZnSTVkTDhLWGxpT2Rkc3FvWjVZdU1RbHNUOWJkWXNGVHR4R3BjR1lFeWcxYkI?oc=5",
+            "source": "연합인포맥스",
+            "published": "12-18 13:49",
+            "snippet": "상상인플러스저축銀, 해킹으로 고객 개인정보 유출 연합인포맥스 상상인플러스저축은행 해킹으로 개인정보 유출‥계좌번호·비밀번호 등 포함 MBC 뉴스 저축은행중앙회 시스템서도 해킹 공격…이용자 이름·연락처 등 유출 마켓인 [단독] 상상인플러스저축은행, 고객 개인신용정보 유출... 통장 비밀번호까지 털렸다 보안뉴스 상상인플러스저축은행 해킹서 통장 비밀번호까지 유출 조선일보"
+          },
+          {
+            "title": "[단독]네이버 '버드'에 그림 부탁하면… 오픈AI가 그린다 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iUl9wdVU5NW9DTlg5NzhGdS16OWhOWHdNWkpUdzRFZ3hfYUl0TnExdG5DY1BLTC1HaVk1SS1EZEZSbW1FWTVad3EyV1hvdmtpOHZEV2d6c3ZEM1JiMEh0RkhFdllRY3PSAWxBVV95cUxOdnlsc3NQOXhObUVFa0tWX1V3V3R6cUtwTi1FSGUxWUNvRG5RRjhwT3VVZG1ZMXZYS2JtNlk3eFFFOGlTeUhSdEJCV29ZZlBPdlZydkJjZ21VLUhocTZfT1p6bER0YmJySmI3ZXA?oc=5",
+            "source": "머니투데이",
+            "published": "12-17 14:39",
+            "snippet": "[단독]네이버 '버드'에 그림 부탁하면… 오픈AI가 그린다 머니투데이 [단독] 네이버 버드, ‘AI 진짜 리뷰’ 도입한다…피클과 차별화 [정지은의 테크킥] 한국경제 SK증권 \"AI에이전트, 네카오에 구조적 위협…수익 배분 주목\" 연합뉴스 미용실 예약할때 됐죠?… 네이버 AI비서 띄웠다 동아비즈니스리뷰 자존심보다 실리 택한 네이버, AI 비서에 오픈AI·구글 모델 탑재한 속사정 뉴시스"
+          },
+          {
+            "title": "\"AI구독료·마라탕 넣고 전월세 가중치 올리고\"…물가지수 대개편 - KBC광주방송",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MOHktSDRXZUxLQlp5dGs0UkhzWlloZVFKNzgxSG1uVDA4ajFCMzYyenh0cHJKaUpBMVp6T2VjTjZEOHBISVJwaDhHcE1vNkk0UXc4aEpSNzFuME5SWXpzWQ?oc=5",
+            "source": "KBC광주방송",
+            "published": "12-18 17:32",
+            "snippet": "\"AI구독료·마라탕 넣고 전월세 가중치 올리고\"…물가지수 대개편 KBC광주방송 소비자물가지수 개편, 달라지는 점 바로알기! - 영상 | 멀티미디어 대한민국 정책브리핑 소비자물가 조사에 AI 구독료 추가...전월세 가중치 확대 YTN 사이언스 마라탕·챗GPT 구독료 넣고 유치원 납입금 뺐다…물가 조사 5년 만에 개편 마켓인 물가지수 5년 만에 개편했더니… 집세 상승률 1.1→1.4% 서울경제"
+          }
+        ],
+        "일자리 감소 및 고용 불황": [
+          {
+            "title": "1년 새 일자리 16만개 증발한 '이곳'…26년 만의 최악 불황 - 한국경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45N0hkbm1nbnZPdGxyaFZrX1U1aVJwNThTNTRGNEFacXVBQ3VCcGpSTnZaV1JBZ1AtSGY4bjhWdDNxSUtRVXhONGI0WlVVaU1zRU8wUEJYX1U0QQ?oc=5",
+            "source": "한국경제",
+            "published": "12-17 17:56",
+            "snippet": "1년 새 일자리 16만개 증발한 '이곳'…26년 만의 최악 불황 한국경제 건설 일자리 작년 16만개 줄어… 26년새 최대 감소 동아일보 지난해 건설업 매출 49조 원 급감‥종사자 감소 70%가 임시·일용직 MBC 뉴스 신입도 경력도 갈 곳 없다…3년 새 신규채용 일자리 70만개 감소 주간조선 “건설사 다니는 사위, 괜찮을까요”…매출 49조·종사자 16만명 증발 매일경제 마켓"
+          },
+          {
+            "title": "중국차 시승한 독일 유튜버, 감탄하다 눈물…“사람들 일자리 잃겠네” - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMDFaa0NwaWlCZng2MG5IVmd2OEhvek5Qcll2SzQyZEthSVdqY3VFTGw2OUVxVmxrdHpnMlFULXpRTVRnVmxIVHBqMVV1cXJQNmx2eThPUTdZdTZ4VEhXTWhBTFh5OXdjeXBIcThtRllQX1lnR0pMb1gzWmhnM01sNzRn?oc=5",
+            "source": "한겨레",
+            "published": "12-18 00:19",
+            "snippet": "중국차 시승한 독일 유튜버, 감탄하다 눈물…“사람들 일자리 잃겠네” 한겨레 Google 뉴스에서 헤드라인 및 의견 더보기"
+          },
+          {
+            "title": "\"손님 반토막, 코로나 때보다 더해\" 자영업 불황…중소기업 부실 당긴다 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aRW5SclBsMlJvSTdNbHFPZ3pBa3pud3VzbUY3THNOX2o5RFIzMklVOWVkR05iZmRRQVJ1Y1VVVGxsTTVTRFhOaV9iVXgxTGlYVGo5T01iLWs3YlJHaHItbWxOc2lwZUp0Tlg40gFwQVVfeXFMTUdNVHlXTjF2Z0FiTGVpdTlVUVQyNDlPaklBYS1qQUMyMG5keWhKcnUyNkJzWmp0WFo5X3Rha3FJaGtBczBJWTEtRWQzQlYwRnpySFVia3lmZWxmanhIX1BFUm9vMTN3TWFURnd1aDBJTw?oc=5",
+            "source": "머니투데이",
+            "published": "12-17 08:00",
+            "snippet": "\"손님 반토막, 코로나 때보다 더해\" 자영업 불황…중소기업 부실 당긴다 머니투데이 맥주 거품 빠지듯, 연말 송년회 인파도 쏙 주간조선 \"10인용 밥솥 하루 1번만 밥 해\"…이자·물가 부담에 사라진 '연말 특수' 뉴스1 고물가에 '연말 대목' 옛말… \"예약 손님이 없다\" 식당가 한숨 중부일보 성장률 4% 육박한다는데 폐업 고민하는 자영업자들…호프주점, 옷·화장품 가게 줄줄이 매출 급락 세계일보"
+          },
+          {
+            "title": "중개업소 한 곳당 매출 6000만원…부동산 서비스업 43% \"경영 성과 나빠\" - 조선일보",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRVlZRVZ4M3BteXZybWxoeDY5MVQyOFYwd2RQb21IWHRWaTREZHFvQVYybEpuVlBTSUhwM2h6ekZLb1lqbjc1dEl0UVIxcW15Z1RSM05oOHQwV0xtYUFGLWcwSFk4eUFYbFZlbEpwakg3Yzd4MkVWb1BqZWItbm5HLURpYmNKWm1R?oc=5",
+            "source": "조선일보",
+            "published": "12-18 08:39",
+            "snippet": "중개업소 한 곳당 매출 6000만원…부동산 서비스업 43% \"경영 성과 나빠\" 조선일보 작년 부동산서비스업 매출 212조원…사업체·종사자 모두 줄어 연합뉴스 지난해 공인중개업체 1000개 늘었지만…종사자 4000명 감소 뉴스핌 부동산업체 43% “경영 악화”…사업체·매출·고용 모두 감소 서울경제 부동산 침체에 임대업체 직격탄…1년 만에 10% 증발 한국경제"
+          },
+          {
+            "title": "부동산업계 덮친 불황…개발업 매출 8조7060억 증발·일자리 6999개 줄었다 - 뉴시안",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YRjhmTWt2MWlQZ0FqYl9iQ0xudHg0U2ptYUd3MDZ4STNvVGxrLVlkeGxrR3lwb295X2dpOHlTbTJJeFlNR2t0bklTamVGZ2Ezc25WR3AtSFZVNXQwWW1naEM3eFRDcE1nNHlXRw?oc=5",
+            "source": "뉴시안",
+            "published": "12-18 10:36",
+            "snippet": "부동산업계 덮친 불황…개발업 매출 8조7060억 증발·일자리 6999개 줄었다 뉴시안"
+          },
+          {
+            "title": "지난해 건설업 매출 49조원 증발…1999년 이후 최대 감소율 - 잡포스트",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTNWl1dklrQ0ZCUmdSOWh0OUZ5UURpY3BFR1ZzdzFyZTJLLXJVMjgwRDlJdjhOSURXSzQ3SkhDcU9YNkNsSG9iMF9BaFJLMC1Gd1BwaXpaZnFaS1Y0T2g2VmhaR2dYb0hFZkROVE530gFyQVVfeXFMT0d3WmxMampMZk9kWVBuZ20zbXY4OVpDVm9ZZGlZdVlTMTg4MEFrbWtTaWcxbkhZZG4xTk03NFhZaVB0dTZiYm1KOGpYbTNpS2NiWjRIVHNKelRQeFJHTFpTWlR1eTNHb0FUcWRrUEdIWjR3?oc=5",
+            "source": "잡포스트",
+            "published": "12-17 17:02",
+            "snippet": "지난해 건설업 매출 49조원 증발…1999년 이후 최대 감소율 잡포스트"
           }
         ]
       },
       "queries": {
-        "서울 전셋값 고공행진": [
-          "서울 전셋값"
+        "아파트값 하락 및 전월세 상승": [
+          "아파트값 하락",
+          "서울 아파트값 하락"
         ],
-        "외국인 K주식 매도세": [],
-        "삼성전자 반도체 투자 확대": [
-          "삼성전자 반도체",
-          "삼성전자 반도체 성과급",
-          "삼성전자 반도체 뉴스룸",
-          "삼성전자 반도체연구소",
-          "삼성전자 반도체 공장",
-          "삼성전자 반도체 채용",
-          "삼성전자 반도체 공장 위치",
-          "삼성전자 반도체연구소 성과급"
+        "AI 보안 위협 및 해킹 대응": [
+          "ai 보안 관련주",
+          "ai 보안",
+          "ai 보안 대장주",
+          "ai 보안주",
+          "ai 보안 가이드라인",
+          "ai 보안 가이드북",
+          "ai 보안 전문가",
+          "ai 보안 기업"
+        ],
+        "일자리 감소 및 고용 불황": [
+          "일자리 감소",
+          "일자리 감소 해결 방안",
+          "일자리 감소 문제",
+          "일자리 감소 문제 해결 방안",
+          "일자리 감소 통계",
+          "일자리 감소 문제 해결",
+          "일자리 감소 해결 과학기술",
+          "일자리 감소 그래프"
         ]
       }
     },
     "global": {
       "keywords": [
-        "나스닥 반도체주 급등",
-        "미중 무역휴전 연장",
-        "마이크론 시간외 급락"
+        "뉴욕증시 반도체주 급등 랠리",
+        "트럼프 미중 무역휴전 연장",
+        "마이크론 실적 및 시간외 하락"
       ],
       "results": {
-        "나스닥 반도체주 급등": {
-          "headline": "엔비디아 12% 폭등에 나스닥 4.14% 급등 랠리",
+        "뉴욕증시 반도체주 급등 랠리": {
+          "headline": "AI 반도체주 폭등에 나스닥 4.1% 급등 랠리",
           "facts": [
-            "뉴욕증시에서 나스닥 지수가 AI 반도체주들의 강력한 반등에 힘입어 하루 만에 4.14% 급등하며 이틀째 랠리를 이어갔다.",
-            "특히 엔비디아 주가가 11.9% 폭등하며 시장 전체의 상승을 견인했으며 필라델피아 반도체 지수 역시 8% 넘게 치솟았다.",
-            "이번 급등은 그간 시장을 짓눌렀던 AI 투자 수익성에 대한 불안감이 완화되면서 기술주 전반에 저가 매수세가 유입된 결과이다.",
-            "주요 지수들이 일제히 상승 마감한 가운데 반도체 업종이 시장 수익률을 압도하며 AI 산업의 성장 잠재력을 재확인시켰다."
+            "뉴욕증시에서 AI 반도체 종목들이 일제히 급등하며 나스닥 지수가 4.1% 상승하는 이틀 연속 강세 랠리를 펼쳤다.",
+            "엔비디아 주가가 하루 만에 11.9% 폭등하며 반도체 섹터 전반의 투자 심리를 강력하게 견인했다.",
+            "AI 산업의 성장 지속성에 대한 낙관론이 확산되면서 주요 기술주들이 지수 상승을 주도하는 모습이 뚜렷하게 나타났다.",
+            "이번 랠리는 최근의 조정 국면을 벗어나 기술주 중심의 매수세가 다시 유입되고 있음을 보여주는 지표로 해석된다."
           ],
           "watch": [
-            "엔비디아의 추가 상승 여력 및 전고점 돌파 여부",
-            "필라델피아 반도체 지수의 기술적 저항선 돌파",
-            "AI 기술주들의 실적 발표 및 가이던스 변화"
+            "엔비디아의 전고점 돌파 및 유지 여부",
+            "필라델피아 반도체 지수의 추가 상승 폭",
+            "빅테크 기업들의 AI 인프라 투자 계획 발표"
           ],
           "qna": [
             {
-              "q": "엔비디아가 하루 만에 12% 가까이 폭등하며 시장을 끌어올린 동력은 무엇인가?",
-              "a": "AI 인프라 투자 지속성에 대한 의구심이 해소되면서 기관 투자자들의 대규모 매수세가 유입되었기 때문이다. 특히 엔비디아의 차세대 칩 수요가 여전히 강력하다는 시장의 재평가가 이뤄지며 숏커버링 물량까지 가세한 것으로 분석된다."
+              "q": "엔비디아가 11.9%라는 기록적인 폭등을 기록한 결정적 배경은 무엇인가?",
+              "a": "AI 가속기에 대한 수요가 여전히 공급을 압도하고 있다는 시장의 확신과 함께 기관 투자자들의 대규모 저가 매수세가 유입되었기 때문이다. 실적 발표를 앞두고 성장성에 대한 의구심이 해소된 점이 주효했다."
             },
             {
-              "q": "필라델피아 반도체 지수가 8% 급등한 것이 국내 반도체 기업에 주는 시사점은 무엇인가?",
-              "a": "글로벌 반도체 업황에 대한 투심이 최악의 국면을 통과했다는 신호로 해석될 수 있다. 이는 삼성전자와 SK하이닉스 등 국내 기업들에게도 긍정적인 외부 환경을 조성하며 외국인 매도세 진정의 단초가 될 수 있다."
+              "q": "반도체주 랠리가 나스닥 지수 전체를 견인하는 메커니즘은 무엇인가?",
+              "a": "시가총액 비중이 높은 대형 반도체주들이 급등하면서 지수 가중치에 따라 나스닥 지수를 강제로 끌어올리는 효과를 낸다. 이는 기술주 전반에 대한 포모(FOMO) 심리를 자극해 여타 소프트웨어 종목으로 매수세가 확산되는 계기가 된다."
             },
             {
-              "q": "나스닥 4.14% 급등이 일시적 반등인지 추세적 전환인지 판단할 기준은 무엇인가?",
-              "a": "향후 발표될 주요 빅테크 기업들의 AI 관련 자본 지출(CAPEX) 계획이 유지되는지가 관건이다. 또한 금리 경로와 물가 지표가 기술주의 밸류에이션 부담을 낮춰주는 방향으로 움직여야 이번 상승이 추세적 랠리로 굳어질 수 있다."
+              "q": "이번 급등 랠리가 지속 가능한 상승장으로 이어질 분기점은 무엇인가?",
+              "a": "향후 발표될 주요 빅테크 기업들의 분기 실적에서 AI 관련 매출이 구체적인 수치로 증명되는지가 핵심이다. 단순한 기대감을 넘어 실제 수익성 개선이 확인되어야만 밸류에이션 부담을 뚫고 상승세를 유지할 수 있다."
             }
           ]
         },
-        "미중 무역휴전 연장": {
-          "headline": "트럼프 \"올바른 합의 전제로 미중 무역휴전 연장\"",
+        "트럼프 미중 무역휴전 연장": {
+          "headline": "트럼프 올바른 합의 전제로 미중 무역휴전 연장 시사",
           "facts": [
-            "트럼프 전 대통령은 중국과의 무역휴전 연장 가능성에 대해 올바른 합의가 이루어진다면 그렇게 할 것이라는 입장을 밝혔다.",
-            "중국 측 역시 미국과의 무역휴전을 추가로 연장할 것이라는 의지를 표명하며 양국 간의 긴장 완화 분위기가 조성되고 있다.",
-            "양측은 무역휴전 연장에 대한 공감대를 형성하고 있으며 이는 글로벌 공급망의 불확실성을 해소하는 긍정적 신호로 해석된다.",
-            "다만 트럼프는 무조건적인 연장이 아닌 미국의 이익에 부합하는 구체적인 조건이 충족되어야 한다는 전제 조건을 분명히 했다."
+            "중국과의 무역 휴전 연장에 대해 미국에 유리한 올바른 합의가 이루어진다면 연장할 용의가 있다.",
+            "중국 정부 역시 미중 무역 휴전을 연장할 의사가 있음을 내비치며 양국 간의 극한 대립을 피하려는 움직임을 보였다.",
+            "트럼프는 무역 협상에서 미국의 이익을 극대화할 수 있는 조건이 충족되어야 한다는 점을 강조하며 협상의 주도권을 쥐겠다는 의지를 피력했다.",
+            "이번 발언은 글로벌 시장에서 우려하던 급격한 관세 전쟁 재발 가능성을 낮추며 무역 불확실성을 일부 완화시켰다."
           ],
           "watch": [
-            "미중 무역 협상의 구체적인 합의 조건 공개",
-            "추가 관세 부과 유예 기간의 확정 발표",
-            "중국의 미국산 제품 구매 확대 등 이행 조치"
+            "미중 양국 간 구체적인 합의 조건 도출 여부",
+            "트럼프의 대중 관세 관련 추가 발언 수위",
+            "중국의 대미 수입 확대 규모 및 이행 계획"
           ],
           "qna": [
             {
-              "q": "트럼프가 언급한 '올바른 합의'의 구체적인 핵심 조건은 무엇이 될 가능성이 높은가?",
-              "a": "미국의 대중 무역 적자 폭을 획기적으로 줄일 수 있는 중국의 대규모 미국산 농산물 및 에너지 구매 확약이 핵심이 될 것이다. 또한 지식재산권 보호와 기술 이전 강요 금지 등 구조적인 무역 관행 개선이 포함되어야 합의가 성사될 것으로 보인다."
+              "q": "트럼프가 언급한 올바른 합의의 구체적인 지향점은 무엇인가?",
+              "a": "미국의 대중 무역 적자를 획기적으로 줄이고 지식재산권 보호를 강제할 수 있는 실질적인 약속을 받아내는 것이다. 이는 미국 우선주의 원칙에 따라 자국 산업의 경쟁력을 보호하려는 포석이다."
             },
             {
-              "q": "중국이 먼저 무역휴전 연장 의사를 적극적으로 밝힌 배경은 무엇인가?",
-              "a": "내수 경기 침체와 부동산 위기 속에서 미국과의 전면적인 무역 전쟁이 재발할 경우 경제적 타격이 감당하기 어려운 수준이 될 수 있기 때문이다. 대외 수출 환경의 안정성을 확보하여 내부 경제 회복에 집중할 시간을 벌려는 전략적 선택이다."
+              "q": "무역 휴전 연장이 글로벌 공급망 안정에 기여하는 경로는 무엇인가?",
+              "a": "급격한 관세 인상 리스크가 제거됨에 따라 기업들이 안정적인 생산 및 물류 계획을 수립할 수 있게 된다. 이는 원가 상승 압박을 낮추어 글로벌 인플레이션 억제에도 긍정적인 영향을 미친다."
             },
             {
-              "q": "무역휴전 연장이 확정될 경우 글로벌 금융 시장에 미칠 연쇄 반응은 어떠한가?",
-              "a": "지정학적 리스크 프리미엄이 감소하며 위험 자산 선호 심리가 살아나고 글로벌 교역량 회복에 대한 기대감이 커질 것이다. 특히 대중국 수출 비중이 높은 한국과 같은 국가들의 통화 가치 안정과 증시 반등에 긍정적인 모멘텀으로 작용할 전망이다."
+              "q": "중국이 무역 휴전 연장에 적극적으로 호응하는 속사정은 무엇인가?",
+              "a": "내수 경기 침체와 부동산 위기가 지속되는 상황에서 대외 수출 환경까지 악화될 경우 경제 성장률 방어가 불가능하기 때문이다. 미국과의 마찰을 최소화하여 경제 회복을 위한 시간을 벌려는 전략적 선택이다."
             }
           ]
         },
-        "마이크론 시간외 급락": {
-          "headline": "마이크론 실적 호조에도 가이던스 실망에 시간외 급락",
+        "마이크론 실적 및 시간외 하락": {
+          "headline": "마이크론 어닝 서프라이즈에도 시간외 5%대 급락",
           "facts": [
-            "마이크론 테크놀로지가 시장 예상치를 상회하는 분기 실적을 발표했음에도 불구하고 향후 가이던스에 대한 실망감으로 시간외 거래에서 주가가 급락했다.",
-            "나스닥 지수가 정규장에서 4.1% 급등하고 엔비디아가 폭등했으나 마이크론의 시간외 하락이 나스닥 100 선물 지수를 끌어내리는 변수로 작용했다.",
-            "마이크론은 역대 최대 실적을 기록했음에도 불구하고 시장의 높아진 눈높이를 충족시키지 못하는 향후 전망치를 제시하며 투자자들의 우려를 샀다.",
-            "이번 주가 급락은 반도체 업황의 피크아웃 우려를 자극하며 정규장의 훈풍을 상쇄하는 차가운 반응을 이끌어냈다."
+            "마이크론은 시장 예상치를 뛰어넘는 역대 최대 실적을 발표하며 정규장에서 7% 급등했으나, 시간외 거래에서 5% 넘게 하락하는 반전을 보였다.",
+            "실적 호조에도 불구하고 향후 매출 가이던스가 시장의 높은 기대치를 충족하지 못했다는 분석이 주가 하락의 원인으로 지목되었다.",
+            "마이크론의 시간외 급락 여파로 인해 코스피 지수는 미국 반도체주 랠리 소식에도 불구하고 약보합세로 출발하며 영향을 받았다.",
+            "나스닥 100 선물 지수 역시 마이크론의 주가 변동성에 반응하며 하락세를 나타내 시장의 불안감을 반영했다."
           ],
           "watch": [
-            "마이크론 정규장 개장 후 주가 회복 여부",
-            "메모리 반도체 가격 추이 및 재고 수준 변화",
-            "타 반도체 기업들의 향후 실적 가이던스 비교"
+            "마이크론의 다음 분기 세부 가이던스 수치",
+            "국내 반도체 대장주들의 외국인 매매 동향",
+            "미국 국채금리 변동이 기술주에 미치는 영향"
           ],
           "qna": [
             {
-              "q": "마이크론이 역대급 실적을 내고도 시간외에서 급락한 역설적인 이유는 무엇인가?",
-              "a": "시장은 이미 발표된 과거의 실적보다 향후 성장 속도를 보여주는 가이던스에 더 민감하게 반응했기 때문이다. 제시된 전망치가 시장의 공격적인 기대치에 미치지 못하면서 반도체 업황의 성장세가 둔화될 수 있다는 공포가 매도세를 촉발했다."
+              "q": "역대급 실적 발표에도 불구하고 시간외 주가가 급락한 이유는 무엇인가?",
+              "a": "이미 정규장에서 실적 기대감이 선반영되어 주가가 오른 상태에서, 향후 전망이 시장의 극단적인 낙관론을 뛰어넘지 못했기 때문이다. 투자자들이 실적 발표를 차익 실현의 기회로 삼은 점도 하락을 부추겼다."
             },
             {
-              "q": "마이크론의 시간외 급락이 엔비디아 등 AI 반도체주 전반으로 확산될 가능성은 있는가?",
-              "a": "마이크론은 메모리 반도체 중심이라 AI 가속기 중심인 엔비디아와는 업황 사이클이 다를 수 있다. 하지만 메모리 공급 과잉이나 수요 둔화 신호로 해석될 경우 반도체 섹터 전반의 투자 심리를 위축시키는 하방 압력으로 작용할 수 있다."
+              "q": "마이크론의 주가 흐름이 국내 반도체 기업들에 미치는 영향은 무엇인가?",
+              "a": "글로벌 메모리 반도체 업황의 선행 지표 역할을 하므로 삼성전자와 SK하이닉스의 투자 심리에 즉각적인 영향을 준다. 마이크론의 가이던스 부진은 국내 기업들의 향후 수익성 전망에 대한 의구심으로 전이될 수 있다."
             },
             {
-              "q": "나스닥 100 선물이 마이크론 여파로 하락한 것은 향후 증시에 어떤 신호를 주는가?",
-              "a": "기술주 랠리가 실적 뒷받침 없이는 지속되기 어렵다는 경계감을 확인시켜준 것이다. 정규장의 폭등 이후 차익 실현 명분을 찾는 투자자들에게 마이크론의 보수적 가이던스가 좋은 빌미가 되어 단기 조정 국면이 나타날 수 있음을 시사한다."
+              "q": "장중 급등과 시간외 급락이라는 극심한 변동성이 시사하는 바는 무엇인가?",
+              "a": "반도체 업황이 정점에 도달했다는 피크아웃 우려와 AI 수요가 여전하다는 기대감이 시장 내에서 팽팽하게 충돌하고 있음을 의미한다. 작은 지표 변화에도 주가가 민감하게 반응하는 변동성 장세가 지속될 가능성이 크다."
             }
           ]
         }
       },
       "news": {
-        "나스닥 반도체주 급등": [
+        "뉴욕증시 반도체주 급등 랠리": [
+          {
+            "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리‥나스닥 4.1%↑ - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42Z0VtSmZWMkxGZF9USkU4bHVjZjd2X2dzb2sydUVlMEV5ZEVnTUt1eDRrbDJUMTZFUy1aNk5iYlBKYWJGc1FZUFp5eDA2TjlOajdRbFd5YlBHaExacFBWcGhyS241RTFLTWJfSWJsamtWU3lieVHSAXZBVV95cUxQTEg1RTJCT0tfN0dfdkk5SXFTX1VwS2V4UFBzUUt6cEJxNEFrdVc1Uy1KNjZ0NTNWN3hERm9QWmRKNlRNalVMQW10RFotR213bTJELThudnlPYXNwS195d0c5TmN4QnppMWQ2RFk3MnZZRVhxV1B3?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-18 07:44",
+            "snippet": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리‥나스닥 4.1%↑ MBC 뉴스 엔비디아 11.9% 급등…시총 MS 제치고 3위 탈환 연합뉴스 AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑ 네이버페이 머니스토리 반도체지수 새 강세장 진입…11월 저점 대비 21% 상승 매일경제 마켓 애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산 지디넷코리아"
+          },
           {
             "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합) - 연합뉴스",
             "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84VFdDbVZNRUdhRVRoeDlRNGNMLUw4M185NVZraF8wVWNZbV9ETWlUZFkwOGM1NDVSeURyVXNlNFIxcm8zcGxTak9pRDRELUV6MjJMOV9wUFlOWFHSAWBBVV95cUxPcDEzNjBSUDZDRGE2Rjc5bTRISjAtejd3QkE4dmw0VjFtdmtIekdlRzd5clhWcHF0ZzQ3QjI1dy15dDJ5aEkwY0t1SXZmeEpfY09Nakhja3E3OFFpVWtpNWU?oc=5",
             "source": "연합뉴스",
             "published": "12-18 06:56",
-            "snippet": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합) 연합뉴스 엔비디아 11.9% 급등…시총 MS 제치고 3위 탈환 연합뉴스 [글로벌 마켓 리포트 12월 18일] 뉴스핌 AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑ 네이버페이 머니스토리 애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산 지디넷코리아"
+            "snippet": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합) 연합뉴스"
+          },
+          {
+            "title": "AI 반도체주 급등에 뉴욕증시 이틀째 랠리 - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wZDEtQTVmb21DckdDUUtBcWgyYVoybXlkOS1RWVlZUktQUjg0Q05IUFZ4bl9IQTVTbWJnbUt1WWNtTk1BOWtyTUNpVEZHX3h0a3owaENJb25Jdi00T2FrVmRNbHVfb08yZmptRy1GenIxOFZIV2dpSm9jY9IBe0FVX3lxTFBPLTh4Wi02bl9OcTdtZ1lfbzRXQ1JEaW8zX3R1RlF0SFZHaUhTX2lRNklUenZlNGlvU3BRVVVlMTRQWTlDcHpCZjdTRlFqZ2txRk5lcDE2NnZlSmZJM1FTSHFEcXJKZndhLUlHbFVFRXA5R0VJMC15S3FrTQ?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-18 07:46",
+            "snippet": "AI 반도체주 급등에 뉴욕증시 이틀째 랠리 MBC 뉴스"
           },
           {
             "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑ - 연합뉴스",
@@ -355,41 +379,41 @@
             "snippet": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑ 연합뉴스"
           },
           {
-            "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리‥나스닥 4.1%↑ - MBC 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42Z0VtSmZWMkxGZF9USkU4bHVjZjd2X2dzb2sydUVlMEV5ZEVnTUt1eDRrbDJUMTZFUy1aNk5iYlBKYWJGc1FZUFp5eDA2TjlOajdRbFd5YlBHaExacFBWcGhyS241RTFLTWJfSWJsamtWU3lieVHSAXZBVV95cUxQTEg1RTJCT0tfN0dfdkk5SXFTX1VwS2V4UFBzUUt6cEJxNEFrdVc1Uy1KNjZ0NTNWN3hERm9QWmRKNlRNalVMQW10RFotR213bTJELThudnlPYXNwS195d0c5TmN4QnppMWQ2RFk3MnZZRVhxV1B3?oc=5",
-            "source": "MBC 뉴스",
-            "published": "12-18 07:44",
-            "snippet": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리‥나스닥 4.1%↑ MBC 뉴스"
+            "title": "뉴욕증시, AI 반도체주 급등에 연이틀 랠리…엔비디아 11.9%↑ - 연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KZDB6UHlOUTRMQW5jTnI1VXBuYUNBbkhiTUJjTGJZMWpXNUhvUlhmeUlKbENuNF8yTXBfcmtYT19ZT2hQcnZyeG5PcHY5d3FzZHZmbTlZX25fbi1qUF9UdktaLUtBZE0?oc=5",
+            "source": "연합뉴스TV",
+            "published": "12-18 06:29",
+            "snippet": "뉴욕증시, AI 반도체주 급등에 연이틀 랠리…엔비디아 11.9%↑ 연합뉴스TV"
           },
           {
-            "title": "뉴욕증시, AI 반도체주 이틀째 급등⋯나스닥 4.14%↑ - 아이뉴스24",
-            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jQy1EMENKX19FalNwM21nczJGSWtwVHpHZERGN2ktYTRUbnVOb1Y1WFo4eWJ5X1ZzOHRQdndSOVdST0tTZEVENWF1QQ?oc=5",
-            "source": "아이뉴스24",
-            "published": "12-18 08:08",
-            "snippet": "뉴욕증시, AI 반도체주 이틀째 급등⋯나스닥 4.14%↑ 아이뉴스24"
-          },
-          {
-            "title": "뉴욕증시, AI 반도체주 급등에 일제히 상승...나스닥 4.14%↑ - M이코노미뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94YXpQbzVrNGpSU3V6aTZnTnRQMkZuZWc5WkVPYkp3M3BHRDVLUk5iREN5TnhoN3RZek1zRnlfd2c5ZHEwVm5PbndqeTFvOGVuMmszd2JHVmZiZzEtMzF5M1pnbTRXVUk?oc=5",
-            "source": "M이코노미뉴스",
-            "published": "12-18 07:41",
-            "snippet": "뉴욕증시, AI 반도체주 급등에 일제히 상승...나스닥 4.14%↑ M이코노미뉴스"
-          },
-          {
-            "title": "[뉴욕 인사이트] 반도체주 급등에 나스닥 4.14%↑…엔비디아 11.9% 폭등(영상) - Investing.com 한국어",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyNGllLV9DbmVDV1hlSlU0V3g2QjdwM3N5c1M2MGhqRmNnTHZyNVRtV2tLTGQ5eVdHbnI5RkY4UFhVdVJKdUVGZ1lPUlBkREl0S2NyX2pYT3NmaWMzM2VwVA?oc=5",
-            "source": "Investing.com 한국어",
-            "published": "12-18 08:46",
-            "snippet": "[뉴욕 인사이트] 반도체주 급등에 나스닥 4.14%↑…엔비디아 11.9% 폭등(영상) Investing.com 한국어"
+            "title": "뉴욕증시 AI 반도체주 급등에 이틀째 랠리 - 네이버 프리미엄콘텐츠",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLWQ4M3ZPMDRBLUtHNjV1Sl9XS05rWGFwbmRKTEtLNlRkLWRaUzhkemtaTEZ4OW51cFV0eFhKZkMtc0VWb2toVVl5SGpWLWJmRHowWERiTmkwZmhwdUtSeW9xOHp1cXkxN1hIX2xUcHN4QlEtWjRYTC1WTDV2QVRzdU9R?oc=5",
+            "source": "네이버 프리미엄콘텐츠",
+            "published": "12-18 06:34",
+            "snippet": "뉴욕증시 AI 반도체주 급등에 이틀째 랠리 네이버 프리미엄콘텐츠"
           }
         ],
-        "미중 무역휴전 연장": [
+        "트럼프 미중 무역휴전 연장": [
           {
             "title": "트럼프, 미중 무역휴전 연장에 \"올바른 합의하면 그럴 것\" - 연합뉴스",
             "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vczJsb3hDd214ZWc4akFsWFFxVFRQaHpodzJnZGE0N29RTl9kOXZjTm5QaUZ0cE81OV9nQUFFVURYRDZhQ3FpREhrSWstazd4dzNIWUx4Wi1WLXfSAWBBVV95cUxPSGpsQlRteHZuRHBOVFNIX0dfU0lQSUgzc0tXR1cxVDZxUkxGd2NBUUk0ZmlEWHU3TE1VRkx3YS14WllwVVROUzVYM21SZnAxYkpuUDZyNUlaNUNyRmlSWTA?oc=5",
             "source": "연합뉴스",
             "published": "12-18 06:09",
             "snippet": "트럼프, 미중 무역휴전 연장에 \"올바른 합의하면 그럴 것\" 연합뉴스"
+          },
+          {
+            "title": "트럼프 \"올바른 합의하면 미중 무역휴전 연장\" - 연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhamc5RE45LTBMQUNJWjdwMGVCWWZvUmRJNlF3bnAxaTRMbDZNWmhxb1RXenlYMUtZem9yVW5MUGZmR3ItMEJDQ1h4MTFlTXo2T003alZOblRtOHEzQWxUd19sQ2M3WVU?oc=5",
+            "source": "연합뉴스TV",
+            "published": "12-18 11:39",
+            "snippet": "트럼프 \"올바른 합의하면 미중 무역휴전 연장\" 연합뉴스TV"
+          },
+          {
+            "title": "트럼프, 미중 무역휴전 연장에 “올바른 합의하면 그럴 것” - KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MYzlHR0FsY3lFRW45Tm1hWnFVdXg5SG5nZ1V1OTB5a19feXlKeGlLbEtvY2ZKcUtMY2U0M2tfMVc3WHdMX0VuVG5VMGtNWC1lY2hYM3M2RW1QZ00?oc=5",
+            "source": "KBS 뉴스",
+            "published": "12-18 07:24",
+            "snippet": "트럼프, 미중 무역휴전 연장에 “올바른 합의하면 그럴 것” KBS 뉴스"
           },
           {
             "title": "트럼프 \"미중 무역휴전 연장? 올바른 합의하면 그럴 것\" - 연합뉴스TV",
@@ -411,36 +435,15 @@
             "source": "MBC 뉴스",
             "published": "12-18 09:53",
             "snippet": "트럼프, 미·중 무역휴전 연장에 \"올바른 합의하면 그럴 것\" MBC 뉴스"
-          },
-          {
-            "title": "美中 무역휴전 연장에 공감대…트럼프 \"올바른 합의 전제\" - SPN 서울평양뉴스",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvcExpTWtSa2pUVEFZRjd2eGxJLS16cjNQa3ppMDJDUVBRM25zdTFQZDNPZWQ5NjhzYUxiRkZIV2ZsU2dyWTlpY0pQeFhIb21oTXkydzd5OXk2UEw2UVBnMmVtTFVIUnlwd2Qw?oc=5",
-            "source": "SPN 서울평양뉴스",
-            "published": "12-18 07:17",
-            "snippet": "美中 무역휴전 연장에 공감대…트럼프 \"올바른 합의 전제\" SPN 서울평양뉴스"
-          },
-          {
-            "title": "中 “美와 무역휴전 추가 연장할 것” - 동아일보",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SVjRQM2h1bzlmbzd5YTQzT1R5NTFKRHRYN0R0Nnk1RkZMdHZXWWRONGxWSTNEUzFOV3BwX2l6T0ozVXRHZ001dFdrRXotMGdHSTExb1M0SXN4WXVJSlk3WkZSU2JoVVFmQ0dSSGRSQXMtQ3PSAWZBVV95cUxQVnJXaGhOd0RWU1VYbWRxU3VXeXZiYWpDV1libXc5cUFoRTFaTVJaSkV2ZUNiZm1EUEhMcVFtTTkyRHhzUWttQnNpN0p3SVVhQVRXMlk3WGxoOC1MTUIyeThNMHJ6M3c?oc=5",
-            "source": "동아일보",
-            "published": "12-18 04:30",
-            "snippet": "中 “美와 무역휴전 추가 연장할 것” 동아일보"
           }
         ],
-        "마이크론 시간외 급락": [
+        "마이크론 실적 및 시간외 하락": [
           {
-            "title": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보) - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QZjNVeTNqRTFZZVZlVEVlNGYtVmRhSFAzUmNnU2twOTJKOTloYWk4VlU1NjBPSlhZQU5Dc081clh0LTFVVS1JZkcwZEd6NUIyNnFwd1Y3TUxHMkFKc09OdGVUdnFsbjExUEtmcE5GVVY?oc=5",
-            "source": "연합인포맥스",
-            "published": "12-18 06:39",
-            "snippet": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보) 연합인포맥스 마이크론 매출 366%↑ 역대 최대‥\"내년 HBM 완판\" MBC 뉴스 700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락 한국경제 美 마이크론, AI 특수에 분기 영업이익 70조 ‘사상 최대’ 조선일보 마이크론 호실적에 'SOL 마이크론 ETF' 주목 뉴스핌"
-          },
-          {
-            "title": "나스닥100 선물, 마이크론 시간외 급락에 하락…美 국채금리↓ - KB Think",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VVUxwUlhpUk80ZHVnSGZzaEdBRU1fTE9uMlE3R2w0Q0Y5aG80OFZJNS1nbXJwcWxmOGNKQXNCWWQ3SVBhTllsYmxZWXpfOU50d2tBLXYxZ3FMQUlFZUJLNHp1dC1rUlA3MkRrbksybHBMdw?oc=5",
-            "source": "KB Think",
-            "published": "12-18 10:11",
-            "snippet": "나스닥100 선물, 마이크론 시간외 급락에 하락…美 국채금리↓ KB Think"
+            "title": "마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DQkQ3SWt2UnUwRXhpUUx2bDZaQUdUT09LaXByMkY0MzhKTlM1RlpiMEFTR3ZycjROU21VWm1LZjVQVEdBT2xMRmVhUkVNN290LXk3UVJKQ1lHVkF5a2RaTVlFLXNoTy1f0gFuQVVfeXFMTl9pM2ZFU0VVcHNCXzNvRkY1Z0Npb3pSMlZ3Y0ZXSV9GYXN5eWhmM3JCSHN3eGt6cTlQUGRhd0ZZZ2FKLTQzajNJaXVkU3NfdHVHZXRyVXVCZTVnSy1RS0pTdnRxRzR4Rm9xeGw3T1E?oc=5",
+            "source": "머니투데이",
+            "published": "12-18 07:07",
+            "snippet": "마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락 머니투데이 마이크론도 예고한 HBM發 메모리 공급난…삼전닉스 실적 '청신호' 머니투데이 마이크론 테크놀로지 전망치 실망·일본은행 금리 인상…시장 움직이는 요인 Investing.com 한국어 마이크론 호실적 속 급락, 엔비디아 랠리와 삼성전자 기대 네이버페이 머니스토리 마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보) 연합인포맥스"
           },
           {
             "title": "뉴욕증시, 이틀째 훈풍…최대 실적 마이크론, 시간외서 하락 - KBS 뉴스",
@@ -450,360 +453,393 @@
             "snippet": "뉴욕증시, 이틀째 훈풍…최대 실적 마이크론, 시간외서 하락 KBS 뉴스"
           },
           {
-            "title": "엔비디아 11% 급반등, 마이크론 시간 외 급락 변수 - 네이버페이 머니스토리",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtMTVPU2hoNlB0Y0Q1eFNHejJRQ0pVeTJ2UTlUZnVxV1NTNzZPWU1RMnNUVGJCS2F6NFB4ZUdNaE1GWFdrMS1CUXNSTThkWXNiV3o2aG8yaXQ4QQ?oc=5",
-            "source": "네이버페이 머니스토리",
-            "published": "12-18 08:29",
-            "snippet": "엔비디아 11% 급반등, 마이크론 시간 외 급락 변수 네이버페이 머니스토리"
+            "title": "나스닥100 선물, 마이크론 시간외 급락에 하락…美 국채금리↓ - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0ZEQ4dmRLWjN1UXUxd1UwVk9hYVUyMm0zbTNRazNaQ1Y3VWJYWUN6VnJScktiWlFpbUhXbjJCNUtROURDRFJGZTVINF8xZDJlaE9iNzRTSUFjU3hvVzJKZXdXcm54VGFsMXJHdktJWFE?oc=5",
+            "source": "연합인포맥스",
+            "published": "12-18 12:11",
+            "snippet": "나스닥100 선물, 마이크론 시간외 급락에 하락…美 국채금리↓ 연합인포맥스"
           },
           {
-            "title": "[잠든 사이 월가] 나스닥 4.1%·엔비디아 11.8% 급등…마이크론은 깜짝 실적에도 시간외 하락 - 중기이코노미",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13aXphQ0lzRDByQ3JodHRqTHUyRDNVdHVkZjZqU1JMN2ZCNzBPX2NGY2ItVXJQRFVPdGc4VnNpS1ppdTQ1d0FOOWo0X0RUc1VxTDF6alR0Z1ZOcHNRNzczUzhtZktLOHNpTFE?oc=5",
-            "source": "중기이코노미",
-            "published": "12-18 09:22",
-            "snippet": "[잠든 사이 월가] 나스닥 4.1%·엔비디아 11.8% 급등…마이크론은 깜짝 실적에도 시간외 하락 중기이코노미"
+            "title": "코스피, 美 반도체주 급등에도 약보합 출발…마이크론 시간외 급락 여파 - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4TklpeUNkcDdxMGpLSEdQTm1iOEJ4cGxEdnN0SV9tNVRPanhNYXg2NzdDd0ttYkdSalk1ODA4S1JyM002Nk1JYzVaNFN6S3FfbWEyYU5EanRoa2hGR3ozMFZXaDFDV1lNMkF5Nmh1QlM?oc=5",
+            "source": "연합인포맥스",
+            "published": "12-18 09:43",
+            "snippet": "코스피, 美 반도체주 급등에도 약보합 출발…마이크론 시간외 급락 여파 연합인포맥스 코스피, 종일 등락 반복하다 약보합 마감‥코스닥은 소폭 상승 MBC 뉴스 '검은 금요일' 3주만에 탈출…\"단기수급 불확실성 해소 관건\" 머니투데이 [증시-마감] 美 증시훈풍에도 갈피 못잡은 코스피…사흘만에 소폭 하락 연합인포맥스 코스피, 보합권 등락하다 0.06%↓…사흘만에 하락 마감(종합) 연합뉴스"
           },
           {
-            "title": "美 증시 일제↑, 엔비디아 12% 폭등에 나스닥 4.1% 급등 … 마이크론은 실적 발표 후 시간 외 급락 - 뉴데일리 경제",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBITG1ua2NjQUI3bm5NMFhUeFZ4MkJVU2ROaDVXa0tQVDNvUG5ZUVVHUklfVEN6Z3ZRN1dEZEMybTJjWXJKSWJDeVNyM1pSSUdmMklFV1hfOVhDYldVOU8wU0VwN3RhNllfZzQzQUxJRmRNbTJacUFxN25FTdIBgAFBVV95cUxORk1kTVBxUTJQQ3pyVzRyVUJmNjZHalh4cGl6VjFGZjlwZXp4d2x0SkhCZ0VPaGtRMDlOMy02dWVjZVM1Z1U1Sy1MVjVRTmJCNXIzMXJnZERFV3hvX2RLT2E2VnVUNWRDRk9sY0xpY1loZjFGOGU3V0JmRk53dFBrRQ?oc=5",
-            "source": "뉴데일리 경제",
-            "published": "12-18 06:39",
-            "snippet": "美 증시 일제↑, 엔비디아 12% 폭등에 나스닥 4.1% 급등 … 마이크론은 실적 발표 후 시간 외 급락 뉴데일리 경제"
+            "title": "뉴욕 증시 급등했지만…'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운] - 한국경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11cGpNWXV3eWZtRWVQamVPME1hWW9nbVVCNWNFMWl6VE9xRDdfYWxDYmJTdGNCMXFEa2dWbzZpdkFRZjJUc3dCMENWYjhYVXVCVGo2UFl3T0J6UQ?oc=5",
+            "source": "한국경제",
+            "published": "12-18 06:30",
+            "snippet": "뉴욕 증시 급등했지만…'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운] 한국경제"
+          },
+          {
+            "title": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대' - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VVGNsMEJxOGp1dlZHa3R6RUZZSDBUOUlXVUJLOHEtNEhkOWRYS0pSeW5sRmhEWS1IU1Y0dzFad0VTQU5ublNFcFlUTDdJQk9wN0NTX0NweUpsMnhwX2hxWUhpUWJQQ3o2SUl4b0s0WmhGYXVXY3FKSGU4NNIBe0FVX3lxTFBWZ3p4eTAxUC1ZRTA5Z09SYzBtUXMwTFFwVFZsWWI0LV9yWVpiTGwwekVRQ2tvLVZ4TVdkel82M00tdE1zejJRRHo2VTlBNUFUczRKUUlIODFSUjkteUM1Wm1UbEg2aW1lcG9KczM5aDR3eTY5V20ydDhmVQ?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-18 08:39",
+            "snippet": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대' MBC 뉴스"
           }
         ]
       },
       "queries": {
-        "나스닥 반도체주 급등": [
-          "나스닥 반도체주"
+        "뉴욕증시 반도체주 급등 랠리": [
+          "뉴욕증시 반도체주"
         ],
-        "미중 무역휴전 연장": [
-          "미중 무역휴전"
+        "트럼프 미중 무역휴전 연장": [
+          "트럼프 미중회담",
+          "트럼프 미중",
+          "트럼프 미중러",
+          "트럼프 미중동맹",
+          "트럼프 미중 정상 회담",
+          "트럼프 미중 관세",
+          "트럼프 미중 무역전쟁",
+          "트럼프 미중 무역"
         ],
-        "마이크론 시간외 급락": [
-          "마이크론 시간외 주가",
-          "마이크론 시간외",
-          "마이크론 테크놀로지 시간외"
+        "마이크론 실적 및 시간외 하락": [
+          "마이크론 실적 발표일",
+          "마이크론 실적발표",
+          "마이크론 실적",
+          "마이크론 실적 발표 후 주가",
+          "마이크론 실적 발표 결과",
+          "마이크론 실적 전망",
+          "마이크론 실적 발표 시간",
+          "마이크론 실적 예상"
         ]
       }
     },
     "keywords": [
-      "서울 전셋값 고공행진",
-      "외국인 K주식 매도세",
-      "삼성전자 반도체 투자 확대",
-      "나스닥 반도체주 급등",
-      "미중 무역휴전 연장",
-      "마이크론 시간외 급락"
+      "아파트값 하락 및 전월세 상승",
+      "AI 보안 위협 및 해킹 대응",
+      "일자리 감소 및 고용 불황",
+      "뉴욕증시 반도체주 급등 랠리",
+      "트럼프 미중 무역휴전 연장",
+      "마이크론 실적 및 시간외 하락"
     ],
     "results": {
-      "서울 전셋값 고공행진": {
-        "headline": "집값 하락에도 서울 전셋값 97주 연속 상승",
+      "아파트값 하락 및 전월세 상승": {
+        "headline": "서울 아파트값 3주째 하락 속 전월세 고공행진",
         "facts": [
-          "서울 아파트 매매가격이 3주 연속 하락세를 보이고 있음에도 불구하고 전월세 가격은 이사철을 앞두고 고공행진을 이어가고 있다.",
-          "서울 전셋값은 97주 연속 상승이라는 기록적인 흐름을 보이고 있으며 강남 등 주요 지역에서도 매매가와 전세가가 따로 노는 엇박자 현상이 뚜렷하다.",
-          "현장에서는 전세 매물 구경조차 힘들다는 목소리가 나오고 있으며 주택 매매가 상승폭이 4개월 연속 둔화되는 것과 대조적인 양상을 띤다.",
-          "전세뿐만 아니라 월세 가격까지 동반 상승하면서 내년도 가계의 주거비 부담이 폭발적으로 늘어날 것이라는 우려가 현실화되고 있다."
+          "서울 아파트 매매가격이 3주 연속 하락세를 이어가고 있으나, 이사철을 앞두고 전월세 가격은 오히려 상승하는 디커플링 현상이 나타나고 있다.",
+          "통계청은 소비자물가지수 개편을 통해 전월세 가중치를 상향 조정하고 AI 구독료와 마라탕 등 최신 소비 트렌드를 지표에 포함하기로 결정했다.",
+          "코스피는 전일 대비 소폭 하락하며 5,150선에서 마감한 반면, 코스닥은 0.5% 상승하며 시장별로 엇갈린 행보를 보였다.",
+          "부동산 시장의 매수 심리 위축으로 인해 매매 수요가 임대차 시장으로 옮겨가면서 전세 수급 불균형이 심화되는 양상이다."
         ],
         "watch": [
-          "서울 아파트 입주 물량 및 전세 수급 지수",
-          "매매가 하락세 지속 여부와 전세가 전환율",
-          "정부의 전월세 시장 안정화 추가 대책 발표"
+          "서울 아파트 전월세 가격 변동률 추이",
+          "개편된 소비자물가지수의 공식 적용 시점",
+          "이사철 전세 수급 지수 및 매물 적체 수준"
         ],
         "qna": [
           {
-            "q": "매매가는 떨어지는데 전셋값만 97주째 오르는 기현상의 원인은 무엇인가?",
-            "a": "집값 하락 전망이 우세해지면서 내 집 마련 수요가 전세로 대거 유입된 결과이다. 매수 대기자들이 관망세로 돌아서며 전세 시장에 머무는 기간이 길어지고 이사철 수요까지 겹치면서 매물 부족 현상이 심화되었기 때문이다."
+            "q": "매매가 하락세에도 전월세 가격이 오르는 역설적 상황의 원인은 무엇인가?",
+            "a": "금리 부담과 가격 하락 기대감으로 매수 대기자들이 구매를 미루고 임대차 시장에 머물면서 전월세 수요가 급증했기 때문이다. 여기에 본격적인 이사철 수요가 겹치며 공급보다 수요가 많은 수급 불균형이 심화되었다."
           },
           {
-            "q": "강남 지역 부동산 시장에서 나타나는 매매가와 전세가의 엇박자는 어떤 신호인가?",
-            "a": "고가 주택이 밀집한 강남에서도 매매가는 대출 규제와 금리 부담으로 꺾였으나 실거주 수요가 뒷받침되는 전세가는 여전히 강세를 보이고 있다. 이는 자산 가치 하락 우려 속에서도 특정 지역의 주거 선호도는 여전히 견고함을 증명하는 지표이다."
+            "q": "물가지수 개편에서 전월세 가중치를 높인 조치는 가계에 어떤 영향을 미치는가?",
+            "a": "실제 가계 지출에서 주거비가 차지하는 비중이 커진 현실을 반영하여 지표 물가와 체감 물가 사이의 괴리를 줄이는 효과가 있다. 다만 전월세 가격 상승 시 전체 물가 상승률을 더 가파르게 끌어올리는 요인이 될 수 있다."
           },
           {
-            "q": "내년도 주거비 폭탄 우려가 실물 경제에 미칠 파급 경로는 어떻게 되는가?",
-            "a": "전월세 가격의 동반 상승은 가계의 가처분 소득을 감소시켜 내수 소비 위축으로 이어질 가능성이 크다. 특히 전세 자금 대출 이자 부담과 월세 지출이 동시에 늘어나면서 서민층의 주거비 지출 비중이 한계치에 다다를 것으로 분석된다."
+            "q": "AI 구독료와 마라탕이 물가 품목에 포함된 것은 어떤 시장 변화를 시사하는가?",
+            "a": "디지털 서비스 소비와 외식 문화의 변화를 국가 통계가 공식적으로 인정한 것이며, 이는 향후 서비스 물가 변동성이 전체 물가에 미치는 영향력이 커짐을 의미한다. 가계의 고정 지출 항목이 하드웨어 중심에서 소프트웨어 및 특정 외식 품목으로 다변화되었음을 보여준다."
           }
         ]
       },
-      "외국인 K주식 매도세": {
-        "headline": "외국인 11월 K주식 20조 투매...3개월째 팔자",
+      "AI 보안 위협 및 해킹 대응": {
+        "headline": "AI 악용 해킹 위협에 보안 특화 모델 조기 투입",
         "facts": [
-          "외국인 투자자들이 지난 11월 한 달 동안 국내 주식 시장에서 약 20조 원 규모의 주식을 순매도하며 3개월 연속 매도 우위를 기록했다.",
-          "올해 누적 순매도 규모는 260조 원에 달하며 최근 9일 동안에만 삼성전자를 비롯한 주요 종목에서 6조 원 이상을 팔아치웠다.",
-          "미국 나스닥과 필라델피아 반도체 지수의 급등에도 불구하고 국내 증시에서 외국인 수급이 개선될지는 여전히 불투명한 상황이다.",
-          "외국인의 이탈 가속화로 인해 코스피 지수의 하방 압력이 커지고 있으며 국내 대장주들에 대한 투자 심리 위축이 심화되고 있다."
+          "내년 1월부터 AI 해킹 공격을 방어하기 위한 보안 특화 AI 모델이 현장에 조기 투입되어 고도화된 사이버 위협에 대응할 예정이다.",
+          "우리은행장은 AI가 2차 인증까지 우회하여 금융 전산망을 공격하는 사례를 경고하며 보안 체계를 원점에서 재점검하겠다고 발표했다.",
+          "상상인플러스저축은행에서 해킹 사고가 발생하여 고객의 소중한 개인정보가 외부로 유출되는 사태가 벌어졌다.",
+          "월가에서는 한국과 대만 등 아시아 국가들이 AI 기술 오남용으로 인한 금융위기 위협에 노출될 수 있다는 우려를 제기했다."
         ],
         "watch": [
-          "외국인 순매도세 진정 및 순매수 전환 시점",
-          "원달러 환율 변동에 따른 환차손 우려 해소 여부",
-          "삼성전자 등 반도체 대형주에 대한 수급 변화"
+          "보안 특화 AI 모델의 실제 방어 성공률",
+          "금융권 2차 인증 보안 강화 대책 수립 여부",
+          "아시아 AI 금융 리스크 관련 국제 보고서"
         ],
         "qna": [
           {
-            "q": "외국인이 11월에만 20조 원을 던지며 3개월 연속 순매도한 배경은 무엇인가?",
-            "a": "글로벌 금리 환경과 달러 강세 기조 속에서 신흥국 자산에 대한 위험 회피 심리가 강해졌기 때문이다. 특히 한국 증시의 이익 모멘텀 둔화와 반도체 업황에 대한 불확실성이 외국인 자금의 급격한 이탈을 부추긴 것으로 보인다."
+            "q": "AI가 금융권의 2차 인증을 우회하는 메커니즘은 어떻게 작동하는가?",
+            "a": "딥페이크 기술로 사용자의 생체 정보를 위조하거나, 정교한 피싱 AI를 통해 실시간으로 인증 번호를 가로채는 방식을 사용한다. 이는 기존의 논리적 보안 절차를 무력화할 만큼 지능화된 공격 형태이다."
           },
           {
-            "q": "최근 9일간 6조 원을 매도한 타깃이 특정 종목에 집중된 이유는 무엇인가?",
-            "a": "삼성전자와 같은 시가총액 상위 반도체 종목이 외국인 포트폴리오 조정의 1순위가 되었기 때문이다. 글로벌 AI 반도체 경쟁 구도 변화 속에서 국내 기업의 경쟁력 우려가 반영되며 비중 축소 압력이 집중된 결과이다."
+            "q": "내년 1월 투입되는 보안 특화 AI 모델은 기존 시스템과 무엇이 다른가?",
+            "a": "공격용 AI의 변칙적인 패턴을 실시간으로 학습하여 사전에 차단하는 예측 방어 기능을 갖추고 있다. 단순한 규칙 기반 탐지를 넘어 AI 대 AI의 대결 구도로 보안 수위를 높인 것이 특징이다."
           },
           {
-            "q": "미국 증시의 훈풍이 국내 증시 외국인 수급 개선으로 이어질 분기점은 어디인가?",
-            "a": "나스닥과 필라델피아 반도체 지수의 반등이 지속되면서 국내 반도체 기업들의 실적 가시성이 확보되는 시점이 분기점이 될 것이다. 또한 환율이 안정세로 돌아서며 외국인의 환차손 우려가 불식되어야 본격적인 자금 유입을 기대할 수 있다."
+            "q": "월가가 한국과 대만의 AI발 금융위기 가능성을 경고하는 근거는 무엇인가?",
+            "a": "두 국가 모두 반도체 및 IT 의존도가 매우 높아 AI 보안 사고가 발생할 경우 산업 전반과 금융 시스템의 신뢰가 동시에 붕괴될 위험이 크기 때문이다. 기술적 고도화에 비해 보안 거버넌스가 이를 따라가지 못할 경우 리스크가 증폭될 수 있다."
           }
         ]
       },
-      "삼성전자 반도체 투자 확대": {
-        "headline": "삼성전자 텍사스 180조 투자...첨단 팹 3개 증설",
+      "일자리 감소 및 고용 불황": {
+        "headline": "건설·부동산 업계 직격탄에 일자리 16만개 증발",
         "facts": [
-          "삼성전자가 한미 정상회담을 앞두고 미국 텍사스주에 총 180조 원 규모의 반도체 투자를 단행하며 첨단 팹 3개를 추가 증설하기로 했다.",
-          "이번 투자는 AI 반도체 수요 폭증에 대응하기 위한 전략으로 뉴욕증시 내 AI 투자 심리 재점화와 맞물려 반도체주 급등의 촉매제가 되었다.",
-          "트럼프 전 대통령은 시진핑 주석과의 회담 이후 최첨단이 아닌 반도체라면 중국에 판매할 의사가 있음을 시사하며 시장의 이목을 끌었다.",
-          "미 상무부는 반도체 기술의 중국 유출 의혹과 관련하여 앨리스 황에 대한 기소 방침을 밝히는 등 기술 안보 규제를 강화하고 있다."
+          "지난해 건설업 매출이 49조 원 감소하며 1999년 이후 최대 감소율을 기록했고, 이로 인해 고용 시장에 심각한 충격이 가해졌다.",
+          "부동산 개발업 매출이 8조 원 이상 증발하고 관련 일자리 6,999개가 사라지는 등 부동산업계 전반에 최악의 불황이 닥쳤다.",
+          "자영업계는 손님이 반토막 나며 코로나19 시기보다 더한 고통을 호소하고 있으며, 이는 중소기업의 부실 리스크로 전이되고 있다.",
+          "특정 산업군에서는 1년 사이 일자리 16만 개가 사라지며 26년 만에 가장 낮은 고용 지표를 기록한 것으로 나타났다."
         ],
         "watch": [
-          "한미 정상회담을 통한 반도체 보조금 확정 여부",
-          "텍사스 신규 팹의 가동 시점 및 양산 로드맵",
-          "미중 반도체 무역 규제의 세부 품목 변화"
+          "건설업 및 부동산 개발업 매출 회복 여부",
+          "자영업자 대출 연체율 및 폐업률 추이",
+          "중소기업 부실 위험 지수 변동"
         ],
         "qna": [
           {
-            "q": "삼성전자가 텍사스에 180조 원이라는 천문학적 투자를 결정한 결정적 이유는 무엇인가?",
-            "a": "미국 내 AI 반도체 공급망을 선점하고 현지 빅테크 고객사들과의 밀착 협력을 강화하기 위한 포석이다. 또한 한미 정상회담을 앞두고 전략적 파트너십을 공고히 하여 보조금 혜택 및 규제 리스크를 최소화하려는 의도가 담겨 있다."
+            "q": "건설업 매출 49조 원 증발이 고용 시장에 미치는 파급 경로는 무엇인가?",
+            "a": "신규 수주 중단이 현장 일용직부터 설계, 감리 등 전문직까지 전방위적인 인력 감축으로 이어졌다. 이는 연관 산업인 건자재 및 운송업의 고용 부진으로 확산되는 연쇄 반응을 일으킨다."
           },
           {
-            "q": "트럼프가 언급한 '비첨단 반도체의 대중국 판매 허용'은 시장에 어떤 영향을 주는가?",
-            "a": "범용 반도체 분야에서 중국 시장이라는 거대 판로가 유지될 수 있다는 기대감을 주어 레거시 공정 비중이 높은 기업들에게 숨통을 틔워줄 수 있다. 다만 첨단 기술 통제는 지속될 것이므로 반도체 업계 내 기술 격차에 따른 실적 양극화는 심화될 전망이다."
+            "q": "자영업 불황이 중소기업 부실을 유도하는 구체적인 연결 고리는 무엇인가?",
+            "a": "자영업자의 소득 감소가 내수 소비 위축으로 이어져 중소 제조사의 매출을 깎아먹고 대금 결제 지연을 야기한다. 결국 공급망 하단에 위치한 중소기업들의 자금난을 심화시켜 연쇄 도산 위험을 높인다."
           },
           {
-            "q": "미 상무부의 기술 유출 기소 방침이 삼성전자의 글로벌 전략에 미치는 파급 효과는 무엇인가?",
-            "a": "반도체 공급망 전반에 걸친 보안 검수와 인력 관리가 더욱 엄격해지는 계기가 될 것이다. 삼성전자는 미국 내 대규모 투자를 진행하는 만큼 미국의 기술 안보 가이드라인을 철저히 준수해야 하는 운영 리스크와 비용 부담이 증가할 수 있다."
+            "q": "부동산 서비스업의 경영 성과 악화가 향후 주택 시장에 주는 신호는 무엇인가?",
+            "a": "중개 및 개발업체의 매출 급감은 시장 거래 절벽과 신규 공급 프로젝트의 중단을 의미한다. 이는 단기적으로는 고용 감소를 초래하고 장기적으로는 주택 공급 부족에 따른 가격 불안정을 야기할 수 있다."
           }
         ]
       },
-      "나스닥 반도체주 급등": {
-        "headline": "엔비디아 12% 폭등에 나스닥 4.14% 급등 랠리",
+      "뉴욕증시 반도체주 급등 랠리": {
+        "headline": "AI 반도체주 폭등에 나스닥 4.1% 급등 랠리",
         "facts": [
-          "뉴욕증시에서 나스닥 지수가 AI 반도체주들의 강력한 반등에 힘입어 하루 만에 4.14% 급등하며 이틀째 랠리를 이어갔다.",
-          "특히 엔비디아 주가가 11.9% 폭등하며 시장 전체의 상승을 견인했으며 필라델피아 반도체 지수 역시 8% 넘게 치솟았다.",
-          "이번 급등은 그간 시장을 짓눌렀던 AI 투자 수익성에 대한 불안감이 완화되면서 기술주 전반에 저가 매수세가 유입된 결과이다.",
-          "주요 지수들이 일제히 상승 마감한 가운데 반도체 업종이 시장 수익률을 압도하며 AI 산업의 성장 잠재력을 재확인시켰다."
+          "뉴욕증시에서 AI 반도체 종목들이 일제히 급등하며 나스닥 지수가 4.1% 상승하는 이틀 연속 강세 랠리를 펼쳤다.",
+          "엔비디아 주가가 하루 만에 11.9% 폭등하며 반도체 섹터 전반의 투자 심리를 강력하게 견인했다.",
+          "AI 산업의 성장 지속성에 대한 낙관론이 확산되면서 주요 기술주들이 지수 상승을 주도하는 모습이 뚜렷하게 나타났다.",
+          "이번 랠리는 최근의 조정 국면을 벗어나 기술주 중심의 매수세가 다시 유입되고 있음을 보여주는 지표로 해석된다."
         ],
         "watch": [
-          "엔비디아의 추가 상승 여력 및 전고점 돌파 여부",
-          "필라델피아 반도체 지수의 기술적 저항선 돌파",
-          "AI 기술주들의 실적 발표 및 가이던스 변화"
+          "엔비디아의 전고점 돌파 및 유지 여부",
+          "필라델피아 반도체 지수의 추가 상승 폭",
+          "빅테크 기업들의 AI 인프라 투자 계획 발표"
         ],
         "qna": [
           {
-            "q": "엔비디아가 하루 만에 12% 가까이 폭등하며 시장을 끌어올린 동력은 무엇인가?",
-            "a": "AI 인프라 투자 지속성에 대한 의구심이 해소되면서 기관 투자자들의 대규모 매수세가 유입되었기 때문이다. 특히 엔비디아의 차세대 칩 수요가 여전히 강력하다는 시장의 재평가가 이뤄지며 숏커버링 물량까지 가세한 것으로 분석된다."
+            "q": "엔비디아가 11.9%라는 기록적인 폭등을 기록한 결정적 배경은 무엇인가?",
+            "a": "AI 가속기에 대한 수요가 여전히 공급을 압도하고 있다는 시장의 확신과 함께 기관 투자자들의 대규모 저가 매수세가 유입되었기 때문이다. 실적 발표를 앞두고 성장성에 대한 의구심이 해소된 점이 주효했다."
           },
           {
-            "q": "필라델피아 반도체 지수가 8% 급등한 것이 국내 반도체 기업에 주는 시사점은 무엇인가?",
-            "a": "글로벌 반도체 업황에 대한 투심이 최악의 국면을 통과했다는 신호로 해석될 수 있다. 이는 삼성전자와 SK하이닉스 등 국내 기업들에게도 긍정적인 외부 환경을 조성하며 외국인 매도세 진정의 단초가 될 수 있다."
+            "q": "반도체주 랠리가 나스닥 지수 전체를 견인하는 메커니즘은 무엇인가?",
+            "a": "시가총액 비중이 높은 대형 반도체주들이 급등하면서 지수 가중치에 따라 나스닥 지수를 강제로 끌어올리는 효과를 낸다. 이는 기술주 전반에 대한 포모(FOMO) 심리를 자극해 여타 소프트웨어 종목으로 매수세가 확산되는 계기가 된다."
           },
           {
-            "q": "나스닥 4.14% 급등이 일시적 반등인지 추세적 전환인지 판단할 기준은 무엇인가?",
-            "a": "향후 발표될 주요 빅테크 기업들의 AI 관련 자본 지출(CAPEX) 계획이 유지되는지가 관건이다. 또한 금리 경로와 물가 지표가 기술주의 밸류에이션 부담을 낮춰주는 방향으로 움직여야 이번 상승이 추세적 랠리로 굳어질 수 있다."
+            "q": "이번 급등 랠리가 지속 가능한 상승장으로 이어질 분기점은 무엇인가?",
+            "a": "향후 발표될 주요 빅테크 기업들의 분기 실적에서 AI 관련 매출이 구체적인 수치로 증명되는지가 핵심이다. 단순한 기대감을 넘어 실제 수익성 개선이 확인되어야만 밸류에이션 부담을 뚫고 상승세를 유지할 수 있다."
           }
         ]
       },
-      "미중 무역휴전 연장": {
-        "headline": "트럼프 \"올바른 합의 전제로 미중 무역휴전 연장\"",
+      "트럼프 미중 무역휴전 연장": {
+        "headline": "트럼프 올바른 합의 전제로 미중 무역휴전 연장 시사",
         "facts": [
-          "트럼프 전 대통령은 중국과의 무역휴전 연장 가능성에 대해 올바른 합의가 이루어진다면 그렇게 할 것이라는 입장을 밝혔다.",
-          "중국 측 역시 미국과의 무역휴전을 추가로 연장할 것이라는 의지를 표명하며 양국 간의 긴장 완화 분위기가 조성되고 있다.",
-          "양측은 무역휴전 연장에 대한 공감대를 형성하고 있으며 이는 글로벌 공급망의 불확실성을 해소하는 긍정적 신호로 해석된다.",
-          "다만 트럼프는 무조건적인 연장이 아닌 미국의 이익에 부합하는 구체적인 조건이 충족되어야 한다는 전제 조건을 분명히 했다."
+          "중국과의 무역 휴전 연장에 대해 미국에 유리한 올바른 합의가 이루어진다면 연장할 용의가 있다.",
+          "중국 정부 역시 미중 무역 휴전을 연장할 의사가 있음을 내비치며 양국 간의 극한 대립을 피하려는 움직임을 보였다.",
+          "트럼프는 무역 협상에서 미국의 이익을 극대화할 수 있는 조건이 충족되어야 한다는 점을 강조하며 협상의 주도권을 쥐겠다는 의지를 피력했다.",
+          "이번 발언은 글로벌 시장에서 우려하던 급격한 관세 전쟁 재발 가능성을 낮추며 무역 불확실성을 일부 완화시켰다."
         ],
         "watch": [
-          "미중 무역 협상의 구체적인 합의 조건 공개",
-          "추가 관세 부과 유예 기간의 확정 발표",
-          "중국의 미국산 제품 구매 확대 등 이행 조치"
+          "미중 양국 간 구체적인 합의 조건 도출 여부",
+          "트럼프의 대중 관세 관련 추가 발언 수위",
+          "중국의 대미 수입 확대 규모 및 이행 계획"
         ],
         "qna": [
           {
-            "q": "트럼프가 언급한 '올바른 합의'의 구체적인 핵심 조건은 무엇이 될 가능성이 높은가?",
-            "a": "미국의 대중 무역 적자 폭을 획기적으로 줄일 수 있는 중국의 대규모 미국산 농산물 및 에너지 구매 확약이 핵심이 될 것이다. 또한 지식재산권 보호와 기술 이전 강요 금지 등 구조적인 무역 관행 개선이 포함되어야 합의가 성사될 것으로 보인다."
+            "q": "트럼프가 언급한 올바른 합의의 구체적인 지향점은 무엇인가?",
+            "a": "미국의 대중 무역 적자를 획기적으로 줄이고 지식재산권 보호를 강제할 수 있는 실질적인 약속을 받아내는 것이다. 이는 미국 우선주의 원칙에 따라 자국 산업의 경쟁력을 보호하려는 포석이다."
           },
           {
-            "q": "중국이 먼저 무역휴전 연장 의사를 적극적으로 밝힌 배경은 무엇인가?",
-            "a": "내수 경기 침체와 부동산 위기 속에서 미국과의 전면적인 무역 전쟁이 재발할 경우 경제적 타격이 감당하기 어려운 수준이 될 수 있기 때문이다. 대외 수출 환경의 안정성을 확보하여 내부 경제 회복에 집중할 시간을 벌려는 전략적 선택이다."
+            "q": "무역 휴전 연장이 글로벌 공급망 안정에 기여하는 경로는 무엇인가?",
+            "a": "급격한 관세 인상 리스크가 제거됨에 따라 기업들이 안정적인 생산 및 물류 계획을 수립할 수 있게 된다. 이는 원가 상승 압박을 낮추어 글로벌 인플레이션 억제에도 긍정적인 영향을 미친다."
           },
           {
-            "q": "무역휴전 연장이 확정될 경우 글로벌 금융 시장에 미칠 연쇄 반응은 어떠한가?",
-            "a": "지정학적 리스크 프리미엄이 감소하며 위험 자산 선호 심리가 살아나고 글로벌 교역량 회복에 대한 기대감이 커질 것이다. 특히 대중국 수출 비중이 높은 한국과 같은 국가들의 통화 가치 안정과 증시 반등에 긍정적인 모멘텀으로 작용할 전망이다."
+            "q": "중국이 무역 휴전 연장에 적극적으로 호응하는 속사정은 무엇인가?",
+            "a": "내수 경기 침체와 부동산 위기가 지속되는 상황에서 대외 수출 환경까지 악화될 경우 경제 성장률 방어가 불가능하기 때문이다. 미국과의 마찰을 최소화하여 경제 회복을 위한 시간을 벌려는 전략적 선택이다."
           }
         ]
       },
-      "마이크론 시간외 급락": {
-        "headline": "마이크론 실적 호조에도 가이던스 실망에 시간외 급락",
+      "마이크론 실적 및 시간외 하락": {
+        "headline": "마이크론 어닝 서프라이즈에도 시간외 5%대 급락",
         "facts": [
-          "마이크론 테크놀로지가 시장 예상치를 상회하는 분기 실적을 발표했음에도 불구하고 향후 가이던스에 대한 실망감으로 시간외 거래에서 주가가 급락했다.",
-          "나스닥 지수가 정규장에서 4.1% 급등하고 엔비디아가 폭등했으나 마이크론의 시간외 하락이 나스닥 100 선물 지수를 끌어내리는 변수로 작용했다.",
-          "마이크론은 역대 최대 실적을 기록했음에도 불구하고 시장의 높아진 눈높이를 충족시키지 못하는 향후 전망치를 제시하며 투자자들의 우려를 샀다.",
-          "이번 주가 급락은 반도체 업황의 피크아웃 우려를 자극하며 정규장의 훈풍을 상쇄하는 차가운 반응을 이끌어냈다."
+          "마이크론은 시장 예상치를 뛰어넘는 역대 최대 실적을 발표하며 정규장에서 7% 급등했으나, 시간외 거래에서 5% 넘게 하락하는 반전을 보였다.",
+          "실적 호조에도 불구하고 향후 매출 가이던스가 시장의 높은 기대치를 충족하지 못했다는 분석이 주가 하락의 원인으로 지목되었다.",
+          "마이크론의 시간외 급락 여파로 인해 코스피 지수는 미국 반도체주 랠리 소식에도 불구하고 약보합세로 출발하며 영향을 받았다.",
+          "나스닥 100 선물 지수 역시 마이크론의 주가 변동성에 반응하며 하락세를 나타내 시장의 불안감을 반영했다."
         ],
         "watch": [
-          "마이크론 정규장 개장 후 주가 회복 여부",
-          "메모리 반도체 가격 추이 및 재고 수준 변화",
-          "타 반도체 기업들의 향후 실적 가이던스 비교"
+          "마이크론의 다음 분기 세부 가이던스 수치",
+          "국내 반도체 대장주들의 외국인 매매 동향",
+          "미국 국채금리 변동이 기술주에 미치는 영향"
         ],
         "qna": [
           {
-            "q": "마이크론이 역대급 실적을 내고도 시간외에서 급락한 역설적인 이유는 무엇인가?",
-            "a": "시장은 이미 발표된 과거의 실적보다 향후 성장 속도를 보여주는 가이던스에 더 민감하게 반응했기 때문이다. 제시된 전망치가 시장의 공격적인 기대치에 미치지 못하면서 반도체 업황의 성장세가 둔화될 수 있다는 공포가 매도세를 촉발했다."
+            "q": "역대급 실적 발표에도 불구하고 시간외 주가가 급락한 이유는 무엇인가?",
+            "a": "이미 정규장에서 실적 기대감이 선반영되어 주가가 오른 상태에서, 향후 전망이 시장의 극단적인 낙관론을 뛰어넘지 못했기 때문이다. 투자자들이 실적 발표를 차익 실현의 기회로 삼은 점도 하락을 부추겼다."
           },
           {
-            "q": "마이크론의 시간외 급락이 엔비디아 등 AI 반도체주 전반으로 확산될 가능성은 있는가?",
-            "a": "마이크론은 메모리 반도체 중심이라 AI 가속기 중심인 엔비디아와는 업황 사이클이 다를 수 있다. 하지만 메모리 공급 과잉이나 수요 둔화 신호로 해석될 경우 반도체 섹터 전반의 투자 심리를 위축시키는 하방 압력으로 작용할 수 있다."
+            "q": "마이크론의 주가 흐름이 국내 반도체 기업들에 미치는 영향은 무엇인가?",
+            "a": "글로벌 메모리 반도체 업황의 선행 지표 역할을 하므로 삼성전자와 SK하이닉스의 투자 심리에 즉각적인 영향을 준다. 마이크론의 가이던스 부진은 국내 기업들의 향후 수익성 전망에 대한 의구심으로 전이될 수 있다."
           },
           {
-            "q": "나스닥 100 선물이 마이크론 여파로 하락한 것은 향후 증시에 어떤 신호를 주는가?",
-            "a": "기술주 랠리가 실적 뒷받침 없이는 지속되기 어렵다는 경계감을 확인시켜준 것이다. 정규장의 폭등 이후 차익 실현 명분을 찾는 투자자들에게 마이크론의 보수적 가이던스가 좋은 빌미가 되어 단기 조정 국면이 나타날 수 있음을 시사한다."
+            "q": "장중 급등과 시간외 급락이라는 극심한 변동성이 시사하는 바는 무엇인가?",
+            "a": "반도체 업황이 정점에 도달했다는 피크아웃 우려와 AI 수요가 여전하다는 기대감이 시장 내에서 팽팽하게 충돌하고 있음을 의미한다. 작은 지표 변화에도 주가가 민감하게 반응하는 변동성 장세가 지속될 가능성이 크다."
           }
         ]
       }
     },
     "news": {
-      "서울 전셋값 고공행진": [
+      "아파트값 하락 및 전월세 상승": [
         {
           "title": "[스타트 경제] 서울 아파트값, 3주 연속 하락 중인데...이사철 앞두고 전월세값 고공행진 - YTN",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WTm0yZExmWnV2R0JYZXRtNkg4TlNmc1U1RE80Q080cmVpRVdVRG9fZHVlbDhFOXBhRi12TnhaWVBZei1rbHpmZmIyUmZwQW5HXzFHR3pkX2lxdUVKN1E?oc=5",
           "source": "YTN",
           "published": "12-18 07:19",
-          "snippet": "[스타트 경제] 서울 아파트값, 3주 연속 하락 중인데...이사철 앞두고 전월세값 고공행진 YTN 112억 넘던 압구정 아파트마저…5개월 만에 무슨 일이? 한국경제 토허제 만료 앞두고 서울 하락세 심화…전세도 68주 만 최저 상승폭 KBS 뉴스 강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’ 에너지경제신문 서울 아파트값, 민간 통계서도 하락 전환…96주 연속 상승 끝 뉴시스"
+          "snippet": "[스타트 경제] 서울 아파트값, 3주 연속 하락 중인데...이사철 앞두고 전월세값 고공행진 YTN 서울 아파트값 3주 연속 떨어져… 낙폭도 44개월만에 최대 동아일보 서울 아파트 월세, 전세 첫 추월… ‘월세 50%’ 시대 에너지경제신문 [시론] 흔들리는 ‘전세난의 매매가 견인’ 공식 이투데이 월급 빼고 다 오른다…전국 아파트 월세 100만원 첫 돌파 뉴시스"
         },
         {
-          "title": "\"집값 꺾였는데 전셋값은 계속 오르네\"…서울 전세, 97주 연속 상승 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GdFFjRFVFaEdpRFg1U2RsWjVRMkk3MmRWR0ViTlR3aGNpWGRDeDhZdFpsS25KTmF2dW9aUlJKemVGNHR4Uk9fX3E1akIxeDdZRHRpM2UxYV9BZHo0b1g2bDFOb3ZkNEVzbkHSAW9BVV95cUxOY1h3OW9UTGd1cm1DQWlGVmZxSHptTTJZUDgzNmZzUjNySm9lU1otMDZuTnhMNUx4SV9sby1CSWJBa2FDZE9qOTlFXzB6eTZPa0FCTE05YVpvQk56Qm52c2NsaGF1ZHBNTWZTU3ZGaFE?oc=5",
-          "source": "머니투데이",
-          "published": "12-18 05:50",
-          "snippet": "\"집값 꺾였는데 전셋값은 계속 오르네\"…서울 전세, 97주 연속 상승 머니투데이 임대차 절반이 월세…서울 국평 월세 보증금 2억→3억 뉴시스 서울 아파트 전세 25% 급감…월세 비중 절반 넘고 노도강 매매 48% 증가 이투데이 매물 사라진 전월세 시장...월세 폭등에 세입자 '비명' [굿모닝경제] YTN 서울 84㎡ 월세 10건 중 8건 ‘200만원 이상’…노도강도 4건 중 1건 경향신문"
-        },
-        {
-          "title": "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’ - 에너지경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VEoyVnRQQmpKU1YtSGd0NGU0UDBxSmwzZVhhZElqQUhuQkpXMXpTekk2MFBUdnJka0R2TlExUURwWTJxUFZYaDlvYjZCQUhBOEdITUZ0MkxZcEU?oc=5",
-          "source": "에너지경제신문",
-          "published": "12-17 16:00",
-          "snippet": "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’ 에너지경제신문"
-        },
-        {
-          "title": "(현장+)\"매물 구경도 힘들어\"…집값 하락에도 전셋값 '고공행진' - 뉴스토마토",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qMmJPWUU2aWlxVzFMU1NJbnh4RmNXTEFnOVlyQ3VfS0otSFc2SUY4WVhrMHFoSE9JWUVXMk85b2JQMXNIdFNyVFNXaDFQV0lUMlk3MjF4dWZWWjNPQUVILQ?oc=5",
-          "source": "뉴스토마토",
-          "published": "12-17 14:54",
-          "snippet": "(현장+)\"매물 구경도 힘들어\"…집값 하락에도 전셋값 '고공행진' 뉴스토마토"
-        },
-        {
-          "title": "[요즘 부동산+/㊲]전세도 월세도 '고공행진'…내년 '주거비 폭탄 곡소리' 현실화하나 - 비즈니스플러스",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CTGtEeXhCLXlPbkl6VktoczJTdGxxQVZIaUp0bU9sQ1RCQ0F4ZlFKY1BiVVJCWnc2SlJCSHptbDctQXpIZ3NJNldoWFpkNV9xZ2pSYTY1UFNOWC03Smc1Z3N4dUlZT0VLVmNQWk43aw?oc=5",
-          "source": "비즈니스플러스",
-          "published": "12-18 07:45",
-          "snippet": "[요즘 부동산+/㊲]전세도 월세도 '고공행진'…내년 '주거비 폭탄 곡소리' 현실화하나 비즈니스플러스"
-        },
-        {
-          "title": "서울 주택 매매가 4개월 연속 둔화…전월세는 고공행진 - nbn 시사경제",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NN0huLTFrVHN3MkpUWV9qQUdsOHlLWmN2bG91V1RxSGJTbWNXcU10azg1R2N0UUNBaGZwYkwtSkhkWDI4Z2tVcDAtZ05JN3U3SUhnTFdtekszSUNqdE5pR3B6V0JKODZ1QVE?oc=5",
-          "source": "nbn 시사경제",
-          "published": "12-18 11:15",
-          "snippet": "서울 주택 매매가 4개월 연속 둔화…전월세는 고공행진 nbn 시사경제"
-        }
-      ],
-      "외국인 K주식 매도세": [
-        {
-          "title": "외국인, 11월 K주식 20조 던졌다…석 달째 '팔자' - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SOURrWV9abGx1N0dlR1RLLTVDSlg0a2ZnRmZ4aG9RQnZtQmEtTl9ocTZnZi1yOWphRzNzVE9SbjR6OWRnMkdfZ2RWeVVPWURCcE9jYzhUeGlYQQ?oc=5",
-          "source": "한국경제",
-          "published": "12-18 06:00",
-          "snippet": "외국인, 11월 K주식 20조 던졌다…석 달째 '팔자' 한국경제 외국인, 우리나라서 석 달 연속 주식 순매도‥20조 원 '팔자' MBC 뉴스 외국인, 11월에만 K주식 20조 팔았다…올해 누적 260조 머니투데이 외인, 석 달간 국내 주식 65조 순매도 스트레이트뉴스 국내 주식 20조 원 가까이 판 외국인… 채권 시장선 2920억 원 순투자 세계일보"
-        },
-        {
-          "title": "나스닥 4% 필반 8% 급등에 코스피 훈풍 부나 '외국인 매도세 진정 여부가 관건' - 베이비타임즈",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zYVFzS25mcERUUGdBWFNzZGZWSmVYV2JYMWlpMGRNV0p1VVZGZEozTjJBMS03UUIwaHhJSXo1cUlPdnhMMzkwSnRYXzk4S2pUS0t0bE1GZktReDVCRE11aEpWSExSMEpyMEJkeg?oc=5",
-          "source": "베이비타임즈",
-          "published": "12-18 08:59",
-          "snippet": "나스닥 4% 필반 8% 급등에 코스피 훈풍 부나 '외국인 매도세 진정 여부가 관건' 베이비타임즈"
-        },
-        {
-          "title": "9일 동안 6조원 팔아치웠다…외국인 등 돌린 '국민주' [종목+] - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KNWptX29IVG5Da2dLRHpsZkNTekZxSHl2ME9YRXJVc2FuejN3TERNa0JRSnlNeVRrWkRLcHlKeHJQNDRTSnc2WDNnMl8tQjdSc3lKOW9FbHZYQQ?oc=5",
-          "source": "한국경제",
-          "published": "12-17 09:03",
-          "snippet": "9일 동안 6조원 팔아치웠다…외국인 등 돌린 '국민주' [종목+] 한국경제 \"삼전닉스, 지금이 내년 고점, 회복 30년 걸릴 수도\"…이주완의 잿빛 전망 뉴시스 “지금이 마지막 탈출 기회?”… 삼성전자·SK하이닉스 주가 30년간 못 돌아올 수도 전자신문 ‘18만 전자·120만 닉스’ 다시 보려면 30년? 반도체 전문가의 경고 주간조선 자사주 매입 진심인 SK하이닉스…내년 추가 매수 시나리오 한국경제"
-        },
-        {
-          "title": "외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oc3otMXZTSWhxUW16Rmg5bkctbl83S3JKS2NKaGpfV2c1VWxoSHhac19qejFGOVRLcVlpTTFyNXA2d2RLdUs2VEI2enZwUldaUzVDdVpVOF9QTzTSAWBBVV95cUxPb1ViMXZ0c0l1eVRFTk1nYjQyQXpaLUdOODh1cDhSc3FILVoyMFNIbGpVc2hEYVhaWjJlaUZjOC13RS1sTUwyVTlLRzZLLU4zQ1ZUMjQtUjdCTVNNdUI1c0Y?oc=5",
-          "source": "연합뉴스",
-          "published": "12-18 06:00",
-          "snippet": "외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도 연합뉴스"
-        },
-        {
-          "title": "외국인, 11월 국내주식 19.9조원 순매도…3개월 연속 ’팔자’ - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jaU1fdllQRFRvZnk5M1RodWdobmF6M3NQaWp5RnBsMFBhZFlKZE1jMWhnbEpkR1E0eVVCVkFDX3NCN3ZvYVFnODc3SDA5bFoyQVVVUVVkMV9jdFZManBMajZaOUk1Njg?oc=5",
-          "source": "연합뉴스TV",
-          "published": "12-18 06:26",
-          "snippet": "외국인, 11월 국내주식 19.9조원 순매도…3개월 연속 ’팔자’ 연합뉴스TV"
-        },
-        {
-          "title": "외국인, 11월에만 K주식 20조 팔았다…올해 누적 260조 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUczJHbTh2N3Ayd194MFNXQnVvMmNYVVZDOS1XUVp0Y0F5aTdfa0Y4eldqT1c2ZGlweG1NY1A4dkNROHVoU1lCc0FMNjlMMDVNc0V0TXRXRTRrWjJxRUVTV01hREFGWEpi0gFuQVVfeXFMUEpXbzJxejNicjhnRmVIM1QzQ3NINXZDYXd6WnBscjFlM3p2U2psb1p2ekl3ak1fOGZoT3o3VUJQWDZtNWx2My1vUUMxd0V0YjVOdkRjYUphVXNuQWhEMUNiNzM5MklPaGowcTYtNlE?oc=5",
-          "source": "머니투데이",
-          "published": "12-18 11:19",
-          "snippet": "외국인, 11월에만 K주식 20조 팔았다…올해 누적 260조 머니투데이"
-        }
-      ],
-      "삼성전자 반도체 투자 확대": [
-        {
-          "title": "삼성전자, 한-미 정상회담 앞 텍사스에 180조로 투자 확대…첨단 팹 3개 증설 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CamtKYnExMnNhRzVkd21zSUozYkE4c0hQUWdIQ1EzaHJyU1EwRndYY2c3dDlMVndnNk5KZEtYT3FGRWEwdW10MzhaRnZLZ1M0RW5ackp1b1I1STNMMW5FeWRRUUZZczlrMEE?oc=5",
-          "source": "한겨레",
-          "published": "12-17 19:23",
-          "snippet": "삼성전자, 한-미 정상회담 앞 텍사스에 180조로 투자 확대…첨단 팹 3개 증설 한겨레 ‘러트닉, 삼전 15% 지분 요구’ FT 보도 몇시간 뒤 ‘삼전 180조 미국 투자’ JTBC 삼성, 美 테일러에 130조 베팅…한미 분업으로 주문형 HBM 선점 서울경제 삼성·TSMC 투자 업은 美, AI 칩 설계 이어 생산까지 움켜쥔다 조선일보 매경이 전하는 세상의 지식 (매-세-지, 12월 18일) 매일경제"
-        },
-        {
-          "title": "AI 투자심리 재점화?…반도체주 힘입어 뉴욕증시 이틀째 급등 - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OeHZyN3Q1bjdCdUxieWdJS2ZPNllISVFXSXB3eU5lWlNNajhzYjVOSWI3Uzc1aGxCYlZxNmZza0hZaHc2cXBoWjhIaWQ5VUNxWS1PR1dBSldIM1VoakRTQ0RpajgyZw?oc=5",
+          "title": "코스피 소폭 하락해 5,150선 마감…코스닥 0.5% 상승 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZDN1TUJkYXFLVThwUE9JMGJwcFVkeS0wcEg5ckRBaUR2N1dNWEdXcVZuZ3JfdC02eU0ycGVVOVBxakpyOU9ianA3aU15cnpnWlpXbkxNQ1k4MUk?oc=5",
           "source": "KBS 뉴스",
-          "published": "12-18 07:11",
-          "snippet": "AI 투자심리 재점화?…반도체주 힘입어 뉴욕증시 이틀째 급등 KBS 뉴스"
+          "published": "12-18 16:02",
+          "snippet": "코스피 소폭 하락해 5,150선 마감…코스닥 0.5% 상승 KBS 뉴스"
         },
         {
-          "title": "[뉴욕증시] AI 투자 불안 완화에 반도체주 급등…나스닥 4.14%↑ - 신아일보",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LNXQ5TF9EM2t2dGs5R2NZSTh4bHNDRzdyOHVuTHpia0tzcTE4bUx3a1FQTmdmTDBLNENhLTYtQTFiZlh0WVh3ZnlsLTBwRDNINkMxNkNJNko0UG1LSU4weTZsRWIzT1A5aEM3ODFHUTE?oc=5",
-          "source": "신아일보",
-          "published": "12-18 08:12",
-          "snippet": "[뉴욕증시] AI 투자 불안 완화에 반도체주 급등…나스닥 4.14%↑ 신아일보"
+          "title": "\"AI구독료·마라탕 넣고 전월세 가중치 올리고\"…물가지수 대개편 - KBC광주방송",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MOHktSDRXZUxLQlp5dGs0UkhzWlloZVFKNzgxSG1uVDA4ajFCMzYyenh0cHJKaUpBMVp6T2VjTjZEOHBISVJwaDhHcE1vNkk0UXc4aEpSNzFuME5SWXpzWQ?oc=5",
+          "source": "KBC광주방송",
+          "published": "12-18 17:32",
+          "snippet": "\"AI구독료·마라탕 넣고 전월세 가중치 올리고\"…물가지수 대개편 KBC광주방송 소비자물가지수 개편, 달라지는 점 바로알기! - 영상 | 멀티미디어 대한민국 정책브리핑 소비자물가 조사에 AI 구독료 추가...전월세 가중치 확대 YTN 사이언스 마라탕·챗GPT 구독료 넣고 유치원 납입금 뺐다…물가 조사 5년 만에 개편 마켓인 물가지수 5년 만에 개편했더니… 집세 상승률 1.1→1.4% 서울경제"
         },
         {
-          "title": "트럼프 “최첨단 아닌 반도체라면 중국에 팔고 싶다”…시진핑과 회담 뒤 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIQkR5RGFDcVVCNW1lNTFkWmN0b0xmbU03c21vaWtUa1FveFJzUXZqLVM2amlkamFQQkt6M3prUVlsT1h6c1VocFR0dmhvUzU4TkFxbDkyemdHNFdWXy1aenpFZ2VGclhLd2Y0OGJZWQ?oc=5",
-          "source": "한겨레",
-          "published": "12-17 19:23",
-          "snippet": "트럼프 “최첨단 아닌 반도체라면 중국에 팔고 싶다”…시진핑과 회담 뒤 한겨레 베선트 \"미 기업, 중국에 저사양 반도체 팔아 재투자하면 좋은 일\" YTN 사이언스 미, 대중 반도체 수출 확대 신호…K-메모리 수혜는 '제한적' 매일경제 마켓 베선트 “美, 中에 범용 칩 팔아 성능 개발에 쓰면 좋은 일” 서울경제 베선트 “미국, 중국에 Nvidia H200보다 첨단 AI 칩 판매 안 해” Investing.com 한국어"
+          "title": "마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DQkQ3SWt2UnUwRXhpUUx2bDZaQUdUT09LaXByMkY0MzhKTlM1RlpiMEFTR3ZycjROU21VWm1LZjVQVEdBT2xMRmVhUkVNN290LXk3UVJKQ1lHVkF5a2RaTVlFLXNoTy1f0gFuQVVfeXFMTl9pM2ZFU0VVcHNCXzNvRkY1Z0Npb3pSMlZ3Y0ZXSV9GYXN5eWhmM3JCSHN3eGt6cTlQUGRhd0ZZZ2FKLTQzajNJaXVkU3NfdHVHZXRyVXVCZTVnSy1RS0pTdnRxRzR4Rm9xeGw3T1E?oc=5",
+          "source": "머니투데이",
+          "published": "12-18 07:07",
+          "snippet": "마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락 머니투데이 마이크론도 예고한 HBM發 메모리 공급난…삼전닉스 실적 '청신호' 머니투데이 마이크론 테크놀로지 전망치 실망·일본은행 금리 인상…시장 움직이는 요인 Investing.com 한국어 마이크론 호실적 속 급락, 엔비디아 랠리와 삼성전자 기대 네이버페이 머니스토리 마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보) 연합인포맥스"
         },
         {
-          "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합) - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84VFdDbVZNRUdhRVRoeDlRNGNMLUw4M185NVZraF8wVWNZbV9ETWlUZFkwOGM1NDVSeURyVXNlNFIxcm8zcGxTak9pRDRELUV6MjJMOV9wUFlOWFHSAWBBVV95cUxPcDEzNjBSUDZDRGE2Rjc5bTRISjAtejd3QkE4dmw0VjFtdmtIekdlRzd5clhWcHF0ZzQ3QjI1dy15dDJ5aEkwY0t1SXZmeEpfY09Nakhja3E3OFFpVWtpNWU?oc=5",
+          "title": "코스피, 종일 등락 반복하다 약보합 마감‥코스닥은 소폭 상승 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02UFBuT0N0U0ZObWl4bGVPUHZxNUJsaERHa0NocF91R0Q0SUZuWHhnMEFoZnloQzExU2FWSzVfZzUzcDNUYWxjWHNManpXSkxJNVhxY2dJWTRTR1V5MXhueExyalpGUkFjbE0xNmZJaXE3Z3F3MHfSAXZBVV95cUxNTlN1SmhDd3VtWk5nVzQxQTJkbTUtdmY1UUdweFk2Vks3LThuZjJSU3dVV0xNYms5Tm4xbEJoMVo0VjY1LUdLeElNWWVEVFExbTg0NzRUUVlsc2dNZG8yRFZ0VFQyYWVHVHZremtUVE9ZOTdaR3N3?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-18 16:19",
+          "snippet": "코스피, 종일 등락 반복하다 약보합 마감‥코스닥은 소폭 상승 MBC 뉴스"
+        },
+        {
+          "title": "코스피, 0.06% 내려 5,150선 마감…코스닥 0.5% 상승 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5saUxNckRXX3g2T3VjX1dqcG1XT0UxaG40VkExWDBGYmVLQkNCc0Z3SzZ2Ynlqdi1Jb044Tzg0VkJEbExsb3ZSNGU3NmVEX1Z2dlVMYWZnam41Uk3SAWBBVV95cUxOdGh3WlQ3aTJmYnlVOXFsZ0lnSXl3SGtab2YtZGdlTWtxNGNWUGt0XzYxZUVpRGozRFJFV19DUG1RS001Z3BfWWRMVjNHQ2FSUms1Sy1nUDRsaXo0clBNc1A?oc=5",
           "source": "연합뉴스",
-          "published": "12-18 06:56",
-          "snippet": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합) 연합뉴스 엔비디아 11.9% 급등…시총 MS 제치고 3위 탈환 연합뉴스 [글로벌 마켓 리포트 12월 18일] 뉴스핌 AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑ 네이버페이 머니스토리 애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산 지디넷코리아"
-        },
-        {
-          "title": "속보 미 상무, 반도체 中유출 의혹 앨리스 황에 \"곧 기소될 것\" - YTN",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HS05hN1lwNFZCb2NrSmI3Y3h0NDMwZWMyTXo5a19ORGlBRHpNamo3M2VIZlVNY1NiVGY4TG5nVUVvSEpGaVlZbXNEblRjc05ENDFFRVdCTk5MMUdaNGloaDJDSmRsX0NRMEFDVGF6Zm54dUNucUE?oc=5",
-          "source": "YTN",
-          "published": "12-17 23:45",
-          "snippet": "속보 미 상무, 반도체 中유출 의혹 앨리스 황에 \"곧 기소될 것\" YTN 러트닉 \"앨리스 황 곧 기소될 것…'상무부 책임' 베선트 틀렸다\" 연합뉴스 뉴욕검찰, 트럼프 겨냥 젠슨황·백악관 접촉 기록 요구 매일경제 마켓 뉴욕주 검찰도 엔비디아 조사…젠슨황 불륜 인지 여부 등 추궁 KBS 뉴스 젠슨 황 감싸던 러트닉, 거듭된 추궁에 \"수사해야\" 마켓인"
+          "published": "12-18 15:37",
+          "snippet": "코스피, 0.06% 내려 5,150선 마감…코스닥 0.5% 상승 연합뉴스"
         }
       ],
-      "나스닥 반도체주 급등": [
+      "AI 보안 위협 및 해킹 대응": [
+        {
+          "title": "\"AI 해킹, 더 강력한 AI로 막겠다\" 내년 1월 보안 특화 AI모델 조기 투입 - JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TbnVndFVlVC1EUkRrckdvS3lPNHhHVzlDNU9MbnR0a21mV3lxU0lmQl9QMFBOZmNNMUdSZ1FRMmVvVkRTcl96bHBaaHZWR3o2OC02dw?oc=5",
+          "source": "JTBC",
+          "published": "12-18 14:29",
+          "snippet": "\"AI 해킹, 더 강력한 AI로 막겠다\" 내년 1월 보안 특화 AI모델 조기 투입 JTBC AI 공격에 AI로 대응…사이버보안 '상시 예방·능동 방어'로 전환 대한민국 정책브리핑 “해킹당한 것도 모자라 증거까지 숨겼다간”…매출 3% 과징금 추진 매일경제 올해 개인정보 유출 사고 3배 껑충... 정부, 침해 신고·유출 신고 드디어 통합 보안뉴스 AI 해킹은 AI로 막는다…해킹 처벌 두 배 높이고, 상시 예방체계 구축 경향신문"
+        },
+        {
+          "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JYWVOUzY1OXZ1Vk1PYUludzdWa2FKQ2tmYURSLUtGc0dZMkcxTncwclFRV1BQaDJUZ1dRSHFOYmVyd0FOVVAyODNSS2gyUkNwWnIzNWctQzRDdTTSAWBBVV95cUxQMXlHbU1Wcjh2WWphZ01iamdFbDhLdlZ2NjZnSWpjTS1MeXg1YTAtWFpvOVQ0NEFhTXF6YzdLcFhMN21ZaFYtWVlZeWdZZ2JtNXlxd2ltRndoYTUwSVZVdUw?oc=5",
+          "source": "연합뉴스",
+          "published": "12-17 17:47",
+          "snippet": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\" 연합뉴스 우리은행도 해킹 공격...개인정보 1만4천 건 유출 YTN 사이언스 은행권 개인정보 유출 확산…금융위, 5대 금융지주 긴급 보안 점검 제민일보 “AI가 뚫었다” 우리은행 1만4000건 유출…금융권 해킹 8곳 확산 서울경제 SC제일은행 고객 236명 계좌번호 등 유출 연합뉴스"
+        },
+        {
+          "title": "월가 \"아시아, AI發 금융위기 위협…韓·대만 우려\" - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QbGR5SHZxbGNIU1lFc2dVNVUtLXVrNTJ5OTJkY3ZtWHN2STJXMF9pUnBlLXhpVGx3a2x2MnY0UjBqcXpjNFo4dVdHQmN2SERKbWI0SjdOeTBFRjZNTG94cllhOGZHV3FDQVBaWmVxMWk?oc=5",
+          "source": "연합인포맥스",
+          "published": "12-18 11:07",
+          "snippet": "월가 \"아시아, AI發 금융위기 위협…韓·대만 우려\" 연합인포맥스"
+        },
+        {
+          "title": "상상인플러스저축銀, 해킹으로 고객 개인정보 유출 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vVUJ5bUd3Z2xkZzlLU0xfMXVBUVZoeS1UNUFBamhHS1FYdFdXSWdMOW5lS3IxTUM1eUFuczdlVjhJMFZnSTVkTDhLWGxpT2Rkc3FvWjVZdU1RbHNUOWJkWXNGVHR4R3BjR1lFeWcxYkI?oc=5",
+          "source": "연합인포맥스",
+          "published": "12-18 13:49",
+          "snippet": "상상인플러스저축銀, 해킹으로 고객 개인정보 유출 연합인포맥스 상상인플러스저축은행 해킹으로 개인정보 유출‥계좌번호·비밀번호 등 포함 MBC 뉴스 저축은행중앙회 시스템서도 해킹 공격…이용자 이름·연락처 등 유출 마켓인 [단독] 상상인플러스저축은행, 고객 개인신용정보 유출... 통장 비밀번호까지 털렸다 보안뉴스 상상인플러스저축은행 해킹서 통장 비밀번호까지 유출 조선일보"
+        },
+        {
+          "title": "[단독]네이버 '버드'에 그림 부탁하면… 오픈AI가 그린다 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iUl9wdVU5NW9DTlg5NzhGdS16OWhOWHdNWkpUdzRFZ3hfYUl0TnExdG5DY1BLTC1HaVk1SS1EZEZSbW1FWTVad3EyV1hvdmtpOHZEV2d6c3ZEM1JiMEh0RkhFdllRY3PSAWxBVV95cUxOdnlsc3NQOXhObUVFa0tWX1V3V3R6cUtwTi1FSGUxWUNvRG5RRjhwT3VVZG1ZMXZYS2JtNlk3eFFFOGlTeUhSdEJCV29ZZlBPdlZydkJjZ21VLUhocTZfT1p6bER0YmJySmI3ZXA?oc=5",
+          "source": "머니투데이",
+          "published": "12-17 14:39",
+          "snippet": "[단독]네이버 '버드'에 그림 부탁하면… 오픈AI가 그린다 머니투데이 [단독] 네이버 버드, ‘AI 진짜 리뷰’ 도입한다…피클과 차별화 [정지은의 테크킥] 한국경제 SK증권 \"AI에이전트, 네카오에 구조적 위협…수익 배분 주목\" 연합뉴스 미용실 예약할때 됐죠?… 네이버 AI비서 띄웠다 동아비즈니스리뷰 자존심보다 실리 택한 네이버, AI 비서에 오픈AI·구글 모델 탑재한 속사정 뉴시스"
+        },
+        {
+          "title": "\"AI구독료·마라탕 넣고 전월세 가중치 올리고\"…물가지수 대개편 - KBC광주방송",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MOHktSDRXZUxLQlp5dGs0UkhzWlloZVFKNzgxSG1uVDA4ajFCMzYyenh0cHJKaUpBMVp6T2VjTjZEOHBISVJwaDhHcE1vNkk0UXc4aEpSNzFuME5SWXpzWQ?oc=5",
+          "source": "KBC광주방송",
+          "published": "12-18 17:32",
+          "snippet": "\"AI구독료·마라탕 넣고 전월세 가중치 올리고\"…물가지수 대개편 KBC광주방송 소비자물가지수 개편, 달라지는 점 바로알기! - 영상 | 멀티미디어 대한민국 정책브리핑 소비자물가 조사에 AI 구독료 추가...전월세 가중치 확대 YTN 사이언스 마라탕·챗GPT 구독료 넣고 유치원 납입금 뺐다…물가 조사 5년 만에 개편 마켓인 물가지수 5년 만에 개편했더니… 집세 상승률 1.1→1.4% 서울경제"
+        }
+      ],
+      "일자리 감소 및 고용 불황": [
+        {
+          "title": "1년 새 일자리 16만개 증발한 '이곳'…26년 만의 최악 불황 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45N0hkbm1nbnZPdGxyaFZrX1U1aVJwNThTNTRGNEFacXVBQ3VCcGpSTnZaV1JBZ1AtSGY4bjhWdDNxSUtRVXhONGI0WlVVaU1zRU8wUEJYX1U0QQ?oc=5",
+          "source": "한국경제",
+          "published": "12-17 17:56",
+          "snippet": "1년 새 일자리 16만개 증발한 '이곳'…26년 만의 최악 불황 한국경제 건설 일자리 작년 16만개 줄어… 26년새 최대 감소 동아일보 지난해 건설업 매출 49조 원 급감‥종사자 감소 70%가 임시·일용직 MBC 뉴스 신입도 경력도 갈 곳 없다…3년 새 신규채용 일자리 70만개 감소 주간조선 “건설사 다니는 사위, 괜찮을까요”…매출 49조·종사자 16만명 증발 매일경제 마켓"
+        },
+        {
+          "title": "중국차 시승한 독일 유튜버, 감탄하다 눈물…“사람들 일자리 잃겠네” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMDFaa0NwaWlCZng2MG5IVmd2OEhvek5Qcll2SzQyZEthSVdqY3VFTGw2OUVxVmxrdHpnMlFULXpRTVRnVmxIVHBqMVV1cXJQNmx2eThPUTdZdTZ4VEhXTWhBTFh5OXdjeXBIcThtRllQX1lnR0pMb1gzWmhnM01sNzRn?oc=5",
+          "source": "한겨레",
+          "published": "12-18 00:19",
+          "snippet": "중국차 시승한 독일 유튜버, 감탄하다 눈물…“사람들 일자리 잃겠네” 한겨레 Google 뉴스에서 헤드라인 및 의견 더보기"
+        },
+        {
+          "title": "\"손님 반토막, 코로나 때보다 더해\" 자영업 불황…중소기업 부실 당긴다 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aRW5SclBsMlJvSTdNbHFPZ3pBa3pud3VzbUY3THNOX2o5RFIzMklVOWVkR05iZmRRQVJ1Y1VVVGxsTTVTRFhOaV9iVXgxTGlYVGo5T01iLWs3YlJHaHItbWxOc2lwZUp0Tlg40gFwQVVfeXFMTUdNVHlXTjF2Z0FiTGVpdTlVUVQyNDlPaklBYS1qQUMyMG5keWhKcnUyNkJzWmp0WFo5X3Rha3FJaGtBczBJWTEtRWQzQlYwRnpySFVia3lmZWxmanhIX1BFUm9vMTN3TWFURnd1aDBJTw?oc=5",
+          "source": "머니투데이",
+          "published": "12-17 08:00",
+          "snippet": "\"손님 반토막, 코로나 때보다 더해\" 자영업 불황…중소기업 부실 당긴다 머니투데이 맥주 거품 빠지듯, 연말 송년회 인파도 쏙 주간조선 \"10인용 밥솥 하루 1번만 밥 해\"…이자·물가 부담에 사라진 '연말 특수' 뉴스1 고물가에 '연말 대목' 옛말… \"예약 손님이 없다\" 식당가 한숨 중부일보 성장률 4% 육박한다는데 폐업 고민하는 자영업자들…호프주점, 옷·화장품 가게 줄줄이 매출 급락 세계일보"
+        },
+        {
+          "title": "중개업소 한 곳당 매출 6000만원…부동산 서비스업 43% \"경영 성과 나빠\" - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRVlZRVZ4M3BteXZybWxoeDY5MVQyOFYwd2RQb21IWHRWaTREZHFvQVYybEpuVlBTSUhwM2h6ekZLb1lqbjc1dEl0UVIxcW15Z1RSM05oOHQwV0xtYUFGLWcwSFk4eUFYbFZlbEpwakg3Yzd4MkVWb1BqZWItbm5HLURpYmNKWm1R?oc=5",
+          "source": "조선일보",
+          "published": "12-18 08:39",
+          "snippet": "중개업소 한 곳당 매출 6000만원…부동산 서비스업 43% \"경영 성과 나빠\" 조선일보 작년 부동산서비스업 매출 212조원…사업체·종사자 모두 줄어 연합뉴스 지난해 공인중개업체 1000개 늘었지만…종사자 4000명 감소 뉴스핌 부동산업체 43% “경영 악화”…사업체·매출·고용 모두 감소 서울경제 부동산 침체에 임대업체 직격탄…1년 만에 10% 증발 한국경제"
+        },
+        {
+          "title": "부동산업계 덮친 불황…개발업 매출 8조7060억 증발·일자리 6999개 줄었다 - 뉴시안",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YRjhmTWt2MWlQZ0FqYl9iQ0xudHg0U2ptYUd3MDZ4STNvVGxrLVlkeGxrR3lwb295X2dpOHlTbTJJeFlNR2t0bklTamVGZ2Ezc25WR3AtSFZVNXQwWW1naEM3eFRDcE1nNHlXRw?oc=5",
+          "source": "뉴시안",
+          "published": "12-18 10:36",
+          "snippet": "부동산업계 덮친 불황…개발업 매출 8조7060억 증발·일자리 6999개 줄었다 뉴시안"
+        },
+        {
+          "title": "지난해 건설업 매출 49조원 증발…1999년 이후 최대 감소율 - 잡포스트",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTNWl1dklrQ0ZCUmdSOWh0OUZ5UURpY3BFR1ZzdzFyZTJLLXJVMjgwRDlJdjhOSURXSzQ3SkhDcU9YNkNsSG9iMF9BaFJLMC1Gd1BwaXpaZnFaS1Y0T2g2VmhaR2dYb0hFZkROVE530gFyQVVfeXFMT0d3WmxMampMZk9kWVBuZ20zbXY4OVpDVm9ZZGlZdVlTMTg4MEFrbWtTaWcxbkhZZG4xTk03NFhZaVB0dTZiYm1KOGpYbTNpS2NiWjRIVHNKelRQeFJHTFpTWlR1eTNHb0FUcWRrUEdIWjR3?oc=5",
+          "source": "잡포스트",
+          "published": "12-17 17:02",
+          "snippet": "지난해 건설업 매출 49조원 증발…1999년 이후 최대 감소율 잡포스트"
+        }
+      ],
+      "뉴욕증시 반도체주 급등 랠리": [
+        {
+          "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리‥나스닥 4.1%↑ - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42Z0VtSmZWMkxGZF9USkU4bHVjZjd2X2dzb2sydUVlMEV5ZEVnTUt1eDRrbDJUMTZFUy1aNk5iYlBKYWJGc1FZUFp5eDA2TjlOajdRbFd5YlBHaExacFBWcGhyS241RTFLTWJfSWJsamtWU3lieVHSAXZBVV95cUxQTEg1RTJCT0tfN0dfdkk5SXFTX1VwS2V4UFBzUUt6cEJxNEFrdVc1Uy1KNjZ0NTNWN3hERm9QWmRKNlRNalVMQW10RFotR213bTJELThudnlPYXNwS195d0c5TmN4QnppMWQ2RFk3MnZZRVhxV1B3?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-18 07:44",
+          "snippet": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리‥나스닥 4.1%↑ MBC 뉴스 엔비디아 11.9% 급등…시총 MS 제치고 3위 탈환 연합뉴스 AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑ 네이버페이 머니스토리 반도체지수 새 강세장 진입…11월 저점 대비 21% 상승 매일경제 마켓 애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산 지디넷코리아"
+        },
         {
           "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합) - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84VFdDbVZNRUdhRVRoeDlRNGNMLUw4M185NVZraF8wVWNZbV9ETWlUZFkwOGM1NDVSeURyVXNlNFIxcm8zcGxTak9pRDRELUV6MjJMOV9wUFlOWFHSAWBBVV95cUxPcDEzNjBSUDZDRGE2Rjc5bTRISjAtejd3QkE4dmw0VjFtdmtIekdlRzd5clhWcHF0ZzQ3QjI1dy15dDJ5aEkwY0t1SXZmeEpfY09Nakhja3E3OFFpVWtpNWU?oc=5",
           "source": "연합뉴스",
           "published": "12-18 06:56",
-          "snippet": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합) 연합뉴스 엔비디아 11.9% 급등…시총 MS 제치고 3위 탈환 연합뉴스 [글로벌 마켓 리포트 12월 18일] 뉴스핌 AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑ 네이버페이 머니스토리 애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산 지디넷코리아"
+          "snippet": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합) 연합뉴스"
+        },
+        {
+          "title": "AI 반도체주 급등에 뉴욕증시 이틀째 랠리 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wZDEtQTVmb21DckdDUUtBcWgyYVoybXlkOS1RWVlZUktQUjg0Q05IUFZ4bl9IQTVTbWJnbUt1WWNtTk1BOWtyTUNpVEZHX3h0a3owaENJb25Jdi00T2FrVmRNbHVfb08yZmptRy1GenIxOFZIV2dpSm9jY9IBe0FVX3lxTFBPLTh4Wi02bl9OcTdtZ1lfbzRXQ1JEaW8zX3R1RlF0SFZHaUhTX2lRNklUenZlNGlvU3BRVVVlMTRQWTlDcHpCZjdTRlFqZ2txRk5lcDE2NnZlSmZJM1FTSHFEcXJKZndhLUlHbFVFRXA5R0VJMC15S3FrTQ?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-18 07:46",
+          "snippet": "AI 반도체주 급등에 뉴욕증시 이틀째 랠리 MBC 뉴스"
         },
         {
           "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑ - 연합뉴스",
@@ -813,41 +849,41 @@
           "snippet": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑ 연합뉴스"
         },
         {
-          "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리‥나스닥 4.1%↑ - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42Z0VtSmZWMkxGZF9USkU4bHVjZjd2X2dzb2sydUVlMEV5ZEVnTUt1eDRrbDJUMTZFUy1aNk5iYlBKYWJGc1FZUFp5eDA2TjlOajdRbFd5YlBHaExacFBWcGhyS241RTFLTWJfSWJsamtWU3lieVHSAXZBVV95cUxQTEg1RTJCT0tfN0dfdkk5SXFTX1VwS2V4UFBzUUt6cEJxNEFrdVc1Uy1KNjZ0NTNWN3hERm9QWmRKNlRNalVMQW10RFotR213bTJELThudnlPYXNwS195d0c5TmN4QnppMWQ2RFk3MnZZRVhxV1B3?oc=5",
-          "source": "MBC 뉴스",
-          "published": "12-18 07:44",
-          "snippet": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리‥나스닥 4.1%↑ MBC 뉴스"
+          "title": "뉴욕증시, AI 반도체주 급등에 연이틀 랠리…엔비디아 11.9%↑ - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KZDB6UHlOUTRMQW5jTnI1VXBuYUNBbkhiTUJjTGJZMWpXNUhvUlhmeUlKbENuNF8yTXBfcmtYT19ZT2hQcnZyeG5PcHY5d3FzZHZmbTlZX25fbi1qUF9UdktaLUtBZE0?oc=5",
+          "source": "연합뉴스TV",
+          "published": "12-18 06:29",
+          "snippet": "뉴욕증시, AI 반도체주 급등에 연이틀 랠리…엔비디아 11.9%↑ 연합뉴스TV"
         },
         {
-          "title": "뉴욕증시, AI 반도체주 이틀째 급등⋯나스닥 4.14%↑ - 아이뉴스24",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jQy1EMENKX19FalNwM21nczJGSWtwVHpHZERGN2ktYTRUbnVOb1Y1WFo4eWJ5X1ZzOHRQdndSOVdST0tTZEVENWF1QQ?oc=5",
-          "source": "아이뉴스24",
-          "published": "12-18 08:08",
-          "snippet": "뉴욕증시, AI 반도체주 이틀째 급등⋯나스닥 4.14%↑ 아이뉴스24"
-        },
-        {
-          "title": "뉴욕증시, AI 반도체주 급등에 일제히 상승...나스닥 4.14%↑ - M이코노미뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94YXpQbzVrNGpSU3V6aTZnTnRQMkZuZWc5WkVPYkp3M3BHRDVLUk5iREN5TnhoN3RZek1zRnlfd2c5ZHEwVm5PbndqeTFvOGVuMmszd2JHVmZiZzEtMzF5M1pnbTRXVUk?oc=5",
-          "source": "M이코노미뉴스",
-          "published": "12-18 07:41",
-          "snippet": "뉴욕증시, AI 반도체주 급등에 일제히 상승...나스닥 4.14%↑ M이코노미뉴스"
-        },
-        {
-          "title": "[뉴욕 인사이트] 반도체주 급등에 나스닥 4.14%↑…엔비디아 11.9% 폭등(영상) - Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyNGllLV9DbmVDV1hlSlU0V3g2QjdwM3N5c1M2MGhqRmNnTHZyNVRtV2tLTGQ5eVdHbnI5RkY4UFhVdVJKdUVGZ1lPUlBkREl0S2NyX2pYT3NmaWMzM2VwVA?oc=5",
-          "source": "Investing.com 한국어",
-          "published": "12-18 08:46",
-          "snippet": "[뉴욕 인사이트] 반도체주 급등에 나스닥 4.14%↑…엔비디아 11.9% 폭등(영상) Investing.com 한국어"
+          "title": "뉴욕증시 AI 반도체주 급등에 이틀째 랠리 - 네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLWQ4M3ZPMDRBLUtHNjV1Sl9XS05rWGFwbmRKTEtLNlRkLWRaUzhkemtaTEZ4OW51cFV0eFhKZkMtc0VWb2toVVl5SGpWLWJmRHowWERiTmkwZmhwdUtSeW9xOHp1cXkxN1hIX2xUcHN4QlEtWjRYTC1WTDV2QVRzdU9R?oc=5",
+          "source": "네이버 프리미엄콘텐츠",
+          "published": "12-18 06:34",
+          "snippet": "뉴욕증시 AI 반도체주 급등에 이틀째 랠리 네이버 프리미엄콘텐츠"
         }
       ],
-      "미중 무역휴전 연장": [
+      "트럼프 미중 무역휴전 연장": [
         {
           "title": "트럼프, 미중 무역휴전 연장에 \"올바른 합의하면 그럴 것\" - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vczJsb3hDd214ZWc4akFsWFFxVFRQaHpodzJnZGE0N29RTl9kOXZjTm5QaUZ0cE81OV9nQUFFVURYRDZhQ3FpREhrSWstazd4dzNIWUx4Wi1WLXfSAWBBVV95cUxPSGpsQlRteHZuRHBOVFNIX0dfU0lQSUgzc0tXR1cxVDZxUkxGd2NBUUk0ZmlEWHU3TE1VRkx3YS14WllwVVROUzVYM21SZnAxYkpuUDZyNUlaNUNyRmlSWTA?oc=5",
           "source": "연합뉴스",
           "published": "12-18 06:09",
           "snippet": "트럼프, 미중 무역휴전 연장에 \"올바른 합의하면 그럴 것\" 연합뉴스"
+        },
+        {
+          "title": "트럼프 \"올바른 합의하면 미중 무역휴전 연장\" - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhamc5RE45LTBMQUNJWjdwMGVCWWZvUmRJNlF3bnAxaTRMbDZNWmhxb1RXenlYMUtZem9yVW5MUGZmR3ItMEJDQ1h4MTFlTXo2T003alZOblRtOHEzQWxUd19sQ2M3WVU?oc=5",
+          "source": "연합뉴스TV",
+          "published": "12-18 11:39",
+          "snippet": "트럼프 \"올바른 합의하면 미중 무역휴전 연장\" 연합뉴스TV"
+        },
+        {
+          "title": "트럼프, 미중 무역휴전 연장에 “올바른 합의하면 그럴 것” - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MYzlHR0FsY3lFRW45Tm1hWnFVdXg5SG5nZ1V1OTB5a19feXlKeGlLbEtvY2ZKcUtMY2U0M2tfMVc3WHdMX0VuVG5VMGtNWC1lY2hYM3M2RW1QZ00?oc=5",
+          "source": "KBS 뉴스",
+          "published": "12-18 07:24",
+          "snippet": "트럼프, 미중 무역휴전 연장에 “올바른 합의하면 그럴 것” KBS 뉴스"
         },
         {
           "title": "트럼프 \"미중 무역휴전 연장? 올바른 합의하면 그럴 것\" - 연합뉴스TV",
@@ -869,36 +905,15 @@
           "source": "MBC 뉴스",
           "published": "12-18 09:53",
           "snippet": "트럼프, 미·중 무역휴전 연장에 \"올바른 합의하면 그럴 것\" MBC 뉴스"
-        },
-        {
-          "title": "美中 무역휴전 연장에 공감대…트럼프 \"올바른 합의 전제\" - SPN 서울평양뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvcExpTWtSa2pUVEFZRjd2eGxJLS16cjNQa3ppMDJDUVBRM25zdTFQZDNPZWQ5NjhzYUxiRkZIV2ZsU2dyWTlpY0pQeFhIb21oTXkydzd5OXk2UEw2UVBnMmVtTFVIUnlwd2Qw?oc=5",
-          "source": "SPN 서울평양뉴스",
-          "published": "12-18 07:17",
-          "snippet": "美中 무역휴전 연장에 공감대…트럼프 \"올바른 합의 전제\" SPN 서울평양뉴스"
-        },
-        {
-          "title": "中 “美와 무역휴전 추가 연장할 것” - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SVjRQM2h1bzlmbzd5YTQzT1R5NTFKRHRYN0R0Nnk1RkZMdHZXWWRONGxWSTNEUzFOV3BwX2l6T0ozVXRHZ001dFdrRXotMGdHSTExb1M0SXN4WXVJSlk3WkZSU2JoVVFmQ0dSSGRSQXMtQ3PSAWZBVV95cUxQVnJXaGhOd0RWU1VYbWRxU3VXeXZiYWpDV1libXc5cUFoRTFaTVJaSkV2ZUNiZm1EUEhMcVFtTTkyRHhzUWttQnNpN0p3SVVhQVRXMlk3WGxoOC1MTUIyeThNMHJ6M3c?oc=5",
-          "source": "동아일보",
-          "published": "12-18 04:30",
-          "snippet": "中 “美와 무역휴전 추가 연장할 것” 동아일보"
         }
       ],
-      "마이크론 시간외 급락": [
+      "마이크론 실적 및 시간외 하락": [
         {
-          "title": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보) - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QZjNVeTNqRTFZZVZlVEVlNGYtVmRhSFAzUmNnU2twOTJKOTloYWk4VlU1NjBPSlhZQU5Dc081clh0LTFVVS1JZkcwZEd6NUIyNnFwd1Y3TUxHMkFKc09OdGVUdnFsbjExUEtmcE5GVVY?oc=5",
-          "source": "연합인포맥스",
-          "published": "12-18 06:39",
-          "snippet": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보) 연합인포맥스 마이크론 매출 366%↑ 역대 최대‥\"내년 HBM 완판\" MBC 뉴스 700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락 한국경제 美 마이크론, AI 특수에 분기 영업이익 70조 ‘사상 최대’ 조선일보 마이크론 호실적에 'SOL 마이크론 ETF' 주목 뉴스핌"
-        },
-        {
-          "title": "나스닥100 선물, 마이크론 시간외 급락에 하락…美 국채금리↓ - KB Think",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VVUxwUlhpUk80ZHVnSGZzaEdBRU1fTE9uMlE3R2w0Q0Y5aG80OFZJNS1nbXJwcWxmOGNKQXNCWWQ3SVBhTllsYmxZWXpfOU50d2tBLXYxZ3FMQUlFZUJLNHp1dC1rUlA3MkRrbksybHBMdw?oc=5",
-          "source": "KB Think",
-          "published": "12-18 10:11",
-          "snippet": "나스닥100 선물, 마이크론 시간외 급락에 하락…美 국채금리↓ KB Think"
+          "title": "마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DQkQ3SWt2UnUwRXhpUUx2bDZaQUdUT09LaXByMkY0MzhKTlM1RlpiMEFTR3ZycjROU21VWm1LZjVQVEdBT2xMRmVhUkVNN290LXk3UVJKQ1lHVkF5a2RaTVlFLXNoTy1f0gFuQVVfeXFMTl9pM2ZFU0VVcHNCXzNvRkY1Z0Npb3pSMlZ3Y0ZXSV9GYXN5eWhmM3JCSHN3eGt6cTlQUGRhd0ZZZ2FKLTQzajNJaXVkU3NfdHVHZXRyVXVCZTVnSy1RS0pTdnRxRzR4Rm9xeGw3T1E?oc=5",
+          "source": "머니투데이",
+          "published": "12-18 07:07",
+          "snippet": "마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락 머니투데이 마이크론도 예고한 HBM發 메모리 공급난…삼전닉스 실적 '청신호' 머니투데이 마이크론 테크놀로지 전망치 실망·일본은행 금리 인상…시장 움직이는 요인 Investing.com 한국어 마이크론 호실적 속 급락, 엔비디아 랠리와 삼성전자 기대 네이버페이 머니스토리 마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보) 연합인포맥스"
         },
         {
           "title": "뉴욕증시, 이틀째 훈풍…최대 실적 마이크론, 시간외서 하락 - KBS 뉴스",
@@ -908,56 +923,85 @@
           "snippet": "뉴욕증시, 이틀째 훈풍…최대 실적 마이크론, 시간외서 하락 KBS 뉴스"
         },
         {
-          "title": "엔비디아 11% 급반등, 마이크론 시간 외 급락 변수 - 네이버페이 머니스토리",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtMTVPU2hoNlB0Y0Q1eFNHejJRQ0pVeTJ2UTlUZnVxV1NTNzZPWU1RMnNUVGJCS2F6NFB4ZUdNaE1GWFdrMS1CUXNSTThkWXNiV3o2aG8yaXQ4QQ?oc=5",
-          "source": "네이버페이 머니스토리",
-          "published": "12-18 08:29",
-          "snippet": "엔비디아 11% 급반등, 마이크론 시간 외 급락 변수 네이버페이 머니스토리"
+          "title": "나스닥100 선물, 마이크론 시간외 급락에 하락…美 국채금리↓ - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0ZEQ4dmRLWjN1UXUxd1UwVk9hYVUyMm0zbTNRazNaQ1Y3VWJYWUN6VnJScktiWlFpbUhXbjJCNUtROURDRFJGZTVINF8xZDJlaE9iNzRTSUFjU3hvVzJKZXdXcm54VGFsMXJHdktJWFE?oc=5",
+          "source": "연합인포맥스",
+          "published": "12-18 12:11",
+          "snippet": "나스닥100 선물, 마이크론 시간외 급락에 하락…美 국채금리↓ 연합인포맥스"
         },
         {
-          "title": "[잠든 사이 월가] 나스닥 4.1%·엔비디아 11.8% 급등…마이크론은 깜짝 실적에도 시간외 하락 - 중기이코노미",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13aXphQ0lzRDByQ3JodHRqTHUyRDNVdHVkZjZqU1JMN2ZCNzBPX2NGY2ItVXJQRFVPdGc4VnNpS1ppdTQ1d0FOOWo0X0RUc1VxTDF6alR0Z1ZOcHNRNzczUzhtZktLOHNpTFE?oc=5",
-          "source": "중기이코노미",
-          "published": "12-18 09:22",
-          "snippet": "[잠든 사이 월가] 나스닥 4.1%·엔비디아 11.8% 급등…마이크론은 깜짝 실적에도 시간외 하락 중기이코노미"
+          "title": "코스피, 美 반도체주 급등에도 약보합 출발…마이크론 시간외 급락 여파 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4TklpeUNkcDdxMGpLSEdQTm1iOEJ4cGxEdnN0SV9tNVRPanhNYXg2NzdDd0ttYkdSalk1ODA4S1JyM002Nk1JYzVaNFN6S3FfbWEyYU5EanRoa2hGR3ozMFZXaDFDV1lNMkF5Nmh1QlM?oc=5",
+          "source": "연합인포맥스",
+          "published": "12-18 09:43",
+          "snippet": "코스피, 美 반도체주 급등에도 약보합 출발…마이크론 시간외 급락 여파 연합인포맥스 코스피, 종일 등락 반복하다 약보합 마감‥코스닥은 소폭 상승 MBC 뉴스 '검은 금요일' 3주만에 탈출…\"단기수급 불확실성 해소 관건\" 머니투데이 [증시-마감] 美 증시훈풍에도 갈피 못잡은 코스피…사흘만에 소폭 하락 연합인포맥스 코스피, 보합권 등락하다 0.06%↓…사흘만에 하락 마감(종합) 연합뉴스"
         },
         {
-          "title": "美 증시 일제↑, 엔비디아 12% 폭등에 나스닥 4.1% 급등 … 마이크론은 실적 발표 후 시간 외 급락 - 뉴데일리 경제",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBITG1ua2NjQUI3bm5NMFhUeFZ4MkJVU2ROaDVXa0tQVDNvUG5ZUVVHUklfVEN6Z3ZRN1dEZEMybTJjWXJKSWJDeVNyM1pSSUdmMklFV1hfOVhDYldVOU8wU0VwN3RhNllfZzQzQUxJRmRNbTJacUFxN25FTdIBgAFBVV95cUxORk1kTVBxUTJQQ3pyVzRyVUJmNjZHalh4cGl6VjFGZjlwZXp4d2x0SkhCZ0VPaGtRMDlOMy02dWVjZVM1Z1U1Sy1MVjVRTmJCNXIzMXJnZERFV3hvX2RLT2E2VnVUNWRDRk9sY0xpY1loZjFGOGU3V0JmRk53dFBrRQ?oc=5",
-          "source": "뉴데일리 경제",
-          "published": "12-18 06:39",
-          "snippet": "美 증시 일제↑, 엔비디아 12% 폭등에 나스닥 4.1% 급등 … 마이크론은 실적 발표 후 시간 외 급락 뉴데일리 경제"
+          "title": "뉴욕 증시 급등했지만…'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운] - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11cGpNWXV3eWZtRWVQamVPME1hWW9nbVVCNWNFMWl6VE9xRDdfYWxDYmJTdGNCMXFEa2dWbzZpdkFRZjJUc3dCMENWYjhYVXVCVGo2UFl3T0J6UQ?oc=5",
+          "source": "한국경제",
+          "published": "12-18 06:30",
+          "snippet": "뉴욕 증시 급등했지만…'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운] 한국경제"
+        },
+        {
+          "title": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대' - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VVGNsMEJxOGp1dlZHa3R6RUZZSDBUOUlXVUJLOHEtNEhkOWRYS0pSeW5sRmhEWS1IU1Y0dzFad0VTQU5ublNFcFlUTDdJQk9wN0NTX0NweUpsMnhwX2hxWUhpUWJQQ3o2SUl4b0s0WmhGYXVXY3FKSGU4NNIBe0FVX3lxTFBWZ3p4eTAxUC1ZRTA5Z09SYzBtUXMwTFFwVFZsWWI0LV9yWVpiTGwwekVRQ2tvLVZ4TVdkel82M00tdE1zejJRRHo2VTlBNUFUczRKUUlIODFSUjkteUM1Wm1UbEg2aW1lcG9KczM5aDR3eTY5V20ydDhmVQ?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-18 08:39",
+          "snippet": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대' MBC 뉴스"
         }
       ]
     },
     "queries": {
-      "서울 전셋값 고공행진": [
-        "서울 전셋값"
+      "아파트값 하락 및 전월세 상승": [
+        "아파트값 하락",
+        "서울 아파트값 하락"
       ],
-      "외국인 K주식 매도세": [],
-      "삼성전자 반도체 투자 확대": [
-        "삼성전자 반도체",
-        "삼성전자 반도체 성과급",
-        "삼성전자 반도체 뉴스룸",
-        "삼성전자 반도체연구소",
-        "삼성전자 반도체 공장",
-        "삼성전자 반도체 채용",
-        "삼성전자 반도체 공장 위치",
-        "삼성전자 반도체연구소 성과급"
+      "AI 보안 위협 및 해킹 대응": [
+        "ai 보안 관련주",
+        "ai 보안",
+        "ai 보안 대장주",
+        "ai 보안주",
+        "ai 보안 가이드라인",
+        "ai 보안 가이드북",
+        "ai 보안 전문가",
+        "ai 보안 기업"
       ],
-      "나스닥 반도체주 급등": [
-        "나스닥 반도체주"
+      "일자리 감소 및 고용 불황": [
+        "일자리 감소",
+        "일자리 감소 해결 방안",
+        "일자리 감소 문제",
+        "일자리 감소 문제 해결 방안",
+        "일자리 감소 통계",
+        "일자리 감소 문제 해결",
+        "일자리 감소 해결 과학기술",
+        "일자리 감소 그래프"
       ],
-      "미중 무역휴전 연장": [
-        "미중 무역휴전"
+      "뉴욕증시 반도체주 급등 랠리": [
+        "뉴욕증시 반도체주"
       ],
-      "마이크론 시간외 급락": [
-        "마이크론 시간외 주가",
-        "마이크론 시간외",
-        "마이크론 테크놀로지 시간외"
+      "트럼프 미중 무역휴전 연장": [
+        "트럼프 미중회담",
+        "트럼프 미중",
+        "트럼프 미중러",
+        "트럼프 미중동맹",
+        "트럼프 미중 정상 회담",
+        "트럼프 미중 관세",
+        "트럼프 미중 무역전쟁",
+        "트럼프 미중 무역"
+      ],
+      "마이크론 실적 및 시간외 하락": [
+        "마이크론 실적 발표일",
+        "마이크론 실적발표",
+        "마이크론 실적",
+        "마이크론 실적 발표 후 주가",
+        "마이크론 실적 발표 결과",
+        "마이크론 실적 전망",
+        "마이크론 실적 발표 시간",
+        "마이크론 실적 예상"
       ]
     },
-    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-18 이슈 · 발행 2026-12-18_\n\n🇰🇷 **국내 경제:** `서울 전셋값 고공행진` · `외국인 K주식 매도세` · `삼성전자 반도체 투자 확대`\n🌐 **해외 경제:** `나스닥 반도체주 급등` · `미중 무역휴전 연장` · `마이크론 시간외 급락`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 집값 하락에도 서울 전셋값 97주 연속 상승\n> 키워드: 서울 전셋값 고공행진\n\n**📌 무슨 일이 있었나**\n- 서울 아파트 매매가격이 3주 연속 하락세를 보이고 있음에도 불구하고 전월세 가격은 이사철을 앞두고 고공행진을 이어가고 있다.\n- 서울 전셋값은 97주 연속 상승이라는 기록적인 흐름을 보이고 있으며 강남 등 주요 지역에서도 매매가와 전세가가 따로 노는 엇박자 현상이 뚜렷하다.\n- 현장에서는 전세 매물 구경조차 힘들다는 목소리가 나오고 있으며 주택 매매가 상승폭이 4개월 연속 둔화되는 것과 대조적인 양상을 띤다.\n- 전세뿐만 아니라 월세 가격까지 동반 상승하면서 내년도 가계의 주거비 부담이 폭발적으로 늘어날 것이라는 우려가 현실화되고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 매매가는 떨어지는데 전셋값만 97주째 오르는 기현상의 원인은 무엇인가?**\n  A. 집값 하락 전망이 우세해지면서 내 집 마련 수요가 전세로 대거 유입된 결과이다. 매수 대기자들이 관망세로 돌아서며 전세 시장에 머무는 기간이 길어지고 이사철 수요까지 겹치면서 매물 부족 현상이 심화되었기 때문이다.\n- **Q. 강남 지역 부동산 시장에서 나타나는 매매가와 전세가의 엇박자는 어떤 신호인가?**\n  A. 고가 주택이 밀집한 강남에서도 매매가는 대출 규제와 금리 부담으로 꺾였으나 실거주 수요가 뒷받침되는 전세가는 여전히 강세를 보이고 있다. 이는 자산 가치 하락 우려 속에서도 특정 지역의 주거 선호도는 여전히 견고함을 증명하는 지표이다.\n- **Q. 내년도 주거비 폭탄 우려가 실물 경제에 미칠 파급 경로는 어떻게 되는가?**\n  A. 전월세 가격의 동반 상승은 가계의 가처분 소득을 감소시켜 내수 소비 위축으로 이어질 가능성이 크다. 특히 전세 자금 대출 이자 부담과 월세 지출이 동시에 늘어나면서 서민층의 주거비 지출 비중이 한계치에 다다를 것으로 분석된다.\n\n**👀 앞으로 볼 포인트**\n- 서울 아파트 입주 물량 및 전세 수급 지수\n- 매매가 하락세 지속 여부와 전세가 전환율\n- 정부의 전월세 시장 안정화 추가 대책 발표\n\n<sub>참고: [YTN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WTm0yZExmWnV2R0JYZXRtNkg4TlNmc1U1RE80Q080cmVpRVdVRG9fZHVlbDhFOXBhRi12TnhaWVBZei1rbHpmZmIyUmZwQW5HXzFHR3pkX2lxdUVKN1E?oc=5) / [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GdFFjRFVFaEdpRFg1U2RsWjVRMkk3MmRWR0ViTlR3aGNpWGRDeDhZdFpsS25KTmF2dW9aUlJKemVGNHR4Uk9fX3E1akIxeDdZRHRpM2UxYV9BZHo0b1g2bDFOb3ZkNEVzbkHSAW9BVV95cUxOY1h3OW9UTGd1cm1DQWlGVmZxSHptTTJZUDgzNmZzUjNySm9lU1otMDZuTnhMNUx4SV9sby1CSWJBa2FDZE9qOTlFXzB6eTZPa0FCTE05YVpvQk56Qm52c2NsaGF1ZHBNTWZTU3ZGaFE?oc=5) / [에너지경제신문](https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VEoyVnRQQmpKU1YtSGd0NGU0UDBxSmwzZVhhZElqQUhuQkpXMXpTekk2MFBUdnJka0R2TlExUURwWTJxUFZYaDlvYjZCQUhBOEdITUZ0MkxZcEU?oc=5)</sub>\n\n---\n\n### 2. 외국인 11월 K주식 20조 투매...3개월째 팔자\n> 키워드: 외국인 K주식 매도세\n\n**📌 무슨 일이 있었나**\n- 외국인 투자자들이 지난 11월 한 달 동안 국내 주식 시장에서 약 20조 원 규모의 주식을 순매도하며 3개월 연속 매도 우위를 기록했다.\n- 올해 누적 순매도 규모는 260조 원에 달하며 최근 9일 동안에만 삼성전자를 비롯한 주요 종목에서 6조 원 이상을 팔아치웠다.\n- 미국 나스닥과 필라델피아 반도체 지수의 급등에도 불구하고 국내 증시에서 외국인 수급이 개선될지는 여전히 불투명한 상황이다.\n- 외국인의 이탈 가속화로 인해 코스피 지수의 하방 압력이 커지고 있으며 국내 대장주들에 대한 투자 심리 위축이 심화되고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 외국인이 11월에만 20조 원을 던지며 3개월 연속 순매도한 배경은 무엇인가?**\n  A. 글로벌 금리 환경과 달러 강세 기조 속에서 신흥국 자산에 대한 위험 회피 심리가 강해졌기 때문이다. 특히 한국 증시의 이익 모멘텀 둔화와 반도체 업황에 대한 불확실성이 외국인 자금의 급격한 이탈을 부추긴 것으로 보인다.\n- **Q. 최근 9일간 6조 원을 매도한 타깃이 특정 종목에 집중된 이유는 무엇인가?**\n  A. 삼성전자와 같은 시가총액 상위 반도체 종목이 외국인 포트폴리오 조정의 1순위가 되었기 때문이다. 글로벌 AI 반도체 경쟁 구도 변화 속에서 국내 기업의 경쟁력 우려가 반영되며 비중 축소 압력이 집중된 결과이다.\n- **Q. 미국 증시의 훈풍이 국내 증시 외국인 수급 개선으로 이어질 분기점은 어디인가?**\n  A. 나스닥과 필라델피아 반도체 지수의 반등이 지속되면서 국내 반도체 기업들의 실적 가시성이 확보되는 시점이 분기점이 될 것이다. 또한 환율이 안정세로 돌아서며 외국인의 환차손 우려가 불식되어야 본격적인 자금 유입을 기대할 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 외국인 순매도세 진정 및 순매수 전환 시점\n- 원달러 환율 변동에 따른 환차손 우려 해소 여부\n- 삼성전자 등 반도체 대형주에 대한 수급 변화\n\n<sub>참고: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SOURrWV9abGx1N0dlR1RLLTVDSlg0a2ZnRmZ4aG9RQnZtQmEtTl9ocTZnZi1yOWphRzNzVE9SbjR6OWRnMkdfZ2RWeVVPWURCcE9jYzhUeGlYQQ?oc=5) / [베이비타임즈](https://news.google.com/rss/articles/CBMibEFVX3lxTE5zYVFzS25mcERUUGdBWFNzZGZWSmVYV2JYMWlpMGRNV0p1VVZGZEozTjJBMS03UUIwaHhJSXo1cUlPdnhMMzkwSnRYXzk4S2pUS0t0bE1GZktReDVCRE11aEpWSExSMEpyMEJkeg?oc=5) / [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KNWptX29IVG5Da2dLRHpsZkNTekZxSHl2ME9YRXJVc2FuejN3TERNa0JRSnlNeVRrWkRLcHlKeHJQNDRTSnc2WDNnMl8tQjdSc3lKOW9FbHZYQQ?oc=5)</sub>\n\n---\n\n### 3. 삼성전자 텍사스 180조 투자...첨단 팹 3개 증설\n> 키워드: 삼성전자 반도체 투자 확대\n\n**📌 무슨 일이 있었나**\n- 삼성전자가 한미 정상회담을 앞두고 미국 텍사스주에 총 180조 원 규모의 반도체 투자를 단행하며 첨단 팹 3개를 추가 증설하기로 했다.\n- 이번 투자는 AI 반도체 수요 폭증에 대응하기 위한 전략으로 뉴욕증시 내 AI 투자 심리 재점화와 맞물려 반도체주 급등의 촉매제가 되었다.\n- 트럼프 전 대통령은 시진핑 주석과의 회담 이후 최첨단이 아닌 반도체라면 중국에 판매할 의사가 있음을 시사하며 시장의 이목을 끌었다.\n- 미 상무부는 반도체 기술의 중국 유출 의혹과 관련하여 앨리스 황에 대한 기소 방침을 밝히는 등 기술 안보 규제를 강화하고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 삼성전자가 텍사스에 180조 원이라는 천문학적 투자를 결정한 결정적 이유는 무엇인가?**\n  A. 미국 내 AI 반도체 공급망을 선점하고 현지 빅테크 고객사들과의 밀착 협력을 강화하기 위한 포석이다. 또한 한미 정상회담을 앞두고 전략적 파트너십을 공고히 하여 보조금 혜택 및 규제 리스크를 최소화하려는 의도가 담겨 있다.\n- **Q. 트럼프가 언급한 '비첨단 반도체의 대중국 판매 허용'은 시장에 어떤 영향을 주는가?**\n  A. 범용 반도체 분야에서 중국 시장이라는 거대 판로가 유지될 수 있다는 기대감을 주어 레거시 공정 비중이 높은 기업들에게 숨통을 틔워줄 수 있다. 다만 첨단 기술 통제는 지속될 것이므로 반도체 업계 내 기술 격차에 따른 실적 양극화는 심화될 전망이다.\n- **Q. 미 상무부의 기술 유출 기소 방침이 삼성전자의 글로벌 전략에 미치는 파급 효과는 무엇인가?**\n  A. 반도체 공급망 전반에 걸친 보안 검수와 인력 관리가 더욱 엄격해지는 계기가 될 것이다. 삼성전자는 미국 내 대규모 투자를 진행하는 만큼 미국의 기술 안보 가이드라인을 철저히 준수해야 하는 운영 리스크와 비용 부담이 증가할 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 한미 정상회담을 통한 반도체 보조금 확정 여부\n- 텍사스 신규 팹의 가동 시점 및 양산 로드맵\n- 미중 반도체 무역 규제의 세부 품목 변화\n\n<sub>참고: [한겨레](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CamtKYnExMnNhRzVkd21zSUozYkE4c0hQUWdIQ1EzaHJyU1EwRndYY2c3dDlMVndnNk5KZEtYT3FGRWEwdW10MzhaRnZLZ1M0RW5ackp1b1I1STNMMW5FeWRRUUZZczlrMEE?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OeHZyN3Q1bjdCdUxieWdJS2ZPNllISVFXSXB3eU5lWlNNajhzYjVOSWI3Uzc1aGxCYlZxNmZza0hZaHc2cXBoWjhIaWQ5VUNxWS1PR1dBSldIM1VoakRTQ0RpajgyZw?oc=5) / [신아일보](https://news.google.com/rss/articles/CBMicEFVX3lxTE9LNXQ5TF9EM2t2dGs5R2NZSTh4bHNDRzdyOHVuTHpia0tzcTE4bUx3a1FQTmdmTDBLNENhLTYtQTFiZlh0WVh3ZnlsLTBwRDNINkMxNkNJNko0UG1LSU4weTZsRWIzT1A5aEM3ODFHUTE?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 엔비디아 12% 폭등에 나스닥 4.14% 급등 랠리\n> 키워드: 나스닥 반도체주 급등\n\n**📌 무슨 일이 있었나**\n- 뉴욕증시에서 나스닥 지수가 AI 반도체주들의 강력한 반등에 힘입어 하루 만에 4.14% 급등하며 이틀째 랠리를 이어갔다.\n- 특히 엔비디아 주가가 11.9% 폭등하며 시장 전체의 상승을 견인했으며 필라델피아 반도체 지수 역시 8% 넘게 치솟았다.\n- 이번 급등은 그간 시장을 짓눌렀던 AI 투자 수익성에 대한 불안감이 완화되면서 기술주 전반에 저가 매수세가 유입된 결과이다.\n- 주요 지수들이 일제히 상승 마감한 가운데 반도체 업종이 시장 수익률을 압도하며 AI 산업의 성장 잠재력을 재확인시켰다.\n\n**💬 핵심 Q&A**\n- **Q. 엔비디아가 하루 만에 12% 가까이 폭등하며 시장을 끌어올린 동력은 무엇인가?**\n  A. AI 인프라 투자 지속성에 대한 의구심이 해소되면서 기관 투자자들의 대규모 매수세가 유입되었기 때문이다. 특히 엔비디아의 차세대 칩 수요가 여전히 강력하다는 시장의 재평가가 이뤄지며 숏커버링 물량까지 가세한 것으로 분석된다.\n- **Q. 필라델피아 반도체 지수가 8% 급등한 것이 국내 반도체 기업에 주는 시사점은 무엇인가?**\n  A. 글로벌 반도체 업황에 대한 투심이 최악의 국면을 통과했다는 신호로 해석될 수 있다. 이는 삼성전자와 SK하이닉스 등 국내 기업들에게도 긍정적인 외부 환경을 조성하며 외국인 매도세 진정의 단초가 될 수 있다.\n- **Q. 나스닥 4.14% 급등이 일시적 반등인지 추세적 전환인지 판단할 기준은 무엇인가?**\n  A. 향후 발표될 주요 빅테크 기업들의 AI 관련 자본 지출(CAPEX) 계획이 유지되는지가 관건이다. 또한 금리 경로와 물가 지표가 기술주의 밸류에이션 부담을 낮춰주는 방향으로 움직여야 이번 상승이 추세적 랠리로 굳어질 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 엔비디아의 추가 상승 여력 및 전고점 돌파 여부\n- 필라델피아 반도체 지수의 기술적 저항선 돌파\n- AI 기술주들의 실적 발표 및 가이던스 변화\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE84VFdDbVZNRUdhRVRoeDlRNGNMLUw4M185NVZraF8wVWNZbV9ETWlUZFkwOGM1NDVSeURyVXNlNFIxcm8zcGxTak9pRDRELUV6MjJMOV9wUFlOWFHSAWBBVV95cUxPcDEzNjBSUDZDRGE2Rjc5bTRISjAtejd3QkE4dmw0VjFtdmtIekdlRzd5clhWcHF0ZzQ3QjI1dy15dDJ5aEkwY0t1SXZmeEpfY09Nakhja3E3OFFpVWtpNWU?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9feXpHb3d2WGlEbEVtT1VtRnF3S0M5c25xZFluTUd2NmRGUVdCdnFPREM4dnhXaWdVVmNwVWJQZ1lTRng5M2JFWXlkZERnOTBQWHFrMjlZcVJVd0XSAWBBVV95cUxOUktEQnZ5cW5kQVVnMTB5ek5NQ3JQVXhheWU2NWllc0hEdGtnRnJKM1dZTEM1YVJURE1FTzc5Z2p6QTdTRlBnTHhnRjJlWXE3MjNRWU9hYzdkM3FjUmN3NW0?oc=5) / [MBC 뉴스](https://news.google.com/rss/articles/CBMidkFVX3lxTE42Z0VtSmZWMkxGZF9USkU4bHVjZjd2X2dzb2sydUVlMEV5ZEVnTUt1eDRrbDJUMTZFUy1aNk5iYlBKYWJGc1FZUFp5eDA2TjlOajdRbFd5YlBHaExacFBWcGhyS241RTFLTWJfSWJsamtWU3lieVHSAXZBVV95cUxQTEg1RTJCT0tfN0dfdkk5SXFTX1VwS2V4UFBzUUt6cEJxNEFrdVc1Uy1KNjZ0NTNWN3hERm9QWmRKNlRNalVMQW10RFotR213bTJELThudnlPYXNwS195d0c5TmN4QnppMWQ2RFk3MnZZRVhxV1B3?oc=5)</sub>\n\n---\n\n### 2. 트럼프 \"올바른 합의 전제로 미중 무역휴전 연장\"\n> 키워드: 미중 무역휴전 연장\n\n**📌 무슨 일이 있었나**\n- 트럼프 전 대통령은 중국과의 무역휴전 연장 가능성에 대해 올바른 합의가 이루어진다면 그렇게 할 것이라는 입장을 밝혔다.\n- 중국 측 역시 미국과의 무역휴전을 추가로 연장할 것이라는 의지를 표명하며 양국 간의 긴장 완화 분위기가 조성되고 있다.\n- 양측은 무역휴전 연장에 대한 공감대를 형성하고 있으며 이는 글로벌 공급망의 불확실성을 해소하는 긍정적 신호로 해석된다.\n- 다만 트럼프는 무조건적인 연장이 아닌 미국의 이익에 부합하는 구체적인 조건이 충족되어야 한다는 전제 조건을 분명히 했다.\n\n**💬 핵심 Q&A**\n- **Q. 트럼프가 언급한 '올바른 합의'의 구체적인 핵심 조건은 무엇이 될 가능성이 높은가?**\n  A. 미국의 대중 무역 적자 폭을 획기적으로 줄일 수 있는 중국의 대규모 미국산 농산물 및 에너지 구매 확약이 핵심이 될 것이다. 또한 지식재산권 보호와 기술 이전 강요 금지 등 구조적인 무역 관행 개선이 포함되어야 합의가 성사될 것으로 보인다.\n- **Q. 중국이 먼저 무역휴전 연장 의사를 적극적으로 밝힌 배경은 무엇인가?**\n  A. 내수 경기 침체와 부동산 위기 속에서 미국과의 전면적인 무역 전쟁이 재발할 경우 경제적 타격이 감당하기 어려운 수준이 될 수 있기 때문이다. 대외 수출 환경의 안정성을 확보하여 내부 경제 회복에 집중할 시간을 벌려는 전략적 선택이다.\n- **Q. 무역휴전 연장이 확정될 경우 글로벌 금융 시장에 미칠 연쇄 반응은 어떠한가?**\n  A. 지정학적 리스크 프리미엄이 감소하며 위험 자산 선호 심리가 살아나고 글로벌 교역량 회복에 대한 기대감이 커질 것이다. 특히 대중국 수출 비중이 높은 한국과 같은 국가들의 통화 가치 안정과 증시 반등에 긍정적인 모멘텀으로 작용할 전망이다.\n\n**👀 앞으로 볼 포인트**\n- 미중 무역 협상의 구체적인 합의 조건 공개\n- 추가 관세 부과 유예 기간의 확정 발표\n- 중국의 미국산 제품 구매 확대 등 이행 조치\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vczJsb3hDd214ZWc4akFsWFFxVFRQaHpodzJnZGE0N29RTl9kOXZjTm5QaUZ0cE81OV9nQUFFVURYRDZhQ3FpREhrSWstazd4dzNIWUx4Wi1WLXfSAWBBVV95cUxPSGpsQlRteHZuRHBOVFNIX0dfU0lQSUgzc0tXR1cxVDZxUkxGd2NBUUk0ZmlEWHU3TE1VRkx3YS14WllwVVROUzVYM21SZnAxYkpuUDZyNUlaNUNyRmlSWTA?oc=5) / [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NZW1rX0MzMUxzQ1Bsa1BZaWdzcDNpZzhBOVZleHVPRjg2bjU0X0djVFo1c1hwck4yQ0hDUHh4VG5CZTEyM29VQ3A3bkdiOUd4RGJLUEN6LTYycEMtSFMzYi14S0NTZFU?oc=5) / [오피니언뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9fQjVXRU01UWpEcS1NV2E2cFNMeWdRNkxUYzF4M2Zmd1Z6NGs4TVFkT3c1VUJQZ0t0VzF4X08xZmxVVDRyRTlHZkxfenVGcTAxcGN5Wnh0ZC1YLXhjNE0wWGh5UEpQRV9LSFlKRnN6LUE0QQ?oc=5)</sub>\n\n---\n\n### 3. 마이크론 실적 호조에도 가이던스 실망에 시간외 급락\n> 키워드: 마이크론 시간외 급락\n\n**📌 무슨 일이 있었나**\n- 마이크론 테크놀로지가 시장 예상치를 상회하는 분기 실적을 발표했음에도 불구하고 향후 가이던스에 대한 실망감으로 시간외 거래에서 주가가 급락했다.\n- 나스닥 지수가 정규장에서 4.1% 급등하고 엔비디아가 폭등했으나 마이크론의 시간외 하락이 나스닥 100 선물 지수를 끌어내리는 변수로 작용했다.\n- 마이크론은 역대 최대 실적을 기록했음에도 불구하고 시장의 높아진 눈높이를 충족시키지 못하는 향후 전망치를 제시하며 투자자들의 우려를 샀다.\n- 이번 주가 급락은 반도체 업황의 피크아웃 우려를 자극하며 정규장의 훈풍을 상쇄하는 차가운 반응을 이끌어냈다.\n\n**💬 핵심 Q&A**\n- **Q. 마이크론이 역대급 실적을 내고도 시간외에서 급락한 역설적인 이유는 무엇인가?**\n  A. 시장은 이미 발표된 과거의 실적보다 향후 성장 속도를 보여주는 가이던스에 더 민감하게 반응했기 때문이다. 제시된 전망치가 시장의 공격적인 기대치에 미치지 못하면서 반도체 업황의 성장세가 둔화될 수 있다는 공포가 매도세를 촉발했다.\n- **Q. 마이크론의 시간외 급락이 엔비디아 등 AI 반도체주 전반으로 확산될 가능성은 있는가?**\n  A. 마이크론은 메모리 반도체 중심이라 AI 가속기 중심인 엔비디아와는 업황 사이클이 다를 수 있다. 하지만 메모리 공급 과잉이나 수요 둔화 신호로 해석될 경우 반도체 섹터 전반의 투자 심리를 위축시키는 하방 압력으로 작용할 수 있다.\n- **Q. 나스닥 100 선물이 마이크론 여파로 하락한 것은 향후 증시에 어떤 신호를 주는가?**\n  A. 기술주 랠리가 실적 뒷받침 없이는 지속되기 어렵다는 경계감을 확인시켜준 것이다. 정규장의 폭등 이후 차익 실현 명분을 찾는 투자자들에게 마이크론의 보수적 가이던스가 좋은 빌미가 되어 단기 조정 국면이 나타날 수 있음을 시사한다.\n\n**👀 앞으로 볼 포인트**\n- 마이크론 정규장 개장 후 주가 회복 여부\n- 메모리 반도체 가격 추이 및 재고 수준 변화\n- 타 반도체 기업들의 향후 실적 가이던스 비교\n\n<sub>참고: [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE1QZjNVeTNqRTFZZVZlVEVlNGYtVmRhSFAzUmNnU2twOTJKOTloYWk4VlU1NjBPSlhZQU5Dc081clh0LTFVVS1JZkcwZEd6NUIyNnFwd1Y3TUxHMkFKc09OdGVUdnFsbjExUEtmcE5GVVY?oc=5) / [KB Think](https://news.google.com/rss/articles/CBMickFVX3lxTE1VVUxwUlhpUk80ZHVnSGZzaEdBRU1fTE9uMlE3R2w0Q0Y5aG80OFZJNS1nbXJwcWxmOGNKQXNCWWQ3SVBhTllsYmxZWXpfOU50d2tBLXYxZ3FMQUlFZUJLNHp1dC1rUlA3MkRrbksybHBMdw?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VejR4N194UEJxZzlOWmZmbWxhcFA4bFg5eU5ra2ZwRHlSU2JEbnpJNXBQZ1VkRUlvTGFfMVlfQllHU3g1VDlrOC1vTzVlUzA5OHd0YVhzUDVPRi1wQzdJcThMNGU4Zw?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
+    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-18 이슈 · 발행 2026-12-18_\n\n🇰🇷 **국내 경제:** `아파트값 하락 및 전월세 상승` · `AI 보안 위협 및 해킹 대응` · `일자리 감소 및 고용 불황`\n🌐 **해외 경제:** `뉴욕증시 반도체주 급등 랠리` · `트럼프 미중 무역휴전 연장` · `마이크론 실적 및 시간외 하락`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 서울 아파트값 3주째 하락 속 전월세 고공행진\n> 키워드: 아파트값 하락 및 전월세 상승\n\n**📌 무슨 일이 있었나**\n- 서울 아파트 매매가격이 3주 연속 하락세를 이어가고 있으나, 이사철을 앞두고 전월세 가격은 오히려 상승하는 디커플링 현상이 나타나고 있다.\n- 통계청은 소비자물가지수 개편을 통해 전월세 가중치를 상향 조정하고 AI 구독료와 마라탕 등 최신 소비 트렌드를 지표에 포함하기로 결정했다.\n- 코스피는 전일 대비 소폭 하락하며 5,150선에서 마감한 반면, 코스닥은 0.5% 상승하며 시장별로 엇갈린 행보를 보였다.\n- 부동산 시장의 매수 심리 위축으로 인해 매매 수요가 임대차 시장으로 옮겨가면서 전세 수급 불균형이 심화되는 양상이다.\n\n**💬 핵심 Q&A**\n- **Q. 매매가 하락세에도 전월세 가격이 오르는 역설적 상황의 원인은 무엇인가?**\n  A. 금리 부담과 가격 하락 기대감으로 매수 대기자들이 구매를 미루고 임대차 시장에 머물면서 전월세 수요가 급증했기 때문이다. 여기에 본격적인 이사철 수요가 겹치며 공급보다 수요가 많은 수급 불균형이 심화되었다.\n- **Q. 물가지수 개편에서 전월세 가중치를 높인 조치는 가계에 어떤 영향을 미치는가?**\n  A. 실제 가계 지출에서 주거비가 차지하는 비중이 커진 현실을 반영하여 지표 물가와 체감 물가 사이의 괴리를 줄이는 효과가 있다. 다만 전월세 가격 상승 시 전체 물가 상승률을 더 가파르게 끌어올리는 요인이 될 수 있다.\n- **Q. AI 구독료와 마라탕이 물가 품목에 포함된 것은 어떤 시장 변화를 시사하는가?**\n  A. 디지털 서비스 소비와 외식 문화의 변화를 국가 통계가 공식적으로 인정한 것이며, 이는 향후 서비스 물가 변동성이 전체 물가에 미치는 영향력이 커짐을 의미한다. 가계의 고정 지출 항목이 하드웨어 중심에서 소프트웨어 및 특정 외식 품목으로 다변화되었음을 보여준다.\n\n**👀 앞으로 볼 포인트**\n- 서울 아파트 전월세 가격 변동률 추이\n- 개편된 소비자물가지수의 공식 적용 시점\n- 이사철 전세 수급 지수 및 매물 적체 수준\n\n<sub>참고: [YTN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WTm0yZExmWnV2R0JYZXRtNkg4TlNmc1U1RE80Q080cmVpRVdVRG9fZHVlbDhFOXBhRi12TnhaWVBZei1rbHpmZmIyUmZwQW5HXzFHR3pkX2lxdUVKN1E?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZDN1TUJkYXFLVThwUE9JMGJwcFVkeS0wcEg5ckRBaUR2N1dNWEdXcVZuZ3JfdC02eU0ycGVVOVBxakpyOU9ianA3aU15cnpnWlpXbkxNQ1k4MUk?oc=5) / [KBC광주방송](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MOHktSDRXZUxLQlp5dGs0UkhzWlloZVFKNzgxSG1uVDA4ajFCMzYyenh0cHJKaUpBMVp6T2VjTjZEOHBISVJwaDhHcE1vNkk0UXc4aEpSNzFuME5SWXpzWQ?oc=5)</sub>\n\n---\n\n### 2. AI 악용 해킹 위협에 보안 특화 모델 조기 투입\n> 키워드: AI 보안 위협 및 해킹 대응\n\n**📌 무슨 일이 있었나**\n- 내년 1월부터 AI 해킹 공격을 방어하기 위한 보안 특화 AI 모델이 현장에 조기 투입되어 고도화된 사이버 위협에 대응할 예정이다.\n- 우리은행장은 AI가 2차 인증까지 우회하여 금융 전산망을 공격하는 사례를 경고하며 보안 체계를 원점에서 재점검하겠다고 발표했다.\n- 상상인플러스저축은행에서 해킹 사고가 발생하여 고객의 소중한 개인정보가 외부로 유출되는 사태가 벌어졌다.\n- 월가에서는 한국과 대만 등 아시아 국가들이 AI 기술 오남용으로 인한 금융위기 위협에 노출될 수 있다는 우려를 제기했다.\n\n**💬 핵심 Q&A**\n- **Q. AI가 금융권의 2차 인증을 우회하는 메커니즘은 어떻게 작동하는가?**\n  A. 딥페이크 기술로 사용자의 생체 정보를 위조하거나, 정교한 피싱 AI를 통해 실시간으로 인증 번호를 가로채는 방식을 사용한다. 이는 기존의 논리적 보안 절차를 무력화할 만큼 지능화된 공격 형태이다.\n- **Q. 내년 1월 투입되는 보안 특화 AI 모델은 기존 시스템과 무엇이 다른가?**\n  A. 공격용 AI의 변칙적인 패턴을 실시간으로 학습하여 사전에 차단하는 예측 방어 기능을 갖추고 있다. 단순한 규칙 기반 탐지를 넘어 AI 대 AI의 대결 구도로 보안 수위를 높인 것이 특징이다.\n- **Q. 월가가 한국과 대만의 AI발 금융위기 가능성을 경고하는 근거는 무엇인가?**\n  A. 두 국가 모두 반도체 및 IT 의존도가 매우 높아 AI 보안 사고가 발생할 경우 산업 전반과 금융 시스템의 신뢰가 동시에 붕괴될 위험이 크기 때문이다. 기술적 고도화에 비해 보안 거버넌스가 이를 따라가지 못할 경우 리스크가 증폭될 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 보안 특화 AI 모델의 실제 방어 성공률\n- 금융권 2차 인증 보안 강화 대책 수립 여부\n- 아시아 AI 금융 리스크 관련 국제 보고서\n\n<sub>참고: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TbnVndFVlVC1EUkRrckdvS3lPNHhHVzlDNU9MbnR0a21mV3lxU0lmQl9QMFBOZmNNMUdSZ1FRMmVvVkRTcl96bHBaaHZWR3o2OC02dw?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JYWVOUzY1OXZ1Vk1PYUludzdWa2FKQ2tmYURSLUtGc0dZMkcxTncwclFRV1BQaDJUZ1dRSHFOYmVyd0FOVVAyODNSS2gyUkNwWnIzNWctQzRDdTTSAWBBVV95cUxQMXlHbU1Wcjh2WWphZ01iamdFbDhLdlZ2NjZnSWpjTS1MeXg1YTAtWFpvOVQ0NEFhTXF6YzdLcFhMN21ZaFYtWVlZeWdZZ2JtNXlxd2ltRndoYTUwSVZVdUw?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE5QbGR5SHZxbGNIU1lFc2dVNVUtLXVrNTJ5OTJkY3ZtWHN2STJXMF9pUnBlLXhpVGx3a2x2MnY0UjBqcXpjNFo4dVdHQmN2SERKbWI0SjdOeTBFRjZNTG94cllhOGZHV3FDQVBaWmVxMWk?oc=5)</sub>\n\n---\n\n### 3. 건설·부동산 업계 직격탄에 일자리 16만개 증발\n> 키워드: 일자리 감소 및 고용 불황\n\n**📌 무슨 일이 있었나**\n- 지난해 건설업 매출이 49조 원 감소하며 1999년 이후 최대 감소율을 기록했고, 이로 인해 고용 시장에 심각한 충격이 가해졌다.\n- 부동산 개발업 매출이 8조 원 이상 증발하고 관련 일자리 6,999개가 사라지는 등 부동산업계 전반에 최악의 불황이 닥쳤다.\n- 자영업계는 손님이 반토막 나며 코로나19 시기보다 더한 고통을 호소하고 있으며, 이는 중소기업의 부실 리스크로 전이되고 있다.\n- 특정 산업군에서는 1년 사이 일자리 16만 개가 사라지며 26년 만에 가장 낮은 고용 지표를 기록한 것으로 나타났다.\n\n**💬 핵심 Q&A**\n- **Q. 건설업 매출 49조 원 증발이 고용 시장에 미치는 파급 경로는 무엇인가?**\n  A. 신규 수주 중단이 현장 일용직부터 설계, 감리 등 전문직까지 전방위적인 인력 감축으로 이어졌다. 이는 연관 산업인 건자재 및 운송업의 고용 부진으로 확산되는 연쇄 반응을 일으킨다.\n- **Q. 자영업 불황이 중소기업 부실을 유도하는 구체적인 연결 고리는 무엇인가?**\n  A. 자영업자의 소득 감소가 내수 소비 위축으로 이어져 중소 제조사의 매출을 깎아먹고 대금 결제 지연을 야기한다. 결국 공급망 하단에 위치한 중소기업들의 자금난을 심화시켜 연쇄 도산 위험을 높인다.\n- **Q. 부동산 서비스업의 경영 성과 악화가 향후 주택 시장에 주는 신호는 무엇인가?**\n  A. 중개 및 개발업체의 매출 급감은 시장 거래 절벽과 신규 공급 프로젝트의 중단을 의미한다. 이는 단기적으로는 고용 감소를 초래하고 장기적으로는 주택 공급 부족에 따른 가격 불안정을 야기할 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 건설업 및 부동산 개발업 매출 회복 여부\n- 자영업자 대출 연체율 및 폐업률 추이\n- 중소기업 부실 위험 지수 변동\n\n<sub>참고: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE45N0hkbm1nbnZPdGxyaFZrX1U1aVJwNThTNTRGNEFacXVBQ3VCcGpSTnZaV1JBZ1AtSGY4bjhWdDNxSUtRVXhONGI0WlVVaU1zRU8wUEJYX1U0QQ?oc=5) / [한겨레](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMDFaa0NwaWlCZng2MG5IVmd2OEhvek5Qcll2SzQyZEthSVdqY3VFTGw2OUVxVmxrdHpnMlFULXpRTVRnVmxIVHBqMVV1cXJQNmx2eThPUTdZdTZ4VEhXTWhBTFh5OXdjeXBIcThtRllQX1lnR0pMb1gzWmhnM01sNzRn?oc=5) / [머니투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE9aRW5SclBsMlJvSTdNbHFPZ3pBa3pud3VzbUY3THNOX2o5RFIzMklVOWVkR05iZmRRQVJ1Y1VVVGxsTTVTRFhOaV9iVXgxTGlYVGo5T01iLWs3YlJHaHItbWxOc2lwZUp0Tlg40gFwQVVfeXFMTUdNVHlXTjF2Z0FiTGVpdTlVUVQyNDlPaklBYS1qQUMyMG5keWhKcnUyNkJzWmp0WFo5X3Rha3FJaGtBczBJWTEtRWQzQlYwRnpySFVia3lmZWxmanhIX1BFUm9vMTN3TWFURnd1aDBJTw?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. AI 반도체주 폭등에 나스닥 4.1% 급등 랠리\n> 키워드: 뉴욕증시 반도체주 급등 랠리\n\n**📌 무슨 일이 있었나**\n- 뉴욕증시에서 AI 반도체 종목들이 일제히 급등하며 나스닥 지수가 4.1% 상승하는 이틀 연속 강세 랠리를 펼쳤다.\n- 엔비디아 주가가 하루 만에 11.9% 폭등하며 반도체 섹터 전반의 투자 심리를 강력하게 견인했다.\n- AI 산업의 성장 지속성에 대한 낙관론이 확산되면서 주요 기술주들이 지수 상승을 주도하는 모습이 뚜렷하게 나타났다.\n- 이번 랠리는 최근의 조정 국면을 벗어나 기술주 중심의 매수세가 다시 유입되고 있음을 보여주는 지표로 해석된다.\n\n**💬 핵심 Q&A**\n- **Q. 엔비디아가 11.9%라는 기록적인 폭등을 기록한 결정적 배경은 무엇인가?**\n  A. AI 가속기에 대한 수요가 여전히 공급을 압도하고 있다는 시장의 확신과 함께 기관 투자자들의 대규모 저가 매수세가 유입되었기 때문이다. 실적 발표를 앞두고 성장성에 대한 의구심이 해소된 점이 주효했다.\n- **Q. 반도체주 랠리가 나스닥 지수 전체를 견인하는 메커니즘은 무엇인가?**\n  A. 시가총액 비중이 높은 대형 반도체주들이 급등하면서 지수 가중치에 따라 나스닥 지수를 강제로 끌어올리는 효과를 낸다. 이는 기술주 전반에 대한 포모(FOMO) 심리를 자극해 여타 소프트웨어 종목으로 매수세가 확산되는 계기가 된다.\n- **Q. 이번 급등 랠리가 지속 가능한 상승장으로 이어질 분기점은 무엇인가?**\n  A. 향후 발표될 주요 빅테크 기업들의 분기 실적에서 AI 관련 매출이 구체적인 수치로 증명되는지가 핵심이다. 단순한 기대감을 넘어 실제 수익성 개선이 확인되어야만 밸류에이션 부담을 뚫고 상승세를 유지할 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 엔비디아의 전고점 돌파 및 유지 여부\n- 필라델피아 반도체 지수의 추가 상승 폭\n- 빅테크 기업들의 AI 인프라 투자 계획 발표\n\n<sub>참고: [MBC 뉴스](https://news.google.com/rss/articles/CBMidkFVX3lxTE42Z0VtSmZWMkxGZF9USkU4bHVjZjd2X2dzb2sydUVlMEV5ZEVnTUt1eDRrbDJUMTZFUy1aNk5iYlBKYWJGc1FZUFp5eDA2TjlOajdRbFd5YlBHaExacFBWcGhyS241RTFLTWJfSWJsamtWU3lieVHSAXZBVV95cUxQTEg1RTJCT0tfN0dfdkk5SXFTX1VwS2V4UFBzUUt6cEJxNEFrdVc1Uy1KNjZ0NTNWN3hERm9QWmRKNlRNalVMQW10RFotR213bTJELThudnlPYXNwS195d0c5TmN4QnppMWQ2RFk3MnZZRVhxV1B3?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE84VFdDbVZNRUdhRVRoeDlRNGNMLUw4M185NVZraF8wVWNZbV9ETWlUZFkwOGM1NDVSeURyVXNlNFIxcm8zcGxTak9pRDRELUV6MjJMOV9wUFlOWFHSAWBBVV95cUxPcDEzNjBSUDZDRGE2Rjc5bTRISjAtejd3QkE4dmw0VjFtdmtIekdlRzd5clhWcHF0ZzQ3QjI1dy15dDJ5aEkwY0t1SXZmeEpfY09Nakhja3E3OFFpVWtpNWU?oc=5) / [MBC 뉴스](https://news.google.com/rss/articles/CBMie0FVX3lxTE9wZDEtQTVmb21DckdDUUtBcWgyYVoybXlkOS1RWVlZUktQUjg0Q05IUFZ4bl9IQTVTbWJnbUt1WWNtTk1BOWtyTUNpVEZHX3h0a3owaENJb25Jdi00T2FrVmRNbHVfb08yZmptRy1GenIxOFZIV2dpSm9jY9IBe0FVX3lxTFBPLTh4Wi02bl9OcTdtZ1lfbzRXQ1JEaW8zX3R1RlF0SFZHaUhTX2lRNklUenZlNGlvU3BRVVVlMTRQWTlDcHpCZjdTRlFqZ2txRk5lcDE2NnZlSmZJM1FTSHFEcXJKZndhLUlHbFVFRXA5R0VJMC15S3FrTQ?oc=5)</sub>\n\n---\n\n### 2. 트럼프 올바른 합의 전제로 미중 무역휴전 연장 시사\n> 키워드: 트럼프 미중 무역휴전 연장\n\n**📌 무슨 일이 있었나**\n- 중국과의 무역 휴전 연장에 대해 미국에 유리한 올바른 합의가 이루어진다면 연장할 용의가 있다.\n- 중국 정부 역시 미중 무역 휴전을 연장할 의사가 있음을 내비치며 양국 간의 극한 대립을 피하려는 움직임을 보였다.\n- 트럼프는 무역 협상에서 미국의 이익을 극대화할 수 있는 조건이 충족되어야 한다는 점을 강조하며 협상의 주도권을 쥐겠다는 의지를 피력했다.\n- 이번 발언은 글로벌 시장에서 우려하던 급격한 관세 전쟁 재발 가능성을 낮추며 무역 불확실성을 일부 완화시켰다.\n\n**💬 핵심 Q&A**\n- **Q. 트럼프가 언급한 올바른 합의의 구체적인 지향점은 무엇인가?**\n  A. 미국의 대중 무역 적자를 획기적으로 줄이고 지식재산권 보호를 강제할 수 있는 실질적인 약속을 받아내는 것이다. 이는 미국 우선주의 원칙에 따라 자국 산업의 경쟁력을 보호하려는 포석이다.\n- **Q. 무역 휴전 연장이 글로벌 공급망 안정에 기여하는 경로는 무엇인가?**\n  A. 급격한 관세 인상 리스크가 제거됨에 따라 기업들이 안정적인 생산 및 물류 계획을 수립할 수 있게 된다. 이는 원가 상승 압박을 낮추어 글로벌 인플레이션 억제에도 긍정적인 영향을 미친다.\n- **Q. 중국이 무역 휴전 연장에 적극적으로 호응하는 속사정은 무엇인가?**\n  A. 내수 경기 침체와 부동산 위기가 지속되는 상황에서 대외 수출 환경까지 악화될 경우 경제 성장률 방어가 불가능하기 때문이다. 미국과의 마찰을 최소화하여 경제 회복을 위한 시간을 벌려는 전략적 선택이다.\n\n**👀 앞으로 볼 포인트**\n- 미중 양국 간 구체적인 합의 조건 도출 여부\n- 트럼프의 대중 관세 관련 추가 발언 수위\n- 중국의 대미 수입 확대 규모 및 이행 계획\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vczJsb3hDd214ZWc4akFsWFFxVFRQaHpodzJnZGE0N29RTl9kOXZjTm5QaUZ0cE81OV9nQUFFVURYRDZhQ3FpREhrSWstazd4dzNIWUx4Wi1WLXfSAWBBVV95cUxPSGpsQlRteHZuRHBOVFNIX0dfU0lQSUgzc0tXR1cxVDZxUkxGd2NBUUk0ZmlEWHU3TE1VRkx3YS14WllwVVROUzVYM21SZnAxYkpuUDZyNUlaNUNyRmlSWTA?oc=5) / [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhamc5RE45LTBMQUNJWjdwMGVCWWZvUmRJNlF3bnAxaTRMbDZNWmhxb1RXenlYMUtZem9yVW5MUGZmR3ItMEJDQ1h4MTFlTXo2T003alZOblRtOHEzQWxUd19sQ2M3WVU?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MYzlHR0FsY3lFRW45Tm1hWnFVdXg5SG5nZ1V1OTB5a19feXlKeGlLbEtvY2ZKcUtMY2U0M2tfMVc3WHdMX0VuVG5VMGtNWC1lY2hYM3M2RW1QZ00?oc=5)</sub>\n\n---\n\n### 3. 마이크론 어닝 서프라이즈에도 시간외 5%대 급락\n> 키워드: 마이크론 실적 및 시간외 하락\n\n**📌 무슨 일이 있었나**\n- 마이크론은 시장 예상치를 뛰어넘는 역대 최대 실적을 발표하며 정규장에서 7% 급등했으나, 시간외 거래에서 5% 넘게 하락하는 반전을 보였다.\n- 실적 호조에도 불구하고 향후 매출 가이던스가 시장의 높은 기대치를 충족하지 못했다는 분석이 주가 하락의 원인으로 지목되었다.\n- 마이크론의 시간외 급락 여파로 인해 코스피 지수는 미국 반도체주 랠리 소식에도 불구하고 약보합세로 출발하며 영향을 받았다.\n- 나스닥 100 선물 지수 역시 마이크론의 주가 변동성에 반응하며 하락세를 나타내 시장의 불안감을 반영했다.\n\n**💬 핵심 Q&A**\n- **Q. 역대급 실적 발표에도 불구하고 시간외 주가가 급락한 이유는 무엇인가?**\n  A. 이미 정규장에서 실적 기대감이 선반영되어 주가가 오른 상태에서, 향후 전망이 시장의 극단적인 낙관론을 뛰어넘지 못했기 때문이다. 투자자들이 실적 발표를 차익 실현의 기회로 삼은 점도 하락을 부추겼다.\n- **Q. 마이크론의 주가 흐름이 국내 반도체 기업들에 미치는 영향은 무엇인가?**\n  A. 글로벌 메모리 반도체 업황의 선행 지표 역할을 하므로 삼성전자와 SK하이닉스의 투자 심리에 즉각적인 영향을 준다. 마이크론의 가이던스 부진은 국내 기업들의 향후 수익성 전망에 대한 의구심으로 전이될 수 있다.\n- **Q. 장중 급등과 시간외 급락이라는 극심한 변동성이 시사하는 바는 무엇인가?**\n  A. 반도체 업황이 정점에 도달했다는 피크아웃 우려와 AI 수요가 여전하다는 기대감이 시장 내에서 팽팽하게 충돌하고 있음을 의미한다. 작은 지표 변화에도 주가가 민감하게 반응하는 변동성 장세가 지속될 가능성이 크다.\n\n**👀 앞으로 볼 포인트**\n- 마이크론의 다음 분기 세부 가이던스 수치\n- 국내 반도체 대장주들의 외국인 매매 동향\n- 미국 국채금리 변동이 기술주에 미치는 영향\n\n<sub>참고: [머니투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DQkQ3SWt2UnUwRXhpUUx2bDZaQUdUT09LaXByMkY0MzhKTlM1RlpiMEFTR3ZycjROU21VWm1LZjVQVEdBT2xMRmVhUkVNN290LXk3UVJKQ1lHVkF5a2RaTVlFLXNoTy1f0gFuQVVfeXFMTl9pM2ZFU0VVcHNCXzNvRkY1Z0Npb3pSMlZ3Y0ZXSV9GYXN5eWhmM3JCSHN3eGt6cTlQUGRhd0ZZZ2FKLTQzajNJaXVkU3NfdHVHZXRyVXVCZTVnSy1RS0pTdnRxRzR4Rm9xeGw3T1E?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VejR4N194UEJxZzlOWmZmbWxhcFA4bFg5eU5ra2ZwRHlSU2JEbnpJNXBQZ1VkRUlvTGFfMVlfQllHU3g1VDlrOC1vTzVlUzA5OHd0YVhzUDVPRi1wQzdJcThMNGU4Zw?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTFA0ZEQ4dmRLWjN1UXUxd1UwVk9hYVUyMm0zbTNRazNaQ1Y3VWJYWUN6VnJScktiWlFpbUhXbjJCNUtROURDRFJGZTVINF8xZDJlaE9iNzRTSUFjU3hvVzJKZXdXcm54VGFsMXJHdktJWFE?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
     "generation_mode": "gemini"
   },
   "yesterday": {
@@ -2990,7 +3034,7 @@
     "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-11 ~ 2026-12-17 이슈 · 발행 2026-12-18_\n\n🇰🇷 **국내 경제:** `반도체 투자 및 동맹 확대` · `서울 아파트값 하락세` · `AI 보안 인재 및 조직 신설`\n🌐 **해외 경제:** `미중 무역휴전 연장 합의` · `연준 추가 긴축 우려` · `뉴욕증시 기술주 변동성`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 삼성 1330억달러 투자와 미 반도체 동맹 가속\n> 키워드: 반도체 투자 및 동맹 확대\n\n**📌 무슨 일이 있었나**\n- 삼성전자가 미국 테일러에 반도체 공장 3곳을 추가로 건설하며 총 투자 규모를 1330억 달러로 대폭 확대하기로 결정했다.\n- 애플은 마이크론과 11.5조 원 규모의 반도체 동맹을 맺고 차세대 5G 모뎀용 메모리를 안정적으로 공급받는 계약을 체결했다.\n- 트럼프 당선인은 시진핑 주석과의 회담 이후 국가 안보와 직결된 최첨단 기술이 아닌 반도체라면 중국에 판매하고 싶다는 의사를 밝혔다.\n- 산업통상자원부 장관은 미국 상무장관과 만나 한미 간 전략적 투자와 통상 현안을 논의하며 반도체 공급망 협력을 강화했다.\n- AI 데이터센터에 대한 과도한 투자 열풍이 향후 금융 시스템을 흔들 수 있는 잠재적 뇌관이 될 수 있다는 경고가 제기되었다.\n\n**💬 핵심 Q&A**\n- **Q. 삼성전자가 테일러 공장을 3곳이나 추가하며 투자 규모를 대폭 늘린 배경은 무엇인가?**\n  A. 미국 내 반도체 자급망 강화 정책에 부응하여 보조금 혜택을 극대화하고 글로벌 파운드리 시장 점유율을 확대하려는 전략이다. 특히 AI 반도체 수요 폭증에 대비한 선제적 생산 거점 확보가 핵심적인 이유로 분석된다.\n- **Q. 애플과 마이크론의 11.5조 원 규모 동맹이 메모리 반도체 공급망에 미치는 영향은 무엇인가?**\n  A. 애플이 자체 5G 모뎀 칩 개발에 속도를 내는 상황에서 핵심 부품인 메모리를 마이크론으로부터 안정적으로 확보하여 공급망 리스크를 줄이려는 조치이다. 이는 기존 공급사인 삼성전자나 SK하이닉스와의 협상력에서 우위를 점하려는 의도도 포함된다.\n- **Q. 트럼프의 비첨단 반도체 중국 판매 허용 발언이 국내 반도체 기업에 기회인가 위기인가?**\n  A. 범용 반도체 시장에서 중국과의 거래가 재개될 경우 국내 기업들의 재고 소진에는 도움이 될 수 있으나 중국 반도체 굴기를 간접적으로 돕는 결과가 될 수 있다. 첨단 기술 격차를 유지하면서도 실익을 챙겨야 하는 복잡한 셈법이 요구되는 시점이다.\n\n**👀 앞으로 볼 포인트**\n- 테일러 공장 추가 건설에 따른 보조금 확정\n- 미중 반도체 수출 규제 완화 품목 리스트\n- AI 데이터센터 투자 수익성 지표 변화\n\n<sub>참고: [조선일보](https://news.google.com/rss/articles/CBMigwFBVV95cUxPdXpOSXV4eDV4ZWNmY21yUDQ2c1NkZUJsbnQzS1dxZ2ltenZidTNlRl9qRGRlQlV3YlBQcWNLZW5NNEF2c1ROTHJKWFRUeTJmYWNYc2pCb3plWWZiLTB2ZlFfWG9IQWJ6TlJRWEtDT21WNERZOUFET09razkwbUpsUFdVYw?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZHVIN3d0cUtGaXU3S2kyLXVLaFdDYS1HMzN1Nl9BbWQxUHhVNUsxNDk1NDFZV2ZydlpvSjAxdjU4VkFDWXE1NGhtdWdOR1Jpd1EzUlV4X2YweGPSAWBBVV95cUxOSkFvWHFtcjBDcklqVDBVWUhiZHdNaGxvOXRTOG5WZWlPb2h5MjItMnp1WW1ocWY1UnRHMHlWZUVHUkxEbVpPRHFQejgwY2NIcmxCTkg4Z18yNzA0S3ZzNVg?oc=5) / [한겨레](https://news.google.com/rss/articles/CBMib0FVX3lxTFBIQkR5RGFDcVVCNW1lNTFkWmN0b0xmbU03c21vaWtUa1FveFJzUXZqLVM2amlkamFQQkt6M3prUVlsT1h6c1VocFR0dmhvUzU4TkFxbDkyemdHNFdWXy1aenpFZ2VGclhLd2Y0OGJZWQ?oc=5)</sub>\n\n---\n\n### 2. 서울 아파트값 3주째 하락과 전셋값 역주행\n> 키워드: 서울 아파트값 하락세\n\n**📌 무슨 일이 있었나**\n- 서울 아파트값이 0.10% 하락하며 3주 연속 낙폭을 키웠고 강남 3구의 약세가 서울 전역과 중하위권 지역까지 확산되었다.\n- 매매가 하락세와 대조적으로 서울 전셋값은 97주 연속 상승세를 이어가며 매매 시장과 전세 시장의 디커플링 현상이 심화되었다.\n- 송파구 등 강남권 일부 단지에서 5억 원 이상 가격을 낮춘 급매물이 등장하며 시장의 하방 압력이 거세지고 있다.\n- 서울의 집값 하락 전환 여파가 강원도 등 지방 부동산 시장까지 번지며 전국적인 거래 위축과 심리적 위축이 나타났다.\n- 강남 3구에서 시작된 가격 하락세가 한강 벨트를 넘어 서울 외곽 지역까지 번지며 낙폭이 전주 대비 두 배로 확대되었다.\n\n**💬 핵심 Q&A**\n- **Q. 매매가는 하락하는데 전셋값은 97주 연속 상승하는 기현상의 원인은 무엇인가?**\n  A. 집값 추가 하락에 대한 우려로 매수 대기자들이 구매를 미루고 전세 거주를 선택하면서 전세 수요가 몰렸기 때문이다. 또한 고금리 여파로 매매 거래는 끊겼지만 실거주 수요가 탄탄한 전세 시장은 매물 부족 현상이 지속되고 있다.\n- **Q. 송파구에서 5억 원씩 깎아주는 급매물이 나오는데도 동탄 등 경기권 하락이 더딘 이유는 무엇인가?**\n  A. 강남권은 대출 규제와 고가 주택에 대한 심리적 저항선이 먼저 작동하여 가격 조정이 빠르게 일어나는 특성이 있다. 반면 경기권은 상대적으로 저가 매수세가 남아있거나 지역별 호재에 따른 가격 버티기가 진행 중이라 하락 반영에 시차가 발생한다.\n- **Q. 강남 3구에서 시작된 하락세가 서울 전역과 지방으로 확산되는 경로는 어떻게 되는가?**\n  A. 강남권 가격 하락이 인근 지역의 비교 가격을 낮추고 이는 다시 투자 심리 위축으로 이어져 외곽 지역의 매도 물량을 늘리는 경로를 밟는다. 서울 시장의 냉기가 수도권을 거쳐 지방 시장까지 전이되면서 전국적인 하향 평준화가 나타나는 구조이다.\n\n**👀 앞으로 볼 포인트**\n- 서울 전셋값 100주 연속 상승 돌파 여부\n- 강남 3구 급매물 소진 속도와 거래량 추이\n- 정부의 추가 부동산 규제 완화 검토 시점\n\n<sub>참고: [한겨레](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yM0JQTWZhbE9ON25uSGNQTVlHcWxKSzZZcEk3SndJeFhmU0xBNnBQeUk1SmNVOVZ1ZnZHRWU0YXRvTzdzYTlSZjVLcFZaSXlCcHdrSmxObWpsaWFKN3lJdF9aeWVDYUV5?oc=5) / [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GdFFjRFVFaEdpRFg1U2RsWjVRMkk3MmRWR0ViTlR3aGNpWGRDeDhZdFpsS25KTmF2dW9aUlJKemVGNHR4Uk9fX3E1akIxeDdZRHRpM2UxYV9BZHo0b1g2bDFOb3ZkNEVzbkHSAW9BVV95cUxOY1h3OW9UTGd1cm1DQWlGVmZxSHptTTJZUDgzNmZzUjNySm9lU1otMDZuTnhMNUx4SV9sby1CSWJBa2FDZE9qOTlFXzB6eTZPa0FCTE05YVpvQk56Qm52c2NsaGF1ZHBNTWZTU3ZGaFE?oc=5) / [매일경제](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aNFJFOWVRaGJ3RnpENnNYY0xQWlNJZk12R3JYVk92N0M2NDYxVndjd2RNTTk5c3lhN2N1cGpZX2d0MWtFQkhmN3Y4VExsa0pQR0lXdlk4TWE?oc=5)</sub>\n\n---\n\n### 3. 금감원 보안국 신설과 오픈AI 한국 인재 육성\n> 키워드: AI 보안 인재 및 조직 신설\n\n**📌 무슨 일이 있었나**\n- 금융감독원은 AI 해킹 등 고도화되는 디지털 위협에 대응하기 위해 '디지털금융보안국'을 신설하고 전담 감독 체계를 구축했다.\n- 오픈AI는 내년 한국에서 사이버 보안 전문 인재 1000명을 양성하겠다는 계획을 발표하며 국내 기술 생태계와의 협력을 강화했다.\n- 구글은 보안 특화 AI 모델인 '제미나이 티타늄'을 공개했으며 주요 보안 벤치마크 8개 부문에서 1위를 차지하는 성과를 냈다.\n- 현대차는 장재훈 부회장 주도로 중국 사업을 재편하며 로봇 손 기술 연구를 위한 전담 조직을 신설해 미래 모빌리티 역량을 집중했다.\n- 오세훈 서울시장은 특정 권력에 굴종하거나 정치적으로 편향된 AI 기술은 용납될 수 없다며 기술의 중립성과 윤리를 강조했다.\n\n**💬 핵심 Q&A**\n- **Q. 금융감독원이 별도의 보안국을 신설할 만큼 AI 해킹이 금융 시스템에 미치는 위협은 어느 정도인가?**\n  A. AI를 활용한 딥페이크 금융 사기나 자동화된 해킹 공격은 기존 보안 체계로는 방어가 불가능할 정도로 정교하다. 금융 시스템 전체의 신뢰도를 무너뜨릴 수 있는 시스템 리스크로 간주하여 선제적인 감독 기구를 신설한 것이다.\n- **Q. 오픈AI가 한국을 지목해 1000명의 보안 인재를 키우려는 전략적 의도는 무엇인가?**\n  A. 한국의 우수한 IT 인프라와 인적 자원을 활용해 자사 모델의 보안 취약점을 점검하고 아시아 시장에서의 영향력을 확대하려는 포석이다. 또한 각국 정부의 AI 규제 움직임에 대응하여 민간 차원의 보안 협력 모델을 선제적으로 제시하려는 목적도 있다.\n- **Q. 구글 제미나이 티타늄이 보안 벤치마크 1위를 차지한 것이 기존 보안 시장에 어떤 변화를 주는가?**\n  A. 단순한 탐지를 넘어 AI가 스스로 코드를 분석하고 취약점을 실시간으로 보완하는 '자율 보안' 시대가 앞당겨질 것으로 보인다. 이는 기존의 수동적인 보안 솔루션 기업들에게는 위협이 되는 동시에 AI 기반 보안 전환을 가속화하는 계기가 된다.\n\n**👀 앞으로 볼 포인트**\n- 금감원 디지털금융보안국의 첫 보안 가이드라인\n- 오픈AI 한국 인재 양성 프로그램 선발 규모\n- 제미나이 티타늄의 실제 금융권 도입 사례\n\n<sub>참고: [MBC 뉴스](https://news.google.com/rss/articles/CBMidkFVX3lxTE54UlVvZHktb3FrWktEaC01YWhlendwaWxzQklSbkVJcHMxRmV1X19DRkw1eXk4WEttbUVhckgxVUh1dFJlTFhMbUFWZEl5X04wX19qSWJ1MXhSWVhWRmlIbk5HYlJ4RmhuR2g1ZUl2WFdsd1E2VXfSAXZBVV95cUxQcEFKZGswOWUxVGtIbjR1TkJzMW9HTTRPMWh6ZmhqazRyUU1FdTRwc2x1b3JQZFpsMWVLNHM3RWYta1lrLUY2N241U0NBNGVpazctMkNGaWt0QU91VzhGWXVadmNOc0gtUHRaWGgxU3BHcW1mQVln?oc=5) / [조선일보](https://news.google.com/rss/articles/CBMigwFBVV95cUxPYVB4UVl4LWJIS3ZtazRQWEtoMHp1YzctUjc4cGlnd2xmZWY3WFlxNzcyRGdoVzlWTU5MdTlRdmlGRVJzSDF0N0Y1VlRENVktZUlucVV6MjNsWmMyeHRjM1pOcTBmR3hWYnNPREhvTEIwS0UzaGdjek5fZDJCRHBOdHBOUQ?oc=5) / [머니투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE0zZ1NERjM0RVh5UEtaZGNZdTVkZkRrWVBNbURnS0cxVV94Y1RzM3RMc3JjMWxvOHczTnZWNy15cE1HcVgzVGxXenMtb0hjYzRqb3pQamRjbVNYNHhrc0Qzbjg1OXdhbTBlSm9abtIBckFVX3lxTE5PSnpyTXRiM3JkWHI4bmNGUXdYVUdERmloQnl2bXVWSG1kcUhsYjk3LXd5RGM0VFdXdy01VHVTQnNOWEY3ejFlbmo3bDlMOXRYRUEzSklCNk15cjV0bThMdWRKSzMwZk9OYW4ydlI0OFl6dw?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 미중 무역휴전 연장 합의와 기업 환경 개선\n> 키워드: 미중 무역휴전 연장 합의\n\n**📌 무슨 일이 있었나**\n- 중국 상무부는 내년 1월 만료 예정이었던 미중 무역휴전 합의를 연장하기로 양국이 합의했다고 공식 발표했다.\n- 이번 연장 합의는 양국 기업들에게 보다 안정적이고 예측 가능한 경영 환경을 제공하여 글로벌 공급망 혼란을 완화할 것으로 기대된다.\n- 트럼프 당선인의 호화 리조트에서 열리는 G20 정상회의를 앞두고 양국은 소통 강화와 상호 우려 존중의 원칙을 재확인했다.\n- 중국 측은 무역 갈등을 완화하기 위해 미국과의 소통 채널을 유지하며 경제적 이해관계를 조정해 나갈 방침이다.\n- 양국은 이번 휴전 연장을 통해 관세 폭탄 등 극단적인 대립을 피하고 실무적인 협상을 지속할 수 있는 시간을 벌게 되었다.\n\n**💬 핵심 Q&A**\n- **Q. 내년 1월 만료를 앞두고 전격적으로 무역휴전 연장이 결정된 결정적 배경은 무엇인가?**\n  A. 양국 모두 자국 내 경제 상황이 불안정한 상태에서 전면적인 무역 전쟁 재개가 가져올 인플레이션과 경기 침체 부담을 피하려 했기 때문이다. 특히 트럼프 차기 행정부 출범 전 불필요한 마찰을 줄이려는 중국의 전략적 판단이 작용했다.\n- **Q. 이번 무역휴전 연장이 글로벌 공급망에 의존하는 한국 수출 기업들에게 어떤 실익을 주는가?**\n  A. 중간재를 중국에 수출하거나 미국 시장을 타깃으로 하는 한국 기업들에게 관세 불확실성이 제거되는 효과가 있다. 급격한 공급망 재편 비용을 줄이고 장기적인 투자 계획을 수립할 수 있는 심리적 안정감을 제공한다.\n- **Q. 무역휴전 연장에도 불구하고 양국이 상호 우려를 존중한다는 표현을 쓴 것은 어떤 의미인가?**\n  A. 근본적인 패권 경쟁이나 첨단 기술 규제 문제는 해결되지 않았으며 언제든 갈등이 재점화될 수 있다는 점을 시사한다. 즉, 전면전은 피하되 국지적인 기술 통제나 자국 산업 보호 조치는 계속될 것이라는 경고의 의미가 담겨 있다.\n\n**👀 앞으로 볼 포인트**\n- 무역휴전 연장의 구체적인 유효 기간\n- G20 정상회의에서의 미중 정상 간 추가 합의\n- 관세 부과 유예 품목의 세부 변동 사항\n\n<sub>참고: [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OVUR2UTRBNDNETDNwMGxMcS0wOTRaRThyR1lPV3ZrYzNKU2FDcUExTGpoendySy1mNHVicXFpdnRpcjZ6RWxTWEJkdWZ6eDhMZlVTb3B5V1NpYkE?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GM2djRW83eU4wamFkY1M0emFrUW9IYWwyMUFOVkhjVy0xUFpWTTRCb3J3UTltUGhyVzJBSDV4aWJ0MlRIeXJvWWFWZGpmRmRuSTNQZTlqb3FoVTjSAWBBVV95cUxPNERxeFN5aFNDSUppLTNmLWpDdmZ2blJrWS1FdllMMVp4TmFnR09rS0J4NWczUlpmQmR3STV1NXVaMFNoVms2cFFydlpKUlA3Z19YczVlX1FiNFROcUk0bDY?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XNFRVYm93VVNmd2JLWDU3MzlRUnA4TzNNcXVPOXlSWXhFSXhiTndjRFlxNEdxTXVkMEhGdUR3ak13aVVUNXpjYVV5NGpreFRWbEJxSG1fS3NPQ2vSAWBBVV95cUxObk51QUY4MzFLa0t0WjlSdVZQWnk0YWs2bmU2RlZZTWlrLVlmbTdTYmllNWZBYlJId1ZfOFo3aXZmVWJVQWpVLXZrSUF0TFVlSS1icUswOV93SEtpSlhHMG0?oc=5)</sub>\n\n---\n\n### 2. 연준 추가 긴축 공포에 나스닥 3%대 급락\n> 키워드: 연준 추가 긴축 우려\n\n**📌 무슨 일이 있었나**\n- 물가 압박과 연준의 추가 긴축 전망이 확산되면서 나스닥 지수가 3.03% 밀리는 등 뉴욕증시가 일제히 하락세를 보였다.\n- AI 데이터센터 공사 중단 소식과 금리 인상 우려가 겹치며 엔비디아 주가는 52주 최저치까지 추락하며 기술주 투매를 이끌었다.\n- 달러 인덱스가 21개월 만에 최고치를 기록하고 미국 국채 수익률이 상승하면서 시장의 위험자산 회피 심리가 극에 달했다.\n- 경제학자 마크 잔디는 연준의 추가 금리 인상이 부동산 시장발 금융 불안을 초래할 수 있는 치명적인 실수가 될 것이라고 경고했다.\n- 뉴욕증시는 장 초반 반등을 시도했으나 추가 긴축에 대한 공포가 시장을 압도하며 다우와 나스닥 모두 급락 마감했다.\n\n**💬 핵심 Q&A**\n- **Q. AI 데이터센터 공사 중단 소식이 왜 연준의 긴축 우려와 맞물려 증시 폭락을 유발했는가?**\n  A. AI 산업의 성장성이 금리 인상이라는 비용 부담을 이겨내지 못할 것이라는 공포가 확산되었기 때문이다. 데이터센터 공사 중단은 실질적인 수요 둔화의 신호로 해석되어 고평가된 기술주들의 밸류에이션 조정을 촉발했다.\n- **Q. 달러 가치가 21개월 만에 최고치를 기록한 상황에서 미 국채 수익률 상승이 증시에 미치는 경로는 무엇인가?**\n  A. 국채 수익률 상승은 기업의 조달 비용을 높여 이익을 갉아먹고 달러 강세는 다국적 기업들의 해외 수익을 감소시킨다. 이는 투자자들이 주식 같은 위험자산에서 자금을 빼 안전자산인 달러나 채권으로 이동하게 만드는 강력한 하락 압력이 된다.\n- **Q. 마크 잔디가 경고한 부동산발 금융 불안이 실제 추가 금리 인상 시 현실화될 가능성은 어느 정도인가?**\n  A. 상업용 부동산 대출의 만기 연장이 불가능해지거나 주택 담보 대출 금리가 임계치를 넘을 경우 금융권의 부실채권이 급증할 수 있다. 연준이 물가만 잡으려다 실물 경제의 가장 약한 고리인 부동산 시장을 무너뜨릴 수 있다는 우려가 커지고 있다.\n\n**👀 앞으로 볼 포인트**\n- 다음 FOMC의 기준금리 점도표 변화\n- 미국 소비자물가지수(CPI) 발표 수치\n- AI 데이터센터 건설 재개 및 투자 계획\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MbmhuenJiMm9xbkdFTGZ0X0tmNWQ0STRGMnFEaXdjNVBYek1xeldzTFNnY3hpM3pnNDlFaFRzb0lSVUZWY0ROY1Y4OFdrMWowTVVIRXl4UjBGMm_SAWBBVV95cUxPLVM0b0w4Wm1wWTBVMUtmdUdaZWxhQ0ZDOG9tdmZlMmQ2QTliWTVUejRmNEZQNGFsaDF0T20tcTh2TjdiclYtbENfQnFITm1fVGVycFlUbXJPZ05GQUpJLUQ?oc=5) / [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yUEtHbnYwTW4ySGMyeDM4MWdhVzc2ejVjbFpoTFgwTE0yLUJtQlQxQ0dORUkzMWEtREVlQ19QZjFWYnRkM2p6UDNNV3psYmY3N1doQ1YwbFdIZw?oc=5) / [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeUF1TUZvenZ5U2VMRWNlZjdSX28yVzBfZUFIVmVfY3lLNkpWUTZLU0tfeUlTT2RHaUN2WkE3UGpVR1FLTnJjREw5WEQ3bGRkb3BlRE9nencxMkQwLTR6YUpMT1VDWDJvRjgteWN4clNtaTBPazVmVUNHUzNPcjh4VnZ6MmtfVjRU?oc=5)</sub>\n\n---\n\n### 3. 유가 급락 속 기술주 저가 매수세 유입 혼조\n> 키워드: 뉴욕증시 기술주 변동성\n\n**📌 무슨 일이 있었나**\n- 국제 유가가 급락하는 가운데 기술주를 중심으로 반발 매수세가 유입되면서 나스닥 지수가 1.1% 상승하는 등 변동성이 확대되었다.\n- 기술주와 은행주의 동반 약세로 반등에 실패하는 국면이 나타나는 등 시장의 방향성을 잡지 못한 혼조세가 지속되었다.\n- 장중 유가 하락이 인플레이션 우려를 일부 상쇄하며 기술주 매도세를 진정시키는 완충 작용을 한 것으로 분석된다.\n- 투자자들이 저가 매수에 나서며 강세로 출발했으나 금리 인상 전망에 따른 경계심이 작용하며 장 막판 상승폭을 일부 반납했다.\n- 뉴욕증시 3대 지수는 유가 급락과 기술주 매수세 사이에서 치열한 눈치싸움을 벌이며 1% 내외의 등락을 반복했다.\n\n**💬 핵심 Q&A**\n- **Q. 국제 유가 급락이 기술주에 대한 투자 심리를 회복시키는 구체적인 메커니즘은 무엇인가?**\n  A. 에너지 가격 하락은 생산 비용과 물가 상승 압력을 낮춰 연준의 긴축 강도를 완화할 수 있다는 기대를 심어준다. 이는 할인율에 민감한 기술주들의 미래 현금 흐름 가치를 높여 매수세를 유입시키는 동력이 된다.\n- **Q. 나스닥이 1.1% 반등했음에도 불구하고 은행주가 약세를 보이며 혼조세를 나타낸 이유는 무엇인가?**\n  A. 유가 하락과 경기 둔화 우려가 겹치면서 장단기 금리차가 축소되어 은행의 예대마진 수익성이 악화될 것이라는 전망 때문이다. 기술주는 금리 완화 기대를 반영한 반면 은행주는 경기 위축 리스크를 먼저 반영하며 차별화된 흐름을 보였다.\n- **Q. 기술주 저가 매수세가 일시적 반등에 그칠지 아니면 추세적 전환일지를 결정짓는 핵심 지표는 무엇인가?**\n  A. 단순한 가격 하락에 따른 기술적 반등을 넘어 실질적인 기업 이익 전망치가 상향 조정되는지가 관건이다. 특히 AI 관련 기업들의 실적이 고금리 환경에서도 견고함을 증명해야만 저가 매수세가 추세적인 상승으로 이어질 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 국제 유가의 배럴당 70달러선 유지 여부\n- 기술주 저가 매수세의 지속성 및 거래량\n- 주요 은행주들의 실적 발표와 가이던스\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfVjNxUy01UXM4N3ZseG1uZl9rU2UxaTFJTXNLNjZxbmNKMXBQYVdyOWtpMkw5ZmNpaUxrWVJMQ293THVXM1JZMWdnX1NaYzBYRkxnbjl6a2ZiN1XSAWBBVV95cUxQQTF5Z19oOWlneGd5Skg3cXF5T3lmWVlzSDAzRmc3d2RFOU44SkstWkNRU2Q5OFlwVGROX3pUWTBfRVUwc1FHal8tMXl1VFZ3OUpHQS00YTZCblRidS1ZQXc?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE53OWdzY2tUUC14UDZYNzZENVltTzIzVVN0Y1hPenlIR2tNTTU4S24yMVhoUjNjMktLZTM2WXlUczluYmViWU9CM3BEVlZQR3hEV0VtMlNIakFuT2fSAWBBVV95cUxNTFZfUDdQemdFOU05ZnNkbXNKWU9BVi01SHpVOGJPc3lRZWg1b2ZKLU42U0dwTTM4OEtQMjZ3aDdjaDR4YTllNGtyaU4yUzlmdG1lamt4b29wckxoTi1Ob3g?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9yU2FRNGc2VDB1TkFFUEd0WTg3LU9XVXg5ZlVVeWFWb2Vpd2pYaWlwY19fYkI3RkdNYVZYRW1qNHI3Z09obUF2SmxLckdLSVdqRUp1UUp2WlNUbkpEdmN5UGdGRHFYZ3o2cnNoc1VDdGM?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
     "generation_mode": "gemini"
   },
-  "updated_at": "2026-12-18 11:40:07 KST",
+  "updated_at": "2026-12-18 18:59:24 KST",
   "macro_calendar": {
     "updatedAt": "2026-12-18T02:19:22.327238",
     "range": {
@@ -3274,7 +3318,7 @@
     ]
   },
   "market_snapshot": {
-    "updatedAt": "2026-12-18T11:40:07.335131",
+    "updatedAt": "2026-12-18T18:59:24.510457",
     "source": "github-4h-snapshot",
     "items": {
       "kospi": {
@@ -3283,10 +3327,10 @@
         "symbol": "^KS11",
         "unit": "",
         "decimals": 2,
-        "price": 5155.17,
+        "price": 5150.48,
         "prevClose": 5153.66,
-        "change": 1.5100000000002183,
-        "changePct": 0.029299565745513255,
+        "change": -3.180000000000291,
+        "changePct": -0.06170372123889219,
         "high52w": 9385.59,
         "low52w": 3975.5,
         "history": [
@@ -4268,7 +4312,7 @@
           ],
           [
             "26-12-18",
-            5155.17
+            5150.48
           ]
         ]
       },
@@ -4278,10 +4322,10 @@
         "symbol": "^KQ11",
         "unit": "",
         "decimals": 2,
-        "price": 750.13,
-        "prevClose": 732.52,
-        "change": 17.610000000000014,
-        "changePct": 2.4040299240976375,
+        "price": 746.92,
+        "prevClose": 743.46,
+        "change": 3.4599999999999227,
+        "changePct": 0.46539154762864476,
         "high52w": 1229.42,
         "low52w": 618.74,
         "history": [
@@ -5258,8 +5302,12 @@
             732.52
           ],
           [
+            "26-12-17",
+            743.46
+          ],
+          [
             "26-12-18",
-            750.13
+            746.92
           ]
         ]
       },
@@ -7307,10 +7355,10 @@
         "symbol": "KRW=X",
         "unit": "원",
         "decimals": 1,
-        "price": 1342.16,
+        "price": 1347.06,
         "prevClose": 1353.2,
-        "change": -11.039999999999964,
-        "changePct": -0.8158439255098997,
+        "change": -6.1400000000001,
+        "changePct": -0.4537392846585944,
         "high52w": 1587.7,
         "low52w": 1308.56,
         "history": [
@@ -8352,7 +8400,7 @@
           ],
           [
             "26-12-18",
-            1342.16
+            1347.06
           ]
         ]
       },
@@ -8367,7 +8415,7 @@
         "change": 0.0810000000000004,
         "changePct": 1.6564417177914195,
         "high52w": 5.364,
-        "low52w": 3.956,
+        "low52w": 0.0,
         "history": [
           [
             "25-12-17",
@@ -9385,17 +9433,13 @@
         "symbol": "^VIX",
         "unit": "",
         "decimals": 2,
-        "price": 20.38,
-        "prevClose": 23.77,
-        "change": -3.3900000000000006,
-        "changePct": -14.261674379469921,
+        "price": 20.82,
+        "prevClose": 20.38,
+        "change": 0.4400000000000013,
+        "changePct": 2.1589793915603597,
         "high52w": 40.03,
         "low52w": 13.38,
         "history": [
-          [
-            "25-12-17",
-            17.62
-          ],
           [
             "25-12-18",
             16.87
@@ -10411,6 +10455,10 @@
           [
             "26-12-17",
             20.38
+          ],
+          [
+            "26-12-18",
+            20.82
           ]
         ]
       },
@@ -10420,10 +10468,10 @@
         "symbol": "BTC-USD",
         "unit": "$",
         "decimals": 0,
-        "price": 44332.24,
-        "prevClose": 43988.54,
-        "change": 343.6999999999971,
-        "changePct": 0.7813398671563027,
+        "price": 44248.46,
+        "prevClose": 44772.54,
+        "change": -524.0800000000017,
+        "changePct": -1.1705389062134999,
         "high52w": 97860.6,
         "low52w": 40863.93,
         "history": [
@@ -11884,8 +11932,12 @@
             43988.54
           ],
           [
+            "26-12-17",
+            44772.54
+          ],
+          [
             "26-12-18",
-            44332.24
+            44248.46
           ]
         ]
       }
@@ -11908,7 +11960,7 @@
         {
           "key": "KXFEDDECISION-27JAN-H0",
           "label": "동결",
-          "pct": 16.5
+          "pct": 17.5
         },
         {
           "key": "KXFEDDECISION-27JAN-H26",
@@ -11916,7 +11968,7 @@
           "pct": 1.5
         }
       ],
-      "other_pct": 0.5,
+      "other_pct": 0.0,
       "source": "Kalshi",
       "meeting_title_ko": "2027년 1월 FOMC 기준금리 발표",
       "meeting_datetime_label": "1월 28일(목) 03:59 KST",
@@ -11932,45 +11984,45 @@
         "label": "달러인덱스",
         "unit": "",
         "decimals": 2,
-        "price": 105.95,
+        "price": 106.05,
         "deltas": {
-          "1w": "+0.4%",
-          "1m": "+2.4%",
-          "3m": "+5.7%",
-          "6m": "+6.3%",
-          "1y": "+7.5%"
+          "1w": "+0.5%",
+          "1m": "+2.5%",
+          "3m": "+5.8%",
+          "6m": "+6.4%",
+          "1y": "+7.6%"
         },
-        "deltas_updated_at": "2026-12-18T11:40:07.335131"
+        "deltas_updated_at": "2026-12-18T18:59:24.510457"
       },
       "wti": {
         "key": "wti",
         "label": "WTI 유가",
         "unit": "$",
         "decimals": 2,
-        "price": 80.59,
+        "price": 80.19,
         "deltas": {
-          "1w": "+4.4%",
-          "1m": "-6.3%",
-          "3m": "-20.9%",
-          "6m": "-0.2%",
-          "1y": "+42.2%"
+          "1w": "+3.9%",
+          "1m": "-6.8%",
+          "3m": "-21.3%",
+          "6m": "-0.7%",
+          "1y": "+41.5%"
         },
-        "deltas_updated_at": "2026-12-18T11:40:07.335131"
+        "deltas_updated_at": "2026-12-18T18:59:24.510457"
       },
       "gold": {
         "key": "gold",
         "label": "금 (Gold)",
         "unit": "$",
         "decimals": 1,
-        "price": 3701.2,
+        "price": 3666.3,
         "deltas": {
-          "1w": "-1.1%",
-          "1m": "-4.2%",
-          "3m": "-15.9%",
-          "6m": "-14.9%",
-          "1y": "-15.6%"
+          "1w": "-2.1%",
+          "1m": "-5.1%",
+          "3m": "-16.7%",
+          "6m": "-15.7%",
+          "1y": "-16.4%"
         },
-        "deltas_updated_at": "2026-12-18T11:40:07.335131"
+        "deltas_updated_at": "2026-12-18T18:59:24.510457"
       },
       "us2y": {
         "key": "us2y",
@@ -11994,7 +12046,7 @@
           "6m": "-4.6%",
           "1y": "-5.6%"
         },
-        "deltas_updated_at": "2026-12-18T11:40:07.335131"
+        "deltas_updated_at": "2026-12-18T18:59:24.510457"
       },
       "spread_10y2y": {
         "key": "spread_10y2y",
@@ -12010,11 +12062,11 @@
       {
         "key": "kospi",
         "label": "코스피",
-        "price": "5,155.17",
-        "d1w": "+1.8%",
-        "d1m": "+1.7%",
+        "price": "5,150.48",
+        "d1w": "+1.7%",
+        "d1m": "+1.6%",
         "d3m": "-22.9%",
-        "d6m": "-33.6%"
+        "d6m": "-33.7%"
       },
       {
         "key": "nasdaq",
@@ -12064,47 +12116,47 @@
       {
         "key": "vix",
         "label": "VIX 공포지수",
-        "price": "20.38",
-        "d1w": "-22.3%",
-        "d1m": "-20.0%",
-        "d3m": "+32.0%",
-        "d6m": "+24.2%"
+        "price": "20.82",
+        "d1w": "-10.5%",
+        "d1m": "-15.2%",
+        "d3m": "+40.6%",
+        "d6m": "+12.9%"
       },
       {
         "key": "usdkrw",
         "label": "원/달러",
-        "price": "1,342.2원",
-        "d1w": "+1.2%",
-        "d1m": "+0.7%",
-        "d3m": "-2.7%",
-        "d6m": "-12.7%"
+        "price": "1,347.1원",
+        "d1w": "+1.6%",
+        "d1m": "+1.1%",
+        "d3m": "-2.4%",
+        "d6m": "-12.4%"
       },
       {
         "key": "dxy",
         "label": "달러인덱스",
-        "price": "105.95",
-        "d1w": "+0.4%",
-        "d1m": "+2.4%",
-        "d3m": "+5.7%",
-        "d6m": "+6.3%"
+        "price": "106.05",
+        "d1w": "+0.5%",
+        "d1m": "+2.5%",
+        "d3m": "+5.8%",
+        "d6m": "+6.4%"
       },
       {
         "key": "wti",
         "label": "WTI 유가",
-        "price": "$80.59",
-        "d1w": "+4.4%",
-        "d1m": "-6.3%",
-        "d3m": "-20.9%",
-        "d6m": "-0.2%"
+        "price": "$80.19",
+        "d1w": "+3.9%",
+        "d1m": "-6.8%",
+        "d3m": "-21.3%",
+        "d6m": "-0.7%"
       },
       {
         "key": "gold",
         "label": "금 (Gold)",
-        "price": "$3,701.2",
-        "d1w": "-1.1%",
-        "d1m": "-4.2%",
-        "d3m": "-15.9%",
-        "d6m": "-14.9%"
+        "price": "$3,666.3",
+        "d1w": "-2.1%",
+        "d1m": "-5.1%",
+        "d3m": "-16.7%",
+        "d6m": "-15.7%"
       },
       {
         "key": "hyg",
