@@ -48356,114 +48356,179 @@
     "end_date": "2026-12-23",
     "domestic": {
       "keywords": [
-        "공기업 보안 비상",
-        "서울 아파트값 하락",
+        "서울 집값 전망",
+        "보안 해킹 유출",
         "바이오 의약품 개발"
       ],
       "results": {
-        "공기업 보안 비상": {
-          "headline": "한전·수자원공사 조달망 뚫렸다…공공기관 보안 비상",
+        "서울 집값 전망": {
+          "headline": "서울 집값 상저하고 속 0.5% 상승 전망",
           "facts": [
-            "한국전력에 이어 한국수자원공사의 공공기관 조달망 보안 체계가 해킹 위협에 노출되며 국가 기간시설 관리의 허점이 드러났다.",
-            "2차 공공기관 이전 확정에 따라 재정, 의료, 문화 분야의 대규모 데이터 이동이 예정되어 있어 보안관제 시스템의 전면 재정비가 시급한 상황이다.",
-            "한화오션은 삼성중공업 출신 직원의 기술 유출 의혹으로 중수청의 압수수색을 받았으며, 이는 국내 조선업계의 핵심 기술 보호망에 경고등을 켰다.",
-            "AI 기술 경쟁이 가속화되면서 전방위적인 해킹 시도가 급증하자 국내 IT 업계와 미국 금융권 모두 사이버 보안 위협에 대응하기 위해 비상 체제에 돌입했다.",
-            "글로벌 보안 시장에서는 팰로앨토와 센티넬원 등 보안 전문 기업들이 각기 다른 주력 기술을 바탕으로 주가 폭풍 랠리를 기록하며 시장의 주목을 받고 있다."
+            "주택산업연구원은 내년 서울 주택 매매가격이 0.5% 상승할 것으로 전망하며 지방의 0.6% 하락세와 대비되는 양극화 현상을 예고했다.",
+            "서울 아파트 시장은 상반기에 0.5% 하락하며 조정을 거친 뒤 하반기에 회복하는 상저하고 흐름을 보일 것으로 분석됐다.",
+            "금리가 0.75%p 인상될 경우 서울 아파트값은 2년 뒤 11.3%까지 하락할 수 있다는 시뮬레이션 결과가 도출되며 금리 민감도가 확인됐다.",
+            "내년 서울 전세가격은 3.7% 상승할 것으로 예측되어 매매 수요가 전세로 몰리는 전월세난 심화 우려가 제기됐다.",
+            "전국 주택 매매가격은 서울의 나홀로 상승 전망에도 불구하고 지방의 하락폭이 커 전체적으로 0.6% 하락할 것으로 집계됐다."
           ],
           "watch": [
-            "2차 공공기관 이전 관련 데이터 이관 보안 지침",
-            "중수청의 한화오션 기술 유출 수사 결과 발표",
-            "미국 보안주 실적 발표 및 국내 보안 기업 영향"
+            "기준금리 추가 인상 여부와 대출 규제 강도",
+            "서울 아파트 입주 물량 및 전세가율 변동",
+            "정부의 수도권 주택 공급 대책 이행 속도"
           ],
           "qna": [
             {
-              "q": "한전과 수자원공사의 조달망 보안 사고가 국가 경제에 미치는 파급 효과는 무엇인가?",
-              "a": "공공기관 조달망은 국가 기간산업에 필요한 자재와 서비스가 오가는 핵심 통로로, 보안 사고 발생 시 전력과 용수 공급 등 필수 인프라 운영에 차질을 빚을 수 있다. 이는 단순한 정보 유출을 넘어 국가 물류 및 생산 시스템 전반의 마비를 초래할 수 있는 중대한 리스크로 작용한다."
+              "q": "서울 집값이 상반기 하락 후 하반기 반등하는 상저하고 양상을 띠는 이유는 무엇인가?",
+              "a": "상반기에는 고금리 기조 유지와 대출 규제로 인해 매수 심리가 위축되며 일시적인 가격 조정이 발생하기 때문이다. 하반기에는 금리 인하 기대감 확산과 공급 부족 우려가 맞물리며 실수요자들이 매수에 나서 가격을 밀어 올리는 구조이다."
             },
             {
-              "q": "공공기관 2차 이전 과정에서 보안관제가 핵심 쟁점으로 떠오른 이유는 무엇인가?",
-              "a": "재정, 의료 등 민감한 공공 데이터를 대규모로 이전하는 과정에서 데이터 탈취나 변조의 위험이 극대화되기 때문이다. 물리적 이동뿐만 아니라 디지털 데이터의 대이동이 수반되므로, 이전 대상 기관들의 보안 시스템 통합과 실시간 관제 역량이 이전 성공의 성패를 가를 것으로 보인다."
+              "q": "금리 0.75%p 인상이 어떻게 2년 뒤 11.3%라는 대폭적인 가격 하락을 유도하는가?",
+              "a": "금리 인상은 가계의 이자 부담을 직접적으로 높여 주택 구매력을 저하시키고 투자 수요를 급격히 위축시키기 때문이다. 특히 자산 가치 대비 부채 비율이 높은 서울 아파트의 경우 금리 변동이 시차를 두고 매물 출회와 가격 하락으로 이어지는 하방 압력이 강력하게 작용한다."
             },
             {
-              "q": "AI 기술 발전이 보안 위협의 양상을 어떻게 변화시키고 있는가?",
-              "a": "AI를 활용한 해킹은 공격의 속도와 정교함을 비약적으로 높여 기존의 방어 체계를 무력화하는 특성을 보인다. 이에 대응하기 위해 보안 업계에서도 AI 기반의 실시간 탐지 기술을 도입하고 있으며, 이는 보안 산업의 패러다임을 단순 방어에서 선제적 대응으로 전환시키는 계기가 되고 있다."
+              "q": "매매가 상승폭보다 전세가 상승폭이 월등히 높게 나타나는 현상의 파급 효과는 무엇인가?",
+              "a": "매매 시장의 불확실성으로 인해 거주 수요가 전세로 쏠리면서 전세가가 매매가를 밀어 올리는 지지선 역할을 하게 된다. 이는 무주택 서민의 주거비 부담을 가중시키는 동시에 전세가율 상승으로 인한 갭투자 재개 가능성을 높이는 요인이 된다."
             }
           ]
         },
-        "서울 아파트값 하락": {
-          "headline": "금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 전망",
+        "보안 해킹 유출": {
+          "headline": "국가 기간망 해킹과 AI 칩 대여 전환",
           "facts": [
-            "한국은행 분석 결과 기준금리가 0.75%p 인상될 경우 서울 아파트 가격은 최대 11.3%까지 하락하는 효과가 나타날 것으로 분석됐다.",
-            "생산자물가가 4개월 만에 하락 전환하며 물가 압력이 일부 완화됐으나, 한국은행은 여전히 물가 상승 압력이 잔존하고 있다고 진단했다.",
-            "주택산업연구원은 내년 서울 집값이 0.5% 소폭 상승할 것으로 전망하면서도, 공급 부족에 따른 전월세난 심화 가능성을 경고했다.",
-            "서울역~금천구청역 등 전국 12개 노선의 철도 지하화 사업이 추진되면서 해당 지역 부동산 시장의 장기적인 지형 변화가 예상된다.",
-            "서울보증보험의 부산 이전과 새마을금고의 대구 이전 통보로 인해 해당 기관 종사자들의 반발과 함께 지역 부동산 수요 변화가 감지되고 있다."
+            "한국전력이 해킹당해 비공개 군사자료가 무더기로 유출되었으며 이는 국가 안보를 위협할 수 있는 수준으로 파악됐다.",
+            "SC제일은행 해커가 유출된 주민등록번호를 악용해 고객 계좌 정보를 탈취하고 실제 출금까지 시도한 사례가 발생했다.",
+            "중수청은 한화오션 본사를 대상으로 기술 유출 의혹에 대한 압수수색을 진행하며 핵심 산업 기술 보호에 나섰다.",
+            "엔비디아 젠슨 황 CEO는 중국으로의 기술 유출을 막기 위해 AI 칩을 판매하는 대신 빌려주는 임대 모델 도입 계획을 발표했다.",
+            "미국 증시에서는 보안 위협 증대에 따라 팰로앨토와 센티넬원 등 사이버 보안주들이 폭풍 랠리를 기록하며 시장의 주목을 받았다."
           ],
           "watch": [
-            "한국은행의 차기 기준금리 결정 및 점도표 변화",
-            "철도 지하화 사업의 구체적인 착공 일정 및 예산",
-            "내년 초 서울 지역 전월세 수급 지수 추이"
+            "공공기관 데이터 대이동에 따른 보안 관제 강화",
+            "엔비디아의 AI 칩 임대 수익 모델 전환 성과",
+            "금융권 추가 계좌 탈취 방지를 위한 보안 인증 강화"
           ],
           "qna": [
             {
-              "q": "금리 인상이 서울 아파트값 하락에 직접적인 영향을 미치는 메커니즘은 무엇인가?",
-              "a": "금리 인상은 대출 이자 부담을 높여 매수 심리를 위축시키고, 기존 보유자의 이자 상환 압박을 가중시켜 급매물 출현을 유도한다. 특히 자산 가치 대비 부채 비율이 높은 서울 지역 아파트의 경우 금리 변동에 따른 가격 탄력성이 타 지역보다 높게 나타나는 경향이 있다."
+              "q": "한전 해킹으로 유출된 군사자료가 국가 안보에 구체적으로 어떤 위협을 가하는가?",
+              "a": "전력망은 국가 핵심 기동 시설로 유출된 자료에 전력 공급 계통이나 군사 시설 연계 정보가 포함되었을 경우 전시나 비상 상황에서 적의 타격 목표가 될 수 있다. 이는 단순한 정보 유출을 넘어 국가 에너지 안보 체계 전체의 취약점을 노출시킨 심각한 사안이다."
             },
             {
-              "q": "생산자물가 하락 전환에도 불구하고 부동산 시장에서 물가 압력을 주시하는 이유는 무엇인가?",
-              "a": "생산자물가는 시차를 두고 소비자물가에 반영되는데, 물가 상승세가 완전히 꺾이지 않으면 한국은행의 고금리 기조가 장기화될 수 있기 때문이다. 고금리 유지는 부동산 시장의 유동성을 억제하는 핵심 요인이므로 물가 지표의 안정 여부가 집값 향방의 전제 조건이 된다."
+              "q": "엔비디아가 AI 칩을 판매하지 않고 임대하려는 전략은 기술 유출을 어떻게 차단하는가?",
+              "a": "칩의 소유권을 유지한 채 클라우드나 특정 플랫폼을 통해서만 연산 자원을 제공하면 물리적인 칩의 역설계나 무단 반출을 원천적으로 막을 수 있기 때문이다. 이는 미국의 대중국 수출 규제를 준수하면서도 지속적인 임대 수익을 창출하려는 고도의 사업 모델 전환이다."
             },
             {
-              "q": "철도 지하화 사업이 하락세인 서울 부동산 시장의 반전 카드가 될 수 있는가?",
-              "a": "지하화 사업은 단절된 도심을 연결하고 대규모 상업·녹지 공간을 창출한다는 점에서 강력한 호재이나, 실제 완공까지 막대한 예산과 시간이 소요된다. 따라서 단기적인 가격 하락세를 저지하기보다는 특정 수혜 지역을 중심으로 매수세가 재편되는 국지적 차별화 현상을 심화시킬 가능성이 크다."
+              "q": "주민번호 유출만으로 은행 계좌 정보 탈취와 출금 시도가 가능했던 보안 허점은 무엇인가?",
+              "a": "유출된 개인정보를 활용해 비대면 본인 인증 과정을 우회하거나 가짜 신분증을 제작해 금융권의 본인 확인 절차를 무력화했기 때문이다. 이는 1차적인 개인정보 유출이 2차 금융 범죄로 직결되는 다단계 공격 경로를 보여주며 금융권의 생체 인증 등 다중 보안 체계의 시급성을 시사한다."
             }
           ]
         },
         "바이오 의약품 개발": {
-          "headline": "바이오 R&D 8736억 투입…식약처 가이드라인 16종 마련",
+          "headline": "첨단 바이오 가이드라인 확립과 신약 성과",
           "facts": [
-            "정부는 내년 바이오 및 의료 분야 R&D에 8736억 원을 투입하고, 희귀·난치질환 치료제 개발을 위한 민관합작법인 설립을 추진한다.",
-            "식약처는 첨단 바이오의약품의 개발과 허가 기준을 구체화하기 위해 세포치료제 및 유전자치료제 등 16종의 가이드라인을 새롭게 마련했다.",
-            "아리바이오는 중국 푸싱제약과 경구용 치매 치료제 후보물질의 글로벌 판권에 대한 본계약을 체결하며 글로벌 시장 진출의 교두보를 확보했다.",
-            "국내 바이오 업계가 조 단위 대형 계약을 잇달아 성사시켰음에도 불구하고, 전체 기술 수출 규모는 23조 원 수준으로 전년 대비 감소했다.",
-            "공정거래위원회는 아주대병원을 운영하는 대우학원이 의약품 거래 과정에서 부당 지원을 한 혐의에 대해 심판 절차에 착수했다."
+            "식약처는 첨단 바이오의약품의 개발과 허가 기준을 구체화하기 위해 세포치료제 등 16종의 가이드라인을 마련했다.",
+            "삼진제약과 아리바이오는 공동 개발 중인 알츠하이머 신약이 78주까지 효과가 지속된다는 임상 데이터를 확보했다.",
+            "SK바이오팜은 방사성의약품(RPT) 개발을 본격화하며 임상 시험에서 첫 환자 투여를 완료하고 시장 진입에 속도를 내고 있다.",
+            "이번 식약처 지침은 유전자치료제와 장기유사체 등 차세대 바이오 기술의 상용화를 지원하기 위한 표준 절차를 담고 있다.",
+            "정부는 바이오의약품 개발 전문가 양성과 관련 학과 지원을 통해 산업 생태계 전반의 경쟁력 강화를 추진 중이다."
           ],
           "watch": [
-            "희귀·난치질환 민관합작법인의 구체적 출범 시기",
-            "아리바이오 경구용 치매약의 중국 내 임상 승인 여부",
-            "식약처 가이드라인 적용에 따른 신약 허가 소요 시간"
+            "알츠하이머 신약의 글로벌 임상 3상 최종 결과",
+            "SK바이오팜 방사성의약품의 임상 데이터 발표",
+            "식약처 가이드라인 도입 이후 신약 허가 소요 시간 단축 여부"
           ],
           "qna": [
             {
-              "q": "식약처가 16종의 가이드라인을 한꺼번에 마련한 정책적 의도는 무엇인가?",
-              "a": "첨단 바이오의약품은 기존 합성 의약품과 달리 개발 공정이 복잡하여 명확한 허가 기준이 없으면 상용화가 지연될 위험이 크다. 이번 가이드라인은 개발 단계부터 허가 기준을 명확히 제시함으로써 기업들의 시행착오를 줄이고 글로벌 규제 조화(Harmonization)를 꾀하려는 조치이다."
+              "q": "식약처가 마련한 16종의 가이드라인이 바이오 기업들의 개발 비용에 어떤 영향을 미치는가?",
+              "a": "허가 심사 기준이 명확해짐에 따라 시행착오로 인한 임상 재시험이나 보완 요구가 줄어들어 전체적인 개발 기간과 비용을 절감하는 효과가 있다. 불확실한 규제 리스크가 해소되면서 기업들이 연구개발 자금을 보다 효율적으로 배분할 수 있는 환경이 조성된다."
             },
             {
-              "q": "기술 수출 계약 건수는 늘었으나 전체 수출액이 감소한 현상을 어떻게 해석해야 하는가?",
-              "a": "이는 개별 계약의 규모가 작아졌거나, 반환 의무가 없는 선급금(Upfront) 비중보다 성공 보수(Milestone) 비중이 높은 계약 구조가 많아졌음을 시사한다. 양적 팽창보다는 실제 상업화 성공 가능성이 높은 파이프라인 위주로 시장이 재편되고 있는 과정으로 볼 수 있다."
+              "q": "알츠하이머 신약의 효과가 78주간 지속된다는 점이 시장에서 갖는 경쟁 우위는 무엇인가?",
+              "a": "기존 치료제들이 단기적인 증상 완화에 그치거나 약효가 빠르게 소멸되는 한계를 극복하고 장기적인 병세 억제 가능성을 입증했기 때문이다. 이는 환자의 투약 편의성을 높일 뿐만 아니라 장기 복용에 따른 안전성과 유효성을 동시에 확보했음을 의미한다."
             },
             {
-              "q": "대우학원의 의약품 거래 부당 지원 혐의가 바이오 생태계에 주는 경고는 무엇인가?",
-              "a": "대형 병원과 제약사 간의 불투명한 거래 관행이 신약 개발의 공정한 경쟁을 저해하고 약가 거품을 형성할 수 있다는 점을 지적한 것이다. 이는 바이오 산업의 성장이 기술력뿐만 아니라 유통 구조의 투명성 확보와 병행되어야 함을 시사하며, 향후 업계 전반의 거래 관행 개선으로 이어질 수 있다."
+              "q": "SK바이오팜이 주력하는 방사성의약품(RPT)은 기존 항암제와 비교해 어떤 작동 원리를 갖는가?",
+              "a": "방사성 동위원소를 표적 물질에 결합해 암세포에만 정밀하게 방사선을 조사하여 파괴하는 유도미사일 방식의 치료 기술이다. 정상 세포의 손상을 최소화하면서도 강력한 살상력을 발휘해 기존 화학 요법에 반응하지 않는 난치성 암 치료의 대안으로 주목받고 있다."
             }
           ]
         }
       },
       "news": {
-        "공기업 보안 비상": [
+        "서울 집값 전망": [
           {
-            "title": "[단독] 한전에 이어 수자원공사까지…공기업 조달망 보안 비상 - KBS 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IbFEyMl9iV1k5bE1mZW1pRWZ6RHlLamx0YkJfTUFtZWVvNDkyM1FQaGd6RjFJc0JaQldQaVFEUkk3dTdISEpKNmlxNE5Od2E3dFd6bjdkNVVaSi0yWlgzRnFYTno1Zw?oc=5",
+            "title": "주산연 \"내년 서울 집값 0.5% 상승 전망…전월세난 우려\" - 연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhaF9ZZXA1MFk5VkFBeVhoNlpkYUE1SEM0YUJ6aXg1NmU1Y21qNGZfUlhwUUExR3BNOGx4WjBNU3ZIRWpoY1hONzlBSHRlRnhTaHhFVnQ3ZE5rQ09WaExZcGw2Vkg3cGs?oc=5",
+            "source": "연합뉴스TV",
+            "published": "12-23 14:09",
+            "snippet": "주산연 \"내년 서울 집값 0.5% 상승 전망…전월세난 우려\" 연합뉴스TV \"내년 집값 상저하고…전국 하락 전환하고 서울은 소폭 상승\" 연합뉴스 2027년 서울 집값 0.5% 오를 때 전셋값 3.7% 뛴다… “하반기 매매가 반등 가능성” 세계일보 수도권 집주인들 내년 집값 상승 전망 동아일보 금리·세제로 눌린 집값, 전세난에 다시 뛴다 … 내년 '상저하고' 전망 뉴데일리 경제"
+          },
+          {
+            "title": "\"금리 0.75%P 인상 시 서울 아파트값 2년 뒤 11.3% 하락\" - 연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Nei12TDFxNGNwM0pHTGljUGxnWXk0Y3RpM0o0U2JYWFEyZlZCVDdIM2RfQi1OTGN6cUxMZ01xeUlIUFpCZzlWSGNfanM5NXByLUpMSGdVUFZOWndTaDNjemNEcndvZ1E?oc=5",
+            "source": "연합뉴스TV",
+            "published": "12-23 11:44",
+            "snippet": "\"금리 0.75%P 인상 시 서울 아파트값 2년 뒤 11.3% 하락\" 연합뉴스TV \"금리 0.75%P 오를땐 서울 집값 11% 뚝\" 매일경제 한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과” 동아일보 1년 이자만 1570만원…'빚내서 빚 갚는다' 사장님들 '절규' 한국경제 가계대출 다시 늘고 기업 연체율 상승‥한은 \"금융안정 유의해야\" MBC 뉴스"
+          },
+          {
+            "title": "주산연 \"내년 상반기 서울 집값, 0.5% 하락\" 전망… 전세는 年 3.7% 상승 - 조선일보",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVE1KMFlsN0VGOWJTRnZOQXo4ZTR4WktmeDVuaV80d3hfY2pGUjFmSTQ5aXBrVjJYbkRFNjliT1hvRnN4RTRIZ0EtdGxoalpldmstSThpWmpkWWNla2tmdTJfWGplYWZ0R1JfQzhkRVVXZVBEcFRNZDN3aDYwX1VJUlFGYXFCLXJK?oc=5",
+            "source": "조선일보",
+            "published": "12-23 12:13",
+            "snippet": "주산연 \"내년 상반기 서울 집값, 0.5% 하락\" 전망… 전세는 年 3.7% 상승 조선일보"
+          },
+          {
+            "title": "“내년 서울 집값 0.5% 오를 전망…지방은 0.6% 하락” - 동아일보",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Sandhc2V4MTJkamFxOVZ2akVQWnNhZlFXOGVTME5XLVphZy14VjFPM0JiRjEydVVOQlVtX1h0TDJ0R2w0dGZhbzhnUjlwNGtpLTVuRjNWVU5zVnpFYkVPWFc4ZWVoR3ZxNjlVQmhoTFlOWF9hcXfSAWZBVV95cUxNLUlpQXJzVkR2elVSYWV6eXh1YjE5Z1FLMGxWaW5zQk1kMlA3Yldsb285Tm5vT0t6SnhVTF84YWtGNHp3Tjdub3RjNWJyWUtLVVJTSmZRcExLY3MtMENlV090b3A2Nmc?oc=5",
+            "source": "동아일보",
+            "published": "12-23 16:41",
+            "snippet": "“내년 서울 집값 0.5% 오를 전망…지방은 0.6% 하락” 동아일보"
+          },
+          {
+            "title": "\"서울 집값은 안 떨어진다고?\"…전국 하락 속 나홀로 상승 전망 - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObnVHZzUxdTZReFpZOEx4NWxmTUhqR1k2dUl4TzVtNFRFeldha24taXpsLTNraWZLU1VWWGtwcU80WWkzU25IUFBMTFdTdXN1d1BhSXg2Skg4Nk1VLWRwa3JsaTBOcjluQV9IN0RheEd6SnZBZEZKSXhjajBzX0lTYg?oc=5",
+            "source": "이데일리",
+            "published": "12-23 12:00",
+            "snippet": "\"서울 집값은 안 떨어진다고?\"…전국 하락 속 나홀로 상승 전망 이데일리"
+          },
+          {
+            "title": "주산연 \"내년 전국 집값 0.6% 하락 전망…서울은 '상저하고'\" - 신아일보",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04UUR3QjA1V001SExOM0hXblNERmJYTThFa2g0WlNETEZVSnBBSWZjd01KbkM4V29GSml2RUlrTGc5VFJwQlBhMEdjZkRFVGJ0V1hkaW1FVXlmQzd0VHgzbVFDY2ZycC1wd2dndkVwdjc?oc=5",
+            "source": "신아일보",
+            "published": "12-23 14:21",
+            "snippet": "주산연 \"내년 전국 집값 0.6% 하락 전망…서울은 '상저하고'\" 신아일보"
+          }
+        ],
+        "보안 해킹 유출": [
+          {
+            "title": "[단독] 한전 해킹에 ‘비공개 군사자료’ 무더기 유출…“안보 위협 가능성” - KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UanpIU0ttaTZ4QnBmZE5rNHlndnIyMWNaajRvVVpucGxQbnpwd1dxUnBsMGgwaGQ3QTkwSEUtUk00TXEyZ2lJNDlXY0x0bFREQjR6dW1DMjVRZk1IMXlPMGUxSmhrZw?oc=5",
             "source": "KBS 뉴스",
-            "published": "12-22 21:17",
-            "snippet": "[단독] 한전에 이어 수자원공사까지…공기업 조달망 보안 비상 KBS 뉴스 Google 뉴스에서 헤드라인 및 의견 더보기"
+            "published": "12-22 21:15",
+            "snippet": "[단독] 한전 해킹에 ‘비공개 군사자료’ 무더기 유출…“안보 위협 가능성” KBS 뉴스 Google 뉴스에서 헤드라인 및 의견 더보기"
+          },
+          {
+            "title": "[단독]SC제일은행 해커, 유출 주민번호로 계좌정보 빼내…출금까지 시도 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhTU16MWRrNmRieWZqZkt6d1MyUWpMTUJoYlJUMUlsNFUtWGF4bUZaU1VORHBtcVZfTUs3SmVCZGN3YUpiLXEzMElUYndic3M0TFliWkNvZ2hrak43aDVuSDFB?oc=5",
+            "source": "뉴스1",
+            "published": "12-22 11:34",
+            "snippet": "[단독]SC제일은행 해커, 유출 주민번호로 계좌정보 빼내…출금까지 시도 뉴스1 SC제일銀 해커, 고객정보 빼낸 뒤 출금 시도 서울경제 은행들, 모바일 업무망 막았지만… AI 공격 진화에 '임시방편' 불과 파이낸셜뉴스 SC제일은행 이광희 행장, 개인정보 해킹에도 '행장 무사과' 로이슈 [단독] 금융보안원, 금융권 해킹 감시에 AI 에이전트 투입 IT조선"
+          },
+          {
+            "title": "중수청, '기술유출 의혹' 한화오션 본사 압수수색 - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zUjQxU3hjREU3Q1VXN0duQmRiNENIVFpJZGdvWEdLbXF5X3VfUjJuRS1zT0NDV0dYS20tYUFXNWNQdmJQSlVNT3NYWVFxazNmTTBfa1Zxc2tLSjZ2WVpyUWZkcmpMYjk4c25UdU15WEZKdUFjLTg0X9IBeEFVX3lxTFAxM1hYMGtWbnZmSlZ0LXl0TzFwajBDNjZwYzU4MFhIUFJiUGlGNHptZERLMkUzME1oVjNQSFItYm9nQ0d6eXVoQVNEVExDX3VEUm5DYzgtemgwSU1LX2ZqYkJFSmkyM0FUdW10bFBaX1dYRHZyeEJIMQ?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-22 11:55",
+            "snippet": "중수청, '기술유출 의혹' 한화오션 본사 압수수색 MBC 뉴스 ‘세계 1위’ 국가핵심기술 2년 동안 ‘줄줄’…중수청, 한화오션 압수수색 KBS 뉴스 경찰, '중소기업 기술 탈취 의혹' 한화솔루션 압수수색 연합뉴스 \"내부 단속만으론 역부족\"…협력사 공유부터 해외 수리까지 K조선, 기술 보안 '비상' 뉴시스 兆단위 FLNG 수주 경쟁 이면…K조선 기술보호 딜레마 이투데이"
           },
           {
             "title": "2차 공공기관 이전 확정, 재정·의료·문화 분야 보안관제-데이터 대이동 - 보안뉴스",
             "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oU2JYV0NPb2R2X1pKUDRkNzJjQTFKd2Fnd0cyeWtCaDIyak05MWFnbjhtdGh1NGVMN2pYNGxLOVJ1d25XUkpGN3NRYm40Qlh6Z25pOC1DTGpFemFPWXRjV0pVa3FHTkxTSDRB?oc=5",
             "source": "보안뉴스",
             "published": "12-23 13:31",
-            "snippet": "2차 공공기관 이전 확정, 재정·의료·문화 분야 보안관제-데이터 대이동 보안뉴스 한은 등 174개 공공기관 지방이전…3.5만 명 종사자 이동 KBS 뉴스 [MBC 뉴스데스크 주요뉴스] 2차 공공기관 이전 발표‥한국은행은 세종, 농협은 전북으로 174곳 지방 이전‥\"인구 분산 효과\", 한은 직원들은 삭발 투쟁 MBC 뉴스 [속보]“서울 남는 산은·금감원, 김민석 지역구” 한동훈의 말 문화일보 국책은행은 남기고 공제회는 시행령 고쳐 전북으로…민간 "
+            "snippet": "2차 공공기관 이전 확정, 재정·의료·문화 분야 보안관제-데이터 대이동 보안뉴스 “표 얻으려 공공기관 쪼개나”…이창용, 한은 세종 이전에 작심 비판 매일경제 [속보]“서울 남는 산은·금감원, 김민석 지역구” 한동훈의 말 문화일보 \"5년짜리 정부가\" 전면전 선포…한은 이어 ‘줄투쟁’ 예고 JTBC 경남 민주당도 공공기관 이전에 \"기대 못미쳐\"…기존 입장 번복(종합) 연합뉴스"
+          },
+          {
+            "title": "젠슨 황 “AI 칩, 팔지 않고 빌려주겠다”… 중국 유출 막고 임대 수익 노린다 - Chosunbiz",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMnp3b1BWRDVxSmhUOWtXTFBuX25QWHZqaTV0MHpDYzRqR0s1S1pESXlzRmpCcEVhQnk5T3Uzb01LaHVjZ29TYmt2Z1cwUkNiSDBVOWNyZk9qbFcwQjdBcThYd1RrV2gzOHNPMFNwb0k5dFJjMWdPbG1acnVUeERWSVlB0gGWAUFVX3lxTE1Xc3pENFBmNm4zQ3pvQ2M4SEJMcFBGZ1U0bklFMVRNVTljdDVYeV9ERWxKMmVXeXpzQ1kyaktqR19iZkJvNmlHemcyRU5iSi1QNmZGcE52S2x4RzY0cmJZcFhmQlZNNHk5Q2lxc0JRcHRzcTVKZjQ3MG5SZGpTaFJ4aHJIRTdKenpSMUQybVQzSWZsMmduUQ?oc=5",
+            "source": "Chosunbiz",
+            "published": "12-23 14:27",
+            "snippet": "젠슨 황 “AI 칩, 팔지 않고 빌려주겠다”… 중국 유출 막고 임대 수익 노린다 Chosunbiz AI 칩 '1년 외상'까지...엔비디아 독주 위기 YTN 사이언스 “반도체 안 팔고 빌려준다”…젠슨 황의 새 사업모델 통할까 [이슈+] 에너지경제신문 NHN : 데이터센터가 귀해지고 있다. (GPUaaS 사업) 네이버 프리미엄콘텐츠 \"100% 복귀\" 선언한 젠슨 황… 엔비디아, '반도체 임대' 승부수 던졌다 뉴시스"
           },
           {
             "title": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네 - 매일경제",
@@ -48471,71 +48536,6 @@
             "source": "매일경제",
             "published": "12-23 17:55",
             "snippet": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네 매일경제"
-          },
-          {
-            "title": "중수청, 한화오션 압수수색…삼성중공업 출신 직원 기술 유출 의혹 - 한겨레",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fV0J0UmFXVzRQbldJMVFSUG52N2V5UWZoaFJWV3c0bE5CZE9IYlA2dzVLRmtyNUEwNEZSQlB5M2N2S0dla0VvN0otbkNUcUEyTl95dF8zdjZ3U3FuWU9haVFxbWt5TmFhZFpENkhVMU42Zw?oc=5",
-            "source": "한겨레",
-            "published": "12-22 14:12",
-            "snippet": "중수청, 한화오션 압수수색…삼성중공업 출신 직원 기술 유출 의혹 한겨레 ‘세계 1위’ 국가핵심기술 2년 동안 ‘줄줄’…중수청, 한화오션 압수수색 KBS 뉴스 \"내부 단속만으론 역부족\"…협력사 공유부터 해외 수리까지 K조선, 기술 보안 '비상' 뉴시스 경찰, '중소기업 기술 탈취 의혹' 한화솔루션 압수수색 연합뉴스 兆단위 FLNG 수주 경쟁 이면…K조선 기술보호 딜레마 이투데이"
-          },
-          {
-            "title": "IT업계, AI에 사활 걸었다 … 전방위 해킹에 보안 비상 - 뉴데일리 경제",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TSi0waTctVnNmc0VfaXlrUmNOZ05YS3RqMlhVZXRYWTZqaTJ1NGd1SHB2MVJIaUtfV2NxUF9xcjRBMm50UnNGWUpVWHJNalJZQzNKZGpNSThaTnN3UW1NQzFKYUlianFDSkxaNDM4ak5GbHdLNTZJOGozWdIBgAFBVV95cUxPNjRYVnhWSDVBM3JoU2oxTjRwdG5PRXlpSER5aklHQV9BSXc1T3VFREo1YldoX1lVMVpfeGdneXNFUVlCSTgyazJyUk9TbFhpd2h6aENid05DbVN2RGFrNTRzT0dEQjIzaTQ5R3pGWnNZVWtHYTV2UnlfR3ZjZnI2VQ?oc=5",
-            "source": "뉴데일리 경제",
-            "published": "12-22 11:15",
-            "snippet": "IT업계, AI에 사활 걸었다 … 전방위 해킹에 보안 비상 뉴데일리 경제"
-          },
-          {
-            "title": "미국 금융권, 사이버 위협 비상 - 이코노믹포스트",
-            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oeVo0R2Z6LXRzMUQ0UnFSdmlpQmpIRU9GYVQzR0dJcERXYXg5TEgzSU1VTlk1NnRiMkRqZ0FGTHFRRTM5WlpYdUkyNkc?oc=5",
-            "source": "이코노믹포스트",
-            "published": "12-22 06:01",
-            "snippet": "미국 금융권, 사이버 위협 비상 이코노믹포스트"
-          }
-        ],
-        "서울 아파트값 하락": [
-          {
-            "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\" - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5",
-            "source": "연합뉴스",
-            "published": "12-23 11:00",
-            "snippet": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\" 연합뉴스 한은 “서울 아파트값, 2028년 하반기 10% 이상 하락” 동아일보 한은 “금리 인상, 시차 두고 주택 가격 하락 효과” KBS 뉴스 '사장님이 (빚 갚느라) 미쳤어요'…눈물의 점포정리 한국경제 가계대출 다시 늘고 기업 연체율 상승‥한은 \"금융안정 유의해야\" MBC 뉴스"
-          },
-          {
-            "title": "주산연 \"내년 서울 집값 0.5% 상승 전망…전월세난 우려\" - 연합뉴스TV",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhaF9ZZXA1MFk5VkFBeVhoNlpkYUE1SEM0YUJ6aXg1NmU1Y21qNGZfUlhwUUExR3BNOGx4WjBNU3ZIRWpoY1hONzlBSHRlRnhTaHhFVnQ3ZE5rQ09WaExZcGw2Vkg3cGs?oc=5",
-            "source": "연합뉴스TV",
-            "published": "12-23 14:09",
-            "snippet": "주산연 \"내년 서울 집값 0.5% 상승 전망…전월세난 우려\" 연합뉴스TV 주산연 “내년 전국 집값 0.6% 하락”…서울은 0.5% 상승 전망 매일경제 넓은 집보다 새집으로…수도권 집주인들 달라진 선택 한국경제 2027년 서울 집값 0.5% 오를 때 전셋값 3.7% 뛴다… “하반기 매매가 반등 가능성” 세계일보 금리·세제로 눌린 집값, 전세난에 다시 뛴다 … 내년 '상저하고' 전망 뉴데일리 경제"
-          },
-          {
-            "title": "뉴욕 3대 지수 하락…대중 반도체 규제에 나스닥 1.08%↓ - 서울경제TV",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0QnMwb0tGNm9sZGpRYXJ2X2Z4VUJxdDE1ZTBqc0xWaFZSalNYYjd5cncyV3lkbnF4Zll1SkFhMFNnS0RTQ2w5ZHIzNUJXc0pKU3FaT1NtbFMxd29RX3hjMTZyd2M?oc=5",
-            "source": "서울경제TV",
-            "published": "12-23 08:44",
-            "snippet": "뉴욕 3대 지수 하락…대중 반도체 규제에 나스닥 1.08%↓ 서울경제TV"
-          },
-          {
-            "title": "서울역~금천구청역, 온수역~인천역 등 전국 12개 철도 지하화 추진 - 경향신문",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mTGNHZGxjeF9Wc3NQcXdKalBvZGtEYUlmU0NZQzBkYlZnOUZyUDNad3UzYXpJb3JoaTFIZ0dlZGdONVdIbDhVYnAxSEZudFgzWV9DV3I4azhVd9IBX0FVX3lxTFBhT3BQV08xSW96NkpNSVhfelJ3eEVuRFFkLUlWNDVWYTJ3MTJ5eVNNOEw2Q1pXS2lkQzBQX041UjByOE9pRUJBbkxKb2MzdWhBdUw1Qjg4dlRNWnlQWkRV?oc=5",
-            "source": "경향신문",
-            "published": "12-22 16:52",
-            "snippet": "서울역~금천구청역, 온수역~인천역 등 전국 12개 철도 지하화 추진 경향신문 '안산선 지하화' 사업 속도 낸다…안산시, 2030년 말 착공 목표 연합뉴스 영등포구 \"경부선 철도 지하화 종합계획 반영 환영\" 뉴시스 경인전철 인천역∼온수역 지하화 국토부 종합계획에 반영 매일경제 마켓 127년 경인선 지하로…인천 원도심 확 바뀐다 한국경제"
-          },
-          {
-            "title": "생산자물가 4개월 만에 하락 전환…\"물가 상승 압력 여전\" - 연합뉴스TV",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JQkFIYlR5VVhUYnJ4cDNLN2Y0ZUdocHBRVTlFVVFyemxxTDh1bkxRWmMtTUNUUmtkTU1yaVAybUdDRFNoMkJ0NlVpX2YtYmFLTjAwTUx3enFJTGQ4ZUZDQUtLVlYxRzA?oc=5",
-            "source": "연합뉴스TV",
-            "published": "12-22 08:15",
-            "snippet": "생산자물가 4개월 만에 하락 전환…\"물가 상승 압력 여전\" 연합뉴스TV 11월 생산자물가, 넉 달 만에 하락 전환 YTN 사이언스 생산자물가 넉 달 만에 내림세‥한은 \"물가 상승 압력 여전\" MBC 뉴스 잦은 겨울비에 애호박 가격 '껑충' 뉴스1 농축산물·공산품 가격 하락에 생산자물가 4개월 만에 내려 매일경제 마켓"
-          },
-          {
-            "title": "\"갑자기 지방이전 통보\"...부산행 서울보증, 대구행 새마을금고 '당혹' - 머니투데이",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QUWJqdTR4d25TVWNwR3ZxMmJwT2VoS010b2hCcS1XUFU3V0xSZlUwSFFSNFl3NXgydGs4ekpIVGRjRlNsRjBsbUJUSmp1Z0lPX3QyM24xTlhQRm5TS25YbGw0dWNZREFQTkdV?oc=5",
-            "source": "머니투데이",
-            "published": "12-23 15:06",
-            "snippet": "\"갑자기 지방이전 통보\"...부산행 서울보증, 대구행 새마을금고 '당혹' 머니투데이 새마을금고·신복위 노조 \"공공기관 아닌데\"‥파업 등 검토 MBC 뉴스 방미심위, 세종 이전 반발…\"법적으로 공공기관 아니다” 지디넷코리아 긴급사태 땐 1분 1초가 급한데…위기 대응 골든타임 놓칠 판 서울경제 서울보증보험이 부산으로?…28년 쓴 '서울' 간판 어쩌나 뉴스1"
           }
         ],
         "바이오 의약품 개발": [
@@ -48544,35 +48544,21 @@
             "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbDFNdTMtOS1CazhpQk1MOXotcG42ZXJfWHlIakdkOWpYbWxvcThHWjVZcTlWVHBsVUJCcUJVQl9kVWN5ZkprdTVKOU1hdXNfY1drMEJjZXJ6Znh1Ykp5Z21qMU1yWnhxTlF5Z2JCSnE4MXNKdmRiR1JsYTI5MDZRZUNldXRLX2E4UFhOaWZ4bGszOWpfbXlB0gGrAUFVX3lxTFB4MEg3U3BmU0t0c2F0alhLbmJITTdzVUNDNzlrVUk1bDVaZkJqaHRweS1aeWVVX3dKV1dxaW9GZ2gwSFRaWk5uejhXc0Vlc0JhT00wa1pvRERpbHc0T0VnZV9LOEcwXzg1ZktLV1V1bkVsakdmci1DOFkyUDR5NjNRMFZnMU96UW5oVzVoVlZ3Wm1kSVY2aW9SYXVwZ1BDWEdoQVlqTWVIZUI1dw?oc=5",
             "source": "Chosunbiz",
             "published": "12-23 08:49",
-            "snippet": "식약처, 첨단 바이오의약품 가이드라인 16종 마련…개발·허가 기준 구체화 Chosunbiz [바이오스냅] 식품의약품안전평가원, 첨단 바이오의약 가이드라인 마련 연합뉴스 식약처, 엑소좀 등 세포외소포 치료제 개발 가이드라인 개정 매일경제 마켓 \"기술 발전 대응\"…바이오 규제 가이드라인 공개 뉴시스 희귀질환 유전자치료제부터 mRNA 백신까지 … 식약처, 바이오 허가 가이드라인 16종 마련 뉴데일리 경제"
+            "snippet": "식약처, 첨단 바이오의약품 가이드라인 16종 마련…개발·허가 기준 구체화 Chosunbiz [바이오스냅] 식품의약품안전평가원, 첨단 바이오의약 가이드라인 마련 연합뉴스 식약처, 엑소좀 등 세포외소포 치료제 개발 가이드라인 개정 매일경제 마켓 세계 첫 'CDMO 특별법' 31일 시행… 기업들 해외 수주 힘 실릴까 아주경제 \"기술 발전 대응\"…바이오 규제 가이드라인 공개 뉴시스"
           },
           {
-            "title": "내년 바이오·의료 R&D에 8736억 투입…희귀·난치질환 민관합작법인 추진 - DongA Science",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OclJVMzRiNGhtX0F2dnotSkhGU3Z3bjl5YVhnU2JjaGxfdXVqQzMzVUVuQlEyTXI4RnM1bjBtWjBuR1FPeXdWamFLZXlycFU2b3hCVg?oc=5",
-            "source": "DongA Science",
-            "published": "12-23 12:00",
-            "snippet": "내년 바이오·의료 R&D에 8736억 투입…희귀·난치질환 민관합작법인 추진 DongA Science 복지부, 차세대 신약 모달리티 육성...유망기술 30개 선정 데일리팜 AI 신약·질병 진단 기술 개발에 내년 8천736억 투자 연합뉴스 정부, ‘뇌 신호로 기기 제어’ 기술 선점한다…‘뇌 미래 산업’에 295억 원 투입 KBS 뉴스 과기정통부, 미래 바이오 기술 선점에 8736억 투자 전자신문"
+            "title": "삼진제약·아리바이오, 알츠하이머 신약 78주까지 효과 지속 - 데일리팜",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EcmRXdFRrTXJsNUNmTm1rRDUwTUZMeGVmemdIZHM4MUFkcG53RHZLLUhWd1hFSnV4OEVTMlllTXFMb0JOTldUcUNralhLN211TEFReV9n?oc=5",
+            "source": "데일리팜",
+            "published": "12-23 12:09",
+            "snippet": "삼진제약·아리바이오, 알츠하이머 신약 78주까지 효과 지속 데일리팜 Liquid Biopsy Stocks Rally, AriBio Deal Draws Spotlight[K-bio pulse] 팜이데일리 삼진제약, ‘MCI·초기 알츠하이머병 치료의 미래’ 전문가 심포지엄 성료 뉴스타운 삼진·아리바이오, 'AR1001' 글로벌 3상 성과공유 뉴시스 中 푸싱제약, 아리바이오 '먹는 치매약' 낙점…7조 계약 \"본격화\" 머니투데이"
           },
           {
-            "title": "K바이오, 兆단위 계약 쏟아냈지만 기술수출 23조로 감소 - 조선일보",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOHh1WklyVVEwMTdSbjM3WlFsdDdWVlZ6OTQxLVhMTW00cTRNcHF2WnplUDluUkY3N0xhNlY0Y0JjV2o0N0d3V2V0U09fZm1iLVUtUlp1cnFfM1RJaUtXVFZkQURVRTRrcXIyN1M1dUNKMWQ4R09Hb3R2RDlzVFJXdEN3Yw?oc=5",
-            "source": "조선일보",
-            "published": "12-23 06:04",
-            "snippet": "K바이오, 兆단위 계약 쏟아냈지만 기술수출 23조로 감소 조선일보 올해 국산 신약 4개, 2015년 이후 최다… K신약 개발 속도 붙었다 조선일보 올해 제약바이오 기술수출 23조원…건수·규모 작년보다 줄어 연합뉴스 ‘토종’ 비만약·CAR-T 첫 개발…기술수출 넘어 자체 상업화 속도 서울경제 ‘중국 바이오 굴기’ 벌써 영향권?…K바이오 기술수출 감소세 에너지경제신문"
-          },
-          {
-            "title": "아주대병원 운영 대우학원, 의약품 거래 부당지원 혐의로 공정위 심판 - MBC 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yQkdWZGRrMy1jdVlIUERTaWVPNEJrVGNSa05yY19YVkdpNTVEUjczRjEyNnVZM2tQSXd1ZFl4Q2x4Z1BoU0pxUmRwaGQ3RWxjMFhOb1FxUW9pajlMQVFpN3pTWFk4LVptRGxNdlhhUGFadG5aQ0HSAXZBVV95cUxQblpZNTBsSVppYTY3U296cEdUZ0dRNVJTamFOVU9NVFM1b1V3bnBiYTQ0NU5BVmRucmUxcTR6QkFVaVZpeGR6TEtkYUQ2Nm9wX3Ztd2E4cHQ4N3Q4NHBiYldKZVVZQ2E4Z1owNEl0R1pBRDJxdFh3?oc=5",
-            "source": "MBC 뉴스",
-            "published": "12-23 13:53",
-            "snippet": "아주대병원 운영 대우학원, 의약품 거래 부당지원 혐의로 공정위 심판 MBC 뉴스 부당한 지원행위에 대한 건 심의절차 개시 서울Pn 오동욱 기업집단감시국장, 대우학원 부당 지원행위 심의 뉴시스 아주대병원 약값 올려 7600억 몰아주고…재단은 배당 270억 챙겼나 마켓인 공정위, ‘부당지원’ 혐의 대우학원 제재 절차 착수 KBS 뉴스"
-          },
-          {
-            "title": "아리바이오, 中 푸싱과 '먹는 치매약' 글로벌 판권 본계약 체결 - 의협신문",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZT3R6aE5YbFJCd2dyWlBDcGFhUmpKOGxJWEpveXVwWVRLQTY1WXh3RG5Ocm8tWC01bmwtUjNISGNFMERWQTUzUWh1enZZRUx4c1RRZjR1b1FLNnBzWG1zY2EwYk8tV3RJM3lyNGpoWkowdw?oc=5",
-            "source": "의협신문",
-            "published": "12-22 09:04",
-            "snippet": "아리바이오, 中 푸싱과 '먹는 치매약' 글로벌 판권 본계약 체결 의협신문 Liquid Biopsy Stocks Rally, AriBio Deal Draws Spotlight[K-bio pulse] 팜이데일리 삼진제약, ‘MCI·초기 알츠하이머병 치료의 미래’ 전문가 심포지엄 성료 뉴스타운 경구용 치매약 'AR1001', 78주 중간 데이터 공개 … 삼진제약, 국내 허가·생산 준비 뉴데일리 경제 [ET특징주] 아리바이오, 47억달러 규모 알츠하이"
+            "title": "식약처, 바이오의약품 개발ㆍ허가심사 가이드라인 16종 공개 - 의약뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QVXhMb0dYVllWRENXZU9xNDBWTnc2czFfdmVyNzhaZDVxejN4blJhRFV5cjdzakJNakpBQXZxZTJSb1RVUXp0MHBGNTRHbXM3a1BhTkpLVlZQMmoyMWRNQ2RDWGFrOU1Q?oc=5",
+            "source": "의약뉴스",
+            "published": "12-23 17:45",
+            "snippet": "식약처, 바이오의약품 개발ㆍ허가심사 가이드라인 16종 공개 의약뉴스"
           },
           {
             "title": "첨단바이오의약품 개발 지원 지침 16종 마련 - 의학신문",
@@ -48580,29 +48566,43 @@
             "source": "의학신문",
             "published": "12-23 09:44",
             "snippet": "첨단바이오의약품 개발 지원 지침 16종 마련 의학신문"
+          },
+          {
+            "title": "식약처, 첨단 바이오의약품 가이드라인 16종 마련 > 뉴스 - 한의신문",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XajVzXzRlemVzQXk5MnJpQjNoNk1EQldUMzZMaTVvUExwZ1JKb21Cckh1ZUFkWml6VFltcmtMY2lRVXMxbmhxb3ljWEwzZ3JpS0JrSGxpMjBzcW12RW1SMzlycUVLemRJNHZMendCLUN1Zw?oc=5",
+            "source": "한의신문",
+            "published": "12-23 12:46",
+            "snippet": "식약처, 첨단 바이오의약품 가이드라인 16종 마련 > 뉴스 한의신문"
+          },
+          {
+            "title": "SK바이오팜, 방사성의약품 개발 본격화…첫 환자 투여 - 데일리팜",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fdFl6V2Z4UF9JUDQ4TmRXWFBuWGpJMmZJVHZzZ1E5blJWZ29fdmRjekFISUZzcXo5VF9DazR1VFEwd3Zaa1Z5VWVIdklERG5yZ3FPQThn?oc=5",
+            "source": "데일리팜",
+            "published": "12-23 07:40",
+            "snippet": "SK바이오팜, 방사성의약품 개발 본격화…첫 환자 투여 데일리팜"
           }
         ]
       },
       "queries": {
-        "공기업 보안 비상": [
-          "공기업 보안직",
-          "공기업 보안직 디시",
-          "공기업 보안",
-          "공기업 보안 채용",
-          "공기업 보안직무",
-          "공기업 보안 디시",
-          "공기업 보안관제",
-          "공기업 보안직렬"
+        "서울 집값 전망": [
+          "서울 집값 전망 디시",
+          "서울 아파트 집값 전망",
+          "2026 년 서울 집값 전망",
+          "2027년 서울 집값 전망",
+          "앞으로 서울 집값 전망",
+          "향후 서울 집값 전망",
+          "서울 집값",
+          "서울 집값 평균"
         ],
-        "서울 아파트값 하락": [
-          "서울 아파트값 하락세 전환 및 송파구 집값 하락 원인과 전망",
-          "서울 아파트값",
-          "서울 아파트값 87주 연속 상승 원인과 강북권 중저가 아파트 매수세 현황",
-          "서울 아파트값 상승폭 둔화 및 강남 한강변 하락세 현황",
-          "서울 아파트값 상승률",
-          "서울 아파트값 상승세 보합세 진입 강남발 하락세 한강벨트 확산",
-          "서울 아파트값 상승",
-          "서울 아파트값 추이"
+        "보안 해킹 유출": [
+          "보안 해킹",
+          "보안 해킹 뉴스",
+          "보안 해킹 관련주",
+          "보안 해킹 사고",
+          "보안 해킹 ai",
+          "정보 보안 해킹",
+          "정보 보안 해킹 사례",
+          "국방 모바일 보안 해킹"
         ],
         "바이오 의약품 개발": [
           "바이오 의약품 개발 전문가",
@@ -48618,108 +48618,145 @@
     },
     "global": {
       "keywords": [
-        "美 반도체 수출규제",
-        "엔비디아 신용등급 강등",
-        "연준 금리 인상"
+        "미국 PCE 물가상승",
+        "미국 반도체 수출규제",
+        "엔비디아 신용등급 강등"
       ],
       "results": {
-        "美 반도체 수출규제": {
-          "headline": "美 반도체 수출규제에 나스닥 1.1% 하락…랠리 마감",
+        "미국 PCE 물가상승": {
+          "headline": "美 11월 PCE 3.8% 기록하며 금리 압박 가중",
           "facts": [
-            "미국 정부의 대중국 반도체 수출 규제 강화 조치로 인해 뉴욕증시 나스닥 지수가 1.1% 하락하며 나흘간의 상승 랠리를 마감했다.",
-            "필라델피아 반도체 지수는 규제 우려가 확산되면서 하루 만에 4.5% 급락하며 기술주 전반의 투자 심리를 위축시켰다.",
-            "미국 반도체통제법의 영향으로 엔비디아 등 주요 설계 기업들의 신용등급 강등 우려가 현실화되면서 시장의 변동성이 커졌다.",
-            "뉴욕 3대 지수는 반도체 규제 여파와 엔비디아의 신용등급 하향 조정 소식이 겹치며 일제히 하락세로 장을 마쳤다.",
-            "시장 전문가들은 이번 수출 규제가 글로벌 반도체 공급망 재편을 가속화하고 주요 기업들의 매출 가이던스에 부정적 영향을 줄 것으로 분석했다."
+            "미국 11월 PCE 물가지수가 3.8% 상승하며 시장 예상치를 웃돌아 연준의 금리 인상 압박이 더욱 거세졌다.",
+            "에너지와 식료품을 제외한 근원 PCE 물가지수는 3.4%를 기록하며 3년 만에 가장 높은 수준을 나타냈다.",
+            "뉴욕증시는 물가 지표 발표를 앞두고 선물 시장이 소폭 상승했으나 반도체주 혼조세 속에 변동성이 확대됐다.",
+            "코스피는 미국 증시의 하락세에도 불구하고 외국인 매수세가 유입되며 2%대 강세를 보여 5300선을 회복했다.",
+            "시장 전문가들은 이번 PCE 수치가 연준의 '피벗(정책 전환)' 시점을 늦추는 결정적 근거가 될 것으로 분석하고 있다."
           ],
           "watch": [
-            "미국 상무부의 반도체 수출 규제 세부 품목 리스트",
-            "필라델피아 반도체 지수의 추가 지지선 확보 여부",
-            "중국 정부의 맞대응 조치 및 희토류 수출 통제 가능성"
+            "연준 위원들의 향후 금리 경로 관련 발언",
+            "12월 소비자물가지수(CPI)와 PCE의 상관관계",
+            "고물가 지속에 따른 미국 소비 지출 위축 여부"
           ],
           "qna": [
             {
-              "q": "미국의 반도체 수출 규제가 나스닥 지수를 1% 이상 끌어내린 결정적 이유는 무엇인가?",
-              "a": "나스닥은 엔비디아를 포함한 대형 기술주 비중이 높은데, 이들 기업에 중국은 포기하기 어려운 거대 시장이기 때문이다. 수출 규제로 인한 즉각적인 매출 타격 우려와 미래 성장성 훼손 가능성이 반영되면서 기술주 전반에 대한 투매 심리가 확산된 결과이다."
+              "q": "근원 PCE 물가지수가 3년 만에 최고치를 기록한 것이 왜 시장에 더 큰 충격을 주는가?",
+              "a": "변동성이 큰 에너지와 식료품을 제외한 근원 물가는 물가의 기조적인 흐름을 보여주는데 이 수치가 높다는 것은 인플레이션이 고착화되고 있음을 의미하기 때문이다. 연준이 금리 결정 시 가장 신뢰하는 지표인 만큼 향후 긴축 강도가 예상보다 길어질 가능성이 커졌다."
             },
             {
-              "q": "필라델피아 반도체 지수가 4.5%나 폭락한 것은 과도한 반응이 아닌가?",
-              "a": "반도체 산업은 설계, 제조, 장비가 얽힌 복잡한 밸류체인을 가지고 있어 특정 규제가 공급망 전체의 효율성을 떨어뜨린다. 특히 규제 대상이 고성능 AI 반도체에 집중되면서 차세대 먹거리 산업의 수익성 악화가 예견되자 시장이 선제적으로 강력한 하락 신호를 보낸 것이다."
+              "q": "미국 증시 하락에도 불구하고 코스피가 5300선을 회복하며 강세를 보인 역설적 배경은 무엇인가?",
+              "a": "미국 물가 쇼크가 이미 선반영되었다는 인식 속에 14일 만에 돌아온 외국인 투자자들이 저가 매수에 나섰기 때문이다. 특히 국내 특정 업종의 실적 개선 기대감이 미국발 거시경제 악재를 일시적으로 상쇄하며 지수를 견인한 결과로 풀이된다."
             },
             {
-              "q": "수출 규제 조치가 장기적으로 글로벌 반도체 기업들의 실적에 어떤 경로로 영향을 미치는가?",
-              "a": "단기적으로는 중국향 매출 감소가 불가피하며, 장기적으로는 규제를 피하기 위한 생산 시설 이전 및 공급망 다변화 비용이 발생한다. 또한 중국의 반도체 자급률 제고 노력을 자극하여 향후 범용 반도체 시장에서 강력한 경쟁자를 마주하게 되는 부메랑 효과를 낳을 수 있다."
+              "q": "PCE 물가 상승이 향후 미국 국채 금리와 달러 가치에 어떤 연쇄 반응을 일으키는가?",
+              "a": "물가 상승은 연준의 고금리 유지 명분을 강화시켜 미 국채 금리의 추가 상승을 유도하고 이는 달러화 강세로 이어진다. 결과적으로 신흥국 시장에서의 자금 유출 압력을 높이고 글로벌 자산 시장의 위험 회피 심리를 자극하는 경로를 밟게 된다."
+            }
+          ]
+        },
+        "미국 반도체 수출규제": {
+          "headline": "美 반도체 수출 규제에 나스닥 랠리 중단",
+          "facts": [
+            "미국 정부의 반도체 수출 규제 강화 조치 여파로 뉴욕증시 나스닥 지수가 1.1% 하락하며 나흘간의 상승 랠리를 마감했다.",
+            "필라델피아 반도체 지수는 수출 규제 우려와 엔비디아의 신용등급 강등 소식이 겹치며 4.5% 폭락했다.",
+            "미국 반도체 통제법의 영향으로 엔비디아 등 주요 설계 기업들의 대중국 매출 타격이 불가피해졌다는 분석이 지배적이다.",
+            "수출 규제 발표 직후 엔비디아의 신용등급이 강등되면서 기술주 전반에 대한 투자 심리가 급격히 냉각됐다.",
+            "반도체주 하락은 나스닥 지수뿐만 아니라 S&P 500 등 주요 지수의 동반 하락을 이끌며 시장 전반의 조정 장세를 유발했다."
+          ],
+          "watch": [
+            "중국의 보복성 희토류 수출 통제 가능성",
+            "반도체 기업들의 4분기 가이던스 하향 조정 여부",
+            "미국 내 반도체 보조금 지급 속도와 규제 완화 협상"
+          ],
+          "qna": [
+            {
+              "q": "미국의 반도체 수출 규제가 엔비디아의 신용등급 강등으로 직결된 메커니즘은 무엇인가?",
+              "a": "중국은 엔비디아 전체 매출의 상당 부분을 차지하는 핵심 시장인데 수출 규제로 인해 이 매출원이 차단될 위기에 처했기 때문이다. 신용평가사들은 이를 단순한 실적 감소가 아닌 장기적인 현금 흐름 악화와 사업 모델의 불확실성 증대로 판단해 등급을 하향 조정한 것이다."
+            },
+            {
+              "q": "필라델피아 반도체 지수가 나스닥 지수보다 4배 가까이 더 크게 폭락한 이유는 무엇인가?",
+              "a": "나스닥은 다양한 기술주를 포함하지만 필라델피아 반도체 지수는 이번 규제의 직접 타격권에 있는 반도체 설계 및 장비 기업들로만 구성되어 있기 때문이다. 규제 리스크가 반도체 밸류체인 전체에 집중되면서 업종 특유의 변동성이 극대화된 결과이다."
+            },
+            {
+              "q": "수출 규제 강화가 미국 내 반도체 기업들의 재고 수준과 가격 정책에 어떤 변화를 가져오는가?",
+              "a": "중국향 수출길이 막힌 고사양 칩들이 재고로 쌓이면서 단기적인 가격 하락 압력이 발생할 수 있다. 기업들은 이를 타개하기 위해 비규제 지역으로의 판로 개척에 나서거나 감산을 통해 공급량을 조절하는 등 수익성 방어를 위한 고육책을 강구하게 된다."
             }
           ]
         },
         "엔비디아 신용등급 강등": {
-          "headline": "엔비디아 신용등급 강등…젠슨 황 유고 대비 체제 가동",
+          "headline": "엔비디아 신용등급 강등과 젠슨 황의 비상 체제",
           "facts": [
-            "미국의 반도체 수출 규제 여파로 엔비디아의 신용등급이 강등되면서 뉴욕증시에서 필라델피아 반도체 지수가 4.5% 폭락했다.",
-            "젠슨 황 엔비디아 CEO는 신용등급 강등과 시장 불확실성에 대응하기 위해 자신의 유고 상황까지 가정한 임시 경영 체제 구성을 발표했다.",
-            "신용평가사들은 미 반도체통제법에 따른 매출 감소 위험과 재무 건전성 악화 가능성을 근거로 엔비디아의 등급을 하향 조정했다.",
-            "엔비디아의 등급 강등 소식에 나스닥 지수는 1.08% 하락했으며, 기술주 중심의 동반 약세 현상이 뚜렷하게 나타났다.",
-            "시장에서는 이번 등급 강등이 엔비디아의 자금 조달 비용 상승과 향후 R&D 투자 위축으로 이어질 수 있다는 우려가 제기되고 있다."
+            "미국 반도체 통제법 시행에 따른 대중국 수출 차단 우려로 엔비디아의 신용등급이 전격 강등됐다.",
+            "젠슨 황 CEO는 신용등급 하락과 경영 불확실성에 대비해 자신의 유고 시를 가정한 임시 경영 체제 구성을 발표했다.",
+            "신용등급 강등 소식에 엔비디아 주가는 급락했으며 이는 필라델피아 반도체 지수의 4.5% 폭락을 주도했다.",
+            "이번 등급 강등이 AI 반도체 시장의 독점적 지위에도 불구하고 지정학적 리스크가 재무 건전성을 위협하고 있음을 보여준다.",
+            "뉴욕증시는 반도체 수출 규제와 엔비디아의 악재가 겹치며 닷새 만에 하락 전환하며 조정 국면에 진입했다."
           ],
           "watch": [
-            "엔비디아 임시 경영 체제의 구체적인 인적 구성",
-            "추가적인 글로벌 신용평가사의 등급 조정 발표",
-            "엔비디아의 차분기 매출 가이던스 수정 여부"
+            "엔비디아의 임시 경영 체제 세부 명단과 운영 계획",
+            "타 신용평가사들의 추가 등급 하향 조정 여부",
+            "AI 칩 임대 모델 전환을 통한 매출 회복 속도"
           ],
           "qna": [
             {
-              "q": "젠슨 황 CEO가 '유고 대비 체제'를 언급한 배경과 시장의 반응은 어떠한가?",
-              "a": "신용등급 강등이라는 위기 상황에서 강력한 1인 지배 구조가 가질 수 있는 리스크를 선제적으로 관리하겠다는 의지를 보인 것이다. 시장은 이를 경영 안정성을 확보하려는 조치로 평가하면서도, 동시에 엔비디아가 직면한 대외적 압박이 그만큼 심각하다는 방증으로 받아들이고 있다."
+              "q": "젠슨 황 CEO가 이 시점에 '유고 대비 임시 체제'를 언급한 의도는 무엇인가?",
+              "a": "신용등급 강등과 수출 규제라는 창사 이래 최대 위기 상황에서 1인 지배 구조에 따른 키맨 리스크를 최소화해 투자자들을 안심시키려는 전략이다. 경영 공백 가능성을 선제적으로 차단함으로써 조직의 안정성을 증명하고 대외 신인도 하락을 방어하려는 목적이 크다."
             },
             {
-              "q": "신용등급 강등이 엔비디아의 AI 반도체 시장 지배력에 실질적인 타격을 줄 수 있는가?",
-              "a": "신용등급 하락은 채권 발행 금리를 높여 대규모 투자가 필요한 AI 칩 개발 비용을 상승시킨다. 기술적 우위는 여전하더라도 자본 조달 비용의 차이가 경쟁사와의 격차를 좁히는 빌미가 될 수 있으며, 이는 장기적인 시장 점유율 방어에 부담으로 작용할 수 있다."
+              "q": "신용등급 강등이 엔비디아의 실제 R&D 투자 및 사업 확장 능력에 미치는 구체적 제약은 무엇인가?",
+              "a": "신용등급이 낮아지면 회사채 발행 금리가 상승해 자금 조달 비용이 직접적으로 증가하게 된다. 이는 차세대 AI 칩 개발을 위한 막대한 연구개발비 조달이나 전략적 M&A를 위한 자금 동원력을 약화시켜 기술 격차 유지에 차질을 줄 수 있다."
             },
             {
-              "q": "미 반도체통제법과 신용등급 강등 사이에는 어떤 상관관계가 존재하는가?",
-              "a": "통제법으로 인해 엔비디아 전체 매출의 상당 부분을 차지하는 중국 시장으로의 수출이 막히면서 현금 흐름 창출 능력이 저하됐기 때문이다. 신용평가사들은 정책적 리스크가 기업의 펀더멘털을 훼손할 수 있는 실질적 위협으로 변했다고 판단하여 등급 하향을 결정한 것이다."
-            }
-          ]
-        },
-        "연준 금리 인상": {
-          "headline": "연준 1월 마지막 금리 인상 전망…시장 85% 확률 반영",
-          "facts": [
-            "한화증권은 연준이 내년 1월 마지막 금리 인상을 단행한 후 금리 동결 기조로 전환할 것이며, 이후 삼성전자와 하이닉스가 주도주로 복귀할 것으로 전망했다.",
-            "연준 점도표 분석 결과 2회 추가 인상 가능성이 제기된 가운데, 시장은 1월 인상 확률을 85%로 반영하며 월가 내에서도 의견이 엇갈리고 있다.",
-            "MUFG는 현재 연준의 금리 수준이 중립적 수준보다 더 긴축적이며, 이것이 향후 경제 성장에 강력한 역풍으로 작용할 것이라고 경고했다.",
-            "연준 위원들의 연설 1만 건을 분석한 결과, 경기 상황에 따라 연설문의 난이도와 어조가 전략적으로 변화한다는 연구 결과가 발표됐다.",
-            "뉴욕 증시는 연준이 선호하는 물가지표인 PCE 발표를 앞두고 관망세가 짙어지며 주가 선물이 소폭 상승하는 등 신중한 움직임을 보였다."
-          ],
-          "watch": [
-            "1월 FOMC 회의에서의 최종 금리 결정 수치",
-            "연준 선호 물가지표(PCE)의 전년 대비 상승폭",
-            "삼성전자·SK하이닉스의 외국인 순매수 전환 여부"
-          ],
-          "qna": [
-            {
-              "q": "시장이 1월을 마지막 금리 인상 시점으로 점찍는 근거는 무엇인가?",
-              "a": "인플레이션 둔화 신호가 포착되는 가운데 고금리 지속에 따른 경기 침체 우려가 커지고 있기 때문이다. 연준이 물가 안정과 경기 부양 사이에서 균형을 잡아야 하는 시점에 도달했다는 판단이 85%라는 높은 확률로 나타나고 있다."
-            },
-            {
-              "q": "MUFG가 언급한 '중립 금리보다 더 긴축적인 수준'이 경제에 미치는 구체적 위험은 무엇인가?",
-              "a": "중립 금리는 경제를 가열시키지도 위축시키지도 않는 수준인데, 이를 상회하는 긴축은 기업의 설비 투자와 가계의 소비를 강제로 억제하게 된다. 이는 실업률 상승과 기업 부도율 증가로 이어져 단순한 경기 둔화를 넘어선 경착륙(Hard Landing)의 위험을 높인다."
-            },
-            {
-              "q": "금리 인상 종료 전망이 왜 반도체 대형주의 주도주 복귀 신호로 해석되는가?",
-              "a": "금리 인상 사이클이 종료되면 할인율 하락으로 인해 기술주와 성장주의 밸류에이션 매력이 높아지기 때문이다. 특히 반도체 업종은 경기 선행 지표 성격이 강해 금리 불확실성이 해소되는 시점에 가장 먼저 유동성이 유입되는 경향이 있어 삼성전자와 하이닉스에 수혜가 집중될 수 있다."
+              "q": "엔비디아의 위기가 국내 반도체 기업들에게는 기회인가 위기인가?",
+              "a": "엔비디아에 HBM(고대역폭메모리)을 공급하는 국내 기업들에게는 수요 감소라는 직접적인 위기 요인으로 작용한다. 다만 엔비디아의 독점 체제가 흔들리면서 대체 칩을 개발하려는 글로벌 빅테크들과의 새로운 협력 기회가 열릴 수 있다는 점에서 양면성을 띤다."
             }
           ]
         }
       },
       "news": {
-        "美 반도체 수출규제": [
+        "미국 PCE 물가상승": [
           {
-            "title": "뉴욕증시, 나흘 랠리 마감‥美 반도체 수출규제에 나스닥 1.1%↓ - MBC 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yMWZ6Y2hwR3hNNWw3ZnVCUGYxVkFSNnNXbHJwdFBrcVM4dE9laEoyM1dSR0FkT0hDSl9qOFVlRmhJd3UtTnZZSkVHOGNpWTRuTEQwcDllSE5oSWxFMlRXVk9WZHRHNVhaeTNqV1podmRSY2ZIZnRQbFkzONIBe0FVX3lxTE12cDNidjlRelJRMzRCZGNLZ0lwaFlhcTFEQndrUEd2Z0o4SnRYUXBSUmo2eGFZeEZpSEI4VHI5ZmZhUnB5OURfNmlmbE5ReFFyRDU2MjVzZ0FKaEM1LUp4M29INVFfTk5RSFZxY3VXckVLTWlfeTNEeElsRQ?oc=5",
-            "source": "MBC 뉴스",
-            "published": "12-23 07:42",
-            "snippet": "뉴욕증시, 나흘 랠리 마감‥美 반도체 수출규제에 나스닥 1.1%↓ MBC 뉴스"
+            "title": "'14일 만의 외국인 귀환' 코스피, 미국 PCE 발표 주목 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lSS1HTzJHUnFjdjZxSjl4Y205NkRWbmwtRm92Ym1PRlVuSXJaeENYX2s3Q2NuS3U1TTFKWnVTOUUtUGRocWFhVWF1dUx2cmxkZTk1Q0ZDQlhjXzByR0hfTUVNUlV2WmU10gFuQVVfeXFMTUNWa0ZGYkp2d3dnc0ZrcVZGMGZ0aFhmM1VPRjJDZFNuUDJpZDQ3cVdSVWo3MXRHb05EcXRmTTFTa0FZOGxlbVJTLVpBZWo2S1VveEMzX1FpQ2RMYjdDeTltRXZEclpoOVhKck5ZaGc?oc=5",
+            "source": "머니투데이",
+            "published": "12-23 17:00",
+            "snippet": "'14일 만의 외국인 귀환' 코스피, 미국 PCE 발표 주목 머니투데이 외국인 순매수 전환에 코스피 5223 반등, 원전·희토류 상승 네이버페이 머니스토리 미래기금 투자 개시, 외인·기관 '사자'…코스피 0.97%↑(종합) 연합뉴스 미래대응기금 투입에 반도체 악재도 버텨내 매일경제 마켓 [1223마감체크] 美 반도체주 급락에도 반발 매수세 유입되며 상승... 5220선 회복 인포스탁데일리"
           },
+          {
+            "title": "美 11월 PCE 물가 3.8%…예상치 웃돌며 연준 금리 인상 압박 가중 - 글로벌이코노믹",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU0JpcTYyall4Snh0ZUJ2ZlM0TDQ1MDYwT0VMbEN3X3VyNkw2ZHVHWG80emlVdWxHTFN4TWdpXzZwc1l3UW8wQTFvYUtYX1lRb0Rfc1BGaUhUalF5bk1aWlFCUnNyQVRsZ0Yzc2Uwc2lSQzQ5cHA5QkRSZDRZLXVfNWln?oc=5",
+            "source": "글로벌이코노믹",
+            "published": "12-23 22:52",
+            "snippet": "美 11월 PCE 물가 3.8%…예상치 웃돌며 연준 금리 인상 압박 가중 글로벌이코노믹"
+          },
+          {
+            "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복 - 뉴스토마토",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5",
+            "source": "뉴스토마토",
+            "published": "12-23 09:52",
+            "snippet": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복 뉴스토마토"
+          },
+          {
+            "title": "뉴욕증시 프리뷰, 美 PCE 물가 앞두고 선물 소폭 상승…반도체주 혼조·희토류주 급등 - 뉴스핌",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VaGplb2ZNSmc3ckJ1MUQyZnREanJUUEZhejRBNlE4blRJQ0RxbDNqZURYQ2prVTZHU3cwcUkxQ1pJeGNJNGJQdEdOSlctMFNHb0NFbjkxc3YwRFF1?oc=5",
+            "source": "뉴스핌",
+            "published": "12-23 22:10",
+            "snippet": "뉴욕증시 프리뷰, 美 PCE 물가 앞두고 선물 소폭 상승…반도체주 혼조·희토류주 급등 뉴스핌"
+          },
+          {
+            "title": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고(종합) - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQ3hWZzdVOWpiVnVjMlcwLXNZbVoxQmtjdHozTXRSV2c5YVh0Q1BnbmdWUmJTOEdnODBjbDcwRjdPYWxqUktKc2cxdkMxd2h1emUtQktWbDVmemPSAWBBVV95cUxPeFBJY0pnRTZsMXRma1ZESlNpMTFXcnRydzRkeGJxb3laUEp0aDQ3NkhJUkd1bjUxU1RybU0xalBZS3oxLThuQlBNbXlDUTlhOW1paWlWM0VxTjlkblNaSHg?oc=5",
+            "source": "연합뉴스",
+            "published": "12-23 23:52",
+            "snippet": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고(종합) 연합뉴스"
+          },
+          {
+            "title": "연준 단골 잣대 근원 PCE 3.4%…3년 만에 가장 뜨겁다 - OBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41Q0cyODR0TVFBUWhQanNDUXEtSU5icGo1WUJKeFdOQm1vOXBEaF8zaUJrSjlvZUhzYzM4N3QyUHIxUGoxQjBXNy15UGZWcUtFWmRncFU0T0ZXdTNHbEQ3YmpYWDkzTTV6QUE?oc=5",
+            "source": "OBC 뉴스",
+            "published": "12-23 23:48",
+            "snippet": "연준 단골 잣대 근원 PCE 3.4%…3년 만에 가장 뜨겁다 OBC 뉴스"
+          }
+        ],
+        "미국 반도체 수출규제": [
           {
             "title": "[3분증시] 뉴욕증시 美반도체 수출규제에 일제히 하락 - 연합뉴스TV",
             "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xdDN5UzNDdzV6MjEzcUFYdFExUlFwd29OUE84dmVJSWF4WGZHcnNLR2xPNWF4Y2pnOVN6S1E2Y2NWZkhEWmJQcDBqZkE1WU9CaV8xYUFUSU1Dd1lKVzRCdjlYLUZPajQ?oc=5",
@@ -48728,18 +48765,25 @@
             "snippet": "[3분증시] 뉴욕증시 美반도체 수출규제에 일제히 하락 연합뉴스TV"
           },
           {
-            "title": "미 반도체 수출규제에 뉴욕증시 하락…나흘 상승세 마감 - 전남일보|진일보",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCS1ZrSk5obU1fcEI5Znd4ZE53MzFNVFM4cDRiU1U0TWY0ejE4VWxjcS01TlVlSXdNUUE5QlQ2STN5N3YzVmFwZ0xQTURwenBVU0pieEw2THNHUjdQNzFaV2pJMlBrd2ZhbjZPdnhIbw?oc=5",
-            "source": "전남일보|진일보",
-            "published": "12-23 08:08",
-            "snippet": "미 반도체 수출규제에 뉴욕증시 하락…나흘 상승세 마감 전남일보|진일보"
-          },
-          {
             "title": "뉴욕증시, 나흘 랠리 마감…美반도체 수출규제에 나스닥 1.1%↓ - 연합뉴스",
             "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJbG9wNmYtUzliTHVmTHRKWm5FUkJraFRnMTFXTVpmOUp1VkVtVDA0N0E2ekhmSUhicmNyQ0FheG9hUDg3a20zRzJDZGUteUhCU2MwdDZlUW1oTk3SAWBBVV95cUxOelVEbUdOX3RMVFc0VkpSZXZWeXFfdWMtbE8xM3V0SWdJYXp1Ykc0NlluWWt5NHJDN3FQOU9EVzNSTzVXVjJidGdQcENWcC03TUZlenMzUUgyU2lycTNVbmI?oc=5",
             "source": "연합뉴스",
             "published": "12-23 06:35",
             "snippet": "뉴욕증시, 나흘 랠리 마감…美반도체 수출규제에 나스닥 1.1%↓ 연합뉴스"
+          },
+          {
+            "title": "뉴욕증시, 나흘 랠리 마감‥美 반도체 수출규제에 나스닥 1.1%↓ - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yMWZ6Y2hwR3hNNWw3ZnVCUGYxVkFSNnNXbHJwdFBrcVM4dE9laEoyM1dSR0FkT0hDSl9qOFVlRmhJd3UtTnZZSkVHOGNpWTRuTEQwcDllSE5oSWxFMlRXVk9WZHRHNVhaeTNqV1podmRSY2ZIZnRQbFkzONIBe0FVX3lxTE12cDNidjlRelJRMzRCZGNLZ0lwaFlhcTFEQndrUEd2Z0o4SnRYUXBSUmo2eGFZeEZpSEI4VHI5ZmZhUnB5OURfNmlmbE5ReFFyRDU2MjVzZ0FKaEM1LUp4M29INVFfTk5RSFZxY3VXckVLTWlfeTNEeElsRQ?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-23 07:42",
+            "snippet": "뉴욕증시, 나흘 랠리 마감‥美 반도체 수출규제에 나스닥 1.1%↓ MBC 뉴스"
+          },
+          {
+            "title": "미 반도체 수출규제에 뉴욕증시 하락…나흘 상승세 마감 - 전남일보|진일보",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCS1ZrSk5obU1fcEI5Znd4ZE53MzFNVFM4cDRiU1U0TWY0ejE4VWxjcS01TlVlSXdNUUE5QlQ2STN5N3YzVmFwZ0xQTURwenBVU0pieEw2THNHUjdQNzFaV2pJMlBrd2ZhbjZPdnhIbw?oc=5",
+            "source": "전남일보|진일보",
+            "published": "12-23 08:08",
+            "snippet": "미 반도체 수출규제에 뉴욕증시 하락…나흘 상승세 마감 전남일보|진일보"
           },
           {
             "title": "뉴욕증시, 美반도체 수출규제-엔비디아 신용등급 강등에 하락 - 동아일보",
@@ -48762,7 +48806,7 @@
             "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnFkaTE2QXlveE1zV21RbG84ZlNNWDRLRkNmSGMyRkVHdG5YN3Z2aktBSTJsdXhxaWJjc2dIQW94bW1vWnQxTlRIQTFJd1NfcGhVVzdBWlhrSW5FeDl5QzhITG9rM3I4c2F3VmNlcnVFR0t4MTI0RE1oQmZ5TUQ0RTdn?oc=5",
             "source": "한겨레",
             "published": "12-23 17:56",
-            "snippet": "엔비디아 신용등급 강등에…젠슨 황 “내 유고 대비 임시체제 구성” 한겨레 S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"(종합) 연합뉴스 엔비디아 신용등급 강등… AI 투자 생태계에도 불똥 튀나 IT조선 신용등급 강등 엔비디아…'반도체 임대'로 위기 돌파 파이낸셜뉴스 내년 공적채권 발행증가와 엔비디아 신용등급 강등 등 이시각 주요뉴스 연합인포맥스"
+            "snippet": "엔비디아 신용등급 강등에…젠슨 황 “내 유고 대비 임시체제 구성” 한겨레 S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"(종합) 연합뉴스 고점 대비 43% 하락…\"매수 기회\" 분석에 개장전↑ 마켓인 젠슨 황 스캔들에 엔비디아 신용등급 강등… 美 반도체 규제에 中·유럽까지 동시 반발 조선일보 글로벌 시가총액 1위 기업이 -50% 엔비디아가 과연 망할까요? 연합인포맥스"
           },
           {
             "title": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락 - 조선일보",
@@ -48772,11 +48816,11 @@
             "snippet": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락 조선일보"
           },
           {
-            "title": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑] - 한국경제",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdE84ZEJXbUxrVzR3V2x1US1UWS1CaktQc2VxWHNZcHFDY3pZZFFBSnZ5ZlFIZjdfN0NWS2R1MzVaU0QzZmNtQmI2MGpsaG16elZqdGpfOV9NQQ?oc=5",
-            "source": "한국경제",
+            "title": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑] - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XTE44VXRiVmt0ZTliaVZ0UHVTVVMwb1RydWg2UEZacWNZal9mX3Jxb0hBSU5YOW5hTzdOclROVHQ1V3FKeWhwR0FWYWJocElVbWx2cFBvLXY5OGNVMW0wOXhZSVN1bWtx?oc=5",
+            "source": "TradingView",
             "published": "12-23 07:37",
-            "snippet": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑] 한국경제"
+            "snippet": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑] TradingView"
           },
           {
             "title": "뉴욕증시, 美반도체 수출규제-엔비디아 신용등급 강등에 하락 - 동아일보",
@@ -48799,270 +48843,300 @@
             "published": "12-23 06:54",
             "snippet": "[속보]엔비디아 신용등급 강등, 뉴욕증시 일제 하락…필리 4.5%↓ 문화일보"
           }
-        ],
-        "연준 금리 인상": [
-          {
-            "title": "한화證 “연준 1월 마지막 금리 인상…삼전·하닉 주도주 복귀” - 뉴시안",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GejU3UXl4amh5TXNHRmFnUHZwZEVoT0QwTFc1T3JUODFQYjRyOWdmaTdWYkg2U1pJbl9xOFlLZlhUNEdYT0FQMUJMVXM2SW5aVXhxN0hZWkYxZ3psUTB5cEFXTUEwOGlyREs2Uw?oc=5",
-            "source": "뉴시안",
-            "published": "12-23 08:58",
-            "snippet": "한화證 “연준 1월 마지막 금리 인상…삼전·하닉 주도주 복귀” 뉴시안"
-          },
-          {
-            "title": "[금리·물가 예측] ‘2회 더 올린다’ 점도표에 연준 1월 인상 85%…월가는 갈렸다 - 코인리더스",
-            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPTFl6ampjUnM5LVZDaTJ1cS1yOWF5dzZYVV9OT3QxMmVqb0pkVFdQaVNBeE5oRUhuSDA1Smktcm95ZWlTd3lVM3hR?oc=5",
-            "source": "코인리더스",
-            "published": "12-23 19:04",
-            "snippet": "[금리·물가 예측] ‘2회 더 올린다’ 점도표에 연준 1월 인상 85%…월가는 갈렸다 코인리더스"
-          },
-          {
-            "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\" - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5",
-            "source": "연합뉴스",
-            "published": "12-23 11:00",
-            "snippet": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\" 연합뉴스 한은 “서울 아파트값, 2028년 하반기 10% 이상 하락” 동아일보 한은 “금리 인상, 시차 두고 주택 가격 하락 효과” KBS 뉴스 '사장님이 (빚 갚느라) 미쳤어요'…눈물의 점포정리 한국경제 가계대출 다시 늘고 기업 연체율 상승‥한은 \"금융안정 유의해야\" MBC 뉴스"
-          },
-          {
-            "title": "연준 연설 1만건 분석해보니…경기 따라 '말 난이도' 바뀐다 - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxV3hkaXFUcms3c0ctMVZiUFEtVXFWVHllaGpLYTBLNWRxTXk0Y1pQZzhxLWo5YmpfVFFOSE9XRHB0eGNCSXhKTUdLX3RUOTN5UUgteC1Xd2tzbEVJOWRNVmFpOHBjOU5FZWVyNzliQlk?oc=5",
-            "source": "연합인포맥스",
-            "published": "12-23 15:12",
-            "snippet": "연준 연설 1만건 분석해보니…경기 따라 '말 난이도' 바뀐다 연합인포맥스"
-          },
-          {
-            "title": "MUFG \"연준, 중립적 수준보다 더 긴축적…경제에 역풍\" - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42b0JZXzJvME5NdW1QM3Zhd09BeC1LMjFuS3JJQUdFd2UwSkpzZVZnMVJqVTFTSndvZWJnYnJEODBnejd2b3ZzMTloanVtUWhjUVVWdHdLTnAzS29nVHpkcnZBRjNQV3dSa2otcVMzUFrSAXRBVV95cUxPdW5fRU9xYXA4Mmk5S21lZ2JnWTZXYWgwREZ3UFoxSWFJbmdSNkFEUDJMWXpVdzhwamxOZzlUX212ZHV3Z3JGUFBXN210b0ZFU1dfNExkaXhwNU13V3JjenY2NHlnNmN2WWpUREF2bE5iUTBaMQ?oc=5",
-            "source": "연합인포맥스",
-            "published": "12-23 09:38",
-            "snippet": "MUFG \"연준, 중립적 수준보다 더 긴축적…경제에 역풍\" 연합인포맥스"
-          },
-          {
-            "title": "뉴욕｜연준 선호 물가지표 앞두고 美 주가선물 소폭 상승 - OBC 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zNTVfREZaWF8wN3RuTV9ZbHdTM0tndnBuVmVFRk5EZFpBMmJwLXY4QmZPTU1MTU9aOWx6ZmJYQmJRdEkxQzJrMTVOYjJkbFNycnZfMWVyZ294aHo2aHh0MEJ1ZmpjV3JoS1E?oc=5",
-            "source": "OBC 뉴스",
-            "published": "12-23 14:02",
-            "snippet": "뉴욕｜연준 선호 물가지표 앞두고 美 주가선물 소폭 상승 OBC 뉴스"
-          }
         ]
       },
       "queries": {
-        "美 반도체 수출규제": [],
+        "미국 PCE 물가상승": [
+          "미국 pce",
+          "미국 pce 물가지수",
+          "미국 pce 발표일",
+          "미국 pce 발표",
+          "미국 pce 발표 일정",
+          "미국 pce 지수",
+          "미국 pce 발표 한국시간",
+          "미국 pce 발표 시간"
+        ],
+        "미국 반도체 수출규제": [
+          "미국 반도체 etf",
+          "미국 반도체 주식",
+          "미국 반도체",
+          "미국 반도체 etf 추천",
+          "미국 반도체 회사 순위",
+          "미국 반도체 회사",
+          "미국 반도체 주식 전망",
+          "미국 반도체 주식 추천"
+        ],
         "엔비디아 신용등급 강등": [
           "엔비디아 신용등급",
           "엔비디아 신용등급 하락",
           "엔비디아 신용등급 하향"
-        ],
-        "연준 금리 인상": [
-          "연준 금리 인상 가능성",
-          "연준 금리 인상 확률",
-          "연준 금리 인상 발표",
-          "연준 금리 인상 전망",
-          "연준 금리 인상 시기",
-          "연준 금리 인상 이유",
-          "연준 금리 인상 영향",
-          "연준 금리 인상 발표일"
         ]
       }
     },
     "keywords": [
-      "공기업 보안 비상",
-      "서울 아파트값 하락",
+      "서울 집값 전망",
+      "보안 해킹 유출",
       "바이오 의약품 개발",
-      "美 반도체 수출규제",
-      "엔비디아 신용등급 강등",
-      "연준 금리 인상"
+      "미국 PCE 물가상승",
+      "미국 반도체 수출규제",
+      "엔비디아 신용등급 강등"
     ],
     "results": {
-      "공기업 보안 비상": {
-        "headline": "한전·수자원공사 조달망 뚫렸다…공공기관 보안 비상",
+      "서울 집값 전망": {
+        "headline": "서울 집값 상저하고 속 0.5% 상승 전망",
         "facts": [
-          "한국전력에 이어 한국수자원공사의 공공기관 조달망 보안 체계가 해킹 위협에 노출되며 국가 기간시설 관리의 허점이 드러났다.",
-          "2차 공공기관 이전 확정에 따라 재정, 의료, 문화 분야의 대규모 데이터 이동이 예정되어 있어 보안관제 시스템의 전면 재정비가 시급한 상황이다.",
-          "한화오션은 삼성중공업 출신 직원의 기술 유출 의혹으로 중수청의 압수수색을 받았으며, 이는 국내 조선업계의 핵심 기술 보호망에 경고등을 켰다.",
-          "AI 기술 경쟁이 가속화되면서 전방위적인 해킹 시도가 급증하자 국내 IT 업계와 미국 금융권 모두 사이버 보안 위협에 대응하기 위해 비상 체제에 돌입했다.",
-          "글로벌 보안 시장에서는 팰로앨토와 센티넬원 등 보안 전문 기업들이 각기 다른 주력 기술을 바탕으로 주가 폭풍 랠리를 기록하며 시장의 주목을 받고 있다."
+          "주택산업연구원은 내년 서울 주택 매매가격이 0.5% 상승할 것으로 전망하며 지방의 0.6% 하락세와 대비되는 양극화 현상을 예고했다.",
+          "서울 아파트 시장은 상반기에 0.5% 하락하며 조정을 거친 뒤 하반기에 회복하는 상저하고 흐름을 보일 것으로 분석됐다.",
+          "금리가 0.75%p 인상될 경우 서울 아파트값은 2년 뒤 11.3%까지 하락할 수 있다는 시뮬레이션 결과가 도출되며 금리 민감도가 확인됐다.",
+          "내년 서울 전세가격은 3.7% 상승할 것으로 예측되어 매매 수요가 전세로 몰리는 전월세난 심화 우려가 제기됐다.",
+          "전국 주택 매매가격은 서울의 나홀로 상승 전망에도 불구하고 지방의 하락폭이 커 전체적으로 0.6% 하락할 것으로 집계됐다."
         ],
         "watch": [
-          "2차 공공기관 이전 관련 데이터 이관 보안 지침",
-          "중수청의 한화오션 기술 유출 수사 결과 발표",
-          "미국 보안주 실적 발표 및 국내 보안 기업 영향"
+          "기준금리 추가 인상 여부와 대출 규제 강도",
+          "서울 아파트 입주 물량 및 전세가율 변동",
+          "정부의 수도권 주택 공급 대책 이행 속도"
         ],
         "qna": [
           {
-            "q": "한전과 수자원공사의 조달망 보안 사고가 국가 경제에 미치는 파급 효과는 무엇인가?",
-            "a": "공공기관 조달망은 국가 기간산업에 필요한 자재와 서비스가 오가는 핵심 통로로, 보안 사고 발생 시 전력과 용수 공급 등 필수 인프라 운영에 차질을 빚을 수 있다. 이는 단순한 정보 유출을 넘어 국가 물류 및 생산 시스템 전반의 마비를 초래할 수 있는 중대한 리스크로 작용한다."
+            "q": "서울 집값이 상반기 하락 후 하반기 반등하는 상저하고 양상을 띠는 이유는 무엇인가?",
+            "a": "상반기에는 고금리 기조 유지와 대출 규제로 인해 매수 심리가 위축되며 일시적인 가격 조정이 발생하기 때문이다. 하반기에는 금리 인하 기대감 확산과 공급 부족 우려가 맞물리며 실수요자들이 매수에 나서 가격을 밀어 올리는 구조이다."
           },
           {
-            "q": "공공기관 2차 이전 과정에서 보안관제가 핵심 쟁점으로 떠오른 이유는 무엇인가?",
-            "a": "재정, 의료 등 민감한 공공 데이터를 대규모로 이전하는 과정에서 데이터 탈취나 변조의 위험이 극대화되기 때문이다. 물리적 이동뿐만 아니라 디지털 데이터의 대이동이 수반되므로, 이전 대상 기관들의 보안 시스템 통합과 실시간 관제 역량이 이전 성공의 성패를 가를 것으로 보인다."
+            "q": "금리 0.75%p 인상이 어떻게 2년 뒤 11.3%라는 대폭적인 가격 하락을 유도하는가?",
+            "a": "금리 인상은 가계의 이자 부담을 직접적으로 높여 주택 구매력을 저하시키고 투자 수요를 급격히 위축시키기 때문이다. 특히 자산 가치 대비 부채 비율이 높은 서울 아파트의 경우 금리 변동이 시차를 두고 매물 출회와 가격 하락으로 이어지는 하방 압력이 강력하게 작용한다."
           },
           {
-            "q": "AI 기술 발전이 보안 위협의 양상을 어떻게 변화시키고 있는가?",
-            "a": "AI를 활용한 해킹은 공격의 속도와 정교함을 비약적으로 높여 기존의 방어 체계를 무력화하는 특성을 보인다. 이에 대응하기 위해 보안 업계에서도 AI 기반의 실시간 탐지 기술을 도입하고 있으며, 이는 보안 산업의 패러다임을 단순 방어에서 선제적 대응으로 전환시키는 계기가 되고 있다."
+            "q": "매매가 상승폭보다 전세가 상승폭이 월등히 높게 나타나는 현상의 파급 효과는 무엇인가?",
+            "a": "매매 시장의 불확실성으로 인해 거주 수요가 전세로 쏠리면서 전세가가 매매가를 밀어 올리는 지지선 역할을 하게 된다. 이는 무주택 서민의 주거비 부담을 가중시키는 동시에 전세가율 상승으로 인한 갭투자 재개 가능성을 높이는 요인이 된다."
           }
         ]
       },
-      "서울 아파트값 하락": {
-        "headline": "금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 전망",
+      "보안 해킹 유출": {
+        "headline": "국가 기간망 해킹과 AI 칩 대여 전환",
         "facts": [
-          "한국은행 분석 결과 기준금리가 0.75%p 인상될 경우 서울 아파트 가격은 최대 11.3%까지 하락하는 효과가 나타날 것으로 분석됐다.",
-          "생산자물가가 4개월 만에 하락 전환하며 물가 압력이 일부 완화됐으나, 한국은행은 여전히 물가 상승 압력이 잔존하고 있다고 진단했다.",
-          "주택산업연구원은 내년 서울 집값이 0.5% 소폭 상승할 것으로 전망하면서도, 공급 부족에 따른 전월세난 심화 가능성을 경고했다.",
-          "서울역~금천구청역 등 전국 12개 노선의 철도 지하화 사업이 추진되면서 해당 지역 부동산 시장의 장기적인 지형 변화가 예상된다.",
-          "서울보증보험의 부산 이전과 새마을금고의 대구 이전 통보로 인해 해당 기관 종사자들의 반발과 함께 지역 부동산 수요 변화가 감지되고 있다."
+          "한국전력이 해킹당해 비공개 군사자료가 무더기로 유출되었으며 이는 국가 안보를 위협할 수 있는 수준으로 파악됐다.",
+          "SC제일은행 해커가 유출된 주민등록번호를 악용해 고객 계좌 정보를 탈취하고 실제 출금까지 시도한 사례가 발생했다.",
+          "중수청은 한화오션 본사를 대상으로 기술 유출 의혹에 대한 압수수색을 진행하며 핵심 산업 기술 보호에 나섰다.",
+          "엔비디아 젠슨 황 CEO는 중국으로의 기술 유출을 막기 위해 AI 칩을 판매하는 대신 빌려주는 임대 모델 도입 계획을 발표했다.",
+          "미국 증시에서는 보안 위협 증대에 따라 팰로앨토와 센티넬원 등 사이버 보안주들이 폭풍 랠리를 기록하며 시장의 주목을 받았다."
         ],
         "watch": [
-          "한국은행의 차기 기준금리 결정 및 점도표 변화",
-          "철도 지하화 사업의 구체적인 착공 일정 및 예산",
-          "내년 초 서울 지역 전월세 수급 지수 추이"
+          "공공기관 데이터 대이동에 따른 보안 관제 강화",
+          "엔비디아의 AI 칩 임대 수익 모델 전환 성과",
+          "금융권 추가 계좌 탈취 방지를 위한 보안 인증 강화"
         ],
         "qna": [
           {
-            "q": "금리 인상이 서울 아파트값 하락에 직접적인 영향을 미치는 메커니즘은 무엇인가?",
-            "a": "금리 인상은 대출 이자 부담을 높여 매수 심리를 위축시키고, 기존 보유자의 이자 상환 압박을 가중시켜 급매물 출현을 유도한다. 특히 자산 가치 대비 부채 비율이 높은 서울 지역 아파트의 경우 금리 변동에 따른 가격 탄력성이 타 지역보다 높게 나타나는 경향이 있다."
+            "q": "한전 해킹으로 유출된 군사자료가 국가 안보에 구체적으로 어떤 위협을 가하는가?",
+            "a": "전력망은 국가 핵심 기동 시설로 유출된 자료에 전력 공급 계통이나 군사 시설 연계 정보가 포함되었을 경우 전시나 비상 상황에서 적의 타격 목표가 될 수 있다. 이는 단순한 정보 유출을 넘어 국가 에너지 안보 체계 전체의 취약점을 노출시킨 심각한 사안이다."
           },
           {
-            "q": "생산자물가 하락 전환에도 불구하고 부동산 시장에서 물가 압력을 주시하는 이유는 무엇인가?",
-            "a": "생산자물가는 시차를 두고 소비자물가에 반영되는데, 물가 상승세가 완전히 꺾이지 않으면 한국은행의 고금리 기조가 장기화될 수 있기 때문이다. 고금리 유지는 부동산 시장의 유동성을 억제하는 핵심 요인이므로 물가 지표의 안정 여부가 집값 향방의 전제 조건이 된다."
+            "q": "엔비디아가 AI 칩을 판매하지 않고 임대하려는 전략은 기술 유출을 어떻게 차단하는가?",
+            "a": "칩의 소유권을 유지한 채 클라우드나 특정 플랫폼을 통해서만 연산 자원을 제공하면 물리적인 칩의 역설계나 무단 반출을 원천적으로 막을 수 있기 때문이다. 이는 미국의 대중국 수출 규제를 준수하면서도 지속적인 임대 수익을 창출하려는 고도의 사업 모델 전환이다."
           },
           {
-            "q": "철도 지하화 사업이 하락세인 서울 부동산 시장의 반전 카드가 될 수 있는가?",
-            "a": "지하화 사업은 단절된 도심을 연결하고 대규모 상업·녹지 공간을 창출한다는 점에서 강력한 호재이나, 실제 완공까지 막대한 예산과 시간이 소요된다. 따라서 단기적인 가격 하락세를 저지하기보다는 특정 수혜 지역을 중심으로 매수세가 재편되는 국지적 차별화 현상을 심화시킬 가능성이 크다."
+            "q": "주민번호 유출만으로 은행 계좌 정보 탈취와 출금 시도가 가능했던 보안 허점은 무엇인가?",
+            "a": "유출된 개인정보를 활용해 비대면 본인 인증 과정을 우회하거나 가짜 신분증을 제작해 금융권의 본인 확인 절차를 무력화했기 때문이다. 이는 1차적인 개인정보 유출이 2차 금융 범죄로 직결되는 다단계 공격 경로를 보여주며 금융권의 생체 인증 등 다중 보안 체계의 시급성을 시사한다."
           }
         ]
       },
       "바이오 의약품 개발": {
-        "headline": "바이오 R&D 8736억 투입…식약처 가이드라인 16종 마련",
+        "headline": "첨단 바이오 가이드라인 확립과 신약 성과",
         "facts": [
-          "정부는 내년 바이오 및 의료 분야 R&D에 8736억 원을 투입하고, 희귀·난치질환 치료제 개발을 위한 민관합작법인 설립을 추진한다.",
-          "식약처는 첨단 바이오의약품의 개발과 허가 기준을 구체화하기 위해 세포치료제 및 유전자치료제 등 16종의 가이드라인을 새롭게 마련했다.",
-          "아리바이오는 중국 푸싱제약과 경구용 치매 치료제 후보물질의 글로벌 판권에 대한 본계약을 체결하며 글로벌 시장 진출의 교두보를 확보했다.",
-          "국내 바이오 업계가 조 단위 대형 계약을 잇달아 성사시켰음에도 불구하고, 전체 기술 수출 규모는 23조 원 수준으로 전년 대비 감소했다.",
-          "공정거래위원회는 아주대병원을 운영하는 대우학원이 의약품 거래 과정에서 부당 지원을 한 혐의에 대해 심판 절차에 착수했다."
+          "식약처는 첨단 바이오의약품의 개발과 허가 기준을 구체화하기 위해 세포치료제 등 16종의 가이드라인을 마련했다.",
+          "삼진제약과 아리바이오는 공동 개발 중인 알츠하이머 신약이 78주까지 효과가 지속된다는 임상 데이터를 확보했다.",
+          "SK바이오팜은 방사성의약품(RPT) 개발을 본격화하며 임상 시험에서 첫 환자 투여를 완료하고 시장 진입에 속도를 내고 있다.",
+          "이번 식약처 지침은 유전자치료제와 장기유사체 등 차세대 바이오 기술의 상용화를 지원하기 위한 표준 절차를 담고 있다.",
+          "정부는 바이오의약품 개발 전문가 양성과 관련 학과 지원을 통해 산업 생태계 전반의 경쟁력 강화를 추진 중이다."
         ],
         "watch": [
-          "희귀·난치질환 민관합작법인의 구체적 출범 시기",
-          "아리바이오 경구용 치매약의 중국 내 임상 승인 여부",
-          "식약처 가이드라인 적용에 따른 신약 허가 소요 시간"
+          "알츠하이머 신약의 글로벌 임상 3상 최종 결과",
+          "SK바이오팜 방사성의약품의 임상 데이터 발표",
+          "식약처 가이드라인 도입 이후 신약 허가 소요 시간 단축 여부"
         ],
         "qna": [
           {
-            "q": "식약처가 16종의 가이드라인을 한꺼번에 마련한 정책적 의도는 무엇인가?",
-            "a": "첨단 바이오의약품은 기존 합성 의약품과 달리 개발 공정이 복잡하여 명확한 허가 기준이 없으면 상용화가 지연될 위험이 크다. 이번 가이드라인은 개발 단계부터 허가 기준을 명확히 제시함으로써 기업들의 시행착오를 줄이고 글로벌 규제 조화(Harmonization)를 꾀하려는 조치이다."
+            "q": "식약처가 마련한 16종의 가이드라인이 바이오 기업들의 개발 비용에 어떤 영향을 미치는가?",
+            "a": "허가 심사 기준이 명확해짐에 따라 시행착오로 인한 임상 재시험이나 보완 요구가 줄어들어 전체적인 개발 기간과 비용을 절감하는 효과가 있다. 불확실한 규제 리스크가 해소되면서 기업들이 연구개발 자금을 보다 효율적으로 배분할 수 있는 환경이 조성된다."
           },
           {
-            "q": "기술 수출 계약 건수는 늘었으나 전체 수출액이 감소한 현상을 어떻게 해석해야 하는가?",
-            "a": "이는 개별 계약의 규모가 작아졌거나, 반환 의무가 없는 선급금(Upfront) 비중보다 성공 보수(Milestone) 비중이 높은 계약 구조가 많아졌음을 시사한다. 양적 팽창보다는 실제 상업화 성공 가능성이 높은 파이프라인 위주로 시장이 재편되고 있는 과정으로 볼 수 있다."
+            "q": "알츠하이머 신약의 효과가 78주간 지속된다는 점이 시장에서 갖는 경쟁 우위는 무엇인가?",
+            "a": "기존 치료제들이 단기적인 증상 완화에 그치거나 약효가 빠르게 소멸되는 한계를 극복하고 장기적인 병세 억제 가능성을 입증했기 때문이다. 이는 환자의 투약 편의성을 높일 뿐만 아니라 장기 복용에 따른 안전성과 유효성을 동시에 확보했음을 의미한다."
           },
           {
-            "q": "대우학원의 의약품 거래 부당 지원 혐의가 바이오 생태계에 주는 경고는 무엇인가?",
-            "a": "대형 병원과 제약사 간의 불투명한 거래 관행이 신약 개발의 공정한 경쟁을 저해하고 약가 거품을 형성할 수 있다는 점을 지적한 것이다. 이는 바이오 산업의 성장이 기술력뿐만 아니라 유통 구조의 투명성 확보와 병행되어야 함을 시사하며, 향후 업계 전반의 거래 관행 개선으로 이어질 수 있다."
+            "q": "SK바이오팜이 주력하는 방사성의약품(RPT)은 기존 항암제와 비교해 어떤 작동 원리를 갖는가?",
+            "a": "방사성 동위원소를 표적 물질에 결합해 암세포에만 정밀하게 방사선을 조사하여 파괴하는 유도미사일 방식의 치료 기술이다. 정상 세포의 손상을 최소화하면서도 강력한 살상력을 발휘해 기존 화학 요법에 반응하지 않는 난치성 암 치료의 대안으로 주목받고 있다."
           }
         ]
       },
-      "美 반도체 수출규제": {
-        "headline": "美 반도체 수출규제에 나스닥 1.1% 하락…랠리 마감",
+      "미국 PCE 물가상승": {
+        "headline": "美 11월 PCE 3.8% 기록하며 금리 압박 가중",
         "facts": [
-          "미국 정부의 대중국 반도체 수출 규제 강화 조치로 인해 뉴욕증시 나스닥 지수가 1.1% 하락하며 나흘간의 상승 랠리를 마감했다.",
-          "필라델피아 반도체 지수는 규제 우려가 확산되면서 하루 만에 4.5% 급락하며 기술주 전반의 투자 심리를 위축시켰다.",
-          "미국 반도체통제법의 영향으로 엔비디아 등 주요 설계 기업들의 신용등급 강등 우려가 현실화되면서 시장의 변동성이 커졌다.",
-          "뉴욕 3대 지수는 반도체 규제 여파와 엔비디아의 신용등급 하향 조정 소식이 겹치며 일제히 하락세로 장을 마쳤다.",
-          "시장 전문가들은 이번 수출 규제가 글로벌 반도체 공급망 재편을 가속화하고 주요 기업들의 매출 가이던스에 부정적 영향을 줄 것으로 분석했다."
+          "미국 11월 PCE 물가지수가 3.8% 상승하며 시장 예상치를 웃돌아 연준의 금리 인상 압박이 더욱 거세졌다.",
+          "에너지와 식료품을 제외한 근원 PCE 물가지수는 3.4%를 기록하며 3년 만에 가장 높은 수준을 나타냈다.",
+          "뉴욕증시는 물가 지표 발표를 앞두고 선물 시장이 소폭 상승했으나 반도체주 혼조세 속에 변동성이 확대됐다.",
+          "코스피는 미국 증시의 하락세에도 불구하고 외국인 매수세가 유입되며 2%대 강세를 보여 5300선을 회복했다.",
+          "시장 전문가들은 이번 PCE 수치가 연준의 '피벗(정책 전환)' 시점을 늦추는 결정적 근거가 될 것으로 분석하고 있다."
         ],
         "watch": [
-          "미국 상무부의 반도체 수출 규제 세부 품목 리스트",
-          "필라델피아 반도체 지수의 추가 지지선 확보 여부",
-          "중국 정부의 맞대응 조치 및 희토류 수출 통제 가능성"
+          "연준 위원들의 향후 금리 경로 관련 발언",
+          "12월 소비자물가지수(CPI)와 PCE의 상관관계",
+          "고물가 지속에 따른 미국 소비 지출 위축 여부"
         ],
         "qna": [
           {
-            "q": "미국의 반도체 수출 규제가 나스닥 지수를 1% 이상 끌어내린 결정적 이유는 무엇인가?",
-            "a": "나스닥은 엔비디아를 포함한 대형 기술주 비중이 높은데, 이들 기업에 중국은 포기하기 어려운 거대 시장이기 때문이다. 수출 규제로 인한 즉각적인 매출 타격 우려와 미래 성장성 훼손 가능성이 반영되면서 기술주 전반에 대한 투매 심리가 확산된 결과이다."
+            "q": "근원 PCE 물가지수가 3년 만에 최고치를 기록한 것이 왜 시장에 더 큰 충격을 주는가?",
+            "a": "변동성이 큰 에너지와 식료품을 제외한 근원 물가는 물가의 기조적인 흐름을 보여주는데 이 수치가 높다는 것은 인플레이션이 고착화되고 있음을 의미하기 때문이다. 연준이 금리 결정 시 가장 신뢰하는 지표인 만큼 향후 긴축 강도가 예상보다 길어질 가능성이 커졌다."
           },
           {
-            "q": "필라델피아 반도체 지수가 4.5%나 폭락한 것은 과도한 반응이 아닌가?",
-            "a": "반도체 산업은 설계, 제조, 장비가 얽힌 복잡한 밸류체인을 가지고 있어 특정 규제가 공급망 전체의 효율성을 떨어뜨린다. 특히 규제 대상이 고성능 AI 반도체에 집중되면서 차세대 먹거리 산업의 수익성 악화가 예견되자 시장이 선제적으로 강력한 하락 신호를 보낸 것이다."
+            "q": "미국 증시 하락에도 불구하고 코스피가 5300선을 회복하며 강세를 보인 역설적 배경은 무엇인가?",
+            "a": "미국 물가 쇼크가 이미 선반영되었다는 인식 속에 14일 만에 돌아온 외국인 투자자들이 저가 매수에 나섰기 때문이다. 특히 국내 특정 업종의 실적 개선 기대감이 미국발 거시경제 악재를 일시적으로 상쇄하며 지수를 견인한 결과로 풀이된다."
           },
           {
-            "q": "수출 규제 조치가 장기적으로 글로벌 반도체 기업들의 실적에 어떤 경로로 영향을 미치는가?",
-            "a": "단기적으로는 중국향 매출 감소가 불가피하며, 장기적으로는 규제를 피하기 위한 생산 시설 이전 및 공급망 다변화 비용이 발생한다. 또한 중국의 반도체 자급률 제고 노력을 자극하여 향후 범용 반도체 시장에서 강력한 경쟁자를 마주하게 되는 부메랑 효과를 낳을 수 있다."
+            "q": "PCE 물가 상승이 향후 미국 국채 금리와 달러 가치에 어떤 연쇄 반응을 일으키는가?",
+            "a": "물가 상승은 연준의 고금리 유지 명분을 강화시켜 미 국채 금리의 추가 상승을 유도하고 이는 달러화 강세로 이어진다. 결과적으로 신흥국 시장에서의 자금 유출 압력을 높이고 글로벌 자산 시장의 위험 회피 심리를 자극하는 경로를 밟게 된다."
+          }
+        ]
+      },
+      "미국 반도체 수출규제": {
+        "headline": "美 반도체 수출 규제에 나스닥 랠리 중단",
+        "facts": [
+          "미국 정부의 반도체 수출 규제 강화 조치 여파로 뉴욕증시 나스닥 지수가 1.1% 하락하며 나흘간의 상승 랠리를 마감했다.",
+          "필라델피아 반도체 지수는 수출 규제 우려와 엔비디아의 신용등급 강등 소식이 겹치며 4.5% 폭락했다.",
+          "미국 반도체 통제법의 영향으로 엔비디아 등 주요 설계 기업들의 대중국 매출 타격이 불가피해졌다는 분석이 지배적이다.",
+          "수출 규제 발표 직후 엔비디아의 신용등급이 강등되면서 기술주 전반에 대한 투자 심리가 급격히 냉각됐다.",
+          "반도체주 하락은 나스닥 지수뿐만 아니라 S&P 500 등 주요 지수의 동반 하락을 이끌며 시장 전반의 조정 장세를 유발했다."
+        ],
+        "watch": [
+          "중국의 보복성 희토류 수출 통제 가능성",
+          "반도체 기업들의 4분기 가이던스 하향 조정 여부",
+          "미국 내 반도체 보조금 지급 속도와 규제 완화 협상"
+        ],
+        "qna": [
+          {
+            "q": "미국의 반도체 수출 규제가 엔비디아의 신용등급 강등으로 직결된 메커니즘은 무엇인가?",
+            "a": "중국은 엔비디아 전체 매출의 상당 부분을 차지하는 핵심 시장인데 수출 규제로 인해 이 매출원이 차단될 위기에 처했기 때문이다. 신용평가사들은 이를 단순한 실적 감소가 아닌 장기적인 현금 흐름 악화와 사업 모델의 불확실성 증대로 판단해 등급을 하향 조정한 것이다."
+          },
+          {
+            "q": "필라델피아 반도체 지수가 나스닥 지수보다 4배 가까이 더 크게 폭락한 이유는 무엇인가?",
+            "a": "나스닥은 다양한 기술주를 포함하지만 필라델피아 반도체 지수는 이번 규제의 직접 타격권에 있는 반도체 설계 및 장비 기업들로만 구성되어 있기 때문이다. 규제 리스크가 반도체 밸류체인 전체에 집중되면서 업종 특유의 변동성이 극대화된 결과이다."
+          },
+          {
+            "q": "수출 규제 강화가 미국 내 반도체 기업들의 재고 수준과 가격 정책에 어떤 변화를 가져오는가?",
+            "a": "중국향 수출길이 막힌 고사양 칩들이 재고로 쌓이면서 단기적인 가격 하락 압력이 발생할 수 있다. 기업들은 이를 타개하기 위해 비규제 지역으로의 판로 개척에 나서거나 감산을 통해 공급량을 조절하는 등 수익성 방어를 위한 고육책을 강구하게 된다."
           }
         ]
       },
       "엔비디아 신용등급 강등": {
-        "headline": "엔비디아 신용등급 강등…젠슨 황 유고 대비 체제 가동",
+        "headline": "엔비디아 신용등급 강등과 젠슨 황의 비상 체제",
         "facts": [
-          "미국의 반도체 수출 규제 여파로 엔비디아의 신용등급이 강등되면서 뉴욕증시에서 필라델피아 반도체 지수가 4.5% 폭락했다.",
-          "젠슨 황 엔비디아 CEO는 신용등급 강등과 시장 불확실성에 대응하기 위해 자신의 유고 상황까지 가정한 임시 경영 체제 구성을 발표했다.",
-          "신용평가사들은 미 반도체통제법에 따른 매출 감소 위험과 재무 건전성 악화 가능성을 근거로 엔비디아의 등급을 하향 조정했다.",
-          "엔비디아의 등급 강등 소식에 나스닥 지수는 1.08% 하락했으며, 기술주 중심의 동반 약세 현상이 뚜렷하게 나타났다.",
-          "시장에서는 이번 등급 강등이 엔비디아의 자금 조달 비용 상승과 향후 R&D 투자 위축으로 이어질 수 있다는 우려가 제기되고 있다."
+          "미국 반도체 통제법 시행에 따른 대중국 수출 차단 우려로 엔비디아의 신용등급이 전격 강등됐다.",
+          "젠슨 황 CEO는 신용등급 하락과 경영 불확실성에 대비해 자신의 유고 시를 가정한 임시 경영 체제 구성을 발표했다.",
+          "신용등급 강등 소식에 엔비디아 주가는 급락했으며 이는 필라델피아 반도체 지수의 4.5% 폭락을 주도했다.",
+          "이번 등급 강등이 AI 반도체 시장의 독점적 지위에도 불구하고 지정학적 리스크가 재무 건전성을 위협하고 있음을 보여준다.",
+          "뉴욕증시는 반도체 수출 규제와 엔비디아의 악재가 겹치며 닷새 만에 하락 전환하며 조정 국면에 진입했다."
         ],
         "watch": [
-          "엔비디아 임시 경영 체제의 구체적인 인적 구성",
-          "추가적인 글로벌 신용평가사의 등급 조정 발표",
-          "엔비디아의 차분기 매출 가이던스 수정 여부"
+          "엔비디아의 임시 경영 체제 세부 명단과 운영 계획",
+          "타 신용평가사들의 추가 등급 하향 조정 여부",
+          "AI 칩 임대 모델 전환을 통한 매출 회복 속도"
         ],
         "qna": [
           {
-            "q": "젠슨 황 CEO가 '유고 대비 체제'를 언급한 배경과 시장의 반응은 어떠한가?",
-            "a": "신용등급 강등이라는 위기 상황에서 강력한 1인 지배 구조가 가질 수 있는 리스크를 선제적으로 관리하겠다는 의지를 보인 것이다. 시장은 이를 경영 안정성을 확보하려는 조치로 평가하면서도, 동시에 엔비디아가 직면한 대외적 압박이 그만큼 심각하다는 방증으로 받아들이고 있다."
+            "q": "젠슨 황 CEO가 이 시점에 '유고 대비 임시 체제'를 언급한 의도는 무엇인가?",
+            "a": "신용등급 강등과 수출 규제라는 창사 이래 최대 위기 상황에서 1인 지배 구조에 따른 키맨 리스크를 최소화해 투자자들을 안심시키려는 전략이다. 경영 공백 가능성을 선제적으로 차단함으로써 조직의 안정성을 증명하고 대외 신인도 하락을 방어하려는 목적이 크다."
           },
           {
-            "q": "신용등급 강등이 엔비디아의 AI 반도체 시장 지배력에 실질적인 타격을 줄 수 있는가?",
-            "a": "신용등급 하락은 채권 발행 금리를 높여 대규모 투자가 필요한 AI 칩 개발 비용을 상승시킨다. 기술적 우위는 여전하더라도 자본 조달 비용의 차이가 경쟁사와의 격차를 좁히는 빌미가 될 수 있으며, 이는 장기적인 시장 점유율 방어에 부담으로 작용할 수 있다."
+            "q": "신용등급 강등이 엔비디아의 실제 R&D 투자 및 사업 확장 능력에 미치는 구체적 제약은 무엇인가?",
+            "a": "신용등급이 낮아지면 회사채 발행 금리가 상승해 자금 조달 비용이 직접적으로 증가하게 된다. 이는 차세대 AI 칩 개발을 위한 막대한 연구개발비 조달이나 전략적 M&A를 위한 자금 동원력을 약화시켜 기술 격차 유지에 차질을 줄 수 있다."
           },
           {
-            "q": "미 반도체통제법과 신용등급 강등 사이에는 어떤 상관관계가 존재하는가?",
-            "a": "통제법으로 인해 엔비디아 전체 매출의 상당 부분을 차지하는 중국 시장으로의 수출이 막히면서 현금 흐름 창출 능력이 저하됐기 때문이다. 신용평가사들은 정책적 리스크가 기업의 펀더멘털을 훼손할 수 있는 실질적 위협으로 변했다고 판단하여 등급 하향을 결정한 것이다."
-          }
-        ]
-      },
-      "연준 금리 인상": {
-        "headline": "연준 1월 마지막 금리 인상 전망…시장 85% 확률 반영",
-        "facts": [
-          "한화증권은 연준이 내년 1월 마지막 금리 인상을 단행한 후 금리 동결 기조로 전환할 것이며, 이후 삼성전자와 하이닉스가 주도주로 복귀할 것으로 전망했다.",
-          "연준 점도표 분석 결과 2회 추가 인상 가능성이 제기된 가운데, 시장은 1월 인상 확률을 85%로 반영하며 월가 내에서도 의견이 엇갈리고 있다.",
-          "MUFG는 현재 연준의 금리 수준이 중립적 수준보다 더 긴축적이며, 이것이 향후 경제 성장에 강력한 역풍으로 작용할 것이라고 경고했다.",
-          "연준 위원들의 연설 1만 건을 분석한 결과, 경기 상황에 따라 연설문의 난이도와 어조가 전략적으로 변화한다는 연구 결과가 발표됐다.",
-          "뉴욕 증시는 연준이 선호하는 물가지표인 PCE 발표를 앞두고 관망세가 짙어지며 주가 선물이 소폭 상승하는 등 신중한 움직임을 보였다."
-        ],
-        "watch": [
-          "1월 FOMC 회의에서의 최종 금리 결정 수치",
-          "연준 선호 물가지표(PCE)의 전년 대비 상승폭",
-          "삼성전자·SK하이닉스의 외국인 순매수 전환 여부"
-        ],
-        "qna": [
-          {
-            "q": "시장이 1월을 마지막 금리 인상 시점으로 점찍는 근거는 무엇인가?",
-            "a": "인플레이션 둔화 신호가 포착되는 가운데 고금리 지속에 따른 경기 침체 우려가 커지고 있기 때문이다. 연준이 물가 안정과 경기 부양 사이에서 균형을 잡아야 하는 시점에 도달했다는 판단이 85%라는 높은 확률로 나타나고 있다."
-          },
-          {
-            "q": "MUFG가 언급한 '중립 금리보다 더 긴축적인 수준'이 경제에 미치는 구체적 위험은 무엇인가?",
-            "a": "중립 금리는 경제를 가열시키지도 위축시키지도 않는 수준인데, 이를 상회하는 긴축은 기업의 설비 투자와 가계의 소비를 강제로 억제하게 된다. 이는 실업률 상승과 기업 부도율 증가로 이어져 단순한 경기 둔화를 넘어선 경착륙(Hard Landing)의 위험을 높인다."
-          },
-          {
-            "q": "금리 인상 종료 전망이 왜 반도체 대형주의 주도주 복귀 신호로 해석되는가?",
-            "a": "금리 인상 사이클이 종료되면 할인율 하락으로 인해 기술주와 성장주의 밸류에이션 매력이 높아지기 때문이다. 특히 반도체 업종은 경기 선행 지표 성격이 강해 금리 불확실성이 해소되는 시점에 가장 먼저 유동성이 유입되는 경향이 있어 삼성전자와 하이닉스에 수혜가 집중될 수 있다."
+            "q": "엔비디아의 위기가 국내 반도체 기업들에게는 기회인가 위기인가?",
+            "a": "엔비디아에 HBM(고대역폭메모리)을 공급하는 국내 기업들에게는 수요 감소라는 직접적인 위기 요인으로 작용한다. 다만 엔비디아의 독점 체제가 흔들리면서 대체 칩을 개발하려는 글로벌 빅테크들과의 새로운 협력 기회가 열릴 수 있다는 점에서 양면성을 띤다."
           }
         ]
       }
     },
     "news": {
-      "공기업 보안 비상": [
+      "서울 집값 전망": [
         {
-          "title": "[단독] 한전에 이어 수자원공사까지…공기업 조달망 보안 비상 - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IbFEyMl9iV1k5bE1mZW1pRWZ6RHlLamx0YkJfTUFtZWVvNDkyM1FQaGd6RjFJc0JaQldQaVFEUkk3dTdISEpKNmlxNE5Od2E3dFd6bjdkNVVaSi0yWlgzRnFYTno1Zw?oc=5",
+          "title": "주산연 \"내년 서울 집값 0.5% 상승 전망…전월세난 우려\" - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhaF9ZZXA1MFk5VkFBeVhoNlpkYUE1SEM0YUJ6aXg1NmU1Y21qNGZfUlhwUUExR3BNOGx4WjBNU3ZIRWpoY1hONzlBSHRlRnhTaHhFVnQ3ZE5rQ09WaExZcGw2Vkg3cGs?oc=5",
+          "source": "연합뉴스TV",
+          "published": "12-23 14:09",
+          "snippet": "주산연 \"내년 서울 집값 0.5% 상승 전망…전월세난 우려\" 연합뉴스TV \"내년 집값 상저하고…전국 하락 전환하고 서울은 소폭 상승\" 연합뉴스 2027년 서울 집값 0.5% 오를 때 전셋값 3.7% 뛴다… “하반기 매매가 반등 가능성” 세계일보 수도권 집주인들 내년 집값 상승 전망 동아일보 금리·세제로 눌린 집값, 전세난에 다시 뛴다 … 내년 '상저하고' 전망 뉴데일리 경제"
+        },
+        {
+          "title": "\"금리 0.75%P 인상 시 서울 아파트값 2년 뒤 11.3% 하락\" - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Nei12TDFxNGNwM0pHTGljUGxnWXk0Y3RpM0o0U2JYWFEyZlZCVDdIM2RfQi1OTGN6cUxMZ01xeUlIUFpCZzlWSGNfanM5NXByLUpMSGdVUFZOWndTaDNjemNEcndvZ1E?oc=5",
+          "source": "연합뉴스TV",
+          "published": "12-23 11:44",
+          "snippet": "\"금리 0.75%P 인상 시 서울 아파트값 2년 뒤 11.3% 하락\" 연합뉴스TV \"금리 0.75%P 오를땐 서울 집값 11% 뚝\" 매일경제 한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과” 동아일보 1년 이자만 1570만원…'빚내서 빚 갚는다' 사장님들 '절규' 한국경제 가계대출 다시 늘고 기업 연체율 상승‥한은 \"금융안정 유의해야\" MBC 뉴스"
+        },
+        {
+          "title": "주산연 \"내년 상반기 서울 집값, 0.5% 하락\" 전망… 전세는 年 3.7% 상승 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVE1KMFlsN0VGOWJTRnZOQXo4ZTR4WktmeDVuaV80d3hfY2pGUjFmSTQ5aXBrVjJYbkRFNjliT1hvRnN4RTRIZ0EtdGxoalpldmstSThpWmpkWWNla2tmdTJfWGplYWZ0R1JfQzhkRVVXZVBEcFRNZDN3aDYwX1VJUlFGYXFCLXJK?oc=5",
+          "source": "조선일보",
+          "published": "12-23 12:13",
+          "snippet": "주산연 \"내년 상반기 서울 집값, 0.5% 하락\" 전망… 전세는 年 3.7% 상승 조선일보"
+        },
+        {
+          "title": "“내년 서울 집값 0.5% 오를 전망…지방은 0.6% 하락” - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Sandhc2V4MTJkamFxOVZ2akVQWnNhZlFXOGVTME5XLVphZy14VjFPM0JiRjEydVVOQlVtX1h0TDJ0R2w0dGZhbzhnUjlwNGtpLTVuRjNWVU5zVnpFYkVPWFc4ZWVoR3ZxNjlVQmhoTFlOWF9hcXfSAWZBVV95cUxNLUlpQXJzVkR2elVSYWV6eXh1YjE5Z1FLMGxWaW5zQk1kMlA3Yldsb285Tm5vT0t6SnhVTF84YWtGNHp3Tjdub3RjNWJyWUtLVVJTSmZRcExLY3MtMENlV090b3A2Nmc?oc=5",
+          "source": "동아일보",
+          "published": "12-23 16:41",
+          "snippet": "“내년 서울 집값 0.5% 오를 전망…지방은 0.6% 하락” 동아일보"
+        },
+        {
+          "title": "\"서울 집값은 안 떨어진다고?\"…전국 하락 속 나홀로 상승 전망 - 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObnVHZzUxdTZReFpZOEx4NWxmTUhqR1k2dUl4TzVtNFRFeldha24taXpsLTNraWZLU1VWWGtwcU80WWkzU25IUFBMTFdTdXN1d1BhSXg2Skg4Nk1VLWRwa3JsaTBOcjluQV9IN0RheEd6SnZBZEZKSXhjajBzX0lTYg?oc=5",
+          "source": "이데일리",
+          "published": "12-23 12:00",
+          "snippet": "\"서울 집값은 안 떨어진다고?\"…전국 하락 속 나홀로 상승 전망 이데일리"
+        },
+        {
+          "title": "주산연 \"내년 전국 집값 0.6% 하락 전망…서울은 '상저하고'\" - 신아일보",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04UUR3QjA1V001SExOM0hXblNERmJYTThFa2g0WlNETEZVSnBBSWZjd01KbkM4V29GSml2RUlrTGc5VFJwQlBhMEdjZkRFVGJ0V1hkaW1FVXlmQzd0VHgzbVFDY2ZycC1wd2dndkVwdjc?oc=5",
+          "source": "신아일보",
+          "published": "12-23 14:21",
+          "snippet": "주산연 \"내년 전국 집값 0.6% 하락 전망…서울은 '상저하고'\" 신아일보"
+        }
+      ],
+      "보안 해킹 유출": [
+        {
+          "title": "[단독] 한전 해킹에 ‘비공개 군사자료’ 무더기 유출…“안보 위협 가능성” - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UanpIU0ttaTZ4QnBmZE5rNHlndnIyMWNaajRvVVpucGxQbnpwd1dxUnBsMGgwaGQ3QTkwSEUtUk00TXEyZ2lJNDlXY0x0bFREQjR6dW1DMjVRZk1IMXlPMGUxSmhrZw?oc=5",
           "source": "KBS 뉴스",
-          "published": "12-22 21:17",
-          "snippet": "[단독] 한전에 이어 수자원공사까지…공기업 조달망 보안 비상 KBS 뉴스 Google 뉴스에서 헤드라인 및 의견 더보기"
+          "published": "12-22 21:15",
+          "snippet": "[단독] 한전 해킹에 ‘비공개 군사자료’ 무더기 유출…“안보 위협 가능성” KBS 뉴스 Google 뉴스에서 헤드라인 및 의견 더보기"
+        },
+        {
+          "title": "[단독]SC제일은행 해커, 유출 주민번호로 계좌정보 빼내…출금까지 시도 - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhTU16MWRrNmRieWZqZkt6d1MyUWpMTUJoYlJUMUlsNFUtWGF4bUZaU1VORHBtcVZfTUs3SmVCZGN3YUpiLXEzMElUYndic3M0TFliWkNvZ2hrak43aDVuSDFB?oc=5",
+          "source": "뉴스1",
+          "published": "12-22 11:34",
+          "snippet": "[단독]SC제일은행 해커, 유출 주민번호로 계좌정보 빼내…출금까지 시도 뉴스1 SC제일銀 해커, 고객정보 빼낸 뒤 출금 시도 서울경제 은행들, 모바일 업무망 막았지만… AI 공격 진화에 '임시방편' 불과 파이낸셜뉴스 SC제일은행 이광희 행장, 개인정보 해킹에도 '행장 무사과' 로이슈 [단독] 금융보안원, 금융권 해킹 감시에 AI 에이전트 투입 IT조선"
+        },
+        {
+          "title": "중수청, '기술유출 의혹' 한화오션 본사 압수수색 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zUjQxU3hjREU3Q1VXN0duQmRiNENIVFpJZGdvWEdLbXF5X3VfUjJuRS1zT0NDV0dYS20tYUFXNWNQdmJQSlVNT3NYWVFxazNmTTBfa1Zxc2tLSjZ2WVpyUWZkcmpMYjk4c25UdU15WEZKdUFjLTg0X9IBeEFVX3lxTFAxM1hYMGtWbnZmSlZ0LXl0TzFwajBDNjZwYzU4MFhIUFJiUGlGNHptZERLMkUzME1oVjNQSFItYm9nQ0d6eXVoQVNEVExDX3VEUm5DYzgtemgwSU1LX2ZqYkJFSmkyM0FUdW10bFBaX1dYRHZyeEJIMQ?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-22 11:55",
+          "snippet": "중수청, '기술유출 의혹' 한화오션 본사 압수수색 MBC 뉴스 ‘세계 1위’ 국가핵심기술 2년 동안 ‘줄줄’…중수청, 한화오션 압수수색 KBS 뉴스 경찰, '중소기업 기술 탈취 의혹' 한화솔루션 압수수색 연합뉴스 \"내부 단속만으론 역부족\"…협력사 공유부터 해외 수리까지 K조선, 기술 보안 '비상' 뉴시스 兆단위 FLNG 수주 경쟁 이면…K조선 기술보호 딜레마 이투데이"
         },
         {
           "title": "2차 공공기관 이전 확정, 재정·의료·문화 분야 보안관제-데이터 대이동 - 보안뉴스",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oU2JYV0NPb2R2X1pKUDRkNzJjQTFKd2Fnd0cyeWtCaDIyak05MWFnbjhtdGh1NGVMN2pYNGxLOVJ1d25XUkpGN3NRYm40Qlh6Z25pOC1DTGpFemFPWXRjV0pVa3FHTkxTSDRB?oc=5",
           "source": "보안뉴스",
           "published": "12-23 13:31",
-          "snippet": "2차 공공기관 이전 확정, 재정·의료·문화 분야 보안관제-데이터 대이동 보안뉴스 한은 등 174개 공공기관 지방이전…3.5만 명 종사자 이동 KBS 뉴스 [MBC 뉴스데스크 주요뉴스] 2차 공공기관 이전 발표‥한국은행은 세종, 농협은 전북으로 174곳 지방 이전‥\"인구 분산 효과\", 한은 직원들은 삭발 투쟁 MBC 뉴스 [속보]“서울 남는 산은·금감원, 김민석 지역구” 한동훈의 말 문화일보 국책은행은 남기고 공제회는 시행령 고쳐 전북으로…민간 "
+          "snippet": "2차 공공기관 이전 확정, 재정·의료·문화 분야 보안관제-데이터 대이동 보안뉴스 “표 얻으려 공공기관 쪼개나”…이창용, 한은 세종 이전에 작심 비판 매일경제 [속보]“서울 남는 산은·금감원, 김민석 지역구” 한동훈의 말 문화일보 \"5년짜리 정부가\" 전면전 선포…한은 이어 ‘줄투쟁’ 예고 JTBC 경남 민주당도 공공기관 이전에 \"기대 못미쳐\"…기존 입장 번복(종합) 연합뉴스"
+        },
+        {
+          "title": "젠슨 황 “AI 칩, 팔지 않고 빌려주겠다”… 중국 유출 막고 임대 수익 노린다 - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMnp3b1BWRDVxSmhUOWtXTFBuX25QWHZqaTV0MHpDYzRqR0s1S1pESXlzRmpCcEVhQnk5T3Uzb01LaHVjZ29TYmt2Z1cwUkNiSDBVOWNyZk9qbFcwQjdBcThYd1RrV2gzOHNPMFNwb0k5dFJjMWdPbG1acnVUeERWSVlB0gGWAUFVX3lxTE1Xc3pENFBmNm4zQ3pvQ2M4SEJMcFBGZ1U0bklFMVRNVTljdDVYeV9ERWxKMmVXeXpzQ1kyaktqR19iZkJvNmlHemcyRU5iSi1QNmZGcE52S2x4RzY0cmJZcFhmQlZNNHk5Q2lxc0JRcHRzcTVKZjQ3MG5SZGpTaFJ4aHJIRTdKenpSMUQybVQzSWZsMmduUQ?oc=5",
+          "source": "Chosunbiz",
+          "published": "12-23 14:27",
+          "snippet": "젠슨 황 “AI 칩, 팔지 않고 빌려주겠다”… 중국 유출 막고 임대 수익 노린다 Chosunbiz AI 칩 '1년 외상'까지...엔비디아 독주 위기 YTN 사이언스 “반도체 안 팔고 빌려준다”…젠슨 황의 새 사업모델 통할까 [이슈+] 에너지경제신문 NHN : 데이터센터가 귀해지고 있다. (GPUaaS 사업) 네이버 프리미엄콘텐츠 \"100% 복귀\" 선언한 젠슨 황… 엔비디아, '반도체 임대' 승부수 던졌다 뉴시스"
         },
         {
           "title": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네 - 매일경제",
@@ -49070,71 +49144,6 @@
           "source": "매일경제",
           "published": "12-23 17:55",
           "snippet": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네 매일경제"
-        },
-        {
-          "title": "중수청, 한화오션 압수수색…삼성중공업 출신 직원 기술 유출 의혹 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fV0J0UmFXVzRQbldJMVFSUG52N2V5UWZoaFJWV3c0bE5CZE9IYlA2dzVLRmtyNUEwNEZSQlB5M2N2S0dla0VvN0otbkNUcUEyTl95dF8zdjZ3U3FuWU9haVFxbWt5TmFhZFpENkhVMU42Zw?oc=5",
-          "source": "한겨레",
-          "published": "12-22 14:12",
-          "snippet": "중수청, 한화오션 압수수색…삼성중공업 출신 직원 기술 유출 의혹 한겨레 ‘세계 1위’ 국가핵심기술 2년 동안 ‘줄줄’…중수청, 한화오션 압수수색 KBS 뉴스 \"내부 단속만으론 역부족\"…협력사 공유부터 해외 수리까지 K조선, 기술 보안 '비상' 뉴시스 경찰, '중소기업 기술 탈취 의혹' 한화솔루션 압수수색 연합뉴스 兆단위 FLNG 수주 경쟁 이면…K조선 기술보호 딜레마 이투데이"
-        },
-        {
-          "title": "IT업계, AI에 사활 걸었다 … 전방위 해킹에 보안 비상 - 뉴데일리 경제",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TSi0waTctVnNmc0VfaXlrUmNOZ05YS3RqMlhVZXRYWTZqaTJ1NGd1SHB2MVJIaUtfV2NxUF9xcjRBMm50UnNGWUpVWHJNalJZQzNKZGpNSThaTnN3UW1NQzFKYUlianFDSkxaNDM4ak5GbHdLNTZJOGozWdIBgAFBVV95cUxPNjRYVnhWSDVBM3JoU2oxTjRwdG5PRXlpSER5aklHQV9BSXc1T3VFREo1YldoX1lVMVpfeGdneXNFUVlCSTgyazJyUk9TbFhpd2h6aENid05DbVN2RGFrNTRzT0dEQjIzaTQ5R3pGWnNZVWtHYTV2UnlfR3ZjZnI2VQ?oc=5",
-          "source": "뉴데일리 경제",
-          "published": "12-22 11:15",
-          "snippet": "IT업계, AI에 사활 걸었다 … 전방위 해킹에 보안 비상 뉴데일리 경제"
-        },
-        {
-          "title": "미국 금융권, 사이버 위협 비상 - 이코노믹포스트",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oeVo0R2Z6LXRzMUQ0UnFSdmlpQmpIRU9GYVQzR0dJcERXYXg5TEgzSU1VTlk1NnRiMkRqZ0FGTHFRRTM5WlpYdUkyNkc?oc=5",
-          "source": "이코노믹포스트",
-          "published": "12-22 06:01",
-          "snippet": "미국 금융권, 사이버 위협 비상 이코노믹포스트"
-        }
-      ],
-      "서울 아파트값 하락": [
-        {
-          "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\" - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5",
-          "source": "연합뉴스",
-          "published": "12-23 11:00",
-          "snippet": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\" 연합뉴스 한은 “서울 아파트값, 2028년 하반기 10% 이상 하락” 동아일보 한은 “금리 인상, 시차 두고 주택 가격 하락 효과” KBS 뉴스 '사장님이 (빚 갚느라) 미쳤어요'…눈물의 점포정리 한국경제 가계대출 다시 늘고 기업 연체율 상승‥한은 \"금융안정 유의해야\" MBC 뉴스"
-        },
-        {
-          "title": "주산연 \"내년 서울 집값 0.5% 상승 전망…전월세난 우려\" - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhaF9ZZXA1MFk5VkFBeVhoNlpkYUE1SEM0YUJ6aXg1NmU1Y21qNGZfUlhwUUExR3BNOGx4WjBNU3ZIRWpoY1hONzlBSHRlRnhTaHhFVnQ3ZE5rQ09WaExZcGw2Vkg3cGs?oc=5",
-          "source": "연합뉴스TV",
-          "published": "12-23 14:09",
-          "snippet": "주산연 \"내년 서울 집값 0.5% 상승 전망…전월세난 우려\" 연합뉴스TV 주산연 “내년 전국 집값 0.6% 하락”…서울은 0.5% 상승 전망 매일경제 넓은 집보다 새집으로…수도권 집주인들 달라진 선택 한국경제 2027년 서울 집값 0.5% 오를 때 전셋값 3.7% 뛴다… “하반기 매매가 반등 가능성” 세계일보 금리·세제로 눌린 집값, 전세난에 다시 뛴다 … 내년 '상저하고' 전망 뉴데일리 경제"
-        },
-        {
-          "title": "뉴욕 3대 지수 하락…대중 반도체 규제에 나스닥 1.08%↓ - 서울경제TV",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0QnMwb0tGNm9sZGpRYXJ2X2Z4VUJxdDE1ZTBqc0xWaFZSalNYYjd5cncyV3lkbnF4Zll1SkFhMFNnS0RTQ2w5ZHIzNUJXc0pKU3FaT1NtbFMxd29RX3hjMTZyd2M?oc=5",
-          "source": "서울경제TV",
-          "published": "12-23 08:44",
-          "snippet": "뉴욕 3대 지수 하락…대중 반도체 규제에 나스닥 1.08%↓ 서울경제TV"
-        },
-        {
-          "title": "서울역~금천구청역, 온수역~인천역 등 전국 12개 철도 지하화 추진 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mTGNHZGxjeF9Wc3NQcXdKalBvZGtEYUlmU0NZQzBkYlZnOUZyUDNad3UzYXpJb3JoaTFIZ0dlZGdONVdIbDhVYnAxSEZudFgzWV9DV3I4azhVd9IBX0FVX3lxTFBhT3BQV08xSW96NkpNSVhfelJ3eEVuRFFkLUlWNDVWYTJ3MTJ5eVNNOEw2Q1pXS2lkQzBQX041UjByOE9pRUJBbkxKb2MzdWhBdUw1Qjg4dlRNWnlQWkRV?oc=5",
-          "source": "경향신문",
-          "published": "12-22 16:52",
-          "snippet": "서울역~금천구청역, 온수역~인천역 등 전국 12개 철도 지하화 추진 경향신문 '안산선 지하화' 사업 속도 낸다…안산시, 2030년 말 착공 목표 연합뉴스 영등포구 \"경부선 철도 지하화 종합계획 반영 환영\" 뉴시스 경인전철 인천역∼온수역 지하화 국토부 종합계획에 반영 매일경제 마켓 127년 경인선 지하로…인천 원도심 확 바뀐다 한국경제"
-        },
-        {
-          "title": "생산자물가 4개월 만에 하락 전환…\"물가 상승 압력 여전\" - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JQkFIYlR5VVhUYnJ4cDNLN2Y0ZUdocHBRVTlFVVFyemxxTDh1bkxRWmMtTUNUUmtkTU1yaVAybUdDRFNoMkJ0NlVpX2YtYmFLTjAwTUx3enFJTGQ4ZUZDQUtLVlYxRzA?oc=5",
-          "source": "연합뉴스TV",
-          "published": "12-22 08:15",
-          "snippet": "생산자물가 4개월 만에 하락 전환…\"물가 상승 압력 여전\" 연합뉴스TV 11월 생산자물가, 넉 달 만에 하락 전환 YTN 사이언스 생산자물가 넉 달 만에 내림세‥한은 \"물가 상승 압력 여전\" MBC 뉴스 잦은 겨울비에 애호박 가격 '껑충' 뉴스1 농축산물·공산품 가격 하락에 생산자물가 4개월 만에 내려 매일경제 마켓"
-        },
-        {
-          "title": "\"갑자기 지방이전 통보\"...부산행 서울보증, 대구행 새마을금고 '당혹' - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QUWJqdTR4d25TVWNwR3ZxMmJwT2VoS010b2hCcS1XUFU3V0xSZlUwSFFSNFl3NXgydGs4ekpIVGRjRlNsRjBsbUJUSmp1Z0lPX3QyM24xTlhQRm5TS25YbGw0dWNZREFQTkdV?oc=5",
-          "source": "머니투데이",
-          "published": "12-23 15:06",
-          "snippet": "\"갑자기 지방이전 통보\"...부산행 서울보증, 대구행 새마을금고 '당혹' 머니투데이 새마을금고·신복위 노조 \"공공기관 아닌데\"‥파업 등 검토 MBC 뉴스 방미심위, 세종 이전 반발…\"법적으로 공공기관 아니다” 지디넷코리아 긴급사태 땐 1분 1초가 급한데…위기 대응 골든타임 놓칠 판 서울경제 서울보증보험이 부산으로?…28년 쓴 '서울' 간판 어쩌나 뉴스1"
         }
       ],
       "바이오 의약품 개발": [
@@ -49143,35 +49152,21 @@
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbDFNdTMtOS1CazhpQk1MOXotcG42ZXJfWHlIakdkOWpYbWxvcThHWjVZcTlWVHBsVUJCcUJVQl9kVWN5ZkprdTVKOU1hdXNfY1drMEJjZXJ6Znh1Ykp5Z21qMU1yWnhxTlF5Z2JCSnE4MXNKdmRiR1JsYTI5MDZRZUNldXRLX2E4UFhOaWZ4bGszOWpfbXlB0gGrAUFVX3lxTFB4MEg3U3BmU0t0c2F0alhLbmJITTdzVUNDNzlrVUk1bDVaZkJqaHRweS1aeWVVX3dKV1dxaW9GZ2gwSFRaWk5uejhXc0Vlc0JhT00wa1pvRERpbHc0T0VnZV9LOEcwXzg1ZktLV1V1bkVsakdmci1DOFkyUDR5NjNRMFZnMU96UW5oVzVoVlZ3Wm1kSVY2aW9SYXVwZ1BDWEdoQVlqTWVIZUI1dw?oc=5",
           "source": "Chosunbiz",
           "published": "12-23 08:49",
-          "snippet": "식약처, 첨단 바이오의약품 가이드라인 16종 마련…개발·허가 기준 구체화 Chosunbiz [바이오스냅] 식품의약품안전평가원, 첨단 바이오의약 가이드라인 마련 연합뉴스 식약처, 엑소좀 등 세포외소포 치료제 개발 가이드라인 개정 매일경제 마켓 \"기술 발전 대응\"…바이오 규제 가이드라인 공개 뉴시스 희귀질환 유전자치료제부터 mRNA 백신까지 … 식약처, 바이오 허가 가이드라인 16종 마련 뉴데일리 경제"
+          "snippet": "식약처, 첨단 바이오의약품 가이드라인 16종 마련…개발·허가 기준 구체화 Chosunbiz [바이오스냅] 식품의약품안전평가원, 첨단 바이오의약 가이드라인 마련 연합뉴스 식약처, 엑소좀 등 세포외소포 치료제 개발 가이드라인 개정 매일경제 마켓 세계 첫 'CDMO 특별법' 31일 시행… 기업들 해외 수주 힘 실릴까 아주경제 \"기술 발전 대응\"…바이오 규제 가이드라인 공개 뉴시스"
         },
         {
-          "title": "내년 바이오·의료 R&D에 8736억 투입…희귀·난치질환 민관합작법인 추진 - DongA Science",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OclJVMzRiNGhtX0F2dnotSkhGU3Z3bjl5YVhnU2JjaGxfdXVqQzMzVUVuQlEyTXI4RnM1bjBtWjBuR1FPeXdWamFLZXlycFU2b3hCVg?oc=5",
-          "source": "DongA Science",
-          "published": "12-23 12:00",
-          "snippet": "내년 바이오·의료 R&D에 8736억 투입…희귀·난치질환 민관합작법인 추진 DongA Science 복지부, 차세대 신약 모달리티 육성...유망기술 30개 선정 데일리팜 AI 신약·질병 진단 기술 개발에 내년 8천736억 투자 연합뉴스 정부, ‘뇌 신호로 기기 제어’ 기술 선점한다…‘뇌 미래 산업’에 295억 원 투입 KBS 뉴스 과기정통부, 미래 바이오 기술 선점에 8736억 투자 전자신문"
+          "title": "삼진제약·아리바이오, 알츠하이머 신약 78주까지 효과 지속 - 데일리팜",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EcmRXdFRrTXJsNUNmTm1rRDUwTUZMeGVmemdIZHM4MUFkcG53RHZLLUhWd1hFSnV4OEVTMlllTXFMb0JOTldUcUNralhLN211TEFReV9n?oc=5",
+          "source": "데일리팜",
+          "published": "12-23 12:09",
+          "snippet": "삼진제약·아리바이오, 알츠하이머 신약 78주까지 효과 지속 데일리팜 Liquid Biopsy Stocks Rally, AriBio Deal Draws Spotlight[K-bio pulse] 팜이데일리 삼진제약, ‘MCI·초기 알츠하이머병 치료의 미래’ 전문가 심포지엄 성료 뉴스타운 삼진·아리바이오, 'AR1001' 글로벌 3상 성과공유 뉴시스 中 푸싱제약, 아리바이오 '먹는 치매약' 낙점…7조 계약 \"본격화\" 머니투데이"
         },
         {
-          "title": "K바이오, 兆단위 계약 쏟아냈지만 기술수출 23조로 감소 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOHh1WklyVVEwMTdSbjM3WlFsdDdWVlZ6OTQxLVhMTW00cTRNcHF2WnplUDluUkY3N0xhNlY0Y0JjV2o0N0d3V2V0U09fZm1iLVUtUlp1cnFfM1RJaUtXVFZkQURVRTRrcXIyN1M1dUNKMWQ4R09Hb3R2RDlzVFJXdEN3Yw?oc=5",
-          "source": "조선일보",
-          "published": "12-23 06:04",
-          "snippet": "K바이오, 兆단위 계약 쏟아냈지만 기술수출 23조로 감소 조선일보 올해 국산 신약 4개, 2015년 이후 최다… K신약 개발 속도 붙었다 조선일보 올해 제약바이오 기술수출 23조원…건수·규모 작년보다 줄어 연합뉴스 ‘토종’ 비만약·CAR-T 첫 개발…기술수출 넘어 자체 상업화 속도 서울경제 ‘중국 바이오 굴기’ 벌써 영향권?…K바이오 기술수출 감소세 에너지경제신문"
-        },
-        {
-          "title": "아주대병원 운영 대우학원, 의약품 거래 부당지원 혐의로 공정위 심판 - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yQkdWZGRrMy1jdVlIUERTaWVPNEJrVGNSa05yY19YVkdpNTVEUjczRjEyNnVZM2tQSXd1ZFl4Q2x4Z1BoU0pxUmRwaGQ3RWxjMFhOb1FxUW9pajlMQVFpN3pTWFk4LVptRGxNdlhhUGFadG5aQ0HSAXZBVV95cUxQblpZNTBsSVppYTY3U296cEdUZ0dRNVJTamFOVU9NVFM1b1V3bnBiYTQ0NU5BVmRucmUxcTR6QkFVaVZpeGR6TEtkYUQ2Nm9wX3Ztd2E4cHQ4N3Q4NHBiYldKZVVZQ2E4Z1owNEl0R1pBRDJxdFh3?oc=5",
-          "source": "MBC 뉴스",
-          "published": "12-23 13:53",
-          "snippet": "아주대병원 운영 대우학원, 의약품 거래 부당지원 혐의로 공정위 심판 MBC 뉴스 부당한 지원행위에 대한 건 심의절차 개시 서울Pn 오동욱 기업집단감시국장, 대우학원 부당 지원행위 심의 뉴시스 아주대병원 약값 올려 7600억 몰아주고…재단은 배당 270억 챙겼나 마켓인 공정위, ‘부당지원’ 혐의 대우학원 제재 절차 착수 KBS 뉴스"
-        },
-        {
-          "title": "아리바이오, 中 푸싱과 '먹는 치매약' 글로벌 판권 본계약 체결 - 의협신문",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZT3R6aE5YbFJCd2dyWlBDcGFhUmpKOGxJWEpveXVwWVRLQTY1WXh3RG5Ocm8tWC01bmwtUjNISGNFMERWQTUzUWh1enZZRUx4c1RRZjR1b1FLNnBzWG1zY2EwYk8tV3RJM3lyNGpoWkowdw?oc=5",
-          "source": "의협신문",
-          "published": "12-22 09:04",
-          "snippet": "아리바이오, 中 푸싱과 '먹는 치매약' 글로벌 판권 본계약 체결 의협신문 Liquid Biopsy Stocks Rally, AriBio Deal Draws Spotlight[K-bio pulse] 팜이데일리 삼진제약, ‘MCI·초기 알츠하이머병 치료의 미래’ 전문가 심포지엄 성료 뉴스타운 경구용 치매약 'AR1001', 78주 중간 데이터 공개 … 삼진제약, 국내 허가·생산 준비 뉴데일리 경제 [ET특징주] 아리바이오, 47억달러 규모 알츠하이"
+          "title": "식약처, 바이오의약품 개발ㆍ허가심사 가이드라인 16종 공개 - 의약뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QVXhMb0dYVllWRENXZU9xNDBWTnc2czFfdmVyNzhaZDVxejN4blJhRFV5cjdzakJNakpBQXZxZTJSb1RVUXp0MHBGNTRHbXM3a1BhTkpLVlZQMmoyMWRNQ2RDWGFrOU1Q?oc=5",
+          "source": "의약뉴스",
+          "published": "12-23 17:45",
+          "snippet": "식약처, 바이오의약품 개발ㆍ허가심사 가이드라인 16종 공개 의약뉴스"
         },
         {
           "title": "첨단바이오의약품 개발 지원 지침 16종 마련 - 의학신문",
@@ -49179,16 +49174,67 @@
           "source": "의학신문",
           "published": "12-23 09:44",
           "snippet": "첨단바이오의약품 개발 지원 지침 16종 마련 의학신문"
+        },
+        {
+          "title": "식약처, 첨단 바이오의약품 가이드라인 16종 마련 > 뉴스 - 한의신문",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XajVzXzRlemVzQXk5MnJpQjNoNk1EQldUMzZMaTVvUExwZ1JKb21Cckh1ZUFkWml6VFltcmtMY2lRVXMxbmhxb3ljWEwzZ3JpS0JrSGxpMjBzcW12RW1SMzlycUVLemRJNHZMendCLUN1Zw?oc=5",
+          "source": "한의신문",
+          "published": "12-23 12:46",
+          "snippet": "식약처, 첨단 바이오의약품 가이드라인 16종 마련 > 뉴스 한의신문"
+        },
+        {
+          "title": "SK바이오팜, 방사성의약품 개발 본격화…첫 환자 투여 - 데일리팜",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fdFl6V2Z4UF9JUDQ4TmRXWFBuWGpJMmZJVHZzZ1E5blJWZ29fdmRjekFISUZzcXo5VF9DazR1VFEwd3Zaa1Z5VWVIdklERG5yZ3FPQThn?oc=5",
+          "source": "데일리팜",
+          "published": "12-23 07:40",
+          "snippet": "SK바이오팜, 방사성의약품 개발 본격화…첫 환자 투여 데일리팜"
         }
       ],
-      "美 반도체 수출규제": [
+      "미국 PCE 물가상승": [
         {
-          "title": "뉴욕증시, 나흘 랠리 마감‥美 반도체 수출규제에 나스닥 1.1%↓ - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yMWZ6Y2hwR3hNNWw3ZnVCUGYxVkFSNnNXbHJwdFBrcVM4dE9laEoyM1dSR0FkT0hDSl9qOFVlRmhJd3UtTnZZSkVHOGNpWTRuTEQwcDllSE5oSWxFMlRXVk9WZHRHNVhaeTNqV1podmRSY2ZIZnRQbFkzONIBe0FVX3lxTE12cDNidjlRelJRMzRCZGNLZ0lwaFlhcTFEQndrUEd2Z0o4SnRYUXBSUmo2eGFZeEZpSEI4VHI5ZmZhUnB5OURfNmlmbE5ReFFyRDU2MjVzZ0FKaEM1LUp4M29INVFfTk5RSFZxY3VXckVLTWlfeTNEeElsRQ?oc=5",
-          "source": "MBC 뉴스",
-          "published": "12-23 07:42",
-          "snippet": "뉴욕증시, 나흘 랠리 마감‥美 반도체 수출규제에 나스닥 1.1%↓ MBC 뉴스"
+          "title": "'14일 만의 외국인 귀환' 코스피, 미국 PCE 발표 주목 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lSS1HTzJHUnFjdjZxSjl4Y205NkRWbmwtRm92Ym1PRlVuSXJaeENYX2s3Q2NuS3U1TTFKWnVTOUUtUGRocWFhVWF1dUx2cmxkZTk1Q0ZDQlhjXzByR0hfTUVNUlV2WmU10gFuQVVfeXFMTUNWa0ZGYkp2d3dnc0ZrcVZGMGZ0aFhmM1VPRjJDZFNuUDJpZDQ3cVdSVWo3MXRHb05EcXRmTTFTa0FZOGxlbVJTLVpBZWo2S1VveEMzX1FpQ2RMYjdDeTltRXZEclpoOVhKck5ZaGc?oc=5",
+          "source": "머니투데이",
+          "published": "12-23 17:00",
+          "snippet": "'14일 만의 외국인 귀환' 코스피, 미국 PCE 발표 주목 머니투데이 외국인 순매수 전환에 코스피 5223 반등, 원전·희토류 상승 네이버페이 머니스토리 미래기금 투자 개시, 외인·기관 '사자'…코스피 0.97%↑(종합) 연합뉴스 미래대응기금 투입에 반도체 악재도 버텨내 매일경제 마켓 [1223마감체크] 美 반도체주 급락에도 반발 매수세 유입되며 상승... 5220선 회복 인포스탁데일리"
         },
+        {
+          "title": "美 11월 PCE 물가 3.8%…예상치 웃돌며 연준 금리 인상 압박 가중 - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU0JpcTYyall4Snh0ZUJ2ZlM0TDQ1MDYwT0VMbEN3X3VyNkw2ZHVHWG80emlVdWxHTFN4TWdpXzZwc1l3UW8wQTFvYUtYX1lRb0Rfc1BGaUhUalF5bk1aWlFCUnNyQVRsZ0Yzc2Uwc2lSQzQ5cHA5QkRSZDRZLXVfNWln?oc=5",
+          "source": "글로벌이코노믹",
+          "published": "12-23 22:52",
+          "snippet": "美 11월 PCE 물가 3.8%…예상치 웃돌며 연준 금리 인상 압박 가중 글로벌이코노믹"
+        },
+        {
+          "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복 - 뉴스토마토",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5",
+          "source": "뉴스토마토",
+          "published": "12-23 09:52",
+          "snippet": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복 뉴스토마토"
+        },
+        {
+          "title": "뉴욕증시 프리뷰, 美 PCE 물가 앞두고 선물 소폭 상승…반도체주 혼조·희토류주 급등 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VaGplb2ZNSmc3ckJ1MUQyZnREanJUUEZhejRBNlE4blRJQ0RxbDNqZURYQ2prVTZHU3cwcUkxQ1pJeGNJNGJQdEdOSlctMFNHb0NFbjkxc3YwRFF1?oc=5",
+          "source": "뉴스핌",
+          "published": "12-23 22:10",
+          "snippet": "뉴욕증시 프리뷰, 美 PCE 물가 앞두고 선물 소폭 상승…반도체주 혼조·희토류주 급등 뉴스핌"
+        },
+        {
+          "title": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고(종합) - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQ3hWZzdVOWpiVnVjMlcwLXNZbVoxQmtjdHozTXRSV2c5YVh0Q1BnbmdWUmJTOEdnODBjbDcwRjdPYWxqUktKc2cxdkMxd2h1emUtQktWbDVmemPSAWBBVV95cUxPeFBJY0pnRTZsMXRma1ZESlNpMTFXcnRydzRkeGJxb3laUEp0aDQ3NkhJUkd1bjUxU1RybU0xalBZS3oxLThuQlBNbXlDUTlhOW1paWlWM0VxTjlkblNaSHg?oc=5",
+          "source": "연합뉴스",
+          "published": "12-23 23:52",
+          "snippet": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고(종합) 연합뉴스"
+        },
+        {
+          "title": "연준 단골 잣대 근원 PCE 3.4%…3년 만에 가장 뜨겁다 - OBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41Q0cyODR0TVFBUWhQanNDUXEtSU5icGo1WUJKeFdOQm1vOXBEaF8zaUJrSjlvZUhzYzM4N3QyUHIxUGoxQjBXNy15UGZWcUtFWmRncFU0T0ZXdTNHbEQ3YmpYWDkzTTV6QUE?oc=5",
+          "source": "OBC 뉴스",
+          "published": "12-23 23:48",
+          "snippet": "연준 단골 잣대 근원 PCE 3.4%…3년 만에 가장 뜨겁다 OBC 뉴스"
+        }
+      ],
+      "미국 반도체 수출규제": [
         {
           "title": "[3분증시] 뉴욕증시 美반도체 수출규제에 일제히 하락 - 연합뉴스TV",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xdDN5UzNDdzV6MjEzcUFYdFExUlFwd29OUE84dmVJSWF4WGZHcnNLR2xPNWF4Y2pnOVN6S1E2Y2NWZkhEWmJQcDBqZkE1WU9CaV8xYUFUSU1Dd1lKVzRCdjlYLUZPajQ?oc=5",
@@ -49197,18 +49243,25 @@
           "snippet": "[3분증시] 뉴욕증시 美반도체 수출규제에 일제히 하락 연합뉴스TV"
         },
         {
-          "title": "미 반도체 수출규제에 뉴욕증시 하락…나흘 상승세 마감 - 전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCS1ZrSk5obU1fcEI5Znd4ZE53MzFNVFM4cDRiU1U0TWY0ejE4VWxjcS01TlVlSXdNUUE5QlQ2STN5N3YzVmFwZ0xQTURwenBVU0pieEw2THNHUjdQNzFaV2pJMlBrd2ZhbjZPdnhIbw?oc=5",
-          "source": "전남일보|진일보",
-          "published": "12-23 08:08",
-          "snippet": "미 반도체 수출규제에 뉴욕증시 하락…나흘 상승세 마감 전남일보|진일보"
-        },
-        {
           "title": "뉴욕증시, 나흘 랠리 마감…美반도체 수출규제에 나스닥 1.1%↓ - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJbG9wNmYtUzliTHVmTHRKWm5FUkJraFRnMTFXTVpmOUp1VkVtVDA0N0E2ekhmSUhicmNyQ0FheG9hUDg3a20zRzJDZGUteUhCU2MwdDZlUW1oTk3SAWBBVV95cUxOelVEbUdOX3RMVFc0VkpSZXZWeXFfdWMtbE8xM3V0SWdJYXp1Ykc0NlluWWt5NHJDN3FQOU9EVzNSTzVXVjJidGdQcENWcC03TUZlenMzUUgyU2lycTNVbmI?oc=5",
           "source": "연합뉴스",
           "published": "12-23 06:35",
           "snippet": "뉴욕증시, 나흘 랠리 마감…美반도체 수출규제에 나스닥 1.1%↓ 연합뉴스"
+        },
+        {
+          "title": "뉴욕증시, 나흘 랠리 마감‥美 반도체 수출규제에 나스닥 1.1%↓ - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yMWZ6Y2hwR3hNNWw3ZnVCUGYxVkFSNnNXbHJwdFBrcVM4dE9laEoyM1dSR0FkT0hDSl9qOFVlRmhJd3UtTnZZSkVHOGNpWTRuTEQwcDllSE5oSWxFMlRXVk9WZHRHNVhaeTNqV1podmRSY2ZIZnRQbFkzONIBe0FVX3lxTE12cDNidjlRelJRMzRCZGNLZ0lwaFlhcTFEQndrUEd2Z0o4SnRYUXBSUmo2eGFZeEZpSEI4VHI5ZmZhUnB5OURfNmlmbE5ReFFyRDU2MjVzZ0FKaEM1LUp4M29INVFfTk5RSFZxY3VXckVLTWlfeTNEeElsRQ?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-23 07:42",
+          "snippet": "뉴욕증시, 나흘 랠리 마감‥美 반도체 수출규제에 나스닥 1.1%↓ MBC 뉴스"
+        },
+        {
+          "title": "미 반도체 수출규제에 뉴욕증시 하락…나흘 상승세 마감 - 전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCS1ZrSk5obU1fcEI5Znd4ZE53MzFNVFM4cDRiU1U0TWY0ejE4VWxjcS01TlVlSXdNUUE5QlQ2STN5N3YzVmFwZ0xQTURwenBVU0pieEw2THNHUjdQNzFaV2pJMlBrd2ZhbjZPdnhIbw?oc=5",
+          "source": "전남일보|진일보",
+          "published": "12-23 08:08",
+          "snippet": "미 반도체 수출규제에 뉴욕증시 하락…나흘 상승세 마감 전남일보|진일보"
         },
         {
           "title": "뉴욕증시, 美반도체 수출규제-엔비디아 신용등급 강등에 하락 - 동아일보",
@@ -49231,7 +49284,7 @@
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnFkaTE2QXlveE1zV21RbG84ZlNNWDRLRkNmSGMyRkVHdG5YN3Z2aktBSTJsdXhxaWJjc2dIQW94bW1vWnQxTlRIQTFJd1NfcGhVVzdBWlhrSW5FeDl5QzhITG9rM3I4c2F3VmNlcnVFR0t4MTI0RE1oQmZ5TUQ0RTdn?oc=5",
           "source": "한겨레",
           "published": "12-23 17:56",
-          "snippet": "엔비디아 신용등급 강등에…젠슨 황 “내 유고 대비 임시체제 구성” 한겨레 S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"(종합) 연합뉴스 엔비디아 신용등급 강등… AI 투자 생태계에도 불똥 튀나 IT조선 신용등급 강등 엔비디아…'반도체 임대'로 위기 돌파 파이낸셜뉴스 내년 공적채권 발행증가와 엔비디아 신용등급 강등 등 이시각 주요뉴스 연합인포맥스"
+          "snippet": "엔비디아 신용등급 강등에…젠슨 황 “내 유고 대비 임시체제 구성” 한겨레 S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"(종합) 연합뉴스 고점 대비 43% 하락…\"매수 기회\" 분석에 개장전↑ 마켓인 젠슨 황 스캔들에 엔비디아 신용등급 강등… 美 반도체 규제에 中·유럽까지 동시 반발 조선일보 글로벌 시가총액 1위 기업이 -50% 엔비디아가 과연 망할까요? 연합인포맥스"
         },
         {
           "title": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락 - 조선일보",
@@ -49241,11 +49294,11 @@
           "snippet": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락 조선일보"
         },
         {
-          "title": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑] - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdE84ZEJXbUxrVzR3V2x1US1UWS1CaktQc2VxWHNZcHFDY3pZZFFBSnZ5ZlFIZjdfN0NWS2R1MzVaU0QzZmNtQmI2MGpsaG16elZqdGpfOV9NQQ?oc=5",
-          "source": "한국경제",
+          "title": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑] - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XTE44VXRiVmt0ZTliaVZ0UHVTVVMwb1RydWg2UEZacWNZal9mX3Jxb0hBSU5YOW5hTzdOclROVHQ1V3FKeWhwR0FWYWJocElVbWx2cFBvLXY5OGNVMW0wOXhZSVN1bWtx?oc=5",
+          "source": "TradingView",
           "published": "12-23 07:37",
-          "snippet": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑] 한국경제"
+          "snippet": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑] TradingView"
         },
         {
           "title": "뉴욕증시, 美반도체 수출규제-엔비디아 신용등급 강등에 하락 - 동아일보",
@@ -49268,72 +49321,28 @@
           "published": "12-23 06:54",
           "snippet": "[속보]엔비디아 신용등급 강등, 뉴욕증시 일제 하락…필리 4.5%↓ 문화일보"
         }
-      ],
-      "연준 금리 인상": [
-        {
-          "title": "한화證 “연준 1월 마지막 금리 인상…삼전·하닉 주도주 복귀” - 뉴시안",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GejU3UXl4amh5TXNHRmFnUHZwZEVoT0QwTFc1T3JUODFQYjRyOWdmaTdWYkg2U1pJbl9xOFlLZlhUNEdYT0FQMUJMVXM2SW5aVXhxN0hZWkYxZ3psUTB5cEFXTUEwOGlyREs2Uw?oc=5",
-          "source": "뉴시안",
-          "published": "12-23 08:58",
-          "snippet": "한화證 “연준 1월 마지막 금리 인상…삼전·하닉 주도주 복귀” 뉴시안"
-        },
-        {
-          "title": "[금리·물가 예측] ‘2회 더 올린다’ 점도표에 연준 1월 인상 85%…월가는 갈렸다 - 코인리더스",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPTFl6ampjUnM5LVZDaTJ1cS1yOWF5dzZYVV9OT3QxMmVqb0pkVFdQaVNBeE5oRUhuSDA1Smktcm95ZWlTd3lVM3hR?oc=5",
-          "source": "코인리더스",
-          "published": "12-23 19:04",
-          "snippet": "[금리·물가 예측] ‘2회 더 올린다’ 점도표에 연준 1월 인상 85%…월가는 갈렸다 코인리더스"
-        },
-        {
-          "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\" - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5",
-          "source": "연합뉴스",
-          "published": "12-23 11:00",
-          "snippet": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\" 연합뉴스 한은 “서울 아파트값, 2028년 하반기 10% 이상 하락” 동아일보 한은 “금리 인상, 시차 두고 주택 가격 하락 효과” KBS 뉴스 '사장님이 (빚 갚느라) 미쳤어요'…눈물의 점포정리 한국경제 가계대출 다시 늘고 기업 연체율 상승‥한은 \"금융안정 유의해야\" MBC 뉴스"
-        },
-        {
-          "title": "연준 연설 1만건 분석해보니…경기 따라 '말 난이도' 바뀐다 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxV3hkaXFUcms3c0ctMVZiUFEtVXFWVHllaGpLYTBLNWRxTXk0Y1pQZzhxLWo5YmpfVFFOSE9XRHB0eGNCSXhKTUdLX3RUOTN5UUgteC1Xd2tzbEVJOWRNVmFpOHBjOU5FZWVyNzliQlk?oc=5",
-          "source": "연합인포맥스",
-          "published": "12-23 15:12",
-          "snippet": "연준 연설 1만건 분석해보니…경기 따라 '말 난이도' 바뀐다 연합인포맥스"
-        },
-        {
-          "title": "MUFG \"연준, 중립적 수준보다 더 긴축적…경제에 역풍\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42b0JZXzJvME5NdW1QM3Zhd09BeC1LMjFuS3JJQUdFd2UwSkpzZVZnMVJqVTFTSndvZWJnYnJEODBnejd2b3ZzMTloanVtUWhjUVVWdHdLTnAzS29nVHpkcnZBRjNQV3dSa2otcVMzUFrSAXRBVV95cUxPdW5fRU9xYXA4Mmk5S21lZ2JnWTZXYWgwREZ3UFoxSWFJbmdSNkFEUDJMWXpVdzhwamxOZzlUX212ZHV3Z3JGUFBXN210b0ZFU1dfNExkaXhwNU13V3JjenY2NHlnNmN2WWpUREF2bE5iUTBaMQ?oc=5",
-          "source": "연합인포맥스",
-          "published": "12-23 09:38",
-          "snippet": "MUFG \"연준, 중립적 수준보다 더 긴축적…경제에 역풍\" 연합인포맥스"
-        },
-        {
-          "title": "뉴욕｜연준 선호 물가지표 앞두고 美 주가선물 소폭 상승 - OBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zNTVfREZaWF8wN3RuTV9ZbHdTM0tndnBuVmVFRk5EZFpBMmJwLXY4QmZPTU1MTU9aOWx6ZmJYQmJRdEkxQzJrMTVOYjJkbFNycnZfMWVyZ294aHo2aHh0MEJ1ZmpjV3JoS1E?oc=5",
-          "source": "OBC 뉴스",
-          "published": "12-23 14:02",
-          "snippet": "뉴욕｜연준 선호 물가지표 앞두고 美 주가선물 소폭 상승 OBC 뉴스"
-        }
       ]
     },
     "queries": {
-      "공기업 보안 비상": [
-        "공기업 보안직",
-        "공기업 보안직 디시",
-        "공기업 보안",
-        "공기업 보안 채용",
-        "공기업 보안직무",
-        "공기업 보안 디시",
-        "공기업 보안관제",
-        "공기업 보안직렬"
+      "서울 집값 전망": [
+        "서울 집값 전망 디시",
+        "서울 아파트 집값 전망",
+        "2026 년 서울 집값 전망",
+        "2027년 서울 집값 전망",
+        "앞으로 서울 집값 전망",
+        "향후 서울 집값 전망",
+        "서울 집값",
+        "서울 집값 평균"
       ],
-      "서울 아파트값 하락": [
-        "서울 아파트값 하락세 전환 및 송파구 집값 하락 원인과 전망",
-        "서울 아파트값",
-        "서울 아파트값 87주 연속 상승 원인과 강북권 중저가 아파트 매수세 현황",
-        "서울 아파트값 상승폭 둔화 및 강남 한강변 하락세 현황",
-        "서울 아파트값 상승률",
-        "서울 아파트값 상승세 보합세 진입 강남발 하락세 한강벨트 확산",
-        "서울 아파트값 상승",
-        "서울 아파트값 추이"
+      "보안 해킹 유출": [
+        "보안 해킹",
+        "보안 해킹 뉴스",
+        "보안 해킹 관련주",
+        "보안 해킹 사고",
+        "보안 해킹 ai",
+        "정보 보안 해킹",
+        "정보 보안 해킹 사례",
+        "국방 모바일 보안 해킹"
       ],
       "바이오 의약품 개발": [
         "바이오 의약품 개발 전문가",
@@ -49345,24 +49354,1042 @@
         "바이오 의약품 개발 과정",
         "바이오 의약품 개발 전문가 관련 학과"
       ],
-      "美 반도체 수출규제": [],
+      "미국 PCE 물가상승": [
+        "미국 pce",
+        "미국 pce 물가지수",
+        "미국 pce 발표일",
+        "미국 pce 발표",
+        "미국 pce 발표 일정",
+        "미국 pce 지수",
+        "미국 pce 발표 한국시간",
+        "미국 pce 발표 시간"
+      ],
+      "미국 반도체 수출규제": [
+        "미국 반도체 etf",
+        "미국 반도체 주식",
+        "미국 반도체",
+        "미국 반도체 etf 추천",
+        "미국 반도체 회사 순위",
+        "미국 반도체 회사",
+        "미국 반도체 주식 전망",
+        "미국 반도체 주식 추천"
+      ],
       "엔비디아 신용등급 강등": [
         "엔비디아 신용등급",
         "엔비디아 신용등급 하락",
         "엔비디아 신용등급 하향"
-      ],
-      "연준 금리 인상": [
-        "연준 금리 인상 가능성",
-        "연준 금리 인상 확률",
-        "연준 금리 인상 발표",
-        "연준 금리 인상 전망",
-        "연준 금리 인상 시기",
-        "연준 금리 인상 이유",
-        "연준 금리 인상 영향",
-        "연준 금리 인상 발표일"
       ]
     },
-    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-23 이슈 · 발행 2026-12-23_\n\n🇰🇷 **국내 경제:** `공기업 보안 비상` · `서울 아파트값 하락` · `바이오 의약품 개발`\n🌐 **해외 경제:** `美 반도체 수출규제` · `엔비디아 신용등급 강등` · `연준 금리 인상`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 한전·수자원공사 조달망 뚫렸다…공공기관 보안 비상\n> 키워드: 공기업 보안 비상\n\n**📌 무슨 일이 있었나**\n- 한국전력에 이어 한국수자원공사의 공공기관 조달망 보안 체계가 해킹 위협에 노출되며 국가 기간시설 관리의 허점이 드러났다.\n- 2차 공공기관 이전 확정에 따라 재정, 의료, 문화 분야의 대규모 데이터 이동이 예정되어 있어 보안관제 시스템의 전면 재정비가 시급한 상황이다.\n- 한화오션은 삼성중공업 출신 직원의 기술 유출 의혹으로 중수청의 압수수색을 받았으며, 이는 국내 조선업계의 핵심 기술 보호망에 경고등을 켰다.\n- AI 기술 경쟁이 가속화되면서 전방위적인 해킹 시도가 급증하자 국내 IT 업계와 미국 금융권 모두 사이버 보안 위협에 대응하기 위해 비상 체제에 돌입했다.\n- 글로벌 보안 시장에서는 팰로앨토와 센티넬원 등 보안 전문 기업들이 각기 다른 주력 기술을 바탕으로 주가 폭풍 랠리를 기록하며 시장의 주목을 받고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 한전과 수자원공사의 조달망 보안 사고가 국가 경제에 미치는 파급 효과는 무엇인가?**\n  A. 공공기관 조달망은 국가 기간산업에 필요한 자재와 서비스가 오가는 핵심 통로로, 보안 사고 발생 시 전력과 용수 공급 등 필수 인프라 운영에 차질을 빚을 수 있다. 이는 단순한 정보 유출을 넘어 국가 물류 및 생산 시스템 전반의 마비를 초래할 수 있는 중대한 리스크로 작용한다.\n- **Q. 공공기관 2차 이전 과정에서 보안관제가 핵심 쟁점으로 떠오른 이유는 무엇인가?**\n  A. 재정, 의료 등 민감한 공공 데이터를 대규모로 이전하는 과정에서 데이터 탈취나 변조의 위험이 극대화되기 때문이다. 물리적 이동뿐만 아니라 디지털 데이터의 대이동이 수반되므로, 이전 대상 기관들의 보안 시스템 통합과 실시간 관제 역량이 이전 성공의 성패를 가를 것으로 보인다.\n- **Q. AI 기술 발전이 보안 위협의 양상을 어떻게 변화시키고 있는가?**\n  A. AI를 활용한 해킹은 공격의 속도와 정교함을 비약적으로 높여 기존의 방어 체계를 무력화하는 특성을 보인다. 이에 대응하기 위해 보안 업계에서도 AI 기반의 실시간 탐지 기술을 도입하고 있으며, 이는 보안 산업의 패러다임을 단순 방어에서 선제적 대응으로 전환시키는 계기가 되고 있다.\n\n**👀 앞으로 볼 포인트**\n- 2차 공공기관 이전 관련 데이터 이관 보안 지침\n- 중수청의 한화오션 기술 유출 수사 결과 발표\n- 미국 보안주 실적 발표 및 국내 보안 기업 영향\n\n<sub>참고: [KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IbFEyMl9iV1k5bE1mZW1pRWZ6RHlLamx0YkJfTUFtZWVvNDkyM1FQaGd6RjFJc0JaQldQaVFEUkk3dTdISEpKNmlxNE5Od2E3dFd6bjdkNVVaSi0yWlgzRnFYTno1Zw?oc=5) / [보안뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE9oU2JYV0NPb2R2X1pKUDRkNzJjQTFKd2Fnd0cyeWtCaDIyak05MWFnbjhtdGh1NGVMN2pYNGxLOVJ1d25XUkpGN3NRYm40Qlh6Z25pOC1DTGpFemFPWXRjV0pVa3FHTkxTSDRB?oc=5) / [매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pWU52WUNZVm5iSHBzb0Q5V0VUZHhBOGZDUEVGOFhZS2ZFZ3NwZGRaY2ZieDhtSk5udk9vTUpoUnM5dGdDUFJfelB3S1psUGxqd3c?oc=5)</sub>\n\n---\n\n### 2. 금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 전망\n> 키워드: 서울 아파트값 하락\n\n**📌 무슨 일이 있었나**\n- 한국은행 분석 결과 기준금리가 0.75%p 인상될 경우 서울 아파트 가격은 최대 11.3%까지 하락하는 효과가 나타날 것으로 분석됐다.\n- 생산자물가가 4개월 만에 하락 전환하며 물가 압력이 일부 완화됐으나, 한국은행은 여전히 물가 상승 압력이 잔존하고 있다고 진단했다.\n- 주택산업연구원은 내년 서울 집값이 0.5% 소폭 상승할 것으로 전망하면서도, 공급 부족에 따른 전월세난 심화 가능성을 경고했다.\n- 서울역~금천구청역 등 전국 12개 노선의 철도 지하화 사업이 추진되면서 해당 지역 부동산 시장의 장기적인 지형 변화가 예상된다.\n- 서울보증보험의 부산 이전과 새마을금고의 대구 이전 통보로 인해 해당 기관 종사자들의 반발과 함께 지역 부동산 수요 변화가 감지되고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 금리 인상이 서울 아파트값 하락에 직접적인 영향을 미치는 메커니즘은 무엇인가?**\n  A. 금리 인상은 대출 이자 부담을 높여 매수 심리를 위축시키고, 기존 보유자의 이자 상환 압박을 가중시켜 급매물 출현을 유도한다. 특히 자산 가치 대비 부채 비율이 높은 서울 지역 아파트의 경우 금리 변동에 따른 가격 탄력성이 타 지역보다 높게 나타나는 경향이 있다.\n- **Q. 생산자물가 하락 전환에도 불구하고 부동산 시장에서 물가 압력을 주시하는 이유는 무엇인가?**\n  A. 생산자물가는 시차를 두고 소비자물가에 반영되는데, 물가 상승세가 완전히 꺾이지 않으면 한국은행의 고금리 기조가 장기화될 수 있기 때문이다. 고금리 유지는 부동산 시장의 유동성을 억제하는 핵심 요인이므로 물가 지표의 안정 여부가 집값 향방의 전제 조건이 된다.\n- **Q. 철도 지하화 사업이 하락세인 서울 부동산 시장의 반전 카드가 될 수 있는가?**\n  A. 지하화 사업은 단절된 도심을 연결하고 대규모 상업·녹지 공간을 창출한다는 점에서 강력한 호재이나, 실제 완공까지 막대한 예산과 시간이 소요된다. 따라서 단기적인 가격 하락세를 저지하기보다는 특정 수혜 지역을 중심으로 매수세가 재편되는 국지적 차별화 현상을 심화시킬 가능성이 크다.\n\n**👀 앞으로 볼 포인트**\n- 한국은행의 차기 기준금리 결정 및 점도표 변화\n- 철도 지하화 사업의 구체적인 착공 일정 및 예산\n- 내년 초 서울 지역 전월세 수급 지수 추이\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5) / [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhaF9ZZXA1MFk5VkFBeVhoNlpkYUE1SEM0YUJ6aXg1NmU1Y21qNGZfUlhwUUExR3BNOGx4WjBNU3ZIRWpoY1hONzlBSHRlRnhTaHhFVnQ3ZE5rQ09WaExZcGw2Vkg3cGs?oc=5) / [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0QnMwb0tGNm9sZGpRYXJ2X2Z4VUJxdDE1ZTBqc0xWaFZSalNYYjd5cncyV3lkbnF4Zll1SkFhMFNnS0RTQ2w5ZHIzNUJXc0pKU3FaT1NtbFMxd29RX3hjMTZyd2M?oc=5)</sub>\n\n---\n\n### 3. 바이오 R&D 8736억 투입…식약처 가이드라인 16종 마련\n> 키워드: 바이오 의약품 개발\n\n**📌 무슨 일이 있었나**\n- 정부는 내년 바이오 및 의료 분야 R&D에 8736억 원을 투입하고, 희귀·난치질환 치료제 개발을 위한 민관합작법인 설립을 추진한다.\n- 식약처는 첨단 바이오의약품의 개발과 허가 기준을 구체화하기 위해 세포치료제 및 유전자치료제 등 16종의 가이드라인을 새롭게 마련했다.\n- 아리바이오는 중국 푸싱제약과 경구용 치매 치료제 후보물질의 글로벌 판권에 대한 본계약을 체결하며 글로벌 시장 진출의 교두보를 확보했다.\n- 국내 바이오 업계가 조 단위 대형 계약을 잇달아 성사시켰음에도 불구하고, 전체 기술 수출 규모는 23조 원 수준으로 전년 대비 감소했다.\n- 공정거래위원회는 아주대병원을 운영하는 대우학원이 의약품 거래 과정에서 부당 지원을 한 혐의에 대해 심판 절차에 착수했다.\n\n**💬 핵심 Q&A**\n- **Q. 식약처가 16종의 가이드라인을 한꺼번에 마련한 정책적 의도는 무엇인가?**\n  A. 첨단 바이오의약품은 기존 합성 의약품과 달리 개발 공정이 복잡하여 명확한 허가 기준이 없으면 상용화가 지연될 위험이 크다. 이번 가이드라인은 개발 단계부터 허가 기준을 명확히 제시함으로써 기업들의 시행착오를 줄이고 글로벌 규제 조화(Harmonization)를 꾀하려는 조치이다.\n- **Q. 기술 수출 계약 건수는 늘었으나 전체 수출액이 감소한 현상을 어떻게 해석해야 하는가?**\n  A. 이는 개별 계약의 규모가 작아졌거나, 반환 의무가 없는 선급금(Upfront) 비중보다 성공 보수(Milestone) 비중이 높은 계약 구조가 많아졌음을 시사한다. 양적 팽창보다는 실제 상업화 성공 가능성이 높은 파이프라인 위주로 시장이 재편되고 있는 과정으로 볼 수 있다.\n- **Q. 대우학원의 의약품 거래 부당 지원 혐의가 바이오 생태계에 주는 경고는 무엇인가?**\n  A. 대형 병원과 제약사 간의 불투명한 거래 관행이 신약 개발의 공정한 경쟁을 저해하고 약가 거품을 형성할 수 있다는 점을 지적한 것이다. 이는 바이오 산업의 성장이 기술력뿐만 아니라 유통 구조의 투명성 확보와 병행되어야 함을 시사하며, 향후 업계 전반의 거래 관행 개선으로 이어질 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 희귀·난치질환 민관합작법인의 구체적 출범 시기\n- 아리바이오 경구용 치매약의 중국 내 임상 승인 여부\n- 식약처 가이드라인 적용에 따른 신약 허가 소요 시간\n\n<sub>참고: [Chosunbiz](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbDFNdTMtOS1CazhpQk1MOXotcG42ZXJfWHlIakdkOWpYbWxvcThHWjVZcTlWVHBsVUJCcUJVQl9kVWN5ZkprdTVKOU1hdXNfY1drMEJjZXJ6Znh1Ykp5Z21qMU1yWnhxTlF5Z2JCSnE4MXNKdmRiR1JsYTI5MDZRZUNldXRLX2E4UFhOaWZ4bGszOWpfbXlB0gGrAUFVX3lxTFB4MEg3U3BmU0t0c2F0alhLbmJITTdzVUNDNzlrVUk1bDVaZkJqaHRweS1aeWVVX3dKV1dxaW9GZ2gwSFRaWk5uejhXc0Vlc0JhT00wa1pvRERpbHc0T0VnZV9LOEcwXzg1ZktLV1V1bkVsakdmci1DOFkyUDR5NjNRMFZnMU96UW5oVzVoVlZ3Wm1kSVY2aW9SYXVwZ1BDWEdoQVlqTWVIZUI1dw?oc=5) / [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OclJVMzRiNGhtX0F2dnotSkhGU3Z3bjl5YVhnU2JjaGxfdXVqQzMzVUVuQlEyTXI4RnM1bjBtWjBuR1FPeXdWamFLZXlycFU2b3hCVg?oc=5) / [조선일보](https://news.google.com/rss/articles/CBMigwFBVV95cUxPOHh1WklyVVEwMTdSbjM3WlFsdDdWVlZ6OTQxLVhMTW00cTRNcHF2WnplUDluUkY3N0xhNlY0Y0JjV2o0N0d3V2V0U09fZm1iLVUtUlp1cnFfM1RJaUtXVFZkQURVRTRrcXIyN1M1dUNKMWQ4R09Hb3R2RDlzVFJXdEN3Yw?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 美 반도체 수출규제에 나스닥 1.1% 하락…랠리 마감\n> 키워드: 美 반도체 수출규제\n\n**📌 무슨 일이 있었나**\n- 미국 정부의 대중국 반도체 수출 규제 강화 조치로 인해 뉴욕증시 나스닥 지수가 1.1% 하락하며 나흘간의 상승 랠리를 마감했다.\n- 필라델피아 반도체 지수는 규제 우려가 확산되면서 하루 만에 4.5% 급락하며 기술주 전반의 투자 심리를 위축시켰다.\n- 미국 반도체통제법의 영향으로 엔비디아 등 주요 설계 기업들의 신용등급 강등 우려가 현실화되면서 시장의 변동성이 커졌다.\n- 뉴욕 3대 지수는 반도체 규제 여파와 엔비디아의 신용등급 하향 조정 소식이 겹치며 일제히 하락세로 장을 마쳤다.\n- 시장 전문가들은 이번 수출 규제가 글로벌 반도체 공급망 재편을 가속화하고 주요 기업들의 매출 가이던스에 부정적 영향을 줄 것으로 분석했다.\n\n**💬 핵심 Q&A**\n- **Q. 미국의 반도체 수출 규제가 나스닥 지수를 1% 이상 끌어내린 결정적 이유는 무엇인가?**\n  A. 나스닥은 엔비디아를 포함한 대형 기술주 비중이 높은데, 이들 기업에 중국은 포기하기 어려운 거대 시장이기 때문이다. 수출 규제로 인한 즉각적인 매출 타격 우려와 미래 성장성 훼손 가능성이 반영되면서 기술주 전반에 대한 투매 심리가 확산된 결과이다.\n- **Q. 필라델피아 반도체 지수가 4.5%나 폭락한 것은 과도한 반응이 아닌가?**\n  A. 반도체 산업은 설계, 제조, 장비가 얽힌 복잡한 밸류체인을 가지고 있어 특정 규제가 공급망 전체의 효율성을 떨어뜨린다. 특히 규제 대상이 고성능 AI 반도체에 집중되면서 차세대 먹거리 산업의 수익성 악화가 예견되자 시장이 선제적으로 강력한 하락 신호를 보낸 것이다.\n- **Q. 수출 규제 조치가 장기적으로 글로벌 반도체 기업들의 실적에 어떤 경로로 영향을 미치는가?**\n  A. 단기적으로는 중국향 매출 감소가 불가피하며, 장기적으로는 규제를 피하기 위한 생산 시설 이전 및 공급망 다변화 비용이 발생한다. 또한 중국의 반도체 자급률 제고 노력을 자극하여 향후 범용 반도체 시장에서 강력한 경쟁자를 마주하게 되는 부메랑 효과를 낳을 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 미국 상무부의 반도체 수출 규제 세부 품목 리스트\n- 필라델피아 반도체 지수의 추가 지지선 확보 여부\n- 중국 정부의 맞대응 조치 및 희토류 수출 통제 가능성\n\n<sub>참고: [MBC 뉴스](https://news.google.com/rss/articles/CBMie0FVX3lxTE9yMWZ6Y2hwR3hNNWw3ZnVCUGYxVkFSNnNXbHJwdFBrcVM4dE9laEoyM1dSR0FkT0hDSl9qOFVlRmhJd3UtTnZZSkVHOGNpWTRuTEQwcDllSE5oSWxFMlRXVk9WZHRHNVhaeTNqV1podmRSY2ZIZnRQbFkzONIBe0FVX3lxTE12cDNidjlRelJRMzRCZGNLZ0lwaFlhcTFEQndrUEd2Z0o4SnRYUXBSUmo2eGFZeEZpSEI4VHI5ZmZhUnB5OURfNmlmbE5ReFFyRDU2MjVzZ0FKaEM1LUp4M29INVFfTk5RSFZxY3VXckVLTWlfeTNEeElsRQ?oc=5) / [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xdDN5UzNDdzV6MjEzcUFYdFExUlFwd29OUE84dmVJSWF4WGZHcnNLR2xPNWF4Y2pnOVN6S1E2Y2NWZkhEWmJQcDBqZkE1WU9CaV8xYUFUSU1Dd1lKVzRCdjlYLUZPajQ?oc=5) / [전남일보|진일보](https://news.google.com/rss/articles/CBMib0FVX3lxTFBCS1ZrSk5obU1fcEI5Znd4ZE53MzFNVFM4cDRiU1U0TWY0ejE4VWxjcS01TlVlSXdNUUE5QlQ2STN5N3YzVmFwZ0xQTURwenBVU0pieEw2THNHUjdQNzFaV2pJMlBrd2ZhbjZPdnhIbw?oc=5)</sub>\n\n---\n\n### 2. 엔비디아 신용등급 강등…젠슨 황 유고 대비 체제 가동\n> 키워드: 엔비디아 신용등급 강등\n\n**📌 무슨 일이 있었나**\n- 미국의 반도체 수출 규제 여파로 엔비디아의 신용등급이 강등되면서 뉴욕증시에서 필라델피아 반도체 지수가 4.5% 폭락했다.\n- 젠슨 황 엔비디아 CEO는 신용등급 강등과 시장 불확실성에 대응하기 위해 자신의 유고 상황까지 가정한 임시 경영 체제 구성을 발표했다.\n- 신용평가사들은 미 반도체통제법에 따른 매출 감소 위험과 재무 건전성 악화 가능성을 근거로 엔비디아의 등급을 하향 조정했다.\n- 엔비디아의 등급 강등 소식에 나스닥 지수는 1.08% 하락했으며, 기술주 중심의 동반 약세 현상이 뚜렷하게 나타났다.\n- 시장에서는 이번 등급 강등이 엔비디아의 자금 조달 비용 상승과 향후 R&D 투자 위축으로 이어질 수 있다는 우려가 제기되고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 젠슨 황 CEO가 '유고 대비 체제'를 언급한 배경과 시장의 반응은 어떠한가?**\n  A. 신용등급 강등이라는 위기 상황에서 강력한 1인 지배 구조가 가질 수 있는 리스크를 선제적으로 관리하겠다는 의지를 보인 것이다. 시장은 이를 경영 안정성을 확보하려는 조치로 평가하면서도, 동시에 엔비디아가 직면한 대외적 압박이 그만큼 심각하다는 방증으로 받아들이고 있다.\n- **Q. 신용등급 강등이 엔비디아의 AI 반도체 시장 지배력에 실질적인 타격을 줄 수 있는가?**\n  A. 신용등급 하락은 채권 발행 금리를 높여 대규모 투자가 필요한 AI 칩 개발 비용을 상승시킨다. 기술적 우위는 여전하더라도 자본 조달 비용의 차이가 경쟁사와의 격차를 좁히는 빌미가 될 수 있으며, 이는 장기적인 시장 점유율 방어에 부담으로 작용할 수 있다.\n- **Q. 미 반도체통제법과 신용등급 강등 사이에는 어떤 상관관계가 존재하는가?**\n  A. 통제법으로 인해 엔비디아 전체 매출의 상당 부분을 차지하는 중국 시장으로의 수출이 막히면서 현금 흐름 창출 능력이 저하됐기 때문이다. 신용평가사들은 정책적 리스크가 기업의 펀더멘털을 훼손할 수 있는 실질적 위협으로 변했다고 판단하여 등급 하향을 결정한 것이다.\n\n**👀 앞으로 볼 포인트**\n- 엔비디아 임시 경영 체제의 구체적인 인적 구성\n- 추가적인 글로벌 신용평가사의 등급 조정 발표\n- 엔비디아의 차분기 매출 가이던스 수정 여부\n\n<sub>참고: [한겨레](https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnFkaTE2QXlveE1zV21RbG84ZlNNWDRLRkNmSGMyRkVHdG5YN3Z2aktBSTJsdXhxaWJjc2dIQW94bW1vWnQxTlRIQTFJd1NfcGhVVzdBWlhrSW5FeDl5QzhITG9rM3I4c2F3VmNlcnVFR0t4MTI0RE1oQmZ5TUQ0RTdn?oc=5) / [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOei1OeFVBWjM1bUw4aVdQQXBKc3p5RGJVd3o5d001dlUwLWFFN25JMmVOaVBQaTNkN215UXdiSlVpWTZ0ajdoXzBRejlhcy1fTExSS3dxUDd4TE9TazBiUTlsWkFvdnhSejh5bHptcWlId2NVR2VxQzNjcUFtaFRLQ0NkZ3ZwRGZf?oc=5) / [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdE84ZEJXbUxrVzR3V2x1US1UWS1CaktQc2VxWHNZcHFDY3pZZFFBSnZ5ZlFIZjdfN0NWS2R1MzVaU0QzZmNtQmI2MGpsaG16elZqdGpfOV9NQQ?oc=5)</sub>\n\n---\n\n### 3. 연준 1월 마지막 금리 인상 전망…시장 85% 확률 반영\n> 키워드: 연준 금리 인상\n\n**📌 무슨 일이 있었나**\n- 한화증권은 연준이 내년 1월 마지막 금리 인상을 단행한 후 금리 동결 기조로 전환할 것이며, 이후 삼성전자와 하이닉스가 주도주로 복귀할 것으로 전망했다.\n- 연준 점도표 분석 결과 2회 추가 인상 가능성이 제기된 가운데, 시장은 1월 인상 확률을 85%로 반영하며 월가 내에서도 의견이 엇갈리고 있다.\n- MUFG는 현재 연준의 금리 수준이 중립적 수준보다 더 긴축적이며, 이것이 향후 경제 성장에 강력한 역풍으로 작용할 것이라고 경고했다.\n- 연준 위원들의 연설 1만 건을 분석한 결과, 경기 상황에 따라 연설문의 난이도와 어조가 전략적으로 변화한다는 연구 결과가 발표됐다.\n- 뉴욕 증시는 연준이 선호하는 물가지표인 PCE 발표를 앞두고 관망세가 짙어지며 주가 선물이 소폭 상승하는 등 신중한 움직임을 보였다.\n\n**💬 핵심 Q&A**\n- **Q. 시장이 1월을 마지막 금리 인상 시점으로 점찍는 근거는 무엇인가?**\n  A. 인플레이션 둔화 신호가 포착되는 가운데 고금리 지속에 따른 경기 침체 우려가 커지고 있기 때문이다. 연준이 물가 안정과 경기 부양 사이에서 균형을 잡아야 하는 시점에 도달했다는 판단이 85%라는 높은 확률로 나타나고 있다.\n- **Q. MUFG가 언급한 '중립 금리보다 더 긴축적인 수준'이 경제에 미치는 구체적 위험은 무엇인가?**\n  A. 중립 금리는 경제를 가열시키지도 위축시키지도 않는 수준인데, 이를 상회하는 긴축은 기업의 설비 투자와 가계의 소비를 강제로 억제하게 된다. 이는 실업률 상승과 기업 부도율 증가로 이어져 단순한 경기 둔화를 넘어선 경착륙(Hard Landing)의 위험을 높인다.\n- **Q. 금리 인상 종료 전망이 왜 반도체 대형주의 주도주 복귀 신호로 해석되는가?**\n  A. 금리 인상 사이클이 종료되면 할인율 하락으로 인해 기술주와 성장주의 밸류에이션 매력이 높아지기 때문이다. 특히 반도체 업종은 경기 선행 지표 성격이 강해 금리 불확실성이 해소되는 시점에 가장 먼저 유동성이 유입되는 경향이 있어 삼성전자와 하이닉스에 수혜가 집중될 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 1월 FOMC 회의에서의 최종 금리 결정 수치\n- 연준 선호 물가지표(PCE)의 전년 대비 상승폭\n- 삼성전자·SK하이닉스의 외국인 순매수 전환 여부\n\n<sub>참고: [뉴시안](https://news.google.com/rss/articles/CBMibEFVX3lxTE5GejU3UXl4amh5TXNHRmFnUHZwZEVoT0QwTFc1T3JUODFQYjRyOWdmaTdWYkg2U1pJbl9xOFlLZlhUNEdYT0FQMUJMVXM2SW5aVXhxN0hZWkYxZ3psUTB5cEFXTUEwOGlyREs2Uw?oc=5) / [코인리더스](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPTFl6ampjUnM5LVZDaTJ1cS1yOWF5dzZYVV9OT3QxMmVqb0pkVFdQaVNBeE5oRUhuSDA1Smktcm95ZWlTd3lVM3hR?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
+    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-23 이슈 · 발행 2026-12-24_\n\n🇰🇷 **국내 경제:** `서울 집값 전망` · `보안 해킹 유출` · `바이오 의약품 개발`\n🌐 **해외 경제:** `미국 PCE 물가상승` · `미국 반도체 수출규제` · `엔비디아 신용등급 강등`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 서울 집값 상저하고 속 0.5% 상승 전망\n> 키워드: 서울 집값 전망\n\n**📌 무슨 일이 있었나**\n- 주택산업연구원은 내년 서울 주택 매매가격이 0.5% 상승할 것으로 전망하며 지방의 0.6% 하락세와 대비되는 양극화 현상을 예고했다.\n- 서울 아파트 시장은 상반기에 0.5% 하락하며 조정을 거친 뒤 하반기에 회복하는 상저하고 흐름을 보일 것으로 분석됐다.\n- 금리가 0.75%p 인상될 경우 서울 아파트값은 2년 뒤 11.3%까지 하락할 수 있다는 시뮬레이션 결과가 도출되며 금리 민감도가 확인됐다.\n- 내년 서울 전세가격은 3.7% 상승할 것으로 예측되어 매매 수요가 전세로 몰리는 전월세난 심화 우려가 제기됐다.\n- 전국 주택 매매가격은 서울의 나홀로 상승 전망에도 불구하고 지방의 하락폭이 커 전체적으로 0.6% 하락할 것으로 집계됐다.\n\n**💬 핵심 Q&A**\n- **Q. 서울 집값이 상반기 하락 후 하반기 반등하는 상저하고 양상을 띠는 이유는 무엇인가?**\n  A. 상반기에는 고금리 기조 유지와 대출 규제로 인해 매수 심리가 위축되며 일시적인 가격 조정이 발생하기 때문이다. 하반기에는 금리 인하 기대감 확산과 공급 부족 우려가 맞물리며 실수요자들이 매수에 나서 가격을 밀어 올리는 구조이다.\n- **Q. 금리 0.75%p 인상이 어떻게 2년 뒤 11.3%라는 대폭적인 가격 하락을 유도하는가?**\n  A. 금리 인상은 가계의 이자 부담을 직접적으로 높여 주택 구매력을 저하시키고 투자 수요를 급격히 위축시키기 때문이다. 특히 자산 가치 대비 부채 비율이 높은 서울 아파트의 경우 금리 변동이 시차를 두고 매물 출회와 가격 하락으로 이어지는 하방 압력이 강력하게 작용한다.\n- **Q. 매매가 상승폭보다 전세가 상승폭이 월등히 높게 나타나는 현상의 파급 효과는 무엇인가?**\n  A. 매매 시장의 불확실성으로 인해 거주 수요가 전세로 쏠리면서 전세가가 매매가를 밀어 올리는 지지선 역할을 하게 된다. 이는 무주택 서민의 주거비 부담을 가중시키는 동시에 전세가율 상승으로 인한 갭투자 재개 가능성을 높이는 요인이 된다.\n\n**👀 앞으로 볼 포인트**\n- 기준금리 추가 인상 여부와 대출 규제 강도\n- 서울 아파트 입주 물량 및 전세가율 변동\n- 정부의 수도권 주택 공급 대책 이행 속도\n\n<sub>참고: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhaF9ZZXA1MFk5VkFBeVhoNlpkYUE1SEM0YUJ6aXg1NmU1Y21qNGZfUlhwUUExR3BNOGx4WjBNU3ZIRWpoY1hONzlBSHRlRnhTaHhFVnQ3ZE5rQ09WaExZcGw2Vkg3cGs?oc=5) / [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Nei12TDFxNGNwM0pHTGljUGxnWXk0Y3RpM0o0U2JYWFEyZlZCVDdIM2RfQi1OTGN6cUxMZ01xeUlIUFpCZzlWSGNfanM5NXByLUpMSGdVUFZOWndTaDNjemNEcndvZ1E?oc=5) / [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVE1KMFlsN0VGOWJTRnZOQXo4ZTR4WktmeDVuaV80d3hfY2pGUjFmSTQ5aXBrVjJYbkRFNjliT1hvRnN4RTRIZ0EtdGxoalpldmstSThpWmpkWWNla2tmdTJfWGplYWZ0R1JfQzhkRVVXZVBEcFRNZDN3aDYwX1VJUlFGYXFCLXJK?oc=5)</sub>\n\n---\n\n### 2. 국가 기간망 해킹과 AI 칩 대여 전환\n> 키워드: 보안 해킹 유출\n\n**📌 무슨 일이 있었나**\n- 한국전력이 해킹당해 비공개 군사자료가 무더기로 유출되었으며 이는 국가 안보를 위협할 수 있는 수준으로 파악됐다.\n- SC제일은행 해커가 유출된 주민등록번호를 악용해 고객 계좌 정보를 탈취하고 실제 출금까지 시도한 사례가 발생했다.\n- 중수청은 한화오션 본사를 대상으로 기술 유출 의혹에 대한 압수수색을 진행하며 핵심 산업 기술 보호에 나섰다.\n- 엔비디아 젠슨 황 CEO는 중국으로의 기술 유출을 막기 위해 AI 칩을 판매하는 대신 빌려주는 임대 모델 도입 계획을 발표했다.\n- 미국 증시에서는 보안 위협 증대에 따라 팰로앨토와 센티넬원 등 사이버 보안주들이 폭풍 랠리를 기록하며 시장의 주목을 받았다.\n\n**💬 핵심 Q&A**\n- **Q. 한전 해킹으로 유출된 군사자료가 국가 안보에 구체적으로 어떤 위협을 가하는가?**\n  A. 전력망은 국가 핵심 기동 시설로 유출된 자료에 전력 공급 계통이나 군사 시설 연계 정보가 포함되었을 경우 전시나 비상 상황에서 적의 타격 목표가 될 수 있다. 이는 단순한 정보 유출을 넘어 국가 에너지 안보 체계 전체의 취약점을 노출시킨 심각한 사안이다.\n- **Q. 엔비디아가 AI 칩을 판매하지 않고 임대하려는 전략은 기술 유출을 어떻게 차단하는가?**\n  A. 칩의 소유권을 유지한 채 클라우드나 특정 플랫폼을 통해서만 연산 자원을 제공하면 물리적인 칩의 역설계나 무단 반출을 원천적으로 막을 수 있기 때문이다. 이는 미국의 대중국 수출 규제를 준수하면서도 지속적인 임대 수익을 창출하려는 고도의 사업 모델 전환이다.\n- **Q. 주민번호 유출만으로 은행 계좌 정보 탈취와 출금 시도가 가능했던 보안 허점은 무엇인가?**\n  A. 유출된 개인정보를 활용해 비대면 본인 인증 과정을 우회하거나 가짜 신분증을 제작해 금융권의 본인 확인 절차를 무력화했기 때문이다. 이는 1차적인 개인정보 유출이 2차 금융 범죄로 직결되는 다단계 공격 경로를 보여주며 금융권의 생체 인증 등 다중 보안 체계의 시급성을 시사한다.\n\n**👀 앞으로 볼 포인트**\n- 공공기관 데이터 대이동에 따른 보안 관제 강화\n- 엔비디아의 AI 칩 임대 수익 모델 전환 성과\n- 금융권 추가 계좌 탈취 방지를 위한 보안 인증 강화\n\n<sub>참고: [KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UanpIU0ttaTZ4QnBmZE5rNHlndnIyMWNaajRvVVpucGxQbnpwd1dxUnBsMGgwaGQ3QTkwSEUtUk00TXEyZ2lJNDlXY0x0bFREQjR6dW1DMjVRZk1IMXlPMGUxSmhrZw?oc=5) / [뉴스1](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhTU16MWRrNmRieWZqZkt6d1MyUWpMTUJoYlJUMUlsNFUtWGF4bUZaU1VORHBtcVZfTUs3SmVCZGN3YUpiLXEzMElUYndic3M0TFliWkNvZ2hrak43aDVuSDFB?oc=5) / [MBC 뉴스](https://news.google.com/rss/articles/CBMieEFVX3lxTE0zUjQxU3hjREU3Q1VXN0duQmRiNENIVFpJZGdvWEdLbXF5X3VfUjJuRS1zT0NDV0dYS20tYUFXNWNQdmJQSlVNT3NYWVFxazNmTTBfa1Zxc2tLSjZ2WVpyUWZkcmpMYjk4c25UdU15WEZKdUFjLTg0X9IBeEFVX3lxTFAxM1hYMGtWbnZmSlZ0LXl0TzFwajBDNjZwYzU4MFhIUFJiUGlGNHptZERLMkUzME1oVjNQSFItYm9nQ0d6eXVoQVNEVExDX3VEUm5DYzgtemgwSU1LX2ZqYkJFSmkyM0FUdW10bFBaX1dYRHZyeEJIMQ?oc=5)</sub>\n\n---\n\n### 3. 첨단 바이오 가이드라인 확립과 신약 성과\n> 키워드: 바이오 의약품 개발\n\n**📌 무슨 일이 있었나**\n- 식약처는 첨단 바이오의약품의 개발과 허가 기준을 구체화하기 위해 세포치료제 등 16종의 가이드라인을 마련했다.\n- 삼진제약과 아리바이오는 공동 개발 중인 알츠하이머 신약이 78주까지 효과가 지속된다는 임상 데이터를 확보했다.\n- SK바이오팜은 방사성의약품(RPT) 개발을 본격화하며 임상 시험에서 첫 환자 투여를 완료하고 시장 진입에 속도를 내고 있다.\n- 이번 식약처 지침은 유전자치료제와 장기유사체 등 차세대 바이오 기술의 상용화를 지원하기 위한 표준 절차를 담고 있다.\n- 정부는 바이오의약품 개발 전문가 양성과 관련 학과 지원을 통해 산업 생태계 전반의 경쟁력 강화를 추진 중이다.\n\n**💬 핵심 Q&A**\n- **Q. 식약처가 마련한 16종의 가이드라인이 바이오 기업들의 개발 비용에 어떤 영향을 미치는가?**\n  A. 허가 심사 기준이 명확해짐에 따라 시행착오로 인한 임상 재시험이나 보완 요구가 줄어들어 전체적인 개발 기간과 비용을 절감하는 효과가 있다. 불확실한 규제 리스크가 해소되면서 기업들이 연구개발 자금을 보다 효율적으로 배분할 수 있는 환경이 조성된다.\n- **Q. 알츠하이머 신약의 효과가 78주간 지속된다는 점이 시장에서 갖는 경쟁 우위는 무엇인가?**\n  A. 기존 치료제들이 단기적인 증상 완화에 그치거나 약효가 빠르게 소멸되는 한계를 극복하고 장기적인 병세 억제 가능성을 입증했기 때문이다. 이는 환자의 투약 편의성을 높일 뿐만 아니라 장기 복용에 따른 안전성과 유효성을 동시에 확보했음을 의미한다.\n- **Q. SK바이오팜이 주력하는 방사성의약품(RPT)은 기존 항암제와 비교해 어떤 작동 원리를 갖는가?**\n  A. 방사성 동위원소를 표적 물질에 결합해 암세포에만 정밀하게 방사선을 조사하여 파괴하는 유도미사일 방식의 치료 기술이다. 정상 세포의 손상을 최소화하면서도 강력한 살상력을 발휘해 기존 화학 요법에 반응하지 않는 난치성 암 치료의 대안으로 주목받고 있다.\n\n**👀 앞으로 볼 포인트**\n- 알츠하이머 신약의 글로벌 임상 3상 최종 결과\n- SK바이오팜 방사성의약품의 임상 데이터 발표\n- 식약처 가이드라인 도입 이후 신약 허가 소요 시간 단축 여부\n\n<sub>참고: [Chosunbiz](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbDFNdTMtOS1CazhpQk1MOXotcG42ZXJfWHlIakdkOWpYbWxvcThHWjVZcTlWVHBsVUJCcUJVQl9kVWN5ZkprdTVKOU1hdXNfY1drMEJjZXJ6Znh1Ykp5Z21qMU1yWnhxTlF5Z2JCSnE4MXNKdmRiR1JsYTI5MDZRZUNldXRLX2E4UFhOaWZ4bGszOWpfbXlB0gGrAUFVX3lxTFB4MEg3U3BmU0t0c2F0alhLbmJITTdzVUNDNzlrVUk1bDVaZkJqaHRweS1aeWVVX3dKV1dxaW9GZ2gwSFRaWk5uejhXc0Vlc0JhT00wa1pvRERpbHc0T0VnZV9LOEcwXzg1ZktLV1V1bkVsakdmci1DOFkyUDR5NjNRMFZnMU96UW5oVzVoVlZ3Wm1kSVY2aW9SYXVwZ1BDWEdoQVlqTWVIZUI1dw?oc=5) / [데일리팜](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EcmRXdFRrTXJsNUNmTm1rRDUwTUZMeGVmemdIZHM4MUFkcG53RHZLLUhWd1hFSnV4OEVTMlllTXFMb0JOTldUcUNralhLN211TEFReV9n?oc=5) / [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QVXhMb0dYVllWRENXZU9xNDBWTnc2czFfdmVyNzhaZDVxejN4blJhRFV5cjdzakJNakpBQXZxZTJSb1RVUXp0MHBGNTRHbXM3a1BhTkpLVlZQMmoyMWRNQ2RDWGFrOU1Q?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 美 11월 PCE 3.8% 기록하며 금리 압박 가중\n> 키워드: 미국 PCE 물가상승\n\n**📌 무슨 일이 있었나**\n- 미국 11월 PCE 물가지수가 3.8% 상승하며 시장 예상치를 웃돌아 연준의 금리 인상 압박이 더욱 거세졌다.\n- 에너지와 식료품을 제외한 근원 PCE 물가지수는 3.4%를 기록하며 3년 만에 가장 높은 수준을 나타냈다.\n- 뉴욕증시는 물가 지표 발표를 앞두고 선물 시장이 소폭 상승했으나 반도체주 혼조세 속에 변동성이 확대됐다.\n- 코스피는 미국 증시의 하락세에도 불구하고 외국인 매수세가 유입되며 2%대 강세를 보여 5300선을 회복했다.\n- 시장 전문가들은 이번 PCE 수치가 연준의 '피벗(정책 전환)' 시점을 늦추는 결정적 근거가 될 것으로 분석하고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 근원 PCE 물가지수가 3년 만에 최고치를 기록한 것이 왜 시장에 더 큰 충격을 주는가?**\n  A. 변동성이 큰 에너지와 식료품을 제외한 근원 물가는 물가의 기조적인 흐름을 보여주는데 이 수치가 높다는 것은 인플레이션이 고착화되고 있음을 의미하기 때문이다. 연준이 금리 결정 시 가장 신뢰하는 지표인 만큼 향후 긴축 강도가 예상보다 길어질 가능성이 커졌다.\n- **Q. 미국 증시 하락에도 불구하고 코스피가 5300선을 회복하며 강세를 보인 역설적 배경은 무엇인가?**\n  A. 미국 물가 쇼크가 이미 선반영되었다는 인식 속에 14일 만에 돌아온 외국인 투자자들이 저가 매수에 나섰기 때문이다. 특히 국내 특정 업종의 실적 개선 기대감이 미국발 거시경제 악재를 일시적으로 상쇄하며 지수를 견인한 결과로 풀이된다.\n- **Q. PCE 물가 상승이 향후 미국 국채 금리와 달러 가치에 어떤 연쇄 반응을 일으키는가?**\n  A. 물가 상승은 연준의 고금리 유지 명분을 강화시켜 미 국채 금리의 추가 상승을 유도하고 이는 달러화 강세로 이어진다. 결과적으로 신흥국 시장에서의 자금 유출 압력을 높이고 글로벌 자산 시장의 위험 회피 심리를 자극하는 경로를 밟게 된다.\n\n**👀 앞으로 볼 포인트**\n- 연준 위원들의 향후 금리 경로 관련 발언\n- 12월 소비자물가지수(CPI)와 PCE의 상관관계\n- 고물가 지속에 따른 미국 소비 지출 위축 여부\n\n<sub>참고: [머니투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lSS1HTzJHUnFjdjZxSjl4Y205NkRWbmwtRm92Ym1PRlVuSXJaeENYX2s3Q2NuS3U1TTFKWnVTOUUtUGRocWFhVWF1dUx2cmxkZTk1Q0ZDQlhjXzByR0hfTUVNUlV2WmU10gFuQVVfeXFMTUNWa0ZGYkp2d3dnc0ZrcVZGMGZ0aFhmM1VPRjJDZFNuUDJpZDQ3cVdSVWo3MXRHb05EcXRmTTFTa0FZOGxlbVJTLVpBZWo2S1VveEMzX1FpQ2RMYjdDeTltRXZEclpoOVhKck5ZaGc?oc=5) / [글로벌이코노믹](https://news.google.com/rss/articles/CBMiggFBVV95cUxOU0JpcTYyall4Snh0ZUJ2ZlM0TDQ1MDYwT0VMbEN3X3VyNkw2ZHVHWG80emlVdWxHTFN4TWdpXzZwc1l3UW8wQTFvYUtYX1lRb0Rfc1BGaUhUalF5bk1aWlFCUnNyQVRsZ0Yzc2Uwc2lSQzQ5cHA5QkRSZDRZLXVfNWln?oc=5) / [뉴스토마토](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5)</sub>\n\n---\n\n### 2. 美 반도체 수출 규제에 나스닥 랠리 중단\n> 키워드: 미국 반도체 수출규제\n\n**📌 무슨 일이 있었나**\n- 미국 정부의 반도체 수출 규제 강화 조치 여파로 뉴욕증시 나스닥 지수가 1.1% 하락하며 나흘간의 상승 랠리를 마감했다.\n- 필라델피아 반도체 지수는 수출 규제 우려와 엔비디아의 신용등급 강등 소식이 겹치며 4.5% 폭락했다.\n- 미국 반도체 통제법의 영향으로 엔비디아 등 주요 설계 기업들의 대중국 매출 타격이 불가피해졌다는 분석이 지배적이다.\n- 수출 규제 발표 직후 엔비디아의 신용등급이 강등되면서 기술주 전반에 대한 투자 심리가 급격히 냉각됐다.\n- 반도체주 하락은 나스닥 지수뿐만 아니라 S&P 500 등 주요 지수의 동반 하락을 이끌며 시장 전반의 조정 장세를 유발했다.\n\n**💬 핵심 Q&A**\n- **Q. 미국의 반도체 수출 규제가 엔비디아의 신용등급 강등으로 직결된 메커니즘은 무엇인가?**\n  A. 중국은 엔비디아 전체 매출의 상당 부분을 차지하는 핵심 시장인데 수출 규제로 인해 이 매출원이 차단될 위기에 처했기 때문이다. 신용평가사들은 이를 단순한 실적 감소가 아닌 장기적인 현금 흐름 악화와 사업 모델의 불확실성 증대로 판단해 등급을 하향 조정한 것이다.\n- **Q. 필라델피아 반도체 지수가 나스닥 지수보다 4배 가까이 더 크게 폭락한 이유는 무엇인가?**\n  A. 나스닥은 다양한 기술주를 포함하지만 필라델피아 반도체 지수는 이번 규제의 직접 타격권에 있는 반도체 설계 및 장비 기업들로만 구성되어 있기 때문이다. 규제 리스크가 반도체 밸류체인 전체에 집중되면서 업종 특유의 변동성이 극대화된 결과이다.\n- **Q. 수출 규제 강화가 미국 내 반도체 기업들의 재고 수준과 가격 정책에 어떤 변화를 가져오는가?**\n  A. 중국향 수출길이 막힌 고사양 칩들이 재고로 쌓이면서 단기적인 가격 하락 압력이 발생할 수 있다. 기업들은 이를 타개하기 위해 비규제 지역으로의 판로 개척에 나서거나 감산을 통해 공급량을 조절하는 등 수익성 방어를 위한 고육책을 강구하게 된다.\n\n**👀 앞으로 볼 포인트**\n- 중국의 보복성 희토류 수출 통제 가능성\n- 반도체 기업들의 4분기 가이던스 하향 조정 여부\n- 미국 내 반도체 보조금 지급 속도와 규제 완화 협상\n\n<sub>참고: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xdDN5UzNDdzV6MjEzcUFYdFExUlFwd29OUE84dmVJSWF4WGZHcnNLR2xPNWF4Y2pnOVN6S1E2Y2NWZkhEWmJQcDBqZkE1WU9CaV8xYUFUSU1Dd1lKVzRCdjlYLUZPajQ?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJbG9wNmYtUzliTHVmTHRKWm5FUkJraFRnMTFXTVpmOUp1VkVtVDA0N0E2ekhmSUhicmNyQ0FheG9hUDg3a20zRzJDZGUteUhCU2MwdDZlUW1oTk3SAWBBVV95cUxOelVEbUdOX3RMVFc0VkpSZXZWeXFfdWMtbE8xM3V0SWdJYXp1Ykc0NlluWWt5NHJDN3FQOU9EVzNSTzVXVjJidGdQcENWcC03TUZlenMzUUgyU2lycTNVbmI?oc=5) / [MBC 뉴스](https://news.google.com/rss/articles/CBMie0FVX3lxTE9yMWZ6Y2hwR3hNNWw3ZnVCUGYxVkFSNnNXbHJwdFBrcVM4dE9laEoyM1dSR0FkT0hDSl9qOFVlRmhJd3UtTnZZSkVHOGNpWTRuTEQwcDllSE5oSWxFMlRXVk9WZHRHNVhaeTNqV1podmRSY2ZIZnRQbFkzONIBe0FVX3lxTE12cDNidjlRelJRMzRCZGNLZ0lwaFlhcTFEQndrUEd2Z0o4SnRYUXBSUmo2eGFZeEZpSEI4VHI5ZmZhUnB5OURfNmlmbE5ReFFyRDU2MjVzZ0FKaEM1LUp4M29INVFfTk5RSFZxY3VXckVLTWlfeTNEeElsRQ?oc=5)</sub>\n\n---\n\n### 3. 엔비디아 신용등급 강등과 젠슨 황의 비상 체제\n> 키워드: 엔비디아 신용등급 강등\n\n**📌 무슨 일이 있었나**\n- 미국 반도체 통제법 시행에 따른 대중국 수출 차단 우려로 엔비디아의 신용등급이 전격 강등됐다.\n- 젠슨 황 CEO는 신용등급 하락과 경영 불확실성에 대비해 자신의 유고 시를 가정한 임시 경영 체제 구성을 발표했다.\n- 신용등급 강등 소식에 엔비디아 주가는 급락했으며 이는 필라델피아 반도체 지수의 4.5% 폭락을 주도했다.\n- 이번 등급 강등이 AI 반도체 시장의 독점적 지위에도 불구하고 지정학적 리스크가 재무 건전성을 위협하고 있음을 보여준다.\n- 뉴욕증시는 반도체 수출 규제와 엔비디아의 악재가 겹치며 닷새 만에 하락 전환하며 조정 국면에 진입했다.\n\n**💬 핵심 Q&A**\n- **Q. 젠슨 황 CEO가 이 시점에 '유고 대비 임시 체제'를 언급한 의도는 무엇인가?**\n  A. 신용등급 강등과 수출 규제라는 창사 이래 최대 위기 상황에서 1인 지배 구조에 따른 키맨 리스크를 최소화해 투자자들을 안심시키려는 전략이다. 경영 공백 가능성을 선제적으로 차단함으로써 조직의 안정성을 증명하고 대외 신인도 하락을 방어하려는 목적이 크다.\n- **Q. 신용등급 강등이 엔비디아의 실제 R&D 투자 및 사업 확장 능력에 미치는 구체적 제약은 무엇인가?**\n  A. 신용등급이 낮아지면 회사채 발행 금리가 상승해 자금 조달 비용이 직접적으로 증가하게 된다. 이는 차세대 AI 칩 개발을 위한 막대한 연구개발비 조달이나 전략적 M&A를 위한 자금 동원력을 약화시켜 기술 격차 유지에 차질을 줄 수 있다.\n- **Q. 엔비디아의 위기가 국내 반도체 기업들에게는 기회인가 위기인가?**\n  A. 엔비디아에 HBM(고대역폭메모리)을 공급하는 국내 기업들에게는 수요 감소라는 직접적인 위기 요인으로 작용한다. 다만 엔비디아의 독점 체제가 흔들리면서 대체 칩을 개발하려는 글로벌 빅테크들과의 새로운 협력 기회가 열릴 수 있다는 점에서 양면성을 띤다.\n\n**👀 앞으로 볼 포인트**\n- 엔비디아의 임시 경영 체제 세부 명단과 운영 계획\n- 타 신용평가사들의 추가 등급 하향 조정 여부\n- AI 칩 임대 모델 전환을 통한 매출 회복 속도\n\n<sub>참고: [한겨레](https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnFkaTE2QXlveE1zV21RbG84ZlNNWDRLRkNmSGMyRkVHdG5YN3Z2aktBSTJsdXhxaWJjc2dIQW94bW1vWnQxTlRIQTFJd1NfcGhVVzdBWlhrSW5FeDl5QzhITG9rM3I4c2F3VmNlcnVFR0t4MTI0RE1oQmZ5TUQ0RTdn?oc=5) / [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOei1OeFVBWjM1bUw4aVdQQXBKc3p5RGJVd3o5d001dlUwLWFFN25JMmVOaVBQaTNkN215UXdiSlVpWTZ0ajdoXzBRejlhcy1fTExSS3dxUDd4TE9TazBiUTlsWkFvdnhSejh5bHptcWlId2NVR2VxQzNjcUFtaFRLQ0NkZ3ZwRGZf?oc=5) / [TradingView](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XTE44VXRiVmt0ZTliaVZ0UHVTVVMwb1RydWg2UEZacWNZal9mX3Jxb0hBSU5YOW5hTzdOclROVHQ1V3FKeWhwR0FWYWJocElVbWx2cFBvLXY5OGNVMW0wOXhZSVN1bWtx?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
+    "generation_mode": "gemini"
+  },
+  "2026-12-24": {
+    "period_label": "2026년 12월 24일 (목)",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-24",
+    "domestic": {
+      "keywords": [
+        "코스피 상단 제시",
+        "서울 집값 상승 전망",
+        "젠슨 황 승계 계획"
+      ],
+      "results": {
+        "코스피 상단 제시": {
+          "headline": "증권가, 내년 코스피 상단 최대 9,000 제시",
+          "facts": [
+            "국내 주요 증권사들이 내년 증시 전망을 통해 코스피 지수의 상단 목표치를 7,500에서 9,000선으로 대폭 상향 제시했다.",
+            "미래기금의 본격적인 투자 집행이 개시되고 외국인과 기관의 매수세가 유입되면서 코스피 지수가 0.97% 상승한 5,223.44에 안착했다.",
+            "외국인 투자자들이 14일 만에 매수 우위로 돌아서며 증시 반등을 이끌었으며, 원/달러 환율은 코스피 하락 압력 해소로 1,338.9원까지 하락했다.",
+            "소노인터내셔널이 6개월 만에 코스피 상장예비심사를 통과하면서 대형 기업들의 증시 입성 행진이 이어지는 모습이다."
+          ],
+          "watch": [
+            "미국 PCE 물가지수 발표 후 외인 자금 흐름",
+            "미래기금 자금 추가 집행 규모와 대상 종목",
+            "코스피 상장예비심과 통과 기업들의 공모 일정"
+          ],
+          "qna": [
+            {
+              "q": "증권사들이 코스피 상단을 최고 9,000선까지 파격적으로 올린 근거는 무엇인가?",
+              "a": "미래기금의 본격적인 시장 투자 개시로 유동성 공급이 가시화되고 외국인 매수세가 14일 만에 재개된 점이 긍정적으로 작용했다. 여기에 상장 예비심사를 통과한 대형 기업들의 증시 유입이 겹치면서 시장 전체의 밸류에이션 재평가 기대를 자극했기 때문이다."
+            },
+            {
+              "q": "미래기금 투자 개시가 외인과 기관의 수급에 어떤 파급 효과를 가져오는가?",
+              "a": "정부 주도 미래기금의 시장 유입이 증시의 하방 지지선을 형성함에 따라 이탈했던 외국인 투자자가 매수 우위로 전환하는 촉매가 되었다. 기관 역시 동반 매수에 나서면서 수급 삼각 편대가 구축되어 원/달러 환율 안정까지 유도하는 연쇄 효과를 낳았다."
+            },
+            {
+              "q": "코스피 5,200선 안착 이후 지속적인 상승세를 좌우할 핵심 분기점은 무엇인가?",
+              "a": "향후 공개될 미국 PCE 물가지수에 따른 미국 연준의 금리 향방과 이에 연동된 외국인 자금의 지속 유입 여부이다. 또한 상장예비심사를 통과한 신규 기업들의 공모 성공 여부가 증시 내 유동성 확산의 또 다른 이정표가 될 전망이다."
+            }
+          ]
+        },
+        "서울 집값 상승 전망": {
+          "headline": "내년 서울 집값 0.5% 상승 및 전월세난 우려",
+          "facts": [
+            "주택산업연구원은 내년 서울 아파트 등 주택 매매가격이 0.5% 소폭 상승할 것으로 전망하며 전월세시장 불안을 경고했다.",
+            "기준금리를 0.75%포인트 인상할 경우 서울 아파트 가격이 11.3% 하락하는 엄정한 냉각 효과가 발생한다.",
+            "중동 지역의 무력 충돌 격화로 국제유가가 3%대 급등하며 브렌트유가 5일 연속 상승해 물가 상방 압력을 높였다.",
+            "미국 PCE 물가지수가 예상치를 상회했음에도 불구하고 뉴욕증시는 시장 충격을 소화하며 나스닥 0.38% 상승으로 출발했다."
+          ],
+          "watch": [
+            "한국은행의 기준금리 조정 여부 및 유동성 추이",
+            "중동 사태에 따른 국제유가 상승세 유지 여부",
+            "서울 지역 전월세 매물 수급 불균형 현황"
+          ],
+          "qna": [
+            {
+              "q": "금리 0.75%p 인상 시 서울 집값이 11.3% 하락한다는 한은 분석의 시사점은 무엇인가?",
+              "a": "서울 부동산 시장이 금리 변동성에 매우 민감하게 반응하는 메커니즘을 시사한다. 대출 규제와 고금리가 유지될 경우 자금 조달 비용 부담으로 유동성 유입이 억제되어 집값 하락 압력으로 즉각 이어질 수 있음을 보여준다."
+            },
+            {
+              "q": "매매가격 상승폭은 0.5%로 낮게 전망되는데 전월세 난이 우려되는 이유는 무엇인가?",
+              "a": "고금리와 대출 제약으로 매수 관망세가 짙어지면서 주택 매수 수요가 전월세 임대차 시장으로 대거 전환되기 때문이다. 신규 입주 물량 부족과 임대차 수요 집중이 맞물리면서 매매가보다 전월세 가격이 먼저 불안해지는 현상이 나타난다."
+            },
+            {
+              "q": "국제유가 급등과 미국 PCE 물가 상승이 서울 집값 전망에 가져올 반전 요소는 무엇인가?",
+              "a": "유가 상승과 미국 물가 상승 압력은 중앙은행의 금리 인하 시점을 뒤로 미루거나 추가 인상을 자극하는 요인이다. 이는 한국은행의 고금리 기조 강화를 유도하여 수용 가능한 자산 가격 상단을 제한하는 분기점으로 작용할 수 있다."
+            }
+          ]
+        },
+        "젠슨 황 승계 계획": {
+          "headline": "젠슨 황, CEO 공백 대비 임시 비상체제 구축",
+          "facts": [
+            "엔비디아 젠슨 황 CEO는 신용등급 강등과 유고 상황에 대비해 임시 최고운영팀을 마련하고 승계 계획을 공식화했다.",
+            "불과 한 달 전 승계 계획을 신뢰하지 않는다는 입장을 보였으나, 최근 리스크 증대에 대응해 전격적으로 임시 체제 구성으로 선회했다.",
+            "조직 안정성과 안보 역량 강화를 위해 리더십 라인에 정보기관 출신 인사들을 채용하고 있음을 밝혔다.",
+            "AI 칩을 단순 판매하는 방식에서 벗어나 중국 유출을 차단하고 지속적인 임대 수익을 거두는 리스 사업 모델 개편 추진을 언급했다."
+          ],
+          "watch": [
+            "엔비디아 임시 최고운영팀의 세부 인사 구성",
+            "AI 칩 임대 사업 전환에 따른 매출 구조 변화",
+            "신용등급 강등에 따른 엔비디아의 조달 금리 추이"
+          ],
+          "qna": [
+            {
+              "q": "승계 계획에 미온적이던 젠슨 황이 임시 최고운영팀을 전격 구성한 원인은 무엇인가?",
+              "a": "미국의 반도체 규제 강화와 더불어 엔비디아의 신용등급 강등이라는 복합적 악재가 터지면서 최고경영자 1인 리스크가 부각되었기 때문이다. 시장의 불안감을 해소하고 지배구조의 안정성을 증명하기 위해 유고 대비 비상 체제를 마련한 것이다."
+            },
+            {
+              "q": "AI 칩을 판매 대신 빌려주는 임대 모델로 개편하는 전략적 목적은 무엇인가?",
+              "a": "중국 등 규제 대상국으로의 AI 칩 불법 유출 및 우회 수출을 원천 차단하는 동시에, 하드웨어 일시 판매보다 안정적인 장기 구독·임대 수익을 확보하기 위한 차원이다. 이를 통해 미 정부의 안보 규제를 준수하면서 수익 모델을 다양화하는 이점을 얻는다."
+            },
+            {
+              "q": "정보기관 출신 인사를 채용하는 조치가 엔비디아 밸류체인에 가져올 변화는 무엇인가?",
+              "a": "각국의 첨단기술 안보 규제 및 반도체 공급망 통제 조치에 능동적으로 대응하기 위한 리스크 관리 차원이다. 안보 전문 인력을 조기 배치함으로써 글로벌 통제 법안 위반 리스크를 줄이고 주주 가치 하락을 방지하는 방어막 역할을 하게 된다."
+            }
+          ]
+        }
+      },
+      "news": {
+        "코스피 상단 제시": [
+          {
+            "title": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시 - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NeGpKT2o4WThwVGJXSDdObEdkWVFNcEpJSmVtNnZ0ZzVnbS1qT0lFVXpXWkRUSWJWLUN1REJwcUI3cUtJemVveDNsZjlRcDVzdmdNSDdOVlNMQ0k?oc=5",
+            "source": "연합뉴스",
+            "published": "12-23 06:00",
+            "snippet": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시 연합뉴스 “드디어 코스피 9000 가나요”...내년 증시 전망 보니 매일경제 신한증권 \"내년 코스피 하단, 장부가 상승 따라 높아질 것\" 연합뉴스 연말 수급 장세 본격화…반도체 혼조 속 순환매 주목 네이버페이 머니스토리 매도세 잦아든 증시…연말 수급 장세 속 순환매 주목 뉴시스"
+          },
+          {
+            "title": "'14일 만의 외국인 귀환' 코스피, 미국 PCE 발표 주목 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lSS1HTzJHUnFjdjZxSjl4Y205NkRWbmwtRm92Ym1PRlVuSXJaeENYX2s3Q2NuS3U1TTFKWnVTOUUtUGRocWFhVWF1dUx2cmxkZTk1Q0ZDQlhjXzByR0hfTUVNUlV2WmU10gFuQVVfeXFMTUNWa0ZGYkp2d3dnc0ZrcVZGMGZ0aFhmM1VPRjJDZFNuUDJpZDQ3cVdSVWo3MXRHb05EcXRmTTFTa0FZOGxlbVJTLVpBZWo2S1VveEMzX1FpQ2RMYjdDeTltRXZEclpoOVhKck5ZaGc?oc=5",
+            "source": "머니투데이",
+            "published": "12-23 17:00",
+            "snippet": "'14일 만의 외국인 귀환' 코스피, 미국 PCE 발표 주목 머니투데이 외국인 순매수 전환에 코스피 5223 반등, 원전·희토류 상승 네이버페이 머니스토리 미래기금 투자 개시, 외인·기관 '사자'…코스피 0.97%↑(종합) 연합뉴스 미래대응기금 투입에 반도체 악재도 버텨내 매일경제 마켓 [1223마감체크] 美 반도체주 급락에도 반발 매수세 유입되며 상승... 5220선 회복 인포스탁데일리"
+          },
+          {
+            "title": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원 - 한국무역협회-KITA.NET",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQkY2bnVMQXBDSHEzRTYwMnV4Q19wTmE2c3ozRnFyMEZ4QUpjdXdEbThnR3MyODdDYjdDWDBSN0x1RFZEUjJ0X1pkVlpSM1BYSHBwaWo5WnItUi1jRGhvUlhVR2N1cVlxNXRXZm81NFBXb2t3dk56VmxXcGRfZWpVRENveWdXZFM1eEYxYWpSdGhreUlXc0Q1cVNmLWNHYjVWWGczbGlRU2QxakVXcU1UeXl3cW9pQnBnTmpSSF92RUltR05qbGdxMndidFRxRldYRUhISVln?oc=5",
+            "source": "한국무역협회-KITA.NET",
+            "published": "12-23 18:45",
+            "snippet": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원 한국무역협회-KITA.NET 달러-원, 뉴욕장서 1,330원 후반대 거래 연합인포맥스 환율, 美 반도체株 약세에 1340원대 재진입 시도 마켓인 원·달러 NDF 1.75원 하락, 미 소비자신뢰지수 부진 이투데이 국내 증시 반등 vs 글로벌 강달러…환율 1330원대 후반서 줄다리기 [김혜란의 FX] 서울경제"
+          },
+          {
+            "title": "미래기금 투자 개시…코스피 5,220선 안착 - 연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCRXhXWXlaSWpRbXZGcnRVbURxVU9Lb2Vidjc4MnBPNkpXZ3lvMnpNeHh3M0h0LUhmbG15dFU1NlBzMGI1ck1FWE1IM25FWWxXTnE4MUY5QUlFZnNnM1dWc0haNmlyTmc?oc=5",
+            "source": "연합뉴스TV",
+            "published": "12-23 23:04",
+            "snippet": "미래기금 투자 개시…코스피 5,220선 안착 연합뉴스TV"
+          },
+          {
+            "title": "미래기금 투자 개시, 외인·기관 '사자'…코스피 0.97%↑(종합) - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50dWtfYkQxd3FGdGdITE8yTEFXV3Y1OE9fSUFOVWl3dWJDNVU3UTd5bGNJVHJXc2sxN0ZjRTFuQUoxNEhIQjBFWFFOTVlSUGg5ZXBoWHRBSlRvRmPSAWBBVV95cUxNMnB0a0xXZDhhRWQzeWFIVW02enJVYVNvM2JYMzNUYlNubUdhY0J0OEpuQmdsMzdsNC0tV3RSTk9GMmRHV2lPYTRwZlRmZXBsVURSU2ZPczlTTjcxWXhjWHQ?oc=5",
+            "source": "연합뉴스",
+            "published": "12-23 16:16",
+            "snippet": "미래기금 투자 개시, 외인·기관 '사자'…코스피 0.97%↑(종합) 연합뉴스"
+          },
+          {
+            "title": "소노인터내셔널, 6개월 만에 코스피 예심 통과 - 인베스트조선",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYXNJVzBONlhXMUNxR3F4cFgya1ZraUR6ZkY4QmowUk82cklEc3M1M2wzUFVYUm12QkJrWWlLTC1iOVdfUDNMODZuM0p6Mm1Qb1JmTlFPLVpVRDJtdGVmMkpRNWpUeVdGRFp1NzBnRzJMbllZbHB6VEF2LWpRTXJGTGpKOA?oc=5",
+            "source": "인베스트조선",
+            "published": "12-23 19:21",
+            "snippet": "소노인터내셔널, 6개월 만에 코스피 예심 통과 인베스트조선"
+          }
+        ],
+        "서울 집값 상승 전망": [
+          {
+            "title": "주산연 \"내년 서울 집값 0.5% 상승 전망…전월세난 우려\" - 연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhaF9ZZXA1MFk5VkFBeVhoNlpkYUE1SEM0YUJ6aXg1NmU1Y21qNGZfUlhwUUExR3BNOGx4WjBNU3ZIRWpoY1hONzlBSHRlRnhTaHhFVnQ3ZE5rQ09WaExZcGw2Vkg3cGs?oc=5",
+            "source": "연합뉴스TV",
+            "published": "12-23 14:09",
+            "snippet": "주산연 \"내년 서울 집값 0.5% 상승 전망…전월세난 우려\" 연합뉴스TV \"내년 집값 상저하고…전국 하락 전환하고 서울은 소폭 상승\" 연합뉴스 2027년 서울 집값 0.5% 오를 때 전셋값 3.7% 뛴다… “하반기 매매가 반등 가능성” 세계일보 수도권 집주인들 내년 집값 상승 전망 동아일보 금리·세제로 눌린 집값, 전세난에 다시 뛴다 … 내년 '상저하고' 전망 뉴데일리 경제"
+          },
+          {
+            "title": "한은 \"금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과\" - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhVEdTYUo2VkxTcXM5N21sQWhrTGptYUYwODRTVFNSWWpHdWpCSjdaOEY4aXNMb3Z4VEg3YlZVbWh4bFk1TVFHVGtDTDdYamJxbFZ2VFVnODFXa05aemJ2QWUwUkpHZFNQaVZURkJrVDBDMlI3QnfSAXZBVV95cUxNN1RVNU0weUplbzFDQnFaWkFKMTNfRDZ4UkFQYVFTc1VDYUYta0FxVURibEQ0ZUNUcXJ4Sml1cmp1MUVZa25fb0pLTVRvOEEwX2t3OW5PR0ZQbHk3bXc4MzFfcnhzNW5Fa1I0SFNTVFRKcWx4SC1n?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-23 14:36",
+            "snippet": "한은 \"금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과\" MBC 뉴스 한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과” 동아일보 1년 이자만 1570만원…'빚내서 빚 갚는다' 사장님들 '절규' 한국경제 가계대출 다시 늘고 기업 연체율 상승‥한은 \"금융안정 유의해야\" MBC 뉴스 고금리에 짓눌린 자영업자…돈 벌어 61% 이자로 냈다 서울경제"
+          },
+          {
+            "title": "국제유가, 중동 무력충돌 격화에 3%대↑…브렌트유 5일연속 상승 - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10ZmhUcVZoUmtra1RzbFc3X0p3MmgxWXVpWEtYNmJCMmgzWEVmTEZCMmR2Ym1qX0s2YjNGZWZFaWZOSHF2R2pOSWdFaVNhRk1VV21wcmowVTFBZzTSAWBBVV95cUxQbWpJUU1taFJZQ3MtbHgtbE43NHpUX0Rtd1NsRUROSUs0MEhFS0ozSjhTTTIxbGh2ZEtXeXQ3dllieGdxbVN0dTFtMHZySWpWa0FVdWxaLWdneTZySWlPdk4?oc=5",
+            "source": "연합뉴스",
+            "published": "12-23 06:08",
+            "snippet": "국제유가, 중동 무력충돌 격화에 3%대↑…브렌트유 5일연속 상승 연합뉴스 트럼프 대통령 \"이란 즉각 타격 계획 없어\" 발언에 국제 유가 약 3% 하락 VOA 한국어 홈페이지 에너지株, 호르무즈 해협 긴장 고조에 국제유가 급등…동반 강세 마켓인 월가 투자은행들 \"내년 브렌트유 70달러 중후반...경유 품귀난은 지속\" 파이낸셜뉴스 골드만삭스 \"국제유가, 단기적으로 오를 위험 더 커져\" 연합인포맥스"
+          },
+          {
+            "title": "코스피, 0.97% 상승한 5,223.44에 마감…코스닥은 하락 마감 - 연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fZDlVTGlsRHBmenA5WHduNVpVT1dDSm9QQ1lhaldWbGdJMldoRURJQW9VRnIwby1URU42YnpwVlB0bXY3RDA4SkNjMmdady0zTXBqMVBKbFNpOExva25aNDU1Y29MZzQ?oc=5",
+            "source": "연합뉴스TV",
+            "published": "12-23 15:34",
+            "snippet": "코스피, 0.97% 상승한 5,223.44에 마감…코스닥은 하락 마감 연합뉴스TV"
+          },
+          {
+            "title": "뉴욕증시, PCE 소화하며 상승 출발 - 매일경제 마켓",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fVnB3OWtUWmJ2QldVMmgzc1RYR0FKeVE1LVZHd1RBalZyY3pVTXhQQ04yazB6cjMtamF3bE52Sk9oMzNERE9jbHFuWEJmbmhQNVE?oc=5",
+            "source": "매일경제 마켓",
+            "published": "12-24 00:01",
+            "snippet": "뉴욕증시, PCE 소화하며 상승 출발 매일경제 마켓"
+          },
+          {
+            "title": "뉴욕증시, 美 물가 예상치 상회에도 상승 출발…나스닥 0.38%↑ - 블루밍비트",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1waVBLTkJBVnBWbmxsQmFFVld4S0poM21kd052WG16bTl6c2s5cWlOUnkxQV9FbGNKd0FrLVdJMWdlaGtvWkFMMHNUWVVaamxI?oc=5",
+            "source": "블루밍비트",
+            "published": "12-24 00:25",
+            "snippet": "뉴욕증시, 美 물가 예상치 상회에도 상승 출발…나스닥 0.38%↑ 블루밍비트"
+          }
+        ],
+        "젠슨 황 승계 계획": [
+          {
+            "title": "젠슨 황, 논란 후 첫 인터뷰... \"CEO 승계 계획 만들어놔...정보기관 출신도 채용\" - 조선일보",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ3Q0RHV3YkwyUFFzd09WbDZMcFp3WldEelJqUW9jYlZpNHJIYW44cE5mNG9XSUJDVkRSOUFwWHRiS25sVHh1SGlqY3pibnZmQ0d3b0ZwbGYtVVdKdkI5V09LNEkxMlN4Zm9NV21Lc2RYZDhUM19TNWFtc1A4VDRPZloxUQ?oc=5",
+            "source": "조선일보",
+            "published": "12-23 15:14",
+            "snippet": "젠슨 황, 논란 후 첫 인터뷰... \"CEO 승계 계획 만들어놔...정보기관 출신도 채용\" 조선일보 젠슨 황 \"버스에 치인 기분이었다…100% 돌아왔다\" 이데일리 AI칩 中유출 ‘안보 의혹’에 주주들은 ‘이사해임 기준 완화’ 압박… 잇단 악재에 흔들리는 엔비디아 동아일보 \"엔비디아에 새 CEO 필요…MS 출신 파커 CCO 추천\" 연합인포맥스 고개 숙인 젠슨 황...\"AI 칩 임대 확대·임시 최고운영팀 마련\" YTN 사이언스"
+          },
+          {
+            "title": "엔비디아 신용등급 강등에…젠슨 황 “내 유고 대비 임시체제 구성” - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnFkaTE2QXlveE1zV21RbG84ZlNNWDRLRkNmSGMyRkVHdG5YN3Z2aktBSTJsdXhxaWJjc2dIQW94bW1vWnQxTlRIQTFJd1NfcGhVVzdBWlhrSW5FeDl5QzhITG9rM3I4c2F3VmNlcnVFR0t4MTI0RE1oQmZ5TUQ0RTdn?oc=5",
+            "source": "한겨레",
+            "published": "12-23 17:56",
+            "snippet": "엔비디아 신용등급 강등에…젠슨 황 “내 유고 대비 임시체제 구성” 한겨레 S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"(종합) 연합뉴스 고점 대비 43% 하락…\"매수 기회\" 분석에 개장전↑ 마켓인 젠슨 황 스캔들에 엔비디아 신용등급 강등… 美 반도체 규제에 中·유럽까지 동시 반발 조선일보 글로벌 시가총액 1위 기업이 -50% 엔비디아가 과연 망할까요? 연합인포맥스"
+          },
+          {
+            "title": "젠슨 황 “AI 칩, 팔지 않고 빌려주겠다”… 중국 유출 막고 임대 수익 노린다 - Chosunbiz",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMnp3b1BWRDVxSmhUOWtXTFBuX25QWHZqaTV0MHpDYzRqR0s1S1pESXlzRmpCcEVhQnk5T3Uzb01LaHVjZ29TYmt2Z1cwUkNiSDBVOWNyZk9qbFcwQjdBcThYd1RrV2gzOHNPMFNwb0k5dFJjMWdPbG1acnVUeERWSVlB0gGWAUFVX3lxTE1Xc3pENFBmNm4zQ3pvQ2M4SEJMcFBGZ1U0bklFMVRNVTljdDVYeV9ERWxKMmVXeXpzQ1kyaktqR19iZkJvNmlHemcyRU5iSi1QNmZGcE52S2x4RzY0cmJZcFhmQlZNNHk5Q2lxc0JRcHRzcTVKZjQ3MG5SZGpTaFJ4aHJIRTdKenpSMUQybVQzSWZsMmduUQ?oc=5",
+            "source": "Chosunbiz",
+            "published": "12-23 14:27",
+            "snippet": "젠슨 황 “AI 칩, 팔지 않고 빌려주겠다”… 중국 유출 막고 임대 수익 노린다 Chosunbiz AI 칩 '1년 외상'까지...엔비디아 독주 위기 YTN 사이언스 “반도체 안 팔고 빌려준다”…젠슨 황의 새 사업모델 통할까 [이슈+] 에너지경제신문 NHN : 데이터센터가 귀해지고 있다. (GPUaaS 사업) 네이버 프리미엄콘텐츠 \"100% 복귀\" 선언한 젠슨 황… 엔비디아, '반도체 임대' 승부수 던졌다 뉴시스"
+          },
+          {
+            "title": "\"승계 계획 안 믿는다\"던 젠슨 황, 한 달 만에 'CEO 공백 대비팀' - 한국일보",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZMjk4eVZTU3RJNDhORkZ1clR4ajY3TzZoNXJxbWFfRWhMQU0xU3l5NWY3OUtEcVk1OHB3cnQ4cHJHdElqdmxiVU5uSE90alM4ZGxndGY2ZTVmV25iel9LTUpKNTY5WGhTX3M0N0dR0gFzQVVfeXFMTTlkRVlmWVhMSDVab20tM3JIWXhacUFuUm5uUTJZNlUwNklVc0dfeEtKam5DbEtzMERhbGFGSURJTUpVVnItZlJlZV9pNFZUX1pCU0pBVEotUmJ0dUpTbXJJMl9VQUxRQ1I5REVHOC1WMWFJcw?oc=5",
+            "source": "한국일보",
+            "published": "12-23 19:31",
+            "snippet": "\"승계 계획 안 믿는다\"던 젠슨 황, 한 달 만에 'CEO 공백 대비팀' 한국일보"
+          },
+          {
+            "title": "젠슨 황 “CEO 공백 대비 ‘임시 최고운영팀’ 마련” - KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05dzgwOGRjbjY1c3QxaUdlRjNoajhQMDhmZmx0aVVSczdfay1pRHdsRjlnTDRYYkU5enB4dWlFZTBZTVBaT1dDSVU4UENXbHNzd2ZBeWowSU4tbjA?oc=5",
+            "source": "KBS 뉴스",
+            "published": "12-23 10:35",
+            "snippet": "젠슨 황 “CEO 공백 대비 ‘임시 최고운영팀’ 마련” KBS 뉴스"
+          },
+          {
+            "title": "젠슨 황 \"CEO 공백 대비 '임시 최고운영팀' 마련했다\" - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zOERBMVl2aWVtWUhwUzQ0eG5BT0hvVmp4UTdmVGhyNTFnT0l2LU1za0dES1dZbkUzaXdpUjdVbHNuVzNPSWpiZ2pRNjVQbnR2Yk1RektSZzdYZjDSAWBBVV95cUxQVVd3THdabVRodUNob1U3cFlvM1JaemJNclRPWVJiUWRNMWF4OW5aV2UtSDlxY0hUbVR6Mms4TnV5SGRQV1o0Z0VIemVva2ZuNDB4SDdtNlA4OE4tc19BNVk?oc=5",
+            "source": "연합뉴스",
+            "published": "12-23 07:52",
+            "snippet": "젠슨 황 \"CEO 공백 대비 '임시 최고운영팀' 마련했다\" 연합뉴스"
+          }
+        ]
+      },
+      "queries": {
+        "코스피 상단 제시": [
+          "코스피 상단",
+          "코스피 상단 전망"
+        ],
+        "서울 집값 상승 전망": [
+          "서울 집값",
+          "서울 집값 평균",
+          "서울 집값 추이",
+          "서울 집값 순위",
+          "서울 집값 싼곳",
+          "서울 집값 지도",
+          "서울 집값 그래프",
+          "서울 집값 그래프 2026"
+        ],
+        "젠슨 황 승계 계획": [
+          "젠슨 황",
+          "젠슨 황 가족 사진",
+          "젠슨 황 부인 젊은 시절",
+          "젠슨 황 부인",
+          "젠슨 황 국적",
+          "젠슨 황 아들 결혼",
+          "젠슨 황 부인 국적",
+          "젠슨 황 자녀"
+        ]
+      }
+    },
+    "global": {
+      "keywords": [
+        "미국 PCE 물가 상승",
+        "미국 반도체 수출규제",
+        "엔비디아 신용등급 강등"
+      ],
+      "results": {
+        "미국 PCE 물가 상승": {
+          "headline": "美 11월 PCE 3.8% 상승... 3년 만에 최고치",
+          "facts": [
+            "미국 11월 PCE(개인소비지출) 물가지수가 전년 동기 대비 3.8% 상승해 3년 만에 최고치를 기록하며 연준의 금리 인상 압박을 키웠다.",
+            "변동성이 큰 식료품과 에너지를 제외한 근원 PCE 물가지수도 전년 대비 3.4% 상승하여 물가 상승 폭이 한층 확대됐다.",
+            "물가 지표가 시장 예상치를 상회하는 악재에도 불구하고 뉴욕증시는 충격을 선반영하며 나스닥이 0.5% 상승하는 등 반등 출발했다.",
+            "증시 내부에서는 고물가 우려 속에 반도체주가 혼조세를 보인 반면 희토류 관련 주가는 급등하는 차별화 장세가 나타났다."
+          ],
+          "watch": [
+            "미 연준(Fed) 차기 FOMC 금리 결정 방향",
+            "미국 국채 금리 변동성 및 달러화 강세 여부",
+            "희토류 등 원자재 관련 주가의 추가 상승 지속성"
+          ],
+          "qna": [
+            {
+              "q": "11월 PCE가 3.8%로 급등하며 3년 만에 최고를 쳤음에도 증시가 상승 출발한 이유는 무엇인가?",
+              "a": "수출 규제 및 반도체 이슈 등으로 뉴욕증시가 선제적 조정을 거쳤기 때문에 물가 발표 후 단기 불확실성이 해소된 것으로 받아들여졌다. 악재 발표 직후 시장이 이를 악재 소멸로 소화하며 저가 매수세가 들어왔기 때문이다."
+            },
+            {
+              "q": "근원 PCE 물가가 3.4%까지 상승폭을 확대한 점이 통화정책에 미치는 파급 경로는 무엇인가?",
+              "a": "연준이 가장 신뢰하는 물가 지표인 근원 PCE의 상승은 완화적 통화정책으로의 전환을 지연시킨다. 금리 인하 기대감이 소멸하고 추가 금리 인상 가능성이 열리면서 시장의 자금 조달 비용이 장기간 높게 유지되는 압력으로 작동한다."
+            },
+            {
+              "q": "고물가 환경 지속 시 뉴욕증시 내부의 업종별 흐름이 갈리는 분기점은 어디인가?",
+              "a": "금리 상방 압력에 약한 고평가 기술주나 반도체주는 밸류에이션 부담이 커지는 반면, 자원 확보 싸움과 직결된 희토류나 원자재 업종으로 자금이 이동하는 쏠림 현상이 분기점이 된다. 물가 상승세를 상쇄할 실적 모멘텀 보유 여부가 주가 향방을 가른다."
+            }
+          ]
+        },
+        "미국 반도체 수출규제": {
+          "headline": "美 반도체 수출규제 충격에 나스닥 1.1% 하락",
+          "facts": [
+            "미국 정부의 반도체 수출 규제 강화 조치 여파로 뉴욕증시 나스닥 지수가 1.1% 하락하며 나흘간 이어지던 랠리를 마감했다.",
+            "반도체 섹터 전반에 투매 압력이 가해지면서 필라델피아 반도체 지수가 장중 4.5% 급락하는 폭락세를 보였다.",
+            "수출 통제 법안 악재에 엔비디아의 신용등급 강등 소식까지 겹치면서 기술주 전반의 투자심리가 급격히 냉각됐다.",
+            "반도체주 혼조 속에 미 규제 강화에 대응한 희토류 관련 주가는 대체재 수혜 기대로 장중 급등세를 나타냈다."
+          ],
+          "watch": [
+            "미 반도체 통제법의 세부 규제 대상 기업 발표",
+            "필라델피아 반도체 지수 기술적 반등 여부",
+            "중국 측 반도체 보복 조치 및 원자재 수출 통제 가능성"
+          ],
+          "qna": [
+            {
+              "q": "반도체 수출규제 조치가 필라델피아 반도체 지수를 4.5% 급락시킨 결정적 메커니즘은 무엇인가?",
+              "a": "규제 강화로 인해 주요 반도체 기업들의 대규모 해외 판로가 막히면서 향후 실적 추정치가 하향 조정되었기 때문이다. 특히 매출 비중이 큰 시장으로의 출하가 제한될 경우 밸류에이션이 한꺼번에 붕괴되며 섹터 전체에 투매 물량이 쏟아진 결과다."
+            },
+            {
+              "q": "반도체 규제 여파로 희토류 관련 주가가 급등한 연쇄 파급 효과의 배경은 무엇인가?",
+              "a": "미국의 반도체 수출 통제에 맞서 상대국이 희토류 등 핵심 자원의 수출 규제로 보복할 수 있다는 전망이 반영됐기 때문이다. 반도체 밸류체인은 타격을 받는 반면, 자원 안보 관련 기업들은 반사이익을 얻는 자과 수혜의 극단적 갈림길이 형성됐다."
+            },
+            {
+              "q": "나흘간의 랠리가 꺾인 상황에서 반도체 섹터의 지지선 확보를 위한 핵심 변수는 무엇인가?",
+              "a": "수출 규제 대상 항목의 구체적 유예 조건과 기업들의 대체 시장 확보 여부이다. 또한, 엔비디아 등 주요 기업이 규제 피하기용 임대 모델이나 신규 라인업을 통해 실적 방어 능력을 입증할 수 있느냐가 반등의 분기점이 된다."
+            }
+          ]
+        },
+        "엔비디아 신용등급 강등": {
+          "headline": "엔비디아 신용등급 강등에 반도체주 동반 급락",
+          "facts": [
+            "미국의 반도체 수출 통제법 여파로 엔비디아의 신용등급이 전격 강등되며 뉴욕증시가 닷새 만에 하락세로 돌아섰다.",
+            "신용등급 하향 소식에 필라델피아 반도체 지수가 4.5% 급락했고 나스닥 지수도 1.08% 하락하는 등 기술주 전반에 여파가 미쳤다.",
+            "젠슨 황 CEO는 신용등급 강등과 리스크 확대에 대응해 자신의 유고 상황까지 대비한 임시 최고운영팀 구성을 발표했다.",
+            "대외 규제 악재와 신용등급 강등이 한꺼번에 겹치면서 엔비디아의 자금 조달 비용 상승과 밸류에이션 조정 우려가 증폭됐다."
+          ],
+          "watch": [
+            "엔비디아의 신용등급 강등에 따른 회사채 발행 금리 변화",
+            "임시 최고운영팀 가동에 따른 지배구조 변화",
+            "글로벌 신용평가사들의 추가 등급 하향 조치 여부"
+          ],
+          "qna": [
+            {
+              "q": "반도체 수출 통제법이 어떻게 엔비디아의 신용등급 강등으로 연결되었는가?",
+              "a": "수출 통제 조치로 인해 엔비디아의 주요 시장 판매길이 막히면서 불확실성이 극대화되고 현금 창출력 훼손 가능성이 커졌기 때문이다. 신용평가사들이 대외 정치·정책 리스크를 실적 위험 요소로 재평가하면서 등급 하향을 단행한 것이다."
+            },
+            {
+              "q": "엔비디아의 신용등급 강등이 글로벌 반도체 밸류체인 전체로 확산된 이유는 무엇인가?",
+              "a": "엔비디아는 글로벌 AI 반도체 생태계의 핵심 축이므로, 해당 기업의 신용 위험과 투자 위축은 파운드리, 장비, 패키징 등 전방위 부품 공급사들의 주문 감소로 직결되기 때문이다. 이에 따라 섹터 전체의 신용 및 실적 우려가 동반 폭발했다."
+            },
+            {
+              "q": "젠슨 황의 유고 대비 비상 체제 구축이 엔비디아 주가 하방을 지지할 분기점이 될 수 있는가?",
+              "a": "비상 비상 체제 구축은 신용등급 강등으로 흔들리는 주주 신뢰와 경영 공백 리스크를 최소화하는 방어책이다. 지배구조 불확실성을 없애고 칩 임대 등 새로운 수익 모델을 연착륙시킬 경우 신용평가사의 재평가와 주가 반등을 끌어낼 분기점이 될 수 있다."
+            }
+          ]
+        }
+      },
+      "news": {
+        "미국 PCE 물가 상승": [
+          {
+            "title": "뉴욕증시 프리뷰, 美 PCE 물가 앞두고 선물 소폭 상승…반도체주 혼조·희토류주 급등 - 뉴스핌",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VaGplb2ZNSmc3ckJ1MUQyZnREanJUUEZhejRBNlE4blRJQ0RxbDNqZURYQ2prVTZHU3cwcUkxQ1pJeGNJNGJQdEdOSlctMFNHb0NFbjkxc3YwRFF1?oc=5",
+            "source": "뉴스핌",
+            "published": "12-23 22:10",
+            "snippet": "뉴욕증시 프리뷰, 美 PCE 물가 앞두고 선물 소폭 상승…반도체주 혼조·희토류주 급등 뉴스핌"
+          },
+          {
+            "title": "뉴욕증시, 기대 웃도는 PCE 물가에도 상승 출발…나스닥 0.5%↑ - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ldGtZQldSM1RBWXVSZlFuaUNmalhiVS00MXBHWXdFcThSWUg2bXFzS2ZTNm1ZMWxYTlVYYlZKS2k4dmNVYjBjc2ZMVGdnRERtQlZxYmRLVXBBUVlsS2k5MdIBeEFVX3lxTE5URjNSVW5ldW5jNGFaV1JQd0Z6LXJ6Ym5HSC1Id3gxNTlYMGJFU0ZoWWNzSnQ2anNOTEY2MUhGb3gzZHRlRU5HNUs0NktqbU9ETVlDT0JBZDN0ZlZaemFSYWNPWDRKdFlQZHlyY191YjlOM2lSQVBPRg?oc=5",
+            "source": "뉴시스",
+            "published": "12-24 00:17",
+            "snippet": "뉴욕증시, 기대 웃도는 PCE 물가에도 상승 출발…나스닥 0.5%↑ 뉴시스"
+          },
+          {
+            "title": "美 근원 PCE 물가 3.4%↑…상승폭 확대 - 마켓인",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OZGJIUkEtSjV6Znd4ajNJSXNJdkl4bVJmb1YxSDJlcTRtbUU3Sm1ZcEYwY3JPcV9tZW5iOVNXa2tMWmw4aWVGYUpFRTRRbEdMbnN4UW1uVlVRd2gwLTZpRFRVZGM4UUxNeUV2YnRoX285cEk?oc=5",
+            "source": "마켓인",
+            "published": "12-23 22:46",
+            "snippet": "美 근원 PCE 물가 3.4%↑…상승폭 확대 마켓인"
+          },
+          {
+            "title": "연준이 주시하는 근원 PCE 물가지수, 11월 전년 대비 3.4% 상승 - Investing.com 한국어",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QdmdYekp4X2N0SGJITkxEaHBIbC1VRlcxdE43bW1JLXNTLV9rcFdrYjczS3NDazBJcEp0Zm43NlpVZ3U4YnhoODJqRHAtV0VLQVpPSlN5OEVZRW1WUjdpbmd1eS1Vbmg3RFF0WGtHRHFnVDg?oc=5",
+            "source": "Investing.com 한국어",
+            "published": "12-23 22:39",
+            "snippet": "연준이 주시하는 근원 PCE 물가지수, 11월 전년 대비 3.4% 상승 Investing.com 한국어"
+          },
+          {
+            "title": "미 11월 PCE물가 3.8% 상승…연준 추가 금리 인상 압박 - 포쓰저널",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oRDlnRGxGOV9nRGZUbUJnTW1oeHltTUJqYXd6OW9sYU9OZEF5UE1VMWxDeDJiQ2pCVjFWRjVtRkVkVWE2Y0pSMW9mNU5sZnRwWTU5bmVIaXdHaEY4eXpwVVhXMmk?oc=5",
+            "source": "포쓰저널",
+            "published": "12-23 22:51",
+            "snippet": "미 11월 PCE물가 3.8% 상승…연준 추가 금리 인상 압박 포쓰저널"
+          },
+          {
+            "title": "미 11월 PCE 물가 3.8%↑ 3년 만에 최고치‥금리 인상 전망 커져 - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxU1lkWU5rbThjSmFzRUFIRk9GRHpBM1QzQ1NlTk9UYmJrUnA4eElhcFNjeUNIcWJBVU9TTXpKVFlfd2hkN0V1VVBwaXRWekxiSi1fbUkzNGxpMVZMMHp6MVNhbGJDTmFUdnJFQW5jQ0FmaHdpYUHSAXZBVV95cUxOQ25KVW9sTXZRNjZVa3FFSzdlby02Yms5ZVdaVklkRExhRTkyM0p5NkYwcVc5aDRvZ0FCaXFFTWlsYlhuc0NhcmE3V2hGVVN1V3lwcWltOVFYQ0pHSy1vUlhWOG5EdmI1MjRHUks2YlBTcE53M2FR?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-24 00:12",
+            "snippet": "미 11월 PCE 물가 3.8%↑ 3년 만에 최고치‥금리 인상 전망 커져 MBC 뉴스 뉴욕증시, PCE 소화하며 상승 출발 연합뉴스 美 성장 4.3%에 근원물가 3.4%…연준 1월 인상 '명분' 쌓였다(종합) 마켓인 미국 11월 PCE 3.8%·근원 3.4%…금리 인상 부담에 비트코인 4만6,800달러 제민일보 미 국채가 약보합…근원 PCE 예상 상회에 추가 인상 경계감 연합인포맥스"
+          }
+        ],
+        "미국 반도체 수출규제": [
+          {
+            "title": "[3분증시] 뉴욕증시 美반도체 수출규제에 일제히 하락 - 연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xdDN5UzNDdzV6MjEzcUFYdFExUlFwd29OUE84dmVJSWF4WGZHcnNLR2xPNWF4Y2pnOVN6S1E2Y2NWZkhEWmJQcDBqZkE1WU9CaV8xYUFUSU1Dd1lKVzRCdjlYLUZPajQ?oc=5",
+            "source": "연합뉴스TV",
+            "published": "12-23 07:55",
+            "snippet": "[3분증시] 뉴욕증시 美반도체 수출규제에 일제히 하락 연합뉴스TV"
+          },
+          {
+            "title": "뉴욕증시, 나흘 랠리 마감…美반도체 수출규제에 나스닥 1.1%↓ - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJbG9wNmYtUzliTHVmTHRKWm5FUkJraFRnMTFXTVpmOUp1VkVtVDA0N0E2ekhmSUhicmNyQ0FheG9hUDg3a20zRzJDZGUteUhCU2MwdDZlUW1oTk3SAWBBVV95cUxOelVEbUdOX3RMVFc0VkpSZXZWeXFfdWMtbE8xM3V0SWdJYXp1Ykc0NlluWWt5NHJDN3FQOU9EVzNSTzVXVjJidGdQcENWcC03TUZlenMzUUgyU2lycTNVbmI?oc=5",
+            "source": "연합뉴스",
+            "published": "12-23 06:35",
+            "snippet": "뉴욕증시, 나흘 랠리 마감…美반도체 수출규제에 나스닥 1.1%↓ 연합뉴스"
+          },
+          {
+            "title": "뉴욕증시, 나흘 랠리 마감‥美 반도체 수출규제에 나스닥 1.1%↓ - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yMWZ6Y2hwR3hNNWw3ZnVCUGYxVkFSNnNXbHJwdFBrcVM4dE9laEoyM1dSR0FkT0hDSl9qOFVlRmhJd3UtTnZZSkVHOGNpWTRuTEQwcDllSE5oSWxFMlRXVk9WZHRHNVhaeTNqV1podmRSY2ZIZnRQbFkzONIBe0FVX3lxTE12cDNidjlRelJRMzRCZGNLZ0lwaFlhcTFEQndrUEd2Z0o4SnRYUXBSUmo2eGFZeEZpSEI4VHI5ZmZhUnB5OURfNmlmbE5ReFFyRDU2MjVzZ0FKaEM1LUp4M29INVFfTk5RSFZxY3VXckVLTWlfeTNEeElsRQ?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-23 07:42",
+            "snippet": "뉴욕증시, 나흘 랠리 마감‥美 반도체 수출규제에 나스닥 1.1%↓ MBC 뉴스"
+          },
+          {
+            "title": "미 반도체 수출규제에 뉴욕증시 하락…나흘 상승세 마감 - 전남일보|진일보",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCS1ZrSk5obU1fcEI5Znd4ZE53MzFNVFM4cDRiU1U0TWY0ejE4VWxjcS01TlVlSXdNUUE5QlQ2STN5N3YzVmFwZ0xQTURwenBVU0pieEw2THNHUjdQNzFaV2pJMlBrd2ZhbjZPdnhIbw?oc=5",
+            "source": "전남일보|진일보",
+            "published": "12-23 08:08",
+            "snippet": "미 반도체 수출규제에 뉴욕증시 하락…나흘 상승세 마감 전남일보|진일보"
+          },
+          {
+            "title": "뉴욕증시, 美반도체 수출규제-엔비디아 신용등급 강등에 하락 - 동아일보",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lS1Z5RTR5RGpURmVqMXowRWkzcFlDREtfX0tYU1ZMN2dVQWhBS3BYMTAtUXk0d19takI0WXBFVzNkdjJBMVY5WHJoNHI4ZFZkdHlVSHpUV3d3dExBRDlra0xOcVQ2MVkydmFuUk1oS0dXUm_SAWZBVV95cUxNNHZHYmNkYUFnb3paV0lZc0xTME1CWlNWODdMYlZVYUxPdFVrOEZrUlVVNWo1STVKN19qVmwtNk1DM1dtc0Y4dmQzS1NJZHBtNmYzTlJEVmZGR2NnWXJqR2YtdjUwblE?oc=5",
+            "source": "동아일보",
+            "published": "12-23 06:47",
+            "snippet": "뉴욕증시, 美반도체 수출규제-엔비디아 신용등급 강등에 하락 동아일보"
+          },
+          {
+            "title": "[US STOCK BRIEF] 반도체 수출규제 우려에 나스닥 1% 하락 - 초이스스탁US",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WM2owdV9wT3BZcXo5a3ZJeVY0TEJTQTRucUFQdnFGeGYyVERKaTRzRkE5NnMwXzhjMHlYOEJvRjhnWWxNVEtPUzViN3M4WVFJTTYtWENJM3lEZllnM1NjaHlIZ1k1SkRWNGc?oc=5",
+            "source": "초이스스탁US",
+            "published": "12-23 08:15",
+            "snippet": "[US STOCK BRIEF] 반도체 수출규제 우려에 나스닥 1% 하락 초이스스탁US"
+          }
+        ],
+        "엔비디아 신용등급 강등": [
+          {
+            "title": "엔비디아 신용등급 강등에…젠슨 황 “내 유고 대비 임시체제 구성” - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnFkaTE2QXlveE1zV21RbG84ZlNNWDRLRkNmSGMyRkVHdG5YN3Z2aktBSTJsdXhxaWJjc2dIQW94bW1vWnQxTlRIQTFJd1NfcGhVVzdBWlhrSW5FeDl5QzhITG9rM3I4c2F3VmNlcnVFR0t4MTI0RE1oQmZ5TUQ0RTdn?oc=5",
+            "source": "한겨레",
+            "published": "12-23 17:56",
+            "snippet": "엔비디아 신용등급 강등에…젠슨 황 “내 유고 대비 임시체제 구성” 한겨레 S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"(종합) 연합뉴스 고점 대비 43% 하락…\"매수 기회\" 분석에 개장전↑ 마켓인 젠슨 황 스캔들에 엔비디아 신용등급 강등… 美 반도체 규제에 中·유럽까지 동시 반발 조선일보 글로벌 시가총액 1위 기업이 -50% 엔비디아가 과연 망할까요? 연합인포맥스"
+          },
+          {
+            "title": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락 - 조선일보",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOei1OeFVBWjM1bUw4aVdQQXBKc3p5RGJVd3o5d001dlUwLWFFN25JMmVOaVBQaTNkN215UXdiSlVpWTZ0ajdoXzBRejlhcy1fTExSS3dxUDd4TE9TazBiUTlsWkFvdnhSejh5bHptcWlId2NVR2VxQzNjcUFtaFRLQ0NkZ3ZwRGZf?oc=5",
+            "source": "조선일보",
+            "published": "12-23 07:03",
+            "snippet": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락 조선일보"
+          },
+          {
+            "title": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑] - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XTE44VXRiVmt0ZTliaVZ0UHVTVVMwb1RydWg2UEZacWNZal9mX3Jxb0hBSU5YOW5hTzdOclROVHQ1V3FKeWhwR0FWYWJocElVbWx2cFBvLXY5OGNVMW0wOXhZSVN1bWtx?oc=5",
+            "source": "TradingView",
+            "published": "12-23 07:37",
+            "snippet": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑] TradingView"
+          },
+          {
+            "title": "뉴욕증시, 美반도체 수출규제-엔비디아 신용등급 강등에 하락 - 동아일보",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lS1Z5RTR5RGpURmVqMXowRWkzcFlDREtfX0tYU1ZMN2dVQWhBS3BYMTAtUXk0d19takI0WXBFVzNkdjJBMVY5WHJoNHI4ZFZkdHlVSHpUV3d3dExBRDlra0xOcVQ2MVkydmFuUk1oS0dXUm_SAWZBVV95cUxNNHZHYmNkYUFnb3paV0lZc0xTME1CWlNWODdMYlZVYUxPdFVrOEZrUlVVNWo1STVKN19qVmwtNk1DM1dtc0Y4dmQzS1NJZHBtNmYzTlJEVmZGR2NnWXJqR2YtdjUwblE?oc=5",
+            "source": "동아일보",
+            "published": "12-23 06:47",
+            "snippet": "뉴욕증시, 美반도체 수출규제-엔비디아 신용등급 강등에 하락 동아일보"
+          },
+          {
+            "title": "뉴욕증시, 반도체통제법·엔비디아 신용등급 강등에 하락 - 조세일보",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pM1lDTFc2aDNDcHVKc1E4REpWTFVkMjhQRmNBY2FOdEZvT2xxazhUaHFTeHBHMkV6c09YV3FKZTdWQkVaNmM5N3FhcFp6QlBFaE5lQ2tiZWFSNDJkbENj?oc=5",
+            "source": "조세일보",
+            "published": "12-23 08:17",
+            "snippet": "뉴욕증시, 반도체통제법·엔비디아 신용등급 강등에 하락 조세일보"
+          },
+          {
+            "title": "[속보]엔비디아 신용등급 강등, 뉴욕증시 일제 하락…필리 4.5%↓ - 문화일보",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxZHlsQk80ZGotV0lNYW0zR1JMZHVLcVowNm0zdXJXcUtiTFdHNWJldVFJWE9fenN6NG8yMGJ6cHA0UVpkRkFuWjVtVV9ZNjRP?oc=5",
+            "source": "문화일보",
+            "published": "12-23 06:54",
+            "snippet": "[속보]엔비디아 신용등급 강등, 뉴욕증시 일제 하락…필리 4.5%↓ 문화일보"
+          }
+        ]
+      },
+      "queries": {
+        "미국 PCE 물가 상승": [
+          "미국 pce 물가 상승률",
+          "미국 pce",
+          "미국 pce 물가지수",
+          "미국 pce 발표일",
+          "미국 pce 발표",
+          "미국 pce 발표 일정",
+          "미국 pce 지수",
+          "미국 pce 발표 한국시간"
+        ],
+        "미국 반도체 수출규제": [
+          "미국 반도체 etf",
+          "미국 반도체 주식",
+          "미국 반도체",
+          "미국 반도체 etf 추천",
+          "미국 반도체 회사 순위",
+          "미국 반도체 회사",
+          "미국 반도체 주식 전망",
+          "미국 반도체 주식 추천"
+        ],
+        "엔비디아 신용등급 강등": [
+          "엔비디아 신용등급",
+          "엔비디아 신용등급 하락",
+          "엔비디아 신용등급 하향"
+        ]
+      }
+    },
+    "keywords": [
+      "코스피 상단 제시",
+      "서울 집값 상승 전망",
+      "젠슨 황 승계 계획",
+      "미국 PCE 물가 상승",
+      "미국 반도체 수출규제",
+      "엔비디아 신용등급 강등"
+    ],
+    "results": {
+      "코스피 상단 제시": {
+        "headline": "증권가, 내년 코스피 상단 최대 9,000 제시",
+        "facts": [
+          "국내 주요 증권사들이 내년 증시 전망을 통해 코스피 지수의 상단 목표치를 7,500에서 9,000선으로 대폭 상향 제시했다.",
+          "미래기금의 본격적인 투자 집행이 개시되고 외국인과 기관의 매수세가 유입되면서 코스피 지수가 0.97% 상승한 5,223.44에 안착했다.",
+          "외국인 투자자들이 14일 만에 매수 우위로 돌아서며 증시 반등을 이끌었으며, 원/달러 환율은 코스피 하락 압력 해소로 1,338.9원까지 하락했다.",
+          "소노인터내셔널이 6개월 만에 코스피 상장예비심사를 통과하면서 대형 기업들의 증시 입성 행진이 이어지는 모습이다."
+        ],
+        "watch": [
+          "미국 PCE 물가지수 발표 후 외인 자금 흐름",
+          "미래기금 자금 추가 집행 규모와 대상 종목",
+          "코스피 상장예비심과 통과 기업들의 공모 일정"
+        ],
+        "qna": [
+          {
+            "q": "증권사들이 코스피 상단을 최고 9,000선까지 파격적으로 올린 근거는 무엇인가?",
+            "a": "미래기금의 본격적인 시장 투자 개시로 유동성 공급이 가시화되고 외국인 매수세가 14일 만에 재개된 점이 긍정적으로 작용했다. 여기에 상장 예비심사를 통과한 대형 기업들의 증시 유입이 겹치면서 시장 전체의 밸류에이션 재평가 기대를 자극했기 때문이다."
+          },
+          {
+            "q": "미래기금 투자 개시가 외인과 기관의 수급에 어떤 파급 효과를 가져오는가?",
+            "a": "정부 주도 미래기금의 시장 유입이 증시의 하방 지지선을 형성함에 따라 이탈했던 외국인 투자자가 매수 우위로 전환하는 촉매가 되었다. 기관 역시 동반 매수에 나서면서 수급 삼각 편대가 구축되어 원/달러 환율 안정까지 유도하는 연쇄 효과를 낳았다."
+          },
+          {
+            "q": "코스피 5,200선 안착 이후 지속적인 상승세를 좌우할 핵심 분기점은 무엇인가?",
+            "a": "향후 공개될 미국 PCE 물가지수에 따른 미국 연준의 금리 향방과 이에 연동된 외국인 자금의 지속 유입 여부이다. 또한 상장예비심사를 통과한 신규 기업들의 공모 성공 여부가 증시 내 유동성 확산의 또 다른 이정표가 될 전망이다."
+          }
+        ]
+      },
+      "서울 집값 상승 전망": {
+        "headline": "내년 서울 집값 0.5% 상승 및 전월세난 우려",
+        "facts": [
+          "주택산업연구원은 내년 서울 아파트 등 주택 매매가격이 0.5% 소폭 상승할 것으로 전망하며 전월세시장 불안을 경고했다.",
+          "기준금리를 0.75%포인트 인상할 경우 서울 아파트 가격이 11.3% 하락하는 엄정한 냉각 효과가 발생한다.",
+          "중동 지역의 무력 충돌 격화로 국제유가가 3%대 급등하며 브렌트유가 5일 연속 상승해 물가 상방 압력을 높였다.",
+          "미국 PCE 물가지수가 예상치를 상회했음에도 불구하고 뉴욕증시는 시장 충격을 소화하며 나스닥 0.38% 상승으로 출발했다."
+        ],
+        "watch": [
+          "한국은행의 기준금리 조정 여부 및 유동성 추이",
+          "중동 사태에 따른 국제유가 상승세 유지 여부",
+          "서울 지역 전월세 매물 수급 불균형 현황"
+        ],
+        "qna": [
+          {
+            "q": "금리 0.75%p 인상 시 서울 집값이 11.3% 하락한다는 한은 분석의 시사점은 무엇인가?",
+            "a": "서울 부동산 시장이 금리 변동성에 매우 민감하게 반응하는 메커니즘을 시사한다. 대출 규제와 고금리가 유지될 경우 자금 조달 비용 부담으로 유동성 유입이 억제되어 집값 하락 압력으로 즉각 이어질 수 있음을 보여준다."
+          },
+          {
+            "q": "매매가격 상승폭은 0.5%로 낮게 전망되는데 전월세 난이 우려되는 이유는 무엇인가?",
+            "a": "고금리와 대출 제약으로 매수 관망세가 짙어지면서 주택 매수 수요가 전월세 임대차 시장으로 대거 전환되기 때문이다. 신규 입주 물량 부족과 임대차 수요 집중이 맞물리면서 매매가보다 전월세 가격이 먼저 불안해지는 현상이 나타난다."
+          },
+          {
+            "q": "국제유가 급등과 미국 PCE 물가 상승이 서울 집값 전망에 가져올 반전 요소는 무엇인가?",
+            "a": "유가 상승과 미국 물가 상승 압력은 중앙은행의 금리 인하 시점을 뒤로 미루거나 추가 인상을 자극하는 요인이다. 이는 한국은행의 고금리 기조 강화를 유도하여 수용 가능한 자산 가격 상단을 제한하는 분기점으로 작용할 수 있다."
+          }
+        ]
+      },
+      "젠슨 황 승계 계획": {
+        "headline": "젠슨 황, CEO 공백 대비 임시 비상체제 구축",
+        "facts": [
+          "엔비디아 젠슨 황 CEO는 신용등급 강등과 유고 상황에 대비해 임시 최고운영팀을 마련하고 승계 계획을 공식화했다.",
+          "불과 한 달 전 승계 계획을 신뢰하지 않는다는 입장을 보였으나, 최근 리스크 증대에 대응해 전격적으로 임시 체제 구성으로 선회했다.",
+          "조직 안정성과 안보 역량 강화를 위해 리더십 라인에 정보기관 출신 인사들을 채용하고 있음을 밝혔다.",
+          "AI 칩을 단순 판매하는 방식에서 벗어나 중국 유출을 차단하고 지속적인 임대 수익을 거두는 리스 사업 모델 개편 추진을 언급했다."
+        ],
+        "watch": [
+          "엔비디아 임시 최고운영팀의 세부 인사 구성",
+          "AI 칩 임대 사업 전환에 따른 매출 구조 변화",
+          "신용등급 강등에 따른 엔비디아의 조달 금리 추이"
+        ],
+        "qna": [
+          {
+            "q": "승계 계획에 미온적이던 젠슨 황이 임시 최고운영팀을 전격 구성한 원인은 무엇인가?",
+            "a": "미국의 반도체 규제 강화와 더불어 엔비디아의 신용등급 강등이라는 복합적 악재가 터지면서 최고경영자 1인 리스크가 부각되었기 때문이다. 시장의 불안감을 해소하고 지배구조의 안정성을 증명하기 위해 유고 대비 비상 체제를 마련한 것이다."
+          },
+          {
+            "q": "AI 칩을 판매 대신 빌려주는 임대 모델로 개편하는 전략적 목적은 무엇인가?",
+            "a": "중국 등 규제 대상국으로의 AI 칩 불법 유출 및 우회 수출을 원천 차단하는 동시에, 하드웨어 일시 판매보다 안정적인 장기 구독·임대 수익을 확보하기 위한 차원이다. 이를 통해 미 정부의 안보 규제를 준수하면서 수익 모델을 다양화하는 이점을 얻는다."
+          },
+          {
+            "q": "정보기관 출신 인사를 채용하는 조치가 엔비디아 밸류체인에 가져올 변화는 무엇인가?",
+            "a": "각국의 첨단기술 안보 규제 및 반도체 공급망 통제 조치에 능동적으로 대응하기 위한 리스크 관리 차원이다. 안보 전문 인력을 조기 배치함으로써 글로벌 통제 법안 위반 리스크를 줄이고 주주 가치 하락을 방지하는 방어막 역할을 하게 된다."
+          }
+        ]
+      },
+      "미국 PCE 물가 상승": {
+        "headline": "美 11월 PCE 3.8% 상승... 3년 만에 최고치",
+        "facts": [
+          "미국 11월 PCE(개인소비지출) 물가지수가 전년 동기 대비 3.8% 상승해 3년 만에 최고치를 기록하며 연준의 금리 인상 압박을 키웠다.",
+          "변동성이 큰 식료품과 에너지를 제외한 근원 PCE 물가지수도 전년 대비 3.4% 상승하여 물가 상승 폭이 한층 확대됐다.",
+          "물가 지표가 시장 예상치를 상회하는 악재에도 불구하고 뉴욕증시는 충격을 선반영하며 나스닥이 0.5% 상승하는 등 반등 출발했다.",
+          "증시 내부에서는 고물가 우려 속에 반도체주가 혼조세를 보인 반면 희토류 관련 주가는 급등하는 차별화 장세가 나타났다."
+        ],
+        "watch": [
+          "미 연준(Fed) 차기 FOMC 금리 결정 방향",
+          "미국 국채 금리 변동성 및 달러화 강세 여부",
+          "희토류 등 원자재 관련 주가의 추가 상승 지속성"
+        ],
+        "qna": [
+          {
+            "q": "11월 PCE가 3.8%로 급등하며 3년 만에 최고를 쳤음에도 증시가 상승 출발한 이유는 무엇인가?",
+            "a": "수출 규제 및 반도체 이슈 등으로 뉴욕증시가 선제적 조정을 거쳤기 때문에 물가 발표 후 단기 불확실성이 해소된 것으로 받아들여졌다. 악재 발표 직후 시장이 이를 악재 소멸로 소화하며 저가 매수세가 들어왔기 때문이다."
+          },
+          {
+            "q": "근원 PCE 물가가 3.4%까지 상승폭을 확대한 점이 통화정책에 미치는 파급 경로는 무엇인가?",
+            "a": "연준이 가장 신뢰하는 물가 지표인 근원 PCE의 상승은 완화적 통화정책으로의 전환을 지연시킨다. 금리 인하 기대감이 소멸하고 추가 금리 인상 가능성이 열리면서 시장의 자금 조달 비용이 장기간 높게 유지되는 압력으로 작동한다."
+          },
+          {
+            "q": "고물가 환경 지속 시 뉴욕증시 내부의 업종별 흐름이 갈리는 분기점은 어디인가?",
+            "a": "금리 상방 압력에 약한 고평가 기술주나 반도체주는 밸류에이션 부담이 커지는 반면, 자원 확보 싸움과 직결된 희토류나 원자재 업종으로 자금이 이동하는 쏠림 현상이 분기점이 된다. 물가 상승세를 상쇄할 실적 모멘텀 보유 여부가 주가 향방을 가른다."
+          }
+        ]
+      },
+      "미국 반도체 수출규제": {
+        "headline": "美 반도체 수출규제 충격에 나스닥 1.1% 하락",
+        "facts": [
+          "미국 정부의 반도체 수출 규제 강화 조치 여파로 뉴욕증시 나스닥 지수가 1.1% 하락하며 나흘간 이어지던 랠리를 마감했다.",
+          "반도체 섹터 전반에 투매 압력이 가해지면서 필라델피아 반도체 지수가 장중 4.5% 급락하는 폭락세를 보였다.",
+          "수출 통제 법안 악재에 엔비디아의 신용등급 강등 소식까지 겹치면서 기술주 전반의 투자심리가 급격히 냉각됐다.",
+          "반도체주 혼조 속에 미 규제 강화에 대응한 희토류 관련 주가는 대체재 수혜 기대로 장중 급등세를 나타냈다."
+        ],
+        "watch": [
+          "미 반도체 통제법의 세부 규제 대상 기업 발표",
+          "필라델피아 반도체 지수 기술적 반등 여부",
+          "중국 측 반도체 보복 조치 및 원자재 수출 통제 가능성"
+        ],
+        "qna": [
+          {
+            "q": "반도체 수출규제 조치가 필라델피아 반도체 지수를 4.5% 급락시킨 결정적 메커니즘은 무엇인가?",
+            "a": "규제 강화로 인해 주요 반도체 기업들의 대규모 해외 판로가 막히면서 향후 실적 추정치가 하향 조정되었기 때문이다. 특히 매출 비중이 큰 시장으로의 출하가 제한될 경우 밸류에이션이 한꺼번에 붕괴되며 섹터 전체에 투매 물량이 쏟아진 결과다."
+          },
+          {
+            "q": "반도체 규제 여파로 희토류 관련 주가가 급등한 연쇄 파급 효과의 배경은 무엇인가?",
+            "a": "미국의 반도체 수출 통제에 맞서 상대국이 희토류 등 핵심 자원의 수출 규제로 보복할 수 있다는 전망이 반영됐기 때문이다. 반도체 밸류체인은 타격을 받는 반면, 자원 안보 관련 기업들은 반사이익을 얻는 자과 수혜의 극단적 갈림길이 형성됐다."
+          },
+          {
+            "q": "나흘간의 랠리가 꺾인 상황에서 반도체 섹터의 지지선 확보를 위한 핵심 변수는 무엇인가?",
+            "a": "수출 규제 대상 항목의 구체적 유예 조건과 기업들의 대체 시장 확보 여부이다. 또한, 엔비디아 등 주요 기업이 규제 피하기용 임대 모델이나 신규 라인업을 통해 실적 방어 능력을 입증할 수 있느냐가 반등의 분기점이 된다."
+          }
+        ]
+      },
+      "엔비디아 신용등급 강등": {
+        "headline": "엔비디아 신용등급 강등에 반도체주 동반 급락",
+        "facts": [
+          "미국의 반도체 수출 통제법 여파로 엔비디아의 신용등급이 전격 강등되며 뉴욕증시가 닷새 만에 하락세로 돌아섰다.",
+          "신용등급 하향 소식에 필라델피아 반도체 지수가 4.5% 급락했고 나스닥 지수도 1.08% 하락하는 등 기술주 전반에 여파가 미쳤다.",
+          "젠슨 황 CEO는 신용등급 강등과 리스크 확대에 대응해 자신의 유고 상황까지 대비한 임시 최고운영팀 구성을 발표했다.",
+          "대외 규제 악재와 신용등급 강등이 한꺼번에 겹치면서 엔비디아의 자금 조달 비용 상승과 밸류에이션 조정 우려가 증폭됐다."
+        ],
+        "watch": [
+          "엔비디아의 신용등급 강등에 따른 회사채 발행 금리 변화",
+          "임시 최고운영팀 가동에 따른 지배구조 변화",
+          "글로벌 신용평가사들의 추가 등급 하향 조치 여부"
+        ],
+        "qna": [
+          {
+            "q": "반도체 수출 통제법이 어떻게 엔비디아의 신용등급 강등으로 연결되었는가?",
+            "a": "수출 통제 조치로 인해 엔비디아의 주요 시장 판매길이 막히면서 불확실성이 극대화되고 현금 창출력 훼손 가능성이 커졌기 때문이다. 신용평가사들이 대외 정치·정책 리스크를 실적 위험 요소로 재평가하면서 등급 하향을 단행한 것이다."
+          },
+          {
+            "q": "엔비디아의 신용등급 강등이 글로벌 반도체 밸류체인 전체로 확산된 이유는 무엇인가?",
+            "a": "엔비디아는 글로벌 AI 반도체 생태계의 핵심 축이므로, 해당 기업의 신용 위험과 투자 위축은 파운드리, 장비, 패키징 등 전방위 부품 공급사들의 주문 감소로 직결되기 때문이다. 이에 따라 섹터 전체의 신용 및 실적 우려가 동반 폭발했다."
+          },
+          {
+            "q": "젠슨 황의 유고 대비 비상 체제 구축이 엔비디아 주가 하방을 지지할 분기점이 될 수 있는가?",
+            "a": "비상 비상 체제 구축은 신용등급 강등으로 흔들리는 주주 신뢰와 경영 공백 리스크를 최소화하는 방어책이다. 지배구조 불확실성을 없애고 칩 임대 등 새로운 수익 모델을 연착륙시킬 경우 신용평가사의 재평가와 주가 반등을 끌어낼 분기점이 될 수 있다."
+          }
+        ]
+      }
+    },
+    "news": {
+      "코스피 상단 제시": [
+        {
+          "title": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NeGpKT2o4WThwVGJXSDdObEdkWVFNcEpJSmVtNnZ0ZzVnbS1qT0lFVXpXWkRUSWJWLUN1REJwcUI3cUtJemVveDNsZjlRcDVzdmdNSDdOVlNMQ0k?oc=5",
+          "source": "연합뉴스",
+          "published": "12-23 06:00",
+          "snippet": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시 연합뉴스 “드디어 코스피 9000 가나요”...내년 증시 전망 보니 매일경제 신한증권 \"내년 코스피 하단, 장부가 상승 따라 높아질 것\" 연합뉴스 연말 수급 장세 본격화…반도체 혼조 속 순환매 주목 네이버페이 머니스토리 매도세 잦아든 증시…연말 수급 장세 속 순환매 주목 뉴시스"
+        },
+        {
+          "title": "'14일 만의 외국인 귀환' 코스피, 미국 PCE 발표 주목 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lSS1HTzJHUnFjdjZxSjl4Y205NkRWbmwtRm92Ym1PRlVuSXJaeENYX2s3Q2NuS3U1TTFKWnVTOUUtUGRocWFhVWF1dUx2cmxkZTk1Q0ZDQlhjXzByR0hfTUVNUlV2WmU10gFuQVVfeXFMTUNWa0ZGYkp2d3dnc0ZrcVZGMGZ0aFhmM1VPRjJDZFNuUDJpZDQ3cVdSVWo3MXRHb05EcXRmTTFTa0FZOGxlbVJTLVpBZWo2S1VveEMzX1FpQ2RMYjdDeTltRXZEclpoOVhKck5ZaGc?oc=5",
+          "source": "머니투데이",
+          "published": "12-23 17:00",
+          "snippet": "'14일 만의 외국인 귀환' 코스피, 미국 PCE 발표 주목 머니투데이 외국인 순매수 전환에 코스피 5223 반등, 원전·희토류 상승 네이버페이 머니스토리 미래기금 투자 개시, 외인·기관 '사자'…코스피 0.97%↑(종합) 연합뉴스 미래대응기금 투입에 반도체 악재도 버텨내 매일경제 마켓 [1223마감체크] 美 반도체주 급락에도 반발 매수세 유입되며 상승... 5220선 회복 인포스탁데일리"
+        },
+        {
+          "title": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원 - 한국무역협회-KITA.NET",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQkY2bnVMQXBDSHEzRTYwMnV4Q19wTmE2c3ozRnFyMEZ4QUpjdXdEbThnR3MyODdDYjdDWDBSN0x1RFZEUjJ0X1pkVlpSM1BYSHBwaWo5WnItUi1jRGhvUlhVR2N1cVlxNXRXZm81NFBXb2t3dk56VmxXcGRfZWpVRENveWdXZFM1eEYxYWpSdGhreUlXc0Q1cVNmLWNHYjVWWGczbGlRU2QxakVXcU1UeXl3cW9pQnBnTmpSSF92RUltR05qbGdxMndidFRxRldYRUhISVln?oc=5",
+          "source": "한국무역협회-KITA.NET",
+          "published": "12-23 18:45",
+          "snippet": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원 한국무역협회-KITA.NET 달러-원, 뉴욕장서 1,330원 후반대 거래 연합인포맥스 환율, 美 반도체株 약세에 1340원대 재진입 시도 마켓인 원·달러 NDF 1.75원 하락, 미 소비자신뢰지수 부진 이투데이 국내 증시 반등 vs 글로벌 강달러…환율 1330원대 후반서 줄다리기 [김혜란의 FX] 서울경제"
+        },
+        {
+          "title": "미래기금 투자 개시…코스피 5,220선 안착 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCRXhXWXlaSWpRbXZGcnRVbURxVU9Lb2Vidjc4MnBPNkpXZ3lvMnpNeHh3M0h0LUhmbG15dFU1NlBzMGI1ck1FWE1IM25FWWxXTnE4MUY5QUlFZnNnM1dWc0haNmlyTmc?oc=5",
+          "source": "연합뉴스TV",
+          "published": "12-23 23:04",
+          "snippet": "미래기금 투자 개시…코스피 5,220선 안착 연합뉴스TV"
+        },
+        {
+          "title": "미래기금 투자 개시, 외인·기관 '사자'…코스피 0.97%↑(종합) - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50dWtfYkQxd3FGdGdITE8yTEFXV3Y1OE9fSUFOVWl3dWJDNVU3UTd5bGNJVHJXc2sxN0ZjRTFuQUoxNEhIQjBFWFFOTVlSUGg5ZXBoWHRBSlRvRmPSAWBBVV95cUxNMnB0a0xXZDhhRWQzeWFIVW02enJVYVNvM2JYMzNUYlNubUdhY0J0OEpuQmdsMzdsNC0tV3RSTk9GMmRHV2lPYTRwZlRmZXBsVURSU2ZPczlTTjcxWXhjWHQ?oc=5",
+          "source": "연합뉴스",
+          "published": "12-23 16:16",
+          "snippet": "미래기금 투자 개시, 외인·기관 '사자'…코스피 0.97%↑(종합) 연합뉴스"
+        },
+        {
+          "title": "소노인터내셔널, 6개월 만에 코스피 예심 통과 - 인베스트조선",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYXNJVzBONlhXMUNxR3F4cFgya1ZraUR6ZkY4QmowUk82cklEc3M1M2wzUFVYUm12QkJrWWlLTC1iOVdfUDNMODZuM0p6Mm1Qb1JmTlFPLVpVRDJtdGVmMkpRNWpUeVdGRFp1NzBnRzJMbllZbHB6VEF2LWpRTXJGTGpKOA?oc=5",
+          "source": "인베스트조선",
+          "published": "12-23 19:21",
+          "snippet": "소노인터내셔널, 6개월 만에 코스피 예심 통과 인베스트조선"
+        }
+      ],
+      "서울 집값 상승 전망": [
+        {
+          "title": "주산연 \"내년 서울 집값 0.5% 상승 전망…전월세난 우려\" - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhaF9ZZXA1MFk5VkFBeVhoNlpkYUE1SEM0YUJ6aXg1NmU1Y21qNGZfUlhwUUExR3BNOGx4WjBNU3ZIRWpoY1hONzlBSHRlRnhTaHhFVnQ3ZE5rQ09WaExZcGw2Vkg3cGs?oc=5",
+          "source": "연합뉴스TV",
+          "published": "12-23 14:09",
+          "snippet": "주산연 \"내년 서울 집값 0.5% 상승 전망…전월세난 우려\" 연합뉴스TV \"내년 집값 상저하고…전국 하락 전환하고 서울은 소폭 상승\" 연합뉴스 2027년 서울 집값 0.5% 오를 때 전셋값 3.7% 뛴다… “하반기 매매가 반등 가능성” 세계일보 수도권 집주인들 내년 집값 상승 전망 동아일보 금리·세제로 눌린 집값, 전세난에 다시 뛴다 … 내년 '상저하고' 전망 뉴데일리 경제"
+        },
+        {
+          "title": "한은 \"금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과\" - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhVEdTYUo2VkxTcXM5N21sQWhrTGptYUYwODRTVFNSWWpHdWpCSjdaOEY4aXNMb3Z4VEg3YlZVbWh4bFk1TVFHVGtDTDdYamJxbFZ2VFVnODFXa05aemJ2QWUwUkpHZFNQaVZURkJrVDBDMlI3QnfSAXZBVV95cUxNN1RVNU0weUplbzFDQnFaWkFKMTNfRDZ4UkFQYVFTc1VDYUYta0FxVURibEQ0ZUNUcXJ4Sml1cmp1MUVZa25fb0pLTVRvOEEwX2t3OW5PR0ZQbHk3bXc4MzFfcnhzNW5Fa1I0SFNTVFRKcWx4SC1n?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-23 14:36",
+          "snippet": "한은 \"금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과\" MBC 뉴스 한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과” 동아일보 1년 이자만 1570만원…'빚내서 빚 갚는다' 사장님들 '절규' 한국경제 가계대출 다시 늘고 기업 연체율 상승‥한은 \"금융안정 유의해야\" MBC 뉴스 고금리에 짓눌린 자영업자…돈 벌어 61% 이자로 냈다 서울경제"
+        },
+        {
+          "title": "국제유가, 중동 무력충돌 격화에 3%대↑…브렌트유 5일연속 상승 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10ZmhUcVZoUmtra1RzbFc3X0p3MmgxWXVpWEtYNmJCMmgzWEVmTEZCMmR2Ym1qX0s2YjNGZWZFaWZOSHF2R2pOSWdFaVNhRk1VV21wcmowVTFBZzTSAWBBVV95cUxQbWpJUU1taFJZQ3MtbHgtbE43NHpUX0Rtd1NsRUROSUs0MEhFS0ozSjhTTTIxbGh2ZEtXeXQ3dllieGdxbVN0dTFtMHZySWpWa0FVdWxaLWdneTZySWlPdk4?oc=5",
+          "source": "연합뉴스",
+          "published": "12-23 06:08",
+          "snippet": "국제유가, 중동 무력충돌 격화에 3%대↑…브렌트유 5일연속 상승 연합뉴스 트럼프 대통령 \"이란 즉각 타격 계획 없어\" 발언에 국제 유가 약 3% 하락 VOA 한국어 홈페이지 에너지株, 호르무즈 해협 긴장 고조에 국제유가 급등…동반 강세 마켓인 월가 투자은행들 \"내년 브렌트유 70달러 중후반...경유 품귀난은 지속\" 파이낸셜뉴스 골드만삭스 \"국제유가, 단기적으로 오를 위험 더 커져\" 연합인포맥스"
+        },
+        {
+          "title": "코스피, 0.97% 상승한 5,223.44에 마감…코스닥은 하락 마감 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fZDlVTGlsRHBmenA5WHduNVpVT1dDSm9QQ1lhaldWbGdJMldoRURJQW9VRnIwby1URU42YnpwVlB0bXY3RDA4SkNjMmdady0zTXBqMVBKbFNpOExva25aNDU1Y29MZzQ?oc=5",
+          "source": "연합뉴스TV",
+          "published": "12-23 15:34",
+          "snippet": "코스피, 0.97% 상승한 5,223.44에 마감…코스닥은 하락 마감 연합뉴스TV"
+        },
+        {
+          "title": "뉴욕증시, PCE 소화하며 상승 출발 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fVnB3OWtUWmJ2QldVMmgzc1RYR0FKeVE1LVZHd1RBalZyY3pVTXhQQ04yazB6cjMtamF3bE52Sk9oMzNERE9jbHFuWEJmbmhQNVE?oc=5",
+          "source": "매일경제 마켓",
+          "published": "12-24 00:01",
+          "snippet": "뉴욕증시, PCE 소화하며 상승 출발 매일경제 마켓"
+        },
+        {
+          "title": "뉴욕증시, 美 물가 예상치 상회에도 상승 출발…나스닥 0.38%↑ - 블루밍비트",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1waVBLTkJBVnBWbmxsQmFFVld4S0poM21kd052WG16bTl6c2s5cWlOUnkxQV9FbGNKd0FrLVdJMWdlaGtvWkFMMHNUWVVaamxI?oc=5",
+          "source": "블루밍비트",
+          "published": "12-24 00:25",
+          "snippet": "뉴욕증시, 美 물가 예상치 상회에도 상승 출발…나스닥 0.38%↑ 블루밍비트"
+        }
+      ],
+      "젠슨 황 승계 계획": [
+        {
+          "title": "젠슨 황, 논란 후 첫 인터뷰... \"CEO 승계 계획 만들어놔...정보기관 출신도 채용\" - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ3Q0RHV3YkwyUFFzd09WbDZMcFp3WldEelJqUW9jYlZpNHJIYW44cE5mNG9XSUJDVkRSOUFwWHRiS25sVHh1SGlqY3pibnZmQ0d3b0ZwbGYtVVdKdkI5V09LNEkxMlN4Zm9NV21Lc2RYZDhUM19TNWFtc1A4VDRPZloxUQ?oc=5",
+          "source": "조선일보",
+          "published": "12-23 15:14",
+          "snippet": "젠슨 황, 논란 후 첫 인터뷰... \"CEO 승계 계획 만들어놔...정보기관 출신도 채용\" 조선일보 젠슨 황 \"버스에 치인 기분이었다…100% 돌아왔다\" 이데일리 AI칩 中유출 ‘안보 의혹’에 주주들은 ‘이사해임 기준 완화’ 압박… 잇단 악재에 흔들리는 엔비디아 동아일보 \"엔비디아에 새 CEO 필요…MS 출신 파커 CCO 추천\" 연합인포맥스 고개 숙인 젠슨 황...\"AI 칩 임대 확대·임시 최고운영팀 마련\" YTN 사이언스"
+        },
+        {
+          "title": "엔비디아 신용등급 강등에…젠슨 황 “내 유고 대비 임시체제 구성” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnFkaTE2QXlveE1zV21RbG84ZlNNWDRLRkNmSGMyRkVHdG5YN3Z2aktBSTJsdXhxaWJjc2dIQW94bW1vWnQxTlRIQTFJd1NfcGhVVzdBWlhrSW5FeDl5QzhITG9rM3I4c2F3VmNlcnVFR0t4MTI0RE1oQmZ5TUQ0RTdn?oc=5",
+          "source": "한겨레",
+          "published": "12-23 17:56",
+          "snippet": "엔비디아 신용등급 강등에…젠슨 황 “내 유고 대비 임시체제 구성” 한겨레 S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"(종합) 연합뉴스 고점 대비 43% 하락…\"매수 기회\" 분석에 개장전↑ 마켓인 젠슨 황 스캔들에 엔비디아 신용등급 강등… 美 반도체 규제에 中·유럽까지 동시 반발 조선일보 글로벌 시가총액 1위 기업이 -50% 엔비디아가 과연 망할까요? 연합인포맥스"
+        },
+        {
+          "title": "젠슨 황 “AI 칩, 팔지 않고 빌려주겠다”… 중국 유출 막고 임대 수익 노린다 - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMnp3b1BWRDVxSmhUOWtXTFBuX25QWHZqaTV0MHpDYzRqR0s1S1pESXlzRmpCcEVhQnk5T3Uzb01LaHVjZ29TYmt2Z1cwUkNiSDBVOWNyZk9qbFcwQjdBcThYd1RrV2gzOHNPMFNwb0k5dFJjMWdPbG1acnVUeERWSVlB0gGWAUFVX3lxTE1Xc3pENFBmNm4zQ3pvQ2M4SEJMcFBGZ1U0bklFMVRNVTljdDVYeV9ERWxKMmVXeXpzQ1kyaktqR19iZkJvNmlHemcyRU5iSi1QNmZGcE52S2x4RzY0cmJZcFhmQlZNNHk5Q2lxc0JRcHRzcTVKZjQ3MG5SZGpTaFJ4aHJIRTdKenpSMUQybVQzSWZsMmduUQ?oc=5",
+          "source": "Chosunbiz",
+          "published": "12-23 14:27",
+          "snippet": "젠슨 황 “AI 칩, 팔지 않고 빌려주겠다”… 중국 유출 막고 임대 수익 노린다 Chosunbiz AI 칩 '1년 외상'까지...엔비디아 독주 위기 YTN 사이언스 “반도체 안 팔고 빌려준다”…젠슨 황의 새 사업모델 통할까 [이슈+] 에너지경제신문 NHN : 데이터센터가 귀해지고 있다. (GPUaaS 사업) 네이버 프리미엄콘텐츠 \"100% 복귀\" 선언한 젠슨 황… 엔비디아, '반도체 임대' 승부수 던졌다 뉴시스"
+        },
+        {
+          "title": "\"승계 계획 안 믿는다\"던 젠슨 황, 한 달 만에 'CEO 공백 대비팀' - 한국일보",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZMjk4eVZTU3RJNDhORkZ1clR4ajY3TzZoNXJxbWFfRWhMQU0xU3l5NWY3OUtEcVk1OHB3cnQ4cHJHdElqdmxiVU5uSE90alM4ZGxndGY2ZTVmV25iel9LTUpKNTY5WGhTX3M0N0dR0gFzQVVfeXFMTTlkRVlmWVhMSDVab20tM3JIWXhacUFuUm5uUTJZNlUwNklVc0dfeEtKam5DbEtzMERhbGFGSURJTUpVVnItZlJlZV9pNFZUX1pCU0pBVEotUmJ0dUpTbXJJMl9VQUxRQ1I5REVHOC1WMWFJcw?oc=5",
+          "source": "한국일보",
+          "published": "12-23 19:31",
+          "snippet": "\"승계 계획 안 믿는다\"던 젠슨 황, 한 달 만에 'CEO 공백 대비팀' 한국일보"
+        },
+        {
+          "title": "젠슨 황 “CEO 공백 대비 ‘임시 최고운영팀’ 마련” - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05dzgwOGRjbjY1c3QxaUdlRjNoajhQMDhmZmx0aVVSczdfay1pRHdsRjlnTDRYYkU5enB4dWlFZTBZTVBaT1dDSVU4UENXbHNzd2ZBeWowSU4tbjA?oc=5",
+          "source": "KBS 뉴스",
+          "published": "12-23 10:35",
+          "snippet": "젠슨 황 “CEO 공백 대비 ‘임시 최고운영팀’ 마련” KBS 뉴스"
+        },
+        {
+          "title": "젠슨 황 \"CEO 공백 대비 '임시 최고운영팀' 마련했다\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zOERBMVl2aWVtWUhwUzQ0eG5BT0hvVmp4UTdmVGhyNTFnT0l2LU1za0dES1dZbkUzaXdpUjdVbHNuVzNPSWpiZ2pRNjVQbnR2Yk1RektSZzdYZjDSAWBBVV95cUxQVVd3THdabVRodUNob1U3cFlvM1JaemJNclRPWVJiUWRNMWF4OW5aV2UtSDlxY0hUbVR6Mms4TnV5SGRQV1o0Z0VIemVva2ZuNDB4SDdtNlA4OE4tc19BNVk?oc=5",
+          "source": "연합뉴스",
+          "published": "12-23 07:52",
+          "snippet": "젠슨 황 \"CEO 공백 대비 '임시 최고운영팀' 마련했다\" 연합뉴스"
+        }
+      ],
+      "미국 PCE 물가 상승": [
+        {
+          "title": "뉴욕증시 프리뷰, 美 PCE 물가 앞두고 선물 소폭 상승…반도체주 혼조·희토류주 급등 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VaGplb2ZNSmc3ckJ1MUQyZnREanJUUEZhejRBNlE4blRJQ0RxbDNqZURYQ2prVTZHU3cwcUkxQ1pJeGNJNGJQdEdOSlctMFNHb0NFbjkxc3YwRFF1?oc=5",
+          "source": "뉴스핌",
+          "published": "12-23 22:10",
+          "snippet": "뉴욕증시 프리뷰, 美 PCE 물가 앞두고 선물 소폭 상승…반도체주 혼조·희토류주 급등 뉴스핌"
+        },
+        {
+          "title": "뉴욕증시, 기대 웃도는 PCE 물가에도 상승 출발…나스닥 0.5%↑ - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ldGtZQldSM1RBWXVSZlFuaUNmalhiVS00MXBHWXdFcThSWUg2bXFzS2ZTNm1ZMWxYTlVYYlZKS2k4dmNVYjBjc2ZMVGdnRERtQlZxYmRLVXBBUVlsS2k5MdIBeEFVX3lxTE5URjNSVW5ldW5jNGFaV1JQd0Z6LXJ6Ym5HSC1Id3gxNTlYMGJFU0ZoWWNzSnQ2anNOTEY2MUhGb3gzZHRlRU5HNUs0NktqbU9ETVlDT0JBZDN0ZlZaemFSYWNPWDRKdFlQZHlyY191YjlOM2lSQVBPRg?oc=5",
+          "source": "뉴시스",
+          "published": "12-24 00:17",
+          "snippet": "뉴욕증시, 기대 웃도는 PCE 물가에도 상승 출발…나스닥 0.5%↑ 뉴시스"
+        },
+        {
+          "title": "美 근원 PCE 물가 3.4%↑…상승폭 확대 - 마켓인",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OZGJIUkEtSjV6Znd4ajNJSXNJdkl4bVJmb1YxSDJlcTRtbUU3Sm1ZcEYwY3JPcV9tZW5iOVNXa2tMWmw4aWVGYUpFRTRRbEdMbnN4UW1uVlVRd2gwLTZpRFRVZGM4UUxNeUV2YnRoX285cEk?oc=5",
+          "source": "마켓인",
+          "published": "12-23 22:46",
+          "snippet": "美 근원 PCE 물가 3.4%↑…상승폭 확대 마켓인"
+        },
+        {
+          "title": "연준이 주시하는 근원 PCE 물가지수, 11월 전년 대비 3.4% 상승 - Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QdmdYekp4X2N0SGJITkxEaHBIbC1VRlcxdE43bW1JLXNTLV9rcFdrYjczS3NDazBJcEp0Zm43NlpVZ3U4YnhoODJqRHAtV0VLQVpPSlN5OEVZRW1WUjdpbmd1eS1Vbmg3RFF0WGtHRHFnVDg?oc=5",
+          "source": "Investing.com 한국어",
+          "published": "12-23 22:39",
+          "snippet": "연준이 주시하는 근원 PCE 물가지수, 11월 전년 대비 3.4% 상승 Investing.com 한국어"
+        },
+        {
+          "title": "미 11월 PCE물가 3.8% 상승…연준 추가 금리 인상 압박 - 포쓰저널",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oRDlnRGxGOV9nRGZUbUJnTW1oeHltTUJqYXd6OW9sYU9OZEF5UE1VMWxDeDJiQ2pCVjFWRjVtRkVkVWE2Y0pSMW9mNU5sZnRwWTU5bmVIaXdHaEY4eXpwVVhXMmk?oc=5",
+          "source": "포쓰저널",
+          "published": "12-23 22:51",
+          "snippet": "미 11월 PCE물가 3.8% 상승…연준 추가 금리 인상 압박 포쓰저널"
+        },
+        {
+          "title": "미 11월 PCE 물가 3.8%↑ 3년 만에 최고치‥금리 인상 전망 커져 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxU1lkWU5rbThjSmFzRUFIRk9GRHpBM1QzQ1NlTk9UYmJrUnA4eElhcFNjeUNIcWJBVU9TTXpKVFlfd2hkN0V1VVBwaXRWekxiSi1fbUkzNGxpMVZMMHp6MVNhbGJDTmFUdnJFQW5jQ0FmaHdpYUHSAXZBVV95cUxOQ25KVW9sTXZRNjZVa3FFSzdlby02Yms5ZVdaVklkRExhRTkyM0p5NkYwcVc5aDRvZ0FCaXFFTWlsYlhuc0NhcmE3V2hGVVN1V3lwcWltOVFYQ0pHSy1vUlhWOG5EdmI1MjRHUks2YlBTcE53M2FR?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-24 00:12",
+          "snippet": "미 11월 PCE 물가 3.8%↑ 3년 만에 최고치‥금리 인상 전망 커져 MBC 뉴스 뉴욕증시, PCE 소화하며 상승 출발 연합뉴스 美 성장 4.3%에 근원물가 3.4%…연준 1월 인상 '명분' 쌓였다(종합) 마켓인 미국 11월 PCE 3.8%·근원 3.4%…금리 인상 부담에 비트코인 4만6,800달러 제민일보 미 국채가 약보합…근원 PCE 예상 상회에 추가 인상 경계감 연합인포맥스"
+        }
+      ],
+      "미국 반도체 수출규제": [
+        {
+          "title": "[3분증시] 뉴욕증시 美반도체 수출규제에 일제히 하락 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xdDN5UzNDdzV6MjEzcUFYdFExUlFwd29OUE84dmVJSWF4WGZHcnNLR2xPNWF4Y2pnOVN6S1E2Y2NWZkhEWmJQcDBqZkE1WU9CaV8xYUFUSU1Dd1lKVzRCdjlYLUZPajQ?oc=5",
+          "source": "연합뉴스TV",
+          "published": "12-23 07:55",
+          "snippet": "[3분증시] 뉴욕증시 美반도체 수출규제에 일제히 하락 연합뉴스TV"
+        },
+        {
+          "title": "뉴욕증시, 나흘 랠리 마감…美반도체 수출규제에 나스닥 1.1%↓ - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJbG9wNmYtUzliTHVmTHRKWm5FUkJraFRnMTFXTVpmOUp1VkVtVDA0N0E2ekhmSUhicmNyQ0FheG9hUDg3a20zRzJDZGUteUhCU2MwdDZlUW1oTk3SAWBBVV95cUxOelVEbUdOX3RMVFc0VkpSZXZWeXFfdWMtbE8xM3V0SWdJYXp1Ykc0NlluWWt5NHJDN3FQOU9EVzNSTzVXVjJidGdQcENWcC03TUZlenMzUUgyU2lycTNVbmI?oc=5",
+          "source": "연합뉴스",
+          "published": "12-23 06:35",
+          "snippet": "뉴욕증시, 나흘 랠리 마감…美반도체 수출규제에 나스닥 1.1%↓ 연합뉴스"
+        },
+        {
+          "title": "뉴욕증시, 나흘 랠리 마감‥美 반도체 수출규제에 나스닥 1.1%↓ - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yMWZ6Y2hwR3hNNWw3ZnVCUGYxVkFSNnNXbHJwdFBrcVM4dE9laEoyM1dSR0FkT0hDSl9qOFVlRmhJd3UtTnZZSkVHOGNpWTRuTEQwcDllSE5oSWxFMlRXVk9WZHRHNVhaeTNqV1podmRSY2ZIZnRQbFkzONIBe0FVX3lxTE12cDNidjlRelJRMzRCZGNLZ0lwaFlhcTFEQndrUEd2Z0o4SnRYUXBSUmo2eGFZeEZpSEI4VHI5ZmZhUnB5OURfNmlmbE5ReFFyRDU2MjVzZ0FKaEM1LUp4M29INVFfTk5RSFZxY3VXckVLTWlfeTNEeElsRQ?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-23 07:42",
+          "snippet": "뉴욕증시, 나흘 랠리 마감‥美 반도체 수출규제에 나스닥 1.1%↓ MBC 뉴스"
+        },
+        {
+          "title": "미 반도체 수출규제에 뉴욕증시 하락…나흘 상승세 마감 - 전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCS1ZrSk5obU1fcEI5Znd4ZE53MzFNVFM4cDRiU1U0TWY0ejE4VWxjcS01TlVlSXdNUUE5QlQ2STN5N3YzVmFwZ0xQTURwenBVU0pieEw2THNHUjdQNzFaV2pJMlBrd2ZhbjZPdnhIbw?oc=5",
+          "source": "전남일보|진일보",
+          "published": "12-23 08:08",
+          "snippet": "미 반도체 수출규제에 뉴욕증시 하락…나흘 상승세 마감 전남일보|진일보"
+        },
+        {
+          "title": "뉴욕증시, 美반도체 수출규제-엔비디아 신용등급 강등에 하락 - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lS1Z5RTR5RGpURmVqMXowRWkzcFlDREtfX0tYU1ZMN2dVQWhBS3BYMTAtUXk0d19takI0WXBFVzNkdjJBMVY5WHJoNHI4ZFZkdHlVSHpUV3d3dExBRDlra0xOcVQ2MVkydmFuUk1oS0dXUm_SAWZBVV95cUxNNHZHYmNkYUFnb3paV0lZc0xTME1CWlNWODdMYlZVYUxPdFVrOEZrUlVVNWo1STVKN19qVmwtNk1DM1dtc0Y4dmQzS1NJZHBtNmYzTlJEVmZGR2NnWXJqR2YtdjUwblE?oc=5",
+          "source": "동아일보",
+          "published": "12-23 06:47",
+          "snippet": "뉴욕증시, 美반도체 수출규제-엔비디아 신용등급 강등에 하락 동아일보"
+        },
+        {
+          "title": "[US STOCK BRIEF] 반도체 수출규제 우려에 나스닥 1% 하락 - 초이스스탁US",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WM2owdV9wT3BZcXo5a3ZJeVY0TEJTQTRucUFQdnFGeGYyVERKaTRzRkE5NnMwXzhjMHlYOEJvRjhnWWxNVEtPUzViN3M4WVFJTTYtWENJM3lEZllnM1NjaHlIZ1k1SkRWNGc?oc=5",
+          "source": "초이스스탁US",
+          "published": "12-23 08:15",
+          "snippet": "[US STOCK BRIEF] 반도체 수출규제 우려에 나스닥 1% 하락 초이스스탁US"
+        }
+      ],
+      "엔비디아 신용등급 강등": [
+        {
+          "title": "엔비디아 신용등급 강등에…젠슨 황 “내 유고 대비 임시체제 구성” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnFkaTE2QXlveE1zV21RbG84ZlNNWDRLRkNmSGMyRkVHdG5YN3Z2aktBSTJsdXhxaWJjc2dIQW94bW1vWnQxTlRIQTFJd1NfcGhVVzdBWlhrSW5FeDl5QzhITG9rM3I4c2F3VmNlcnVFR0t4MTI0RE1oQmZ5TUQ0RTdn?oc=5",
+          "source": "한겨레",
+          "published": "12-23 17:56",
+          "snippet": "엔비디아 신용등급 강등에…젠슨 황 “내 유고 대비 임시체제 구성” 한겨레 S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"(종합) 연합뉴스 고점 대비 43% 하락…\"매수 기회\" 분석에 개장전↑ 마켓인 젠슨 황 스캔들에 엔비디아 신용등급 강등… 美 반도체 규제에 中·유럽까지 동시 반발 조선일보 글로벌 시가총액 1위 기업이 -50% 엔비디아가 과연 망할까요? 연합인포맥스"
+        },
+        {
+          "title": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOei1OeFVBWjM1bUw4aVdQQXBKc3p5RGJVd3o5d001dlUwLWFFN25JMmVOaVBQaTNkN215UXdiSlVpWTZ0ajdoXzBRejlhcy1fTExSS3dxUDd4TE9TazBiUTlsWkFvdnhSejh5bHptcWlId2NVR2VxQzNjcUFtaFRLQ0NkZ3ZwRGZf?oc=5",
+          "source": "조선일보",
+          "published": "12-23 07:03",
+          "snippet": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락 조선일보"
+        },
+        {
+          "title": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑] - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XTE44VXRiVmt0ZTliaVZ0UHVTVVMwb1RydWg2UEZacWNZal9mX3Jxb0hBSU5YOW5hTzdOclROVHQ1V3FKeWhwR0FWYWJocElVbWx2cFBvLXY5OGNVMW0wOXhZSVN1bWtx?oc=5",
+          "source": "TradingView",
+          "published": "12-23 07:37",
+          "snippet": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑] TradingView"
+        },
+        {
+          "title": "뉴욕증시, 美반도체 수출규제-엔비디아 신용등급 강등에 하락 - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lS1Z5RTR5RGpURmVqMXowRWkzcFlDREtfX0tYU1ZMN2dVQWhBS3BYMTAtUXk0d19takI0WXBFVzNkdjJBMVY5WHJoNHI4ZFZkdHlVSHpUV3d3dExBRDlra0xOcVQ2MVkydmFuUk1oS0dXUm_SAWZBVV95cUxNNHZHYmNkYUFnb3paV0lZc0xTME1CWlNWODdMYlZVYUxPdFVrOEZrUlVVNWo1STVKN19qVmwtNk1DM1dtc0Y4dmQzS1NJZHBtNmYzTlJEVmZGR2NnWXJqR2YtdjUwblE?oc=5",
+          "source": "동아일보",
+          "published": "12-23 06:47",
+          "snippet": "뉴욕증시, 美반도체 수출규제-엔비디아 신용등급 강등에 하락 동아일보"
+        },
+        {
+          "title": "뉴욕증시, 반도체통제법·엔비디아 신용등급 강등에 하락 - 조세일보",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pM1lDTFc2aDNDcHVKc1E4REpWTFVkMjhQRmNBY2FOdEZvT2xxazhUaHFTeHBHMkV6c09YV3FKZTdWQkVaNmM5N3FhcFp6QlBFaE5lQ2tiZWFSNDJkbENj?oc=5",
+          "source": "조세일보",
+          "published": "12-23 08:17",
+          "snippet": "뉴욕증시, 반도체통제법·엔비디아 신용등급 강등에 하락 조세일보"
+        },
+        {
+          "title": "[속보]엔비디아 신용등급 강등, 뉴욕증시 일제 하락…필리 4.5%↓ - 문화일보",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxZHlsQk80ZGotV0lNYW0zR1JMZHVLcVowNm0zdXJXcUtiTFdHNWJldVFJWE9fenN6NG8yMGJ6cHA0UVpkRkFuWjVtVV9ZNjRP?oc=5",
+          "source": "문화일보",
+          "published": "12-23 06:54",
+          "snippet": "[속보]엔비디아 신용등급 강등, 뉴욕증시 일제 하락…필리 4.5%↓ 문화일보"
+        }
+      ]
+    },
+    "queries": {
+      "코스피 상단 제시": [
+        "코스피 상단",
+        "코스피 상단 전망"
+      ],
+      "서울 집값 상승 전망": [
+        "서울 집값",
+        "서울 집값 평균",
+        "서울 집값 추이",
+        "서울 집값 순위",
+        "서울 집값 싼곳",
+        "서울 집값 지도",
+        "서울 집값 그래프",
+        "서울 집값 그래프 2026"
+      ],
+      "젠슨 황 승계 계획": [
+        "젠슨 황",
+        "젠슨 황 가족 사진",
+        "젠슨 황 부인 젊은 시절",
+        "젠슨 황 부인",
+        "젠슨 황 국적",
+        "젠슨 황 아들 결혼",
+        "젠슨 황 부인 국적",
+        "젠슨 황 자녀"
+      ],
+      "미국 PCE 물가 상승": [
+        "미국 pce 물가 상승률",
+        "미국 pce",
+        "미국 pce 물가지수",
+        "미국 pce 발표일",
+        "미국 pce 발표",
+        "미국 pce 발표 일정",
+        "미국 pce 지수",
+        "미국 pce 발표 한국시간"
+      ],
+      "미국 반도체 수출규제": [
+        "미국 반도체 etf",
+        "미국 반도체 주식",
+        "미국 반도체",
+        "미국 반도체 etf 추천",
+        "미국 반도체 회사 순위",
+        "미국 반도체 회사",
+        "미국 반도체 주식 전망",
+        "미국 반도체 주식 추천"
+      ],
+      "엔비디아 신용등급 강등": [
+        "엔비디아 신용등급",
+        "엔비디아 신용등급 하락",
+        "엔비디아 신용등급 하향"
+      ]
+    },
+    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-24 이슈 · 발행 2026-12-24_\n\n🇰🇷 **국내 경제:** `코스피 상단 제시` · `서울 집값 상승 전망` · `젠슨 황 승계 계획`\n🌐 **해외 경제:** `미국 PCE 물가 상승` · `미국 반도체 수출규제` · `엔비디아 신용등급 강등`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 증권가, 내년 코스피 상단 최대 9,000 제시\n> 키워드: 코스피 상단 제시\n\n**📌 무슨 일이 있었나**\n- 국내 주요 증권사들이 내년 증시 전망을 통해 코스피 지수의 상단 목표치를 7,500에서 9,000선으로 대폭 상향 제시했다.\n- 미래기금의 본격적인 투자 집행이 개시되고 외국인과 기관의 매수세가 유입되면서 코스피 지수가 0.97% 상승한 5,223.44에 안착했다.\n- 외국인 투자자들이 14일 만에 매수 우위로 돌아서며 증시 반등을 이끌었으며, 원/달러 환율은 코스피 하락 압력 해소로 1,338.9원까지 하락했다.\n- 소노인터내셔널이 6개월 만에 코스피 상장예비심사를 통과하면서 대형 기업들의 증시 입성 행진이 이어지는 모습이다.\n\n**💬 핵심 Q&A**\n- **Q. 증권사들이 코스피 상단을 최고 9,000선까지 파격적으로 올린 근거는 무엇인가?**\n  A. 미래기금의 본격적인 시장 투자 개시로 유동성 공급이 가시화되고 외국인 매수세가 14일 만에 재개된 점이 긍정적으로 작용했다. 여기에 상장 예비심사를 통과한 대형 기업들의 증시 유입이 겹치면서 시장 전체의 밸류에이션 재평가 기대를 자극했기 때문이다.\n- **Q. 미래기금 투자 개시가 외인과 기관의 수급에 어떤 파급 효과를 가져오는가?**\n  A. 정부 주도 미래기금의 시장 유입이 증시의 하방 지지선을 형성함에 따라 이탈했던 외국인 투자자가 매수 우위로 전환하는 촉매가 되었다. 기관 역시 동반 매수에 나서면서 수급 삼각 편대가 구축되어 원/달러 환율 안정까지 유도하는 연쇄 효과를 낳았다.\n- **Q. 코스피 5,200선 안착 이후 지속적인 상승세를 좌우할 핵심 분기점은 무엇인가?**\n  A. 향후 공개될 미국 PCE 물가지수에 따른 미국 연준의 금리 향방과 이에 연동된 외국인 자금의 지속 유입 여부이다. 또한 상장예비심사를 통과한 신규 기업들의 공모 성공 여부가 증시 내 유동성 확산의 또 다른 이정표가 될 전망이다.\n\n**👀 앞으로 볼 포인트**\n- 미국 PCE 물가지수 발표 후 외인 자금 흐름\n- 미래기금 자금 추가 집행 규모와 대상 종목\n- 코스피 상장예비심과 통과 기업들의 공모 일정\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NeGpKT2o4WThwVGJXSDdObEdkWVFNcEpJSmVtNnZ0ZzVnbS1qT0lFVXpXWkRUSWJWLUN1REJwcUI3cUtJemVveDNsZjlRcDVzdmdNSDdOVlNMQ0k?oc=5) / [머니투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lSS1HTzJHUnFjdjZxSjl4Y205NkRWbmwtRm92Ym1PRlVuSXJaeENYX2s3Q2NuS3U1TTFKWnVTOUUtUGRocWFhVWF1dUx2cmxkZTk1Q0ZDQlhjXzByR0hfTUVNUlV2WmU10gFuQVVfeXFMTUNWa0ZGYkp2d3dnc0ZrcVZGMGZ0aFhmM1VPRjJDZFNuUDJpZDQ3cVdSVWo3MXRHb05EcXRmTTFTa0FZOGxlbVJTLVpBZWo2S1VveEMzX1FpQ2RMYjdDeTltRXZEclpoOVhKck5ZaGc?oc=5) / [한국무역협회-KITA.NET](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQkY2bnVMQXBDSHEzRTYwMnV4Q19wTmE2c3ozRnFyMEZ4QUpjdXdEbThnR3MyODdDYjdDWDBSN0x1RFZEUjJ0X1pkVlpSM1BYSHBwaWo5WnItUi1jRGhvUlhVR2N1cVlxNXRXZm81NFBXb2t3dk56VmxXcGRfZWpVRENveWdXZFM1eEYxYWpSdGhreUlXc0Q1cVNmLWNHYjVWWGczbGlRU2QxakVXcU1UeXl3cW9pQnBnTmpSSF92RUltR05qbGdxMndidFRxRldYRUhISVln?oc=5)</sub>\n\n---\n\n### 2. 내년 서울 집값 0.5% 상승 및 전월세난 우려\n> 키워드: 서울 집값 상승 전망\n\n**📌 무슨 일이 있었나**\n- 주택산업연구원은 내년 서울 아파트 등 주택 매매가격이 0.5% 소폭 상승할 것으로 전망하며 전월세시장 불안을 경고했다.\n- 기준금리를 0.75%포인트 인상할 경우 서울 아파트 가격이 11.3% 하락하는 엄정한 냉각 효과가 발생한다.\n- 중동 지역의 무력 충돌 격화로 국제유가가 3%대 급등하며 브렌트유가 5일 연속 상승해 물가 상방 압력을 높였다.\n- 미국 PCE 물가지수가 예상치를 상회했음에도 불구하고 뉴욕증시는 시장 충격을 소화하며 나스닥 0.38% 상승으로 출발했다.\n\n**💬 핵심 Q&A**\n- **Q. 금리 0.75%p 인상 시 서울 집값이 11.3% 하락한다는 한은 분석의 시사점은 무엇인가?**\n  A. 서울 부동산 시장이 금리 변동성에 매우 민감하게 반응하는 메커니즘을 시사한다. 대출 규제와 고금리가 유지될 경우 자금 조달 비용 부담으로 유동성 유입이 억제되어 집값 하락 압력으로 즉각 이어질 수 있음을 보여준다.\n- **Q. 매매가격 상승폭은 0.5%로 낮게 전망되는데 전월세 난이 우려되는 이유는 무엇인가?**\n  A. 고금리와 대출 제약으로 매수 관망세가 짙어지면서 주택 매수 수요가 전월세 임대차 시장으로 대거 전환되기 때문이다. 신규 입주 물량 부족과 임대차 수요 집중이 맞물리면서 매매가보다 전월세 가격이 먼저 불안해지는 현상이 나타난다.\n- **Q. 국제유가 급등과 미국 PCE 물가 상승이 서울 집값 전망에 가져올 반전 요소는 무엇인가?**\n  A. 유가 상승과 미국 물가 상승 압력은 중앙은행의 금리 인하 시점을 뒤로 미루거나 추가 인상을 자극하는 요인이다. 이는 한국은행의 고금리 기조 강화를 유도하여 수용 가능한 자산 가격 상단을 제한하는 분기점으로 작용할 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 한국은행의 기준금리 조정 여부 및 유동성 추이\n- 중동 사태에 따른 국제유가 상승세 유지 여부\n- 서울 지역 전월세 매물 수급 불균형 현황\n\n<sub>참고: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhaF9ZZXA1MFk5VkFBeVhoNlpkYUE1SEM0YUJ6aXg1NmU1Y21qNGZfUlhwUUExR3BNOGx4WjBNU3ZIRWpoY1hONzlBSHRlRnhTaHhFVnQ3ZE5rQ09WaExZcGw2Vkg3cGs?oc=5) / [MBC 뉴스](https://news.google.com/rss/articles/CBMidkFVX3lxTFBhVEdTYUo2VkxTcXM5N21sQWhrTGptYUYwODRTVFNSWWpHdWpCSjdaOEY4aXNMb3Z4VEg3YlZVbWh4bFk1TVFHVGtDTDdYamJxbFZ2VFVnODFXa05aemJ2QWUwUkpHZFNQaVZURkJrVDBDMlI3QnfSAXZBVV95cUxNN1RVNU0weUplbzFDQnFaWkFKMTNfRDZ4UkFQYVFTc1VDYUYta0FxVURibEQ0ZUNUcXJ4Sml1cmp1MUVZa25fb0pLTVRvOEEwX2t3OW5PR0ZQbHk3bXc4MzFfcnhzNW5Fa1I0SFNTVFRKcWx4SC1n?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE10ZmhUcVZoUmtra1RzbFc3X0p3MmgxWXVpWEtYNmJCMmgzWEVmTEZCMmR2Ym1qX0s2YjNGZWZFaWZOSHF2R2pOSWdFaVNhRk1VV21wcmowVTFBZzTSAWBBVV95cUxQbWpJUU1taFJZQ3MtbHgtbE43NHpUX0Rtd1NsRUROSUs0MEhFS0ozSjhTTTIxbGh2ZEtXeXQ3dllieGdxbVN0dTFtMHZySWpWa0FVdWxaLWdneTZySWlPdk4?oc=5)</sub>\n\n---\n\n### 3. 젠슨 황, CEO 공백 대비 임시 비상체제 구축\n> 키워드: 젠슨 황 승계 계획\n\n**📌 무슨 일이 있었나**\n- 엔비디아 젠슨 황 CEO는 신용등급 강등과 유고 상황에 대비해 임시 최고운영팀을 마련하고 승계 계획을 공식화했다.\n- 불과 한 달 전 승계 계획을 신뢰하지 않는다는 입장을 보였으나, 최근 리스크 증대에 대응해 전격적으로 임시 체제 구성으로 선회했다.\n- 조직 안정성과 안보 역량 강화를 위해 리더십 라인에 정보기관 출신 인사들을 채용하고 있음을 밝혔다.\n- AI 칩을 단순 판매하는 방식에서 벗어나 중국 유출을 차단하고 지속적인 임대 수익을 거두는 리스 사업 모델 개편 추진을 언급했다.\n\n**💬 핵심 Q&A**\n- **Q. 승계 계획에 미온적이던 젠슨 황이 임시 최고운영팀을 전격 구성한 원인은 무엇인가?**\n  A. 미국의 반도체 규제 강화와 더불어 엔비디아의 신용등급 강등이라는 복합적 악재가 터지면서 최고경영자 1인 리스크가 부각되었기 때문이다. 시장의 불안감을 해소하고 지배구조의 안정성을 증명하기 위해 유고 대비 비상 체제를 마련한 것이다.\n- **Q. AI 칩을 판매 대신 빌려주는 임대 모델로 개편하는 전략적 목적은 무엇인가?**\n  A. 중국 등 규제 대상국으로의 AI 칩 불법 유출 및 우회 수출을 원천 차단하는 동시에, 하드웨어 일시 판매보다 안정적인 장기 구독·임대 수익을 확보하기 위한 차원이다. 이를 통해 미 정부의 안보 규제를 준수하면서 수익 모델을 다양화하는 이점을 얻는다.\n- **Q. 정보기관 출신 인사를 채용하는 조치가 엔비디아 밸류체인에 가져올 변화는 무엇인가?**\n  A. 각국의 첨단기술 안보 규제 및 반도체 공급망 통제 조치에 능동적으로 대응하기 위한 리스크 관리 차원이다. 안보 전문 인력을 조기 배치함으로써 글로벌 통제 법안 위반 리스크를 줄이고 주주 가치 하락을 방지하는 방어막 역할을 하게 된다.\n\n**👀 앞으로 볼 포인트**\n- 엔비디아 임시 최고운영팀의 세부 인사 구성\n- AI 칩 임대 사업 전환에 따른 매출 구조 변화\n- 신용등급 강등에 따른 엔비디아의 조달 금리 추이\n\n<sub>참고: [조선일보](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ3Q0RHV3YkwyUFFzd09WbDZMcFp3WldEelJqUW9jYlZpNHJIYW44cE5mNG9XSUJDVkRSOUFwWHRiS25sVHh1SGlqY3pibnZmQ0d3b0ZwbGYtVVdKdkI5V09LNEkxMlN4Zm9NV21Lc2RYZDhUM19TNWFtc1A4VDRPZloxUQ?oc=5) / [한겨레](https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnFkaTE2QXlveE1zV21RbG84ZlNNWDRLRkNmSGMyRkVHdG5YN3Z2aktBSTJsdXhxaWJjc2dIQW94bW1vWnQxTlRIQTFJd1NfcGhVVzdBWlhrSW5FeDl5QzhITG9rM3I4c2F3VmNlcnVFR0t4MTI0RE1oQmZ5TUQ0RTdn?oc=5) / [Chosunbiz](https://news.google.com/rss/articles/CBMiggFBVV95cUxOMnp3b1BWRDVxSmhUOWtXTFBuX25QWHZqaTV0MHpDYzRqR0s1S1pESXlzRmpCcEVhQnk5T3Uzb01LaHVjZ29TYmt2Z1cwUkNiSDBVOWNyZk9qbFcwQjdBcThYd1RrV2gzOHNPMFNwb0k5dFJjMWdPbG1acnVUeERWSVlB0gGWAUFVX3lxTE1Xc3pENFBmNm4zQ3pvQ2M4SEJMcFBGZ1U0bklFMVRNVTljdDVYeV9ERWxKMmVXeXpzQ1kyaktqR19iZkJvNmlHemcyRU5iSi1QNmZGcE52S2x4RzY0cmJZcFhmQlZNNHk5Q2lxc0JRcHRzcTVKZjQ3MG5SZGpTaFJ4aHJIRTdKenpSMUQybVQzSWZsMmduUQ?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 美 11월 PCE 3.8% 상승... 3년 만에 최고치\n> 키워드: 미국 PCE 물가 상승\n\n**📌 무슨 일이 있었나**\n- 미국 11월 PCE(개인소비지출) 물가지수가 전년 동기 대비 3.8% 상승해 3년 만에 최고치를 기록하며 연준의 금리 인상 압박을 키웠다.\n- 변동성이 큰 식료품과 에너지를 제외한 근원 PCE 물가지수도 전년 대비 3.4% 상승하여 물가 상승 폭이 한층 확대됐다.\n- 물가 지표가 시장 예상치를 상회하는 악재에도 불구하고 뉴욕증시는 충격을 선반영하며 나스닥이 0.5% 상승하는 등 반등 출발했다.\n- 증시 내부에서는 고물가 우려 속에 반도체주가 혼조세를 보인 반면 희토류 관련 주가는 급등하는 차별화 장세가 나타났다.\n\n**💬 핵심 Q&A**\n- **Q. 11월 PCE가 3.8%로 급등하며 3년 만에 최고를 쳤음에도 증시가 상승 출발한 이유는 무엇인가?**\n  A. 수출 규제 및 반도체 이슈 등으로 뉴욕증시가 선제적 조정을 거쳤기 때문에 물가 발표 후 단기 불확실성이 해소된 것으로 받아들여졌다. 악재 발표 직후 시장이 이를 악재 소멸로 소화하며 저가 매수세가 들어왔기 때문이다.\n- **Q. 근원 PCE 물가가 3.4%까지 상승폭을 확대한 점이 통화정책에 미치는 파급 경로는 무엇인가?**\n  A. 연준이 가장 신뢰하는 물가 지표인 근원 PCE의 상승은 완화적 통화정책으로의 전환을 지연시킨다. 금리 인하 기대감이 소멸하고 추가 금리 인상 가능성이 열리면서 시장의 자금 조달 비용이 장기간 높게 유지되는 압력으로 작동한다.\n- **Q. 고물가 환경 지속 시 뉴욕증시 내부의 업종별 흐름이 갈리는 분기점은 어디인가?**\n  A. 금리 상방 압력에 약한 고평가 기술주나 반도체주는 밸류에이션 부담이 커지는 반면, 자원 확보 싸움과 직결된 희토류나 원자재 업종으로 자금이 이동하는 쏠림 현상이 분기점이 된다. 물가 상승세를 상쇄할 실적 모멘텀 보유 여부가 주가 향방을 가른다.\n\n**👀 앞으로 볼 포인트**\n- 미 연준(Fed) 차기 FOMC 금리 결정 방향\n- 미국 국채 금리 변동성 및 달러화 강세 여부\n- 희토류 등 원자재 관련 주가의 추가 상승 지속성\n\n<sub>참고: [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VaGplb2ZNSmc3ckJ1MUQyZnREanJUUEZhejRBNlE4blRJQ0RxbDNqZURYQ2prVTZHU3cwcUkxQ1pJeGNJNGJQdEdOSlctMFNHb0NFbjkxc3YwRFF1?oc=5) / [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ldGtZQldSM1RBWXVSZlFuaUNmalhiVS00MXBHWXdFcThSWUg2bXFzS2ZTNm1ZMWxYTlVYYlZKS2k4dmNVYjBjc2ZMVGdnRERtQlZxYmRLVXBBUVlsS2k5MdIBeEFVX3lxTE5URjNSVW5ldW5jNGFaV1JQd0Z6LXJ6Ym5HSC1Id3gxNTlYMGJFU0ZoWWNzSnQ2anNOTEY2MUhGb3gzZHRlRU5HNUs0NktqbU9ETVlDT0JBZDN0ZlZaemFSYWNPWDRKdFlQZHlyY191YjlOM2lSQVBPRg?oc=5) / [마켓인](https://news.google.com/rss/articles/CBMic0FVX3lxTE5OZGJIUkEtSjV6Znd4ajNJSXNJdkl4bVJmb1YxSDJlcTRtbUU3Sm1ZcEYwY3JPcV9tZW5iOVNXa2tMWmw4aWVGYUpFRTRRbEdMbnN4UW1uVlVRd2gwLTZpRFRVZGM4UUxNeUV2YnRoX285cEk?oc=5)</sub>\n\n---\n\n### 2. 美 반도체 수출규제 충격에 나스닥 1.1% 하락\n> 키워드: 미국 반도체 수출규제\n\n**📌 무슨 일이 있었나**\n- 미국 정부의 반도체 수출 규제 강화 조치 여파로 뉴욕증시 나스닥 지수가 1.1% 하락하며 나흘간 이어지던 랠리를 마감했다.\n- 반도체 섹터 전반에 투매 압력이 가해지면서 필라델피아 반도체 지수가 장중 4.5% 급락하는 폭락세를 보였다.\n- 수출 통제 법안 악재에 엔비디아의 신용등급 강등 소식까지 겹치면서 기술주 전반의 투자심리가 급격히 냉각됐다.\n- 반도체주 혼조 속에 미 규제 강화에 대응한 희토류 관련 주가는 대체재 수혜 기대로 장중 급등세를 나타냈다.\n\n**💬 핵심 Q&A**\n- **Q. 반도체 수출규제 조치가 필라델피아 반도체 지수를 4.5% 급락시킨 결정적 메커니즘은 무엇인가?**\n  A. 규제 강화로 인해 주요 반도체 기업들의 대규모 해외 판로가 막히면서 향후 실적 추정치가 하향 조정되었기 때문이다. 특히 매출 비중이 큰 시장으로의 출하가 제한될 경우 밸류에이션이 한꺼번에 붕괴되며 섹터 전체에 투매 물량이 쏟아진 결과다.\n- **Q. 반도체 규제 여파로 희토류 관련 주가가 급등한 연쇄 파급 효과의 배경은 무엇인가?**\n  A. 미국의 반도체 수출 통제에 맞서 상대국이 희토류 등 핵심 자원의 수출 규제로 보복할 수 있다는 전망이 반영됐기 때문이다. 반도체 밸류체인은 타격을 받는 반면, 자원 안보 관련 기업들은 반사이익을 얻는 자과 수혜의 극단적 갈림길이 형성됐다.\n- **Q. 나흘간의 랠리가 꺾인 상황에서 반도체 섹터의 지지선 확보를 위한 핵심 변수는 무엇인가?**\n  A. 수출 규제 대상 항목의 구체적 유예 조건과 기업들의 대체 시장 확보 여부이다. 또한, 엔비디아 등 주요 기업이 규제 피하기용 임대 모델이나 신규 라인업을 통해 실적 방어 능력을 입증할 수 있느냐가 반등의 분기점이 된다.\n\n**👀 앞으로 볼 포인트**\n- 미 반도체 통제법의 세부 규제 대상 기업 발표\n- 필라델피아 반도체 지수 기술적 반등 여부\n- 중국 측 반도체 보복 조치 및 원자재 수출 통제 가능성\n\n<sub>참고: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xdDN5UzNDdzV6MjEzcUFYdFExUlFwd29OUE84dmVJSWF4WGZHcnNLR2xPNWF4Y2pnOVN6S1E2Y2NWZkhEWmJQcDBqZkE1WU9CaV8xYUFUSU1Dd1lKVzRCdjlYLUZPajQ?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJbG9wNmYtUzliTHVmTHRKWm5FUkJraFRnMTFXTVpmOUp1VkVtVDA0N0E2ekhmSUhicmNyQ0FheG9hUDg3a20zRzJDZGUteUhCU2MwdDZlUW1oTk3SAWBBVV95cUxOelVEbUdOX3RMVFc0VkpSZXZWeXFfdWMtbE8xM3V0SWdJYXp1Ykc0NlluWWt5NHJDN3FQOU9EVzNSTzVXVjJidGdQcENWcC03TUZlenMzUUgyU2lycTNVbmI?oc=5) / [MBC 뉴스](https://news.google.com/rss/articles/CBMie0FVX3lxTE9yMWZ6Y2hwR3hNNWw3ZnVCUGYxVkFSNnNXbHJwdFBrcVM4dE9laEoyM1dSR0FkT0hDSl9qOFVlRmhJd3UtTnZZSkVHOGNpWTRuTEQwcDllSE5oSWxFMlRXVk9WZHRHNVhaeTNqV1podmRSY2ZIZnRQbFkzONIBe0FVX3lxTE12cDNidjlRelJRMzRCZGNLZ0lwaFlhcTFEQndrUEd2Z0o4SnRYUXBSUmo2eGFZeEZpSEI4VHI5ZmZhUnB5OURfNmlmbE5ReFFyRDU2MjVzZ0FKaEM1LUp4M29INVFfTk5RSFZxY3VXckVLTWlfeTNEeElsRQ?oc=5)</sub>\n\n---\n\n### 3. 엔비디아 신용등급 강등에 반도체주 동반 급락\n> 키워드: 엔비디아 신용등급 강등\n\n**📌 무슨 일이 있었나**\n- 미국의 반도체 수출 통제법 여파로 엔비디아의 신용등급이 전격 강등되며 뉴욕증시가 닷새 만에 하락세로 돌아섰다.\n- 신용등급 하향 소식에 필라델피아 반도체 지수가 4.5% 급락했고 나스닥 지수도 1.08% 하락하는 등 기술주 전반에 여파가 미쳤다.\n- 젠슨 황 CEO는 신용등급 강등과 리스크 확대에 대응해 자신의 유고 상황까지 대비한 임시 최고운영팀 구성을 발표했다.\n- 대외 규제 악재와 신용등급 강등이 한꺼번에 겹치면서 엔비디아의 자금 조달 비용 상승과 밸류에이션 조정 우려가 증폭됐다.\n\n**💬 핵심 Q&A**\n- **Q. 반도체 수출 통제법이 어떻게 엔비디아의 신용등급 강등으로 연결되었는가?**\n  A. 수출 통제 조치로 인해 엔비디아의 주요 시장 판매길이 막히면서 불확실성이 극대화되고 현금 창출력 훼손 가능성이 커졌기 때문이다. 신용평가사들이 대외 정치·정책 리스크를 실적 위험 요소로 재평가하면서 등급 하향을 단행한 것이다.\n- **Q. 엔비디아의 신용등급 강등이 글로벌 반도체 밸류체인 전체로 확산된 이유는 무엇인가?**\n  A. 엔비디아는 글로벌 AI 반도체 생태계의 핵심 축이므로, 해당 기업의 신용 위험과 투자 위축은 파운드리, 장비, 패키징 등 전방위 부품 공급사들의 주문 감소로 직결되기 때문이다. 이에 따라 섹터 전체의 신용 및 실적 우려가 동반 폭발했다.\n- **Q. 젠슨 황의 유고 대비 비상 체제 구축이 엔비디아 주가 하방을 지지할 분기점이 될 수 있는가?**\n  A. 비상 비상 체제 구축은 신용등급 강등으로 흔들리는 주주 신뢰와 경영 공백 리스크를 최소화하는 방어책이다. 지배구조 불확실성을 없애고 칩 임대 등 새로운 수익 모델을 연착륙시킬 경우 신용평가사의 재평가와 주가 반등을 끌어낼 분기점이 될 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 엔비디아의 신용등급 강등에 따른 회사채 발행 금리 변화\n- 임시 최고운영팀 가동에 따른 지배구조 변화\n- 글로벌 신용평가사들의 추가 등급 하향 조치 여부\n\n<sub>참고: [한겨레](https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnFkaTE2QXlveE1zV21RbG84ZlNNWDRLRkNmSGMyRkVHdG5YN3Z2aktBSTJsdXhxaWJjc2dIQW94bW1vWnQxTlRIQTFJd1NfcGhVVzdBWlhrSW5FeDl5QzhITG9rM3I4c2F3VmNlcnVFR0t4MTI0RE1oQmZ5TUQ0RTdn?oc=5) / [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOei1OeFVBWjM1bUw4aVdQQXBKc3p5RGJVd3o5d001dlUwLWFFN25JMmVOaVBQaTNkN215UXdiSlVpWTZ0ajdoXzBRejlhcy1fTExSS3dxUDd4TE9TazBiUTlsWkFvdnhSejh5bHptcWlId2NVR2VxQzNjcUFtaFRLQ0NkZ3ZwRGZf?oc=5) / [TradingView](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XTE44VXRiVmt0ZTliaVZ0UHVTVVMwb1RydWg2UEZacWNZal9mX3Jxb0hBSU5YOW5hTzdOclROVHQ1V3FKeWhwR0FWYWJocElVbWx2cFBvLXY5OGNVMW0wOXhZSVN1bWtx?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
     "generation_mode": "gemini"
   }
 }
