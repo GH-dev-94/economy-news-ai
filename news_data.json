@@ -5,199 +5,203 @@
     "end_date": "2026-12-25",
     "domestic": {
       "keywords": [
-        "국민연금 기금운용 개편",
-        "SK하이닉스 AI 투자",
-        "생성형 AI 서비스 확산"
+        "연말 소비심리 위축",
+        "SK하이닉스 투자 확대",
+        "생성형 AI 기술 확산"
       ],
       "results": {
-        "국민연금 기금운용 개편": {
-          "headline": "국민연금 국내주식 비중 24.8% 상한 및 환헤지 연장",
+        "연말 소비심리 위축": {
+          "headline": "국민소득 상승에도 연말 소비심리 8개월래 최저",
           "facts": [
-            "국민연금기금운용위원회가 전략적 자산배분 이행을 위한 허용범위 조정 조치를 종료하고 내년 국내주식 비중 상한을 24.8%로 설정하며 자산 운용의 틀을 재정비했다.",
-            "외환 시장의 변동성에 선제적으로 대응하기 위해 현재 시행 중인 외환 환헤지 전략을 1년 더 연장하기로 결정하며 기금 운용의 안정성을 최우선으로 고려했다.",
-            "국내주식 거래 증권사 선정 결과 키움증권과 메리츠증권이 최고 등급을 획득하며 대형 연기금의 자금 집행을 담당하는 증권사 간의 판도 변화가 뚜렷하게 나타났다.",
-            "자산배분 허용범위 축소와 비중 조정을 통해 시장 변화에 기민하게 대응하려는 기금운용본부의 전략적 의지가 반영되었으며 내년 1월부터 본격적인 조정이 시작된다."
+            "1인당 국민총소득(GNI) 4만 달러 진입을 눈앞에 두고 있음에도 고물가와 고금리 장기화 여파로 소비자심리지수는 8개월 만에 최저치로 떨어졌다.",
+            "연말 특수에도 외식 지출이 크게 줄며 오프라인 식당과 주점의 카드 결제액은 급감한 반면, 홈파티 수요가 몰리며 배달 앱 결제는 오히려 증가했다.",
+            "소비 위축에 대응해 프랜차이즈 업계는 가성비 및 한정판 마케팅을 강화하고 있으며 맥도날드는 연말연시 한정 메뉴 '행운버거'를 출시했다.",
+            "기업들의 사회공헌 활동은 늘어나 SK그룹이 연말 이웃사랑 성금으로 지난해의 2배 규모인 400억 원을 기부하며 소외계층 지원을 확대했다."
           ],
           "watch": [
-            "국내주식 비중 상한 준수를 위한 매도 물량 추이",
-            "환헤지 연장에 따른 원/달러 환율 방어 효과",
-            "거래 증권사 등급 조정에 따른 시장 유동성 변화"
+            "내년 1분기 소비자심리지수 반등 여부",
+            "연말연시 오프라인 외식과 배달 매출 격차"
           ],
           "qna": [
             {
-              "q": "전략적 자산배분 허용범위를 축소한 조치는 시장 변동성에 어떤 기제로 작용하는가?",
-              "a": "허용범위 축소는 기금이 정해진 비중을 엄격히 준수하게 만들어 시장 급등락 시 기계적인 매수나 매도를 유도한다. 이는 포트폴리오의 이탈을 방지하지만 시장의 유동성 공급자 역할을 제한하는 결과를 초래할 수 있다."
+              "q": "국민소득 4만 달러 달성을 앞두고도 소비심리가 8개월 만에 최저치로 떨어진 메커니즘은 무엇인가?",
+              "a": "고물가와 고금리 장기화로 가계의 실질 구매력이 악화된 점이 주요 원인이다. 소득 지표 상승에도 불구하고 미래 경기 불확실성에 대비해 가계가 외식과 내구재 소비를 선제적으로 줄였기 때문이다."
             },
             {
-              "q": "환헤지 조치를 1년 연장하기로 결정한 배경과 외환 시장에 미치는 영향은 무엇인가?",
-              "a": "환율 변동성이 높은 상황에서 해외 자산의 가치 하락 리스크를 방어하기 위해 헤지 기간을 늘린 것이다. 이는 달러 매수 수요를 조절하여 원/달러 환율의 급격한 상승을 억제하는 완충 장치 역할을 수행한다."
+              "q": "오프라인 식당 결제 감소와 배달 결제 증가 현상은 자영업 생태계에 어떤 영향을 미치는가?",
+              "a": "임대료와 인건비 부담이 큰 대형 오프라인 매장의 수익성이 가파르게 악화된다. 배달 수수료 부담에도 배달 전문 업소로 매출이 쏠리며 자영업자 간 양극화가 한층 심화된다."
             },
             {
-              "q": "국내주식 비중 상한을 24.8%로 설정한 것이 향후 연기금의 매매 패턴을 어떻게 변화시키는가?",
-              "a": "상한선이 명확해짐에 따라 주가가 상승하여 비중이 한도를 초과할 경우 연기금의 차익 실현 매물이 출회될 가능성이 커진다. 이는 국내 증시의 상단 저항선으로 작용하며 기관 투자자들의 포지션 재편을 강제하는 요인이 된다."
+              "q": "위축된 연말 소비심리가 회복세로 전환되기 위한 핵심 분기점은 무엇인가?",
+              "a": "실질 임금 상승률 개선과 함께 기준금리 인하를 통한 가계 이자 부담 완화가 선행되어야 한다. 경기 불확실성이 해소되고 가계의 가처분소득이 늘어나는 시점이 소비 회복의 분기점이다."
             }
           ]
         },
-        "SK하이닉스 AI 투자": {
-          "headline": "SK하이닉스 AI 분야 13조 원 투자로 기술 패권 도전",
+        "SK하이닉스 투자 확대": {
+          "headline": "SK하이닉스, 내년 AI·반도체 펀드 13조 투자",
           "facts": [
-            "SK하이닉스가 인공지능 반도체 경쟁력 강화를 위해 13조 원 규모의 대규모 투자를 결정하며 제2의 엔비디아로 도약하겠다는 강력한 의지를 표명했다.",
-            "월가 전문가들은 연준이 AI 투자 열풍을 단순한 경기 과열로 오판하여 금리를 인상할 경우 경제에 치명적인 이중 긴축이 될 수 있다고 경고하고 나섰다.",
-            "AI 서버 성장률이 둔화될 것이라는 전망과 함께 2028년이 반도체 기업들의 실적 향방과 투자 지속 여부를 가를 중요한 변곡점이 될 것으로 분석된다.",
-            "골드만삭스가 티맵 경영권을 6000억 원에 인수하는 계약을 체결하는 등 AI 연관 산업 전반에 걸쳐 글로벌 자본의 유입과 사업 재편이 가속화되고 있다."
+            "SK하이닉스는 인공지능(AI) 및 반도체 시장 주도권을 강화하기 위해 내년 관련 펀드에 총 13조 원 규모의 투자를 집행하기로 결정했다.",
+            "수도권 연구개발 인프라 확충과 인재 확보 차원에서 서울 강남의 옛 르메르디앙 호텔 부지를 매입해 신사옥 건립을 추진하고 있다.",
+            "글로벌 투자은행 골드만삭스가 SK그룹 계열 티맵모빌리티 경영권을 6,000억 원에 인수하는 계약을 체결하며 그룹 자산 재편이 병행됐다.",
+            "정부가 대미 투자금 10조 원을 추가 송금한 가운데, SK하이닉스의 대규모 AI 투자가 반도체 경쟁력 유지의 핵심 변수로 부각됐다."
           ],
           "watch": [
-            "13조 원 투자 집행에 따른 HBM 생산 능력 확대",
-            "2028년 AI 서버 수요 둔화 여부 및 실적 지표",
-            "연준의 AI 투자 붐 해석과 금리 결정 방향"
+            "13조 원 규모 AI 펀드의 세부 집행 계획",
+            "서울 강남 신사옥 건립 및 인허가 진행 상황"
           ],
           "qna": [
             {
-              "q": "13조 원이라는 대규모 투자가 SK하이닉스의 재무 구조와 반도체 공급망에 미치는 영향은 무엇인가?",
-              "a": "대규모 자본 지출은 단기적인 현금 흐름 부담을 주지만 차세대 HBM 등 고부가가치 제품의 선점 동력을 확보하게 한다. 이는 엔비디아와의 협력 관계를 공고히 하며 글로벌 AI 반도체 공급망 내에서의 지배력을 강화하는 핵심 기제로 작용한다."
+              "q": "SK하이닉스가 내년 AI 및 반도체 펀드에 13조 원이라는 거액을 집행하는 전략적 배경은 무엇인가?",
+              "a": "차세대 고대역폭메모리(HBM) 등 AI 반도체 수요 폭증에 선제 대응하기 위한 공격적 투동이다. 설비 및 소부장 생태계를 선점하여 경쟁사들과의 기술 격차를 넓히려는 목적이다."
             },
             {
-              "q": "월가 전문가들이 지적한 연준의 AI 투자 붐 오판과 이중 긴축의 구체적인 경로는 어떻게 형성되는가?",
-              "a": "AI 투자를 생산성 향상이 아닌 단순 소비 과열로 해석해 금리를 올릴 경우 기업의 조달 비용이 급증하게 된다. 이는 기술 혁신 속도를 늦추고 경기 침체를 유발하여 실물 경제와 금융 시장 모두에 타격을 주는 경로로 이어진다."
+              "q": "서울 강남 르메르디앙 부지 매입을 통한 신사옥 건립이 사업 인프라 측면에서 가져오는 효과는 무엇인가?",
+              "a": "수도권 내 우수 R&D 인력 확보 및 글로벌 빅테크 기업들과의 협력 접근성을 획기적으로 높인다. 이천·청주 생산 거점과 수도권 연구 기지 간 시너지를 최대화하는 거점이 될 전망이다."
             },
             {
-              "q": "2028년 AI 서버 성장률 둔화 전망이 반도체 업계의 투자 전략을 바꾸는 분기점이 되는가?",
-              "a": "초기 인프라 구축 단계가 지나고 수익성 검증 단계로 접어들면서 기업들이 선별적 투자로 선회할 가능성이 높다. 2028년은 단순한 양적 팽창이 아닌 효율성 중심의 질적 성장이 요구되는 시점으로 반도체 수요의 구조적 변화가 일어날 것이다."
+              "q": "메모리 업황 변동성 속에서 13조 원 투자 성패를 가를 핵심 분기점은 무엇인가?",
+              "a": "글로벌 빅테크들의 AI 설비투자(CAPEX) 지속 여부와 차세대 HBM 수율 안정화가 관건이다. 미중 기술 갈등 및 통제 리스크 속에서도 안정적 고객사를 확보하는지가 투자의 수익성을 결정한다."
             }
           ]
         },
-        "생성형 AI 서비스 확산": {
-          "headline": "생성형 AI 기술 변곡점 진입과 고용 시장의 역설적 변화",
+        "생성형 AI 기술 확산": {
+          "headline": "앤트로픽 신모델 출시와 생성형 AI 산업 확산",
           "facts": [
-            "생성형 AI 솔루션 전문 기업 제논이 코스닥 상장 첫날 공모가 대비 180% 급등하며 AI 기술의 상업적 가치에 대한 시장의 높은 기대감을 입증했다.",
-            "앤트로픽이 공개한 신형 AI 모델이 10년 내 최대 기술 변곡점으로 평가받으며 월가 투자자들의 대규모 자금 유입과 기술 경쟁을 촉발하고 있다.",
-            "기업들이 신입 사원의 업무를 AI로 대체하기 시작하면서 청년층의 경력을 쌓을 첫 일자리가 줄어드는 고용 시장의 역설적 현상이 사회적 문제로 부상했다.",
-            "중국산 오픈 웨이트 AI 모델을 악용한 해킹 사례가 급증하며 단 25분 만에 기업 기밀이 탈취되는 등 AI 확산에 따른 보안 리스크가 새로운 과제로 떠올랐다."
+            "앤트로픽이 공개한 신형 AI 모델에 대해 월가는 지난 10년래 가장 중요한 기술적 변곡점이라 평가하며 높은 기대감을 표시했다.",
+            "생성형 AI 솔루션 전문 기업 제논이 코스닥 상장 첫날 공모가 대비 180% 급등하며 시장의 뜨거운 관심을 증명했다.",
+            "세계 로봇 시장의 97%를 점유한 중국이 핵심 로봇 기술의 해외 수출 통제를 전격 시행하며 글로벌 기술 공급망에 변수가 생겼다.",
+            "네덜란드 당국이 사생활 침해 우려를 이유로 메타의 AI 스마트 안경 판매 중단을 명령하면서 기술 혁신과 규제 간 마찰이 커졌다."
           ],
           "watch": [
-            "제논 등 AI 상장사들의 실적 기반 주가 안착 여부",
-            "앤트로픽 신형 모델의 산업별 실제 도입 속도",
-            "오픈 웨이트 AI 모델 규제 및 보안 가이드라인"
+            "앤트로픽 신형 모델의 기업용 시장 침투 속도",
+            "EU 등 주요국 정부의 AI 웨어러블 기기 규제 동향"
           ],
           "qna": [
             {
-              "q": "제논의 상장 첫날 급등과 신입 일자리 감소 현상은 기술 확산 과정에서 어떤 역설을 보여주는가?",
-              "a": "AI 기술 기업의 가치는 폭등하지만 실제 산업 현장에서는 저숙련 노동 수요가 급감하는 자본과 노동의 비대칭적 성장을 보여준다. 이는 기술 혁신이 기업의 효율성을 극대화하는 동시에 사회적 고용 구조를 근본적으로 재편하고 있음을 의미한다."
+              "q": "앤트로픽의 신형 AI 모델 공개에 월가가 '10년래 최대 기술 변곡점'이라며 반응한 원인은 무엇인가?",
+              "a": "단순 대화형 수준을 넘어 복잡한 기업 업무 자동화와 추론 능력이 비약적으로 향상됐기 때문이다. 기업들의 실질적 생산성 증대로 이어져 AI의 산업적 수익화 시점을 앞당겼다는 평가다."
             },
             {
-              "q": "앤트로픽의 신형 모델이 10년 내 최대 변곡점으로 평가받는 기술적 근거와 산업적 파급력은 무엇인가?",
-              "a": "기존 모델보다 추론 능력과 처리 속도가 비약적으로 향상되어 복잡한 비즈니스 의사결정을 자동화할 수 있는 수준에 도달했기 때문이다. 이는 소프트웨어 산업뿐만 아니라 금융, 의료 등 전문직 서비스 전반의 비용 구조를 혁신적으로 낮추는 결과를 가져온다."
+              "q": "중국의 로봇 기술 수출 통제와 유럽의 AI 안경 판매 중단은 생성형 AI 확산에 어떤 리스크를 가져오는가?",
+              "a": "중국의 조치는 AI 융합 하드웨어 공급망을 단절시켜 피지컬 AI 발전을 저해할 수 있다. 유럽의 사생활 규제는 개인용 AI 웨어러블 기기 시장 확대에 직접적인 법적 장애물로 작용한다."
             },
             {
-              "q": "중국산 오픈 웨이트 AI 모델의 보안 취약성이 글로벌 AI 생태계의 개방성 논의에 어떤 영향을 미치는가?",
-              "a": "누구나 접근 가능한 모델이 사이버 공격 도구로 전락하면서 기술 공유의 위험성이 부각되고 규제 강화 목소리가 커질 것이다. 이는 향후 AI 모델 배포 방식이 폐쇄형으로 회귀하거나 국가 차원의 강력한 보안 인증 절차가 도입되는 분기점이 될 수 있다."
+              "q": "생성형 AI 서비스 평가 기준이 단순 방문자 수에서 '해결한 과제'로 전환되는 의미는 무엇인가?",
+              "a": "트래픽 중심의 거품 단계를 지나 유료 구독과 B2B 가치 창출을 입증하는 실용성 중심 단계로 진입했음을 뜻한다. 실제 투자대비수익률(ROI)을 증명하지 못하는 AI 서비스는 시장에서 도태될 수 있다."
             }
           ]
         }
       },
       "news": {
-        "국민연금 기금운용 개편": [
+        "연말 소비심리 위축": [
           {
-            "title": "국민연금기금위, 전략적자산배분 확대 조치 종료...허용범위도 조정 - YTN",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wcldnYUtyYmRMaGZhaXI2N0NFSzVSRzJhTHl4MzBUQ3IxTld3WDN5ZE84YUMydENiRVNwaUh0VWhJa29hYXZhZVVRNXRnZEJDRmxkaVhxQ0k2Skg2T3MwUGtlY3R1Q29EQTNvVEgxSjVYTTh0dGc?oc=5",
+            "title": "국민소득 4만불 눈앞인데 소비심리는 8개월來 최저 - 매일경제",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12eGoyRjI2a1NMZUk5ZjhJb3lodElwYU9VcVRoblF5UGFlWW5YWldJQkF3UWo4LVpRWmt5TVdrNzlPNl9VeDFwVGRuWG8tbnYzQVQ1Wg?oc=5",
+            "source": "매일경제",
+            "published": "12-24 17:49",
+            "snippet": "국민소득 4만불 눈앞인데 소비심리는 8개월來 최저 매일경제 연말인데 ‘식당-주점’ 카드결제 감소…‘주식 쪽박’에 지갑 닫아 동아일보 인천지역 ‘취업기대 심리’ 20개월 만에 최저...집값 전망도 내리막 중부일보 소비심리 석 달째 ↓…“주가 하락 등 영향” KBS 뉴스 소비심리 석 달째 후퇴…집값 상승 기대 9개월 만에 최대폭 하락 SBS 뉴스"
+          },
+          {
+            "title": "올 연말은 \"집에서\"…식당·주점 결제 ‘뚝’ 배달은 ‘쑥’ - JTBC",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iUGNaM3Y5WDlsRWNIa1c3QzdKVGp1WXdtcXVJdnp5S1BvcjNOR3o5Qy1FcmJ6UDA2UUJGOUlxaHN2cC1lSFV5Ym50NVpoMldzVnd2aA?oc=5",
+            "source": "JTBC",
+            "published": "12-24 20:40",
+            "snippet": "올 연말은 \"집에서\"…식당·주점 결제 ‘뚝’ 배달은 ‘쑥’ JTBC 식당·주점 카드액 줄고 배달은 증가…데이터로 본 송년회 변화 연합뉴스 나가서 먹으면 우습게 10만원…그래서 뜬 연말 새 풍경 미주중앙일보 “연말에 술 한잔해야지”…2030에겐 달갑지 않은 말? [이코노픽] KBS 뉴스 외식 대신 배달음식·홈파티로… 달라진 송년회 세계일보"
+          },
+          {
+            "title": "[기업] SK그룹, 연말 성금 400억 원 기부...지난해 2배 - YTN",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tNW5QWVFPeUFQVzJXWHZfZXdoQmFHTV94aGhqWjJVY1hMZEdFOFk3V0ZKcmpsX1NMejUxUkRmWlIzdlB3Zkswdi1JQUxnQS1rZ3RNT2ZMMDdoZzNwSFE?oc=5",
             "source": "YTN",
-            "published": "12-24 20:28",
-            "snippet": "국민연금기금위, 전략적자산배분 확대 조치 종료...허용범위도 조정 YTN '피같은 내 노후자금'…108조 날아간 국민연금 결단 내렸다 한국경제 국민연금 기금운용위원회에서 발언하는 정은경 장관 연합뉴스 국민연금, 주식·채권 투자 허용범위 조정‥환헤지 1년 연장 MBC 뉴스 국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은 매일경제 마켓"
+            "published": "12-24 18:21",
+            "snippet": "[기업] SK그룹, 연말 성금 400억 원 기부...지난해 2배 YTN SK, 희망2027나눔캠페인 성금 400억 원 기부 연합뉴스 현대자동차그룹, 연말 이웃사랑 성금 250억 원 전달 - 취약계층 지원 및 인재 육성 위한 다양한 사회공헌 사업 함께 전개 블로그 현대차 노사, 지역 아동 초청 ‘파란산타 페스티벌’ 개최 헤럴드경제 SK, 연말 이웃사랑 성금 400억 기탁…삼성·현대차·LG 이어 나눔 동참 메트로신문"
           },
           {
-            "title": "노연홍 제약바이오협회장 \"약가제도 개편 우려에도 R&D 투자 매진해야\" - KB Think",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QWXp0eXpQY0ZiRXlyQ2R4NWtXSlV4RGJjeW1UMXFGTTlLNW10ci1rT2tEUDNmd0QtdFYzYjdmNU02M1drRDNjMXBHS0VxQWZaQ3E1TFFkZFVYbjhzRE40aEJ2dC04eEJBWmZ2cWVJTzlLQQ?oc=5",
-            "source": "KB Think",
-            "published": "12-24 12:02",
-            "snippet": "노연홍 제약바이오협회장 \"약가제도 개편 우려에도 R&D 투자 매진해야\" KB Think Google 뉴스에서 헤드라인 및 의견 더보기"
+            "title": "맥도날드, 연말연시 한정 메뉴 '행운버거' 출시…모델 카리나 발탁 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hWjh3ZFFaTUdFRmJIREQ0bE8zYXlKQl9HUEhKWHhNZl9BVk9oeXcxYlhnaGEzazQ5c3NDcjk5RjE5d2c5Z1N4dEVlUmdpcVZSTVpveEQySEJTZ1Z1bUJv?oc=5",
+            "source": "뉴스1",
+            "published": "12-24 08:54",
+            "snippet": "맥도날드, 연말연시 한정 메뉴 '행운버거' 출시…모델 카리나 발탁 뉴스1 맥도날드, '행운버거' 출시…캠페인 모델에 카리나 연합뉴스 맥도날드, 연말 한정 '행운버거' 출시…판매액 100원씩 기부 전자신문 맥도날드, 연말 한정 메뉴 ‘행운버거’ 2종 출시 Chosunbiz 맥도날드, 연말 한정 ‘행운버거’ 2종 출시…판매액 일부 기부 로이슈"
           },
           {
-            "title": "국민연금 국내주식 거래증권사 판도 '흔들'…키움·메리츠 최고등급 - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FdlNGbHFkVTFDTXRDNUFTbDJqdFU2NXYxb05SVkNEMkdkVE8xMFZ1R3BQR1p3Und5ZHVrd1NPUnd6bjRjNG9uQjJkT2VObXpTenZMSjA5WTdHd0xqVEk4TGlJQWZsQ1RvVUhCN0h6V1E?oc=5",
-            "source": "연합인포맥스",
-            "published": "12-24 11:04",
-            "snippet": "국민연금 국내주식 거래증권사 판도 '흔들'…키움·메리츠 최고등급 연합인포맥스 전주에 사무소 내면 국민연금 거래證 유리할까…성적표 뜯어보니 [fn마켓워치] 파이낸셜뉴스 국민연금, 내년 상반기 거래증권사 선정…메리츠·미래에셋·키움·한투 1등급 뉴스핌 기업 분석 배점 깎고 전문가 세미나 신설…국민연금이 원하는 리서치는 인베스트조선 국민연금, 거래증권사 1등급 5곳 교체…메리츠·미래에셋·키움 약진 헬스케어N"
+            "title": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 - 연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSll1WVBMeTRUUWFmVnZJNUpHclhTY1pJUUNNNUk4RzVaSjUtX2Q5TnVQMHp3VDN2YmNkVjhRTVZOMzZ1cXdWSURCRzdaLVlGaGwyakpISU5ubmtHdTN5ZllpX052NGM?oc=5",
+            "source": "연합뉴스TV",
+            "published": "12-24 13:07",
+            "snippet": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 연합뉴스TV"
           },
           {
-            "title": "국민연금, 내년 국내주식 비중 상한 24.8%…환헤지 1년 연장(종합) - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90NFM0OHhlUW9pcU9QamNFQm54YWplcmMzX2xBT3ZRSXdsci0wNXpHYWFrSmpUa3BxdGFva0hZaDJDTDFBS0xzSXlvcm42Z3JRTEd3dlpFRFFXZDjSAWBBVV95cUxPUEdpVE9EeWNPaUNYRnh2QUxHWDV5QjF3dTBYdG5Sejl3LXNELUhEeFJCUU5kYnpLM0F0MXZjMzF3bjM5VjlPZUF4bHk3dEctd3YyaHFidFpoZ1B6bUZ4dEw?oc=5",
-            "source": "연합뉴스",
-            "published": "12-24 21:10",
-            "snippet": "국민연금, 내년 국내주식 비중 상한 24.8%…환헤지 1년 연장(종합) 연합뉴스"
-          },
-          {
-            "title": "국민연금, 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장 - Chosunbiz",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSF9fSTRJbXRPelJFbC14ZHd0ODY4el9kcTJRbGRVb21ScTZLTDVKbFVWNlpnR3VCdmFmZ3A3czJRbWNWNXF2SzQtdGRQR2VEQ0hYMUthcWsteWM3U1prQnJnc0xoRUFSbzIteU9sX29pZThVc0tUTGtrekxIMnFZQmpLNUFINDA1?oc=5",
-            "source": "Chosunbiz",
-            "published": "12-24 21:08",
-            "snippet": "국민연금, 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장 Chosunbiz"
-          },
-          {
-            "title": "국민연금, 내년 1월부터 국내 주식 보유 한도 조정 - 동아일보",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40RVYyTDRnUWJEYjU4Y1pDdW5DNmI5cWJZNUgzdVR3UTJfbkdBdGxIV1drYVFJRF9IanRDSzZWcl90OTFReUhWMGtsWV9hYU1LZVJOMTBZWXZqcURiQk1vcFdvWjJrUXppTXdCd3dzeXQxYktWV1HSAWZBVV95cUxOeHU3WmxZTXRPVkVkOTBxV3J0RldlQTU0UzRCN25FZlVZUGJoWHNza1NBVG51V2hPQ2UwclNibTJST2J2OWlnMVFJZmsxNUpvdGFtTnZsZERlV2IyMEoxT2pBbDlhc0E?oc=5",
-            "source": "동아일보",
-            "published": "12-24 21:34",
-            "snippet": "국민연금, 내년 1월부터 국내 주식 보유 한도 조정 동아일보"
+            "title": "[뉴욕증시] 미·중 무역휴전 호재에 ‘연말 훈풍’… 3대 지수 동반 상승 - 데일리톱텐",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XRDRrbVVzSGlCNmxTbXRVejBrUW1OWThKX2s1Q0MyeDJrQlRvc0JuMTRMVGJLSWE3bHV4YXJual9hQTdKeUp5VVdvQkRVbFJYY255bUNlODl2NWhISHRUNlBFODhpdFE?oc=5",
+            "source": "데일리톱텐",
+            "published": "12-25 07:23",
+            "snippet": "[뉴욕증시] 미·중 무역휴전 호재에 ‘연말 훈풍’… 3대 지수 동반 상승 데일리톱텐"
           }
         ],
-        "SK하이닉스 AI 투자": [
+        "SK하이닉스 투자 확대": [
           {
-            "title": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 - KBS 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzRWVnNG9wUzFNUjR6aW5fbG5TbFBnc3RlOHVJMTRrWUxHekF6dGl3clRDd0NVYkYzektzSW1LMVF5STFQMVdVQUZNT2UwaUxqR1B6aWM0OHpmM0E?oc=5",
-            "source": "KBS 뉴스",
-            "published": "12-24 21:25",
-            "snippet": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 KBS 뉴스 SK하이닉스 ”AI 생태계 키운다“…13.4조원 AI·반도체 펀드에 출자 JTBC 하이닉스 “AI-반도체 펀드 100억달러 출자”… 분산투자 목적 펀드 조성 자금운용은 처음 동아일보 메모리 팔아 번 돈, AI에 다시 건다…AI 칩 제조업체들의 분산투자 한국일보 SK하이닉스, 실리콘밸리에 ‘AI 테스트베드’ 짓는다 에너지경제신문"
-          },
-          {
-            "title": "월가 전문가 \"연준, AI 투자 붐을 경기 과열로 오판…금리 인상은 이중 긴축\" - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iQndBZ1Vra3NvVzZoSUk0VFB4dHlMUW91cUVDYkFHMzFqVGhWakJfd3g5SE0wNC1pNnlVaXYxa285cmZpck5OVmdnUC15ZkN3X3RLbUh4YTNRbWtFMTlCekpmTDFIcWxKYWpvc2RGNVnSAXRBVV95cUxOaVF1SkIxZTM3RXVYZFZZNmE4YlBCckxoSjR2UFVLSGJjUGE5djZHLXBveHNwNEhwMmdrQm1CZ2VSRS1EalpxY29TM3E2aS1IeXQzUkRqeDFiLUphN1lMNldZVVdncVV4RGt2WDZDeEtVYXdkbw?oc=5",
-            "source": "연합인포맥스",
-            "published": "12-24 17:00",
-            "snippet": "월가 전문가 \"연준, AI 투자 붐을 경기 과열로 오판…금리 인상은 이중 긴축\" 연합인포맥스"
-          },
-          {
-            "title": "AI 시대에 웬 원숭이?…마리당 3800만원, 월가가 눈독 들인 투자처 - 한국경제",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGE0bzJTZHBBc2lFZDl2R1JOMEpYTUhRX1c1dXpiYjlMWFZTa1pSTkJENjhXVWlMdXc4STlwZnJWSnNMV2swbHFIbFRqRkxxY1dWcUhoNDduUQ?oc=5",
-            "source": "한국경제",
-            "published": "12-24 14:25",
-            "snippet": "AI 시대에 웬 원숭이?…마리당 3800만원, 월가가 눈독 들인 투자처 한국경제"
-          },
-          {
-            "title": "[2026 투자 결산] 미국주식·AI 반도체·금리·주가, 투자자가 반드시 알아야 할 12가지 Q&A - 네이버 프리미엄콘텐츠",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNGw3Ujg4Sl9pY1VoSTRSNDZ5dzdsdWVnRGRHdks4Z3BrLUZsekRtZU9SemNlOGlKcXUyaUp2Ml9EY0swNXlRd1pVaWRwQ2tpUzZTQXdaVXozcHFtWDdPM2xoX0x0NC1hNnJnTC11UW1lQUxMeDVvNFM3eGQ0c0l1Z0NCa0dTSXhDZFUydE93Y1U5QQ?oc=5",
-            "source": "네이버 프리미엄콘텐츠",
-            "published": "12-24 17:46",
-            "snippet": "[2026 투자 결산] 미국주식·AI 반도체·금리·주가, 투자자가 반드시 알아야 할 12가지 Q&A 네이버 프리미엄콘텐츠"
+            "title": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VTEw0ZHBmZlpIbk5vQVMwSEs2MW1ROWQ2OFA3RFVyWm1lYWNsaEdFV3JvWkxWWkZkOVk0UnB2ODhHQ0xtMkZUTWdlU0lHWm5CUHdjUFJEd0pmeTN0ZEdoR3pwU01UYmptUEpkatIBckFVX3lxTE91cFNJSW9QV05Xc1JReU9GcjMyNG5BUl9UVmhtUkdrV3J0a0NVUHI2TDhodzF2R0piVmdBTTh1RTZXTjltVU5fV1pINVFyR1hrRlUtZlpXZXhkcDR1YUE2aXJZYmR1N0xNTGZCUzFqRUtfQQ?oc=5",
+            "source": "머니투데이",
+            "published": "12-24 14:06",
+            "snippet": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 머니투데이 SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 KBS 뉴스 SK하이닉스, AI·반도체 펀드에 내년 100억 달러 출자 동아일보 메모리 팔아 번 돈, AI에 다시 건다…AI 칩 제조업체들의 분산투자 한국일보 SK하닉, AI펀드에 13조 … 강남에 신사옥도 짓는다 매일경제"
           },
           {
             "title": "골드만삭스 ‘티맵’ 경영권 인수 계약 체결...6000억원 투자 - 조선일보",
             "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZDhmRVdjbmx2akpXZ00yZWFRUDR6bnI0MnVzRVd1cXNQczlja3pjd0dWYnBKeC05NlVpeGZ5S3JQRUVkVThfaHlGc0I0TXVHNUNUdnBwZFpmaHp4Q2t2SWowb1ppT3pEZ3RvcVVMdlR6NU0yRkZvellQaFJpZFhLVDZ0UQ?oc=5",
             "source": "조선일보",
             "published": "12-24 19:09",
-            "snippet": "골드만삭스 ‘티맵’ 경영권 인수 계약 체결...6000억원 투자 조선일보 골드만삭스, 티맵모빌리티 경영권 인수…10년 만에 韓 바이아웃 성사 인베스트조선 ‘국내 1위 내비’ 티맵, 美골드만삭스 품으로 동아일보 [유미의 시선] 6000억 확보한 SK스퀘어, AI 반도체 소부장 사냥 본격화 블로터 韓 내비 1위 티맵…6000억에 글로벌 IB 골드만삭스 품으로 [시그널] 서울경제"
+            "snippet": "골드만삭스 ‘티맵’ 경영권 인수 계약 체결...6000억원 투자 조선일보 골드만삭스, 티맵모빌리티 경영권 인수…10년 만에 韓 바이아웃 성사 인베스트조선 [유미의 시선] 6000억 확보한 SK스퀘어, AI 반도체 소부장 사냥 본격화 Daum 韓 내비 1위 티맵…6000억에 글로벌 IB 골드만삭스 품으로 [시그널] 서울경제 [티맵 M&A] 어펄마·이스트브릿지, 5년 만에 엑시트 블로터"
           },
           {
-            "title": "AI 서버 성장률 '뚝'→삼전닉스도 흔들?…변수는 2028년, 왜? - 머니투데이",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zQjJBajQtMEw1aVdTSUVWZDZNYThxQk1zeXN1UXI0YlFEX2J1eFZjdTlRZVNLMmd2YzdpTDJqQ1FlZFpvNC04aDlKVmxtQTZ3N3hqSDVyVHJ2U2R2WEpoeldtcXFmWEnSAWxBVV95cUxOLW9YV2FyMjB0UXpuVkNRY2hMWE14dktHTHpGQW9lNjNhMDJ0RU1zV2JlVVE0azBpaFlLeTNzY2JfdW9rMzNtUzNzQTJhdUpBUlBrbmFlcjBPUWI4Zko0eW4zdnVCM2dGWW10OW4?oc=5",
-            "source": "머니투데이",
-            "published": "12-24 08:48",
-            "snippet": "AI 서버 성장률 '뚝'→삼전닉스도 흔들?…변수는 2028년, 왜? 머니투데이 \"내년 AI 서버 출하량 증가율 전망치 28∼29%로 하향 조정\" 연합뉴스 “AI서버 투자했는데 불안합니다”…이달에만 두 차례 전망치 하향 매일경제 맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박 AI타임스 급성장 ‘제동’ 걸린 AI 서버 시장… 규제·공급망·정책 불확실성 겹쳤다 조선일보"
+            "title": "배용준 투자 내세워 300억대 사기‥퀸비코인 실운영자 징역 6년 - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82dW1NVl9oN2phSDVlYjlnSkQ2OGVKR0hSVzU3VjlmeGVOWUFCVmdNM0JkU1RaT21YWUlKZS1rN2lhVUlHTTJfcEg2bTJXUncyNzhwcUh2U0w3anBLYXlmaFpWUGs4cG9FSGk5TGtiV01NZ2hUdmlyRNIBeEFVX3lxTE4wcmhvVUVscUNHNFRVcFVqRWg2S1lFVzh0a19mTmlTVDNTOTBaWHduXzZwdzVZbXZlMEZ3bWQ1TFVaV25YMmNma3BSNVN3RF84T1o1NVNGUTlqSEs0dDJUSmMyTjFLMzBabVdLMTAwaDFtcTdNRFVoNg?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-24 16:06",
+            "snippet": "배용준 투자 내세워 300억대 사기‥퀸비코인 실운영자 징역 6년 MBC 뉴스 “배용준이 나한테 투자했거든”…300억원 코인 사기범 징역 6년 동아일보 '욘사마 코인' 내세워 300억원대 사기… '퀸비 코인' 실운영자 징역 6년 뉴스핌 ‘배용준 코인’ 300억 사기극… 스캠의 결말은 징역 6년 조선일보 배용준 투자 내세워 300억대 사기…퀸비코인 실운영자 징역 6년 연합뉴스"
+          },
+          {
+            "title": "[단독] 정부, 22일 대미투자금 또 10조 보냈다…15% 관세 사수 최대변수는 쿠팡? - 헤럴드경제",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaek90bFhXZ1o3ak1YdVhYdEc0aWVZdWdLTTJJSVkySjBoWXZzZ3RLU0QydXU3cmx3bl9BVkZYbnVHYThRRTNtRjlXMVhDbEtpUkg5WGNB?oc=5",
+            "source": "헤럴드경제",
+            "published": "12-24 10:54",
+            "snippet": "[단독] 정부, 22일 대미투자금 또 10조 보냈다…15% 관세 사수 최대변수는 쿠팡? 헤럴드경제 100억弗 대미투자에도 핵잠 논의는 제자리..韓 협상력은 어디에 파이낸셜뉴스 “미국의 알래스카 투자 압박…상업적 합리성 여부 따질 것” 경향신문 김정관 “15% 관세 약속 지켜질 것으로 생각” 세계일보 한미 정상회담 30분 전 뿌린 자료... 트럼프의 진짜 노림수 OhmyNews"
+          },
+          {
+            "title": "SK하이닉스, 강남에 신사옥 짓는다…옛 르메르디앙호텔 부지 매입 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53bUY2WThRWEZtZEhVRFZhSEpVVUpDaVpFZEV1cXBQTldneTZORGhqb2R5ZUl0RFZsQnc2dXg0NW5DeGZobXJHU1FFbmtOQ2M5TFU5Wm12ZVBUODJST2w2T29TSEU?oc=5",
+            "source": "뉴스1",
+            "published": "12-24 11:24",
+            "snippet": "SK하이닉스, 강남에 신사옥 짓는다…옛 르메르디앙호텔 부지 매입 뉴스1 SK하이닉스, 옛 르메르디앙호텔 부지 매입…강남 신사옥 추진 연합뉴스 서울 오피스 시장의 큰손으로 등극한 곳간 풍부한 대기업들, 다음은 ‘HD현대’ SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스 SK하이닉스, 강남 르메르디앙 부지 샀다… 1.3조 신용공여 현대건설 숨통 Chosunbiz SK하이닉스, 강남에 신사옥 짓는다…11년 만 복귀 추진 서울경제"
+          },
+          {
+            "title": "국민연금, 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장 - Chosunbiz",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSF9fSTRJbXRPelJFbC14ZHd0ODY4el9kcTJRbGRVb21ScTZLTDVKbFVWNlpnR3VCdmFmZ3A3czJRbWNWNXF2SzQtdGRQR2VEQ0hYMUthcWsteWM3U1prQnJnc0xoRUFSbzIteU9sX29pZThVc0tUTGtrekxIMnFZQmpLNUFINDA10gGcAUFVX3lxTE1PMWU1RGxPekFDQTktckt3S2V5OFUxWlNFa3R0TVl5MUwtaXB5azlHQzJ6UG5YU1VIUXJoU2xHaVpQXzA5Sm5XbXVIdkVkMkY3dkt0N0dKVEJSZk9FR0NzWGpaZGU2QmxiZTRId1dRZ1puZmZQNmpRVU5qRGxMWm9ad05ERmI3aDhKWlVZYU95QU1RbGFqZlU1Xy1FNQ?oc=5",
+            "source": "Chosunbiz",
+            "published": "12-24 21:08",
+            "snippet": "국민연금, 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장 Chosunbiz"
           }
         ],
-        "생성형 AI 서비스 확산": [
+        "생성형 AI 기술 확산": [
+          {
+            "title": "앤트로픽 신형 AI 모델에 월가 환호…\"10년래 최대 기술 변곡점\" - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1N1E1WU5ud0pOS3JhX1NYVnNGNWl6ZmY1dmZfS0VjajVMb0dxSnVyMGJBNnFBWnY4bmQ1U0daaEJpNDRlMWhnWGhqSjJVQXRtekpqdXFXeDR2X2k1N2lqcVdaaWtVVTVIbWRlNl9rZEXSAXRBVV95cUxNOW5HanctOHI5MV94M0ZWblBzRjB1M29aVS1XbW4tSjNqa1RTN2RFMVVCNHplNW9abUt2c1NSdmFFdmJMNEdxVTNWNzJFaEVRM28yWFA0c0hral9OcTlJSlJfWEdBbmpRbi1ySFYwV2taWGRMNg?oc=5",
+            "source": "연합인포맥스",
+            "published": "12-24 09:25",
+            "snippet": "앤트로픽 신형 AI 모델에 월가 환호…\"10년래 최대 기술 변곡점\" 연합인포맥스 ‘앤트로픽 통제 못 참겠다’···부글부글 끓는 개발자들, 오픈소스 진영 뭉친다 경향신문 '안전장치' 클로드 수학풀이 거부에 \"연구 검열\" 지적 YTN 사이언스 잘못 저지르고 \"안 했다\" 거짓말… 가동 멈추려하자 \"당신 불륜 폭로\" 조선일보 앤트로픽 \"클로드 오퍼스 5.6에는 작업 방법 대신 목표를 제시하라\" AI타임스"
+          },
           {
             "title": "생성형 AI 솔루션 기업 제논, 코스닥 상장 첫날 180% 급등 - 머니투데이",
             "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QMTlmeDIzLXFiTDZycmRzamxHbzE4VXpBalVpZGliOUR1dXZhWnVhN3NtRkJHSUFmRXRnU3lmVWVZR3JzVDBIRWJrTVhxZi04Yk0yOTNWZzhkbm5jOURRNE9YNDFJWVNm0gFuQVVfeXFMT2U2NnNkckhRLXM0eFZDdkkzSWdLZUVGVUNFTHdyUlBXWnMyVXpnR3Fvb2c2SEItV1Q1UXl3SmNuU1JVaUdkaHVkQnFjZG1uNjVBbzduZUlwS2s5WjE0QW1hYXRUb3BqdmlxZWdCVHc?oc=5",
             "source": "머니투데이",
             "published": "12-24 09:08",
-            "snippet": "생성형 AI 솔루션 기업 제논, 코스닥 상장 첫날 180% 급등 머니투데이 [특징주] AI솔루션 기업 제논, 코스닥 입성 첫날 185% 상승(종합) 연합뉴스 제논, 24일 코스닥 상장...\"실적과 수익으로 AI 경쟁력 입증할 것\" AI타임스 제논 “멀티·퍼스널 에이전트, 기업 AI 시장 주도할 것” 전자신문 제논, 증시 입성에 매수세 집중…AI 플랫폼 성장 기대 속 150%대 상승 제민일보"
+            "snippet": "생성형 AI 솔루션 기업 제논, 코스닥 상장 첫날 180% 급등 머니투데이 [특징주] AI솔루션 기업 제논, 코스닥 입성 첫날 185% 상승(종합) 연합뉴스 제논, 코스닥 상장…피지컬 AI·AX 플랫폼·에이전트 사업 확대 전자신문 제논, 증시 입성에 매수세 집중…AI 플랫폼 성장 기대 속 150%대 상승 제민일보 올해 마지막 IPO 제논, 상장 첫날 공모가 132% 웃돌아 [이런국장 저런주식] 서울경제"
           },
           {
-            "title": "AI가 신입 일 대신하는 기업들…경력 쌓을 ‘첫 일자리’ 줄어든다 [이귀전의 왜-AI의 역설 ⑦] - 세계일보",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVTlNOLTB6d0xfOF9BeFBMT1F5TXdQRzBtbDVrMmRqelpYWVRMVEM3cUJJdjdnVDZNaDBJUmdpeFZEd0tCdGRGa2d2TUlkS3V4WU1BWERhaEU?oc=5",
-            "source": "세계일보",
-            "published": "12-24 08:00",
-            "snippet": "AI가 신입 일 대신하는 기업들…경력 쌓을 ‘첫 일자리’ 줄어든다 [이귀전의 왜-AI의 역설 ⑦] 세계일보 \"AI로 일자리 사라지면 직무전환 교육은\"…녹서 국민 질문 1위 연합뉴스 “AI 확산으로 2035년 총고용은 AI 미도입 대비 0.04% 감소 전망” 부산일보 청년 ‘첫 일자리’·중장년 ‘고용안정’…AI 시대 앞두고도 갈라진 세대 서울경제 자르기보다 덜 뽑았다…AI가 대체하기 쉬운 美 일자리 2% 줄어 동아일보"
+            "title": "세계 로봇 97% 장악한 中, 핵심기술 수출 막았다 - 조선일보",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzZoZkkwRnJWVXp5Xy1HbHhrVzEyREVfbV8tQjN0S2w2VGh2Q0VMTmFwWDJHb2hFRG1KYVF6MGJ6ZEliaWd4Z3NSU0g4bEczaFlfQnh4bEs0Q1FWMnk5Z0F4RDBsMGtxNHY5bUt0TloyeFJ5THB4RnRTWUVwM2RQZkVJdw?oc=5",
+            "source": "조선일보",
+            "published": "12-25 00:39",
+            "snippet": "세계 로봇 97% 장악한 中, 핵심기술 수출 막았다 조선일보 中 휴머노이드 절반 내년 망한다?…로봇기업 CEO의 경고 마켓인 [ETF 시황] 中 휴머노이드 ETF 7%대 '급등'…AI·팔라듐도 강세 뉴스핌 [테크] 로봇이 로봇을 만든다...中, 휴머노이드 로봇 양산 기술 구현 내외뉴스통신 中, 휴머노이드 로봇 개발 박차…'표준화' 조직 신설 연합뉴스"
           },
           {
             "title": "'모두의 AI' 성적표, 방문자 수치보다 해결한 일로 따져야 - 지디넷코리아",
@@ -207,50 +211,36 @@
             "snippet": "'모두의 AI' 성적표, 방문자 수치보다 해결한 일로 따져야 지디넷코리아 [단독] '모두의 AI' 3사 LLM 구성 확인해보니…국산 모델 100% 적용 아이뉴스24 [기고] 세 개의 무대, 객석은 우리가 채운다 제주의소리 KTX 예매부터 증명서 발급까지··· '모두의 AI' 주요 기능 및 이용 방법 블로그 SKT ‘에이닷’ AI 통화앱 ‘모두의 AI’로 전환…이용자 불만·비판 확산 조선일보"
           },
           {
-            "title": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 - KBS 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzRWVnNG9wUzFNUjR6aW5fbG5TbFBnc3RlOHVJMTRrWUxHekF6dGl3clRDd0NVYkYzektzSW1LMVF5STFQMVdVQUZNT2UwaUxqR1B6aWM0OHpmM0E?oc=5",
+            "title": "네덜란드, 메타 AI안경 판매 중단 명령…“사생활 침해”vs“잘못된 평가” - KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nN1V6ZUg1ZWU5Z3ZhUE1obGo2NlJBRTN1MG9PYWJkZFo3QXJ6emUyVVNLOTc4TmRUbnZOMzkydjM4RFJIOTdWYnZUejRpZ3FySDJmTy1uaHJYNjA?oc=5",
             "source": "KBS 뉴스",
-            "published": "12-24 21:25",
-            "snippet": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 KBS 뉴스 SK하이닉스 ”AI 생태계 키운다“…13.4조원 AI·반도체 펀드에 출자 JTBC 하이닉스 “AI-반도체 펀드 100억달러 출자”… 분산투자 목적 펀드 조성 자금운용은 처음 동아일보 메모리 팔아 번 돈, AI에 다시 건다…AI 칩 제조업체들의 분산투자 한국일보 SK하이닉스, 실리콘밸리에 ‘AI 테스트베드’ 짓는다 에너지경제신문"
+            "published": "12-25 07:12",
+            "snippet": "네덜란드, 메타 AI안경 판매 중단 명령…“사생활 침해”vs“잘못된 평가” KBS 뉴스 메타 AI안경 네덜란드서 판매 중단 명령‥\"사생활 침해 우려\" MBC 뉴스 메타, 네덜란드서 스마트 글래스 판매 즉각 중단…개장전 '약보합' 마켓인 '나도 몰래 찍힐라'…스마트안경에 세계 각국 규제 칼날 한국경제 \"몰카 촬영 너무 쉽다”…네덜란드, 메타 AI글래스 판매금지 지디넷코리아"
           },
           {
-            "title": "앤트로픽 신형 AI 모델에 월가 환호…\"10년래 최대 기술 변곡점\" - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1N1E1WU5ud0pOS3JhX1NYVnNGNWl6ZmY1dmZfS0VjajVMb0dxSnVyMGJBNnFBWnY4bmQ1U0daaEJpNDRlMWhnWGhqSjJVQXRtekpqdXFXeDR2X2k1N2lqcVdaaWtVVTVIbWRlNl9rZEXSAXRBVV95cUxNOW5HanctOHI5MV94M0ZWblBzRjB1M29aVS1XbW4tSjNqa1RTN2RFMVVCNHplNW9abUt2c1NSdmFFdmJMNEdxVTNWNzJFaEVRM28yWFA0c0hral9OcTlJSlJfWEdBbmpRbi1ySFYwV2taWGRMNg?oc=5",
-            "source": "연합인포맥스",
-            "published": "12-24 09:25",
-            "snippet": "앤트로픽 신형 AI 모델에 월가 환호…\"10년래 최대 기술 변곡점\" 연합인포맥스 ‘앤트로픽 통제 못 참겠다’···부글부글 끓는 개발자들, 오픈소스 진영 뭉친다 경향신문 잘못 저지르고 \"안 했다\" 거짓말… 가동 멈추려하자 \"당신 불륜 폭로\" 조선일보 앤트로픽 \"클로드 오퍼스 5.6에는 작업 방법 대신 목표를 제시하라\" AI타임스 모의 공격 85%가 차단망 통과... METR “앤트로픽 AI 에이전트, 감시 무력화할 수도” 보안뉴스"
-          },
-          {
-            "title": "\"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증 - YTN",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NTWd5MDl3ZWdUVkpkYVRyS3JlakJDSWhnM284LVRMUWNYbXVSR0pIRUhsQnRLbmwzQjBOZnBneloyOWJjZTZkMi1GVndkM1Nxa2E5WXBRVHZQdlFyLWc?oc=5",
-            "source": "YTN",
-            "published": "12-24 11:12",
-            "snippet": "\"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증 YTN Google 뉴스에서 헤드라인 및 의견 더보기"
+            "title": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VTEw0ZHBmZlpIbk5vQVMwSEs2MW1ROWQ2OFA3RFVyWm1lYWNsaEdFV3JvWkxWWkZkOVk0UnB2ODhHQ0xtMkZUTWdlU0lHWm5CUHdjUFJEd0pmeTN0ZEdoR3pwU01UYmptUEpkatIBckFVX3lxTE91cFNJSW9QV05Xc1JReU9GcjMyNG5BUl9UVmhtUkdrV3J0a0NVUHI2TDhodzF2R0piVmdBTTh1RTZXTjltVU5fV1pINVFyR1hrRlUtZlpXZXhkcDR1YUE2aXJZYmR1N0xNTGZCUzFqRUtfQQ?oc=5",
+            "source": "머니투데이",
+            "published": "12-24 14:06",
+            "snippet": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 머니투데이 SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 KBS 뉴스 SK하이닉스, AI·반도체 펀드에 내년 100억 달러 출자 동아일보 메모리 팔아 번 돈, AI에 다시 건다…AI 칩 제조업체들의 분산투자 한국일보 SK하닉, AI펀드에 13조 … 강남에 신사옥도 짓는다 매일경제"
           }
         ]
       },
       "queries": {
-        "국민연금 기금운용 개편": [
-          "국민연금 기금운용본부",
-          "국민연금 기금운용본부 채용",
-          "국민연금 기금운용본부 스펙",
-          "국민연금 기금운용위원회",
-          "국민연금 기금운용본부 연봉",
-          "국민연금 기금운용",
-          "국민연금 기금운용본부장",
-          "국민연금 기금운용본부 블라인드"
+        "연말 소비심리 위축": [
+          "연말 소비심리"
         ],
-        "SK하이닉스 AI 투자": [
-          "sk하이닉스 ai 투자",
-          "sk하이닉스 ai 해커톤",
-          "sk하이닉스 ai",
-          "sk하이닉스 ai 해커톤 2026",
-          "sk하이닉스 ai 채용",
-          "sk하이닉스 ai 교육",
-          "sk하이닉스 ai 해커 톤 공모전",
-          "sk하이닉스 ai환경연구소"
+        "SK하이닉스 투자 확대": [
+          "sk하이닉스 투자",
+          "sk하이닉스 투자자별 매매동향",
+          "sk하이닉스 투자 경고",
+          "sk하이닉스 투자 경고 해제",
+          "sk하이닉스 투자계획",
+          "sk하이닉스 투자주의",
+          "sk하이닉스 투자 경고 지정",
+          "sk하이닉스 투자경고종목"
         ],
-        "생성형 AI 서비스 확산": [
+        "생성형 AI 기술 확산": [
           "생성형 ai",
           "생성형 ai 종류",
           "생성형 ai 추천",
@@ -264,104 +254,159 @@
     },
     "global": {
       "keywords": [
+        "뉴욕증시 산타랠리 상승",
         "미중 무역휴전 연장",
-        "뉴욕증시 산타랠리 기대",
-        "트럼프 연준 비판"
+        "미 반도체 수출통제"
       ],
       "results": {
+        "뉴욕증시 산타랠리 상승": {
+          "headline": "무역휴전 연장 호재에 뉴욕증시 산타랠리 본격화",
+          "facts": [
+            "뉴욕증시 3대 지수가 미중 무역 휴전 연장 소식과 연말 투자심리 개선에 힘입어 일제히 상승하며 산타랠리를 이어갔다.",
+            "미중 양국의 무역 갈등 완화 합의가 지정학적 불확실성을 가라앉히며 이틀 연속 증시 상승세를 견인했다.",
+            "연말 연휴를 앞두고 투자자들의 위험자산 선호 심리가 회복되어 다우, S&P500, 나스닥 지수가 동반 상승했다.",
+            "주요 대형 기술주를 중심으로 매수세가 유입되면서 글로벌 주식 시장 전반에 연말 훈풍이 지속되고 있다."
+          ],
+          "watch": [
+            "연말 연휴 기간 거래량 축소에 따른 변동성",
+            "내년 초 발표될 미국의 주요 경제지표 방향성"
+          ],
+          "qna": [
+            {
+              "q": "이번 뉴욕증시 산타랠리를 이끈 핵심 촉매제와 거래 메커니즘은 무엇인가?",
+              "a": "미중 무역휴전 6개월 연장 합의로 글로벌 공급망 불안이 급격히 완화된 점이 주효했다. 연말 기관투자가들의 포트폴리오 재조정 물량과 개인 매수세가 맞물려 지수를 끌어올렸다."
+            },
+            {
+              "q": "산타랠리 국면에서 무역휴전 호재가 지수별 구성 종목에 미친 파급 효과는 무엇인가?",
+              "a": "중국 매출 비중이 높은 대형 기술주와 제조 대형주들이 강한 반등을 주도했다. 관세 리스크 완화로 글로벌 교역량이 개선될 것이라는 기대감이 3대 지수 전반에 호재로 작용했다."
+            },
+            {
+              "q": "연말 산타랠리가 내년 초 상승세인 '일월 효과'로 이어지기 위한 분기점은 무엇인가?",
+              "a": "연휴 이후 시장 거래량이 정상화되는 시점에서 대형주들의 실적 가이드라인이 핵심이다. 미 연준의 금리 인하 경로 전망과 무역 협상의 실질적 타결 여부가 상승세 지속성을 결정짓는다."
+            }
+          ]
+        },
         "미중 무역휴전 연장": {
-          "headline": "미중 무역휴전 6개월 연장으로 글로벌 증시 안도 랠리",
+          "headline": "미중 무역휴전 6개월 연장에 증시 투자심리 회복",
           "facts": [
-            "미국과 중국이 무역 휴전 기간을 6개월 연장하기로 합의하면서 연말 뉴욕증시의 산타랠리가 재개되는 결정적인 동력을 제공하며 시장의 불안을 잠재웠다.",
-            "트럼프 당선인은 추가적인 긴장을 피하기 위해 휴전을 연장했으며 반도체 수출통제법에 대한 거부권 행사 가능성까지 시사하며 규제 완화 기대감을 높였다.",
-            "이번 합의 소식에 기술주 중심의 나스닥 지수가 상승하고 앤트로픽 등 주요 AI 관련 기업들의 주가가 4% 이상 오르는 등 위험 자산 선호 심리가 회복되었다.",
-            "시장 전문가들은 무역 휴전 연장이 글로벌 공급망의 불확실성을 일시적으로 해소하며 코스피를 비롯한 아시아 증시 전반에 긍정적인 영향을 줄 것으로 전망한다."
+            "미국과 중국이 무역 휴전을 6개월 연장하기로 전격 합의하면서 양국 간 무역 전면전 우려를 일단 가라앉혔다.",
+            "불필요한 경제적 긴장을 피하기 위해 무역 휴전 연장 결정을 내렸다.",
+            "무역 휴전 연장 소식에 다우지수가 0.86% 상승하는 등 뉴욕증시 전반의 투자심리가 회복되었다.",
+            "앤트로픽 등 기술주가 상승세를 탔으나 반도체 업종은 별도 수출 통제 우려로 상승 폭을 제한받는 혼조세를 보였다."
           ],
           "watch": [
-            "6개월 휴전 기간 내 미중 세부 통상 협상 진전",
-            "트럼프의 반도체 수출통제법 거부권 실제 행사 여부",
-            "글로벌 공급망 내 반도체 기업들의 실적 회복세"
+            "6개월 무역 휴전 기간 내 양국 실무 협상 경과",
+            "첨단기술 및 반도체 부문 별도 규제 적용 여부"
           ],
           "qna": [
             {
-              "q": "6개월이라는 한시적 무역 휴전 연장이 시장의 불확실성을 완전히 해소하지 못함에도 증시가 환호하는 이유는 무엇인가?",
-              "a": "당장의 관세 폭탄이나 수출 규제 강화라는 최악의 시나리오가 유예되면서 연말 결산 시기의 투자 심리를 안정시켰기 때문이다. 단기적인 정책 가시성이 확보됨에 따라 위험 자산에 대한 선호도가 회복되며 산타랠리의 발판이 마련된 것으로 풀이된다."
+              "q": "미중 무역 휴전 6개월 연합의에도 불구하고 반도체 업종 지수가 울상을 지은 역설적 이유는 무엇인가?",
+              "a": "일반 무역 관세 유예와 별개로 첨단 반도체 및 AI 기술에 대한 미 정부의 핀셋 규제는 강화될 가능성이 남았기 때문이다. 글로벌 공급망 불확실성이 반도체 섹터에는 완전히 해소되지 않았다."
             },
             {
-              "q": "트럼프가 반도체 수출통제법에 대해 거부권 시사를 언급한 것이 글로벌 반도체 밸류체인에 어떤 변화를 주는가?",
-              "a": "대중국 규제 강도가 예상보다 완화될 수 있다는 신호를 주어 엔비디아와 SK하이닉스 등 주요 반도체 기업들의 매출 불확실성을 낮춘다. 이는 중국 시장 비중이 높은 장비 및 부품 업체들에게 실적 회복의 기회를 제공하며 공급망 재편 속도를 조절하게 한다."
+              "q": "6개월의 무역 휴전 연장이 글로벌 산업 밸류체인과 환율 시장에 미치는 구체적 영향은 무엇인가?",
+              "a": "기업들이 6개월의 유예 기간을 확보하며 공급망 다변화와 물량 사전 확보 작업에 속도를 낼 수 있게 됐다. 위안화 및 신흥국 통화 가치가 안정세를 찾으며 글로벌 교역 위축 공포가 완화됐다."
             },
             {
-              "q": "이번 휴전 연장이 향후 미중 간의 근본적인 통상 갈등 해결을 위한 협상 테이블에 어떤 변수로 작용하는가?",
-              "a": "6개월의 유예 기간은 양국이 서로의 경제적 타격을 확인하며 협상력을 조율하는 냉각기 역할을 할 것이다. 이 기간 내에 기술 패권과 무역 불균형에 대한 구체적인 합의안이 도출되지 않을 경우 휴전 종료 시점에 더 큰 시장 충격이 발생할 수 있다."
+              "q": "6개월의 무역 휴전이 근본적 협정 타결로 전환될지 다시 충돌할지를 가를 분기점은 무엇인가?",
+              "a": "중국의 미국산 물품 구매 이행 실적과 함께 지식재산권 보호 관련 법제화 성과가 핵심이다. 트럼프 행정부의 반도체 수출통제법 서명 여부도 양국 협상의 판도를 뒤흔들 변수다."
             }
           ]
         },
-        "뉴욕증시 산타랠리 기대": {
-          "headline": "미중 휴전 훈풍에 뉴욕증시 연말 산타랠리 본격 재개",
+        "미 반도체 수출통제": {
+          "headline": "미 반도체 수출통제법 서명 추진에 중국 보복 예고",
           "facts": [
-            "미중 무역 휴전 연장 소식에 힘입어 뉴욕증시 3대 지수가 일제히 상승 출발하며 연말 산타랠리에 대한 투자자들의 기대감이 최고조에 달하고 있다.",
-            "나스닥 지수가 개장 초반 0.53% 상승하는 등 기술주를 중심으로 강력한 매수세가 유입되며 시장 전반의 투자 심리가 뚜렷하게 개선되는 양상을 보였다.",
-            "반면 국내 증시는 외국인 투자자들의 지속적인 매도세에 발목이 잡히며 뉴욕증시의 훈풍을 온전히 이어받지 못하고 보합권에서 등락을 반복했다.",
-            "전문가들은 미중 관계 완화와 기술주 강세가 결합된 이번 랠리가 연말까지 지속될 수 있을지 여부와 외국인 수급의 방향성을 예의주시하고 있다."
+            "미중 무역 휴전 6개월 연장 합의 직후, 트럼프 미국 대통령은 반도체 수출통제법에 곧 서명할 것다.",
+            "미 정부의 반도체 제재 강행 방침에 대해 중국 정부는 즉각 강경한 보복 조치를 취할 것임을 예고하며 맞섰다.",
+            "무역 휴전 호재에도 불구하고 반도체 핀셋 통제가 구체화되자 뉴욕증시 내 주요 반도체 종목들은 상승 폭을 반납했다.",
+            "국내외 반도체 기업들은 대미 투자금 집행과 투자 펀드 조성을 확대하며 강화되는 미 관세 및 수출 통제 리스크 대응에 나섰다."
           ],
           "watch": [
-            "나스닥 기술주 중심의 추가 상승 여력 및 거래량",
-            "코스피 내 외국인 매도세 진정 및 순매수 전환 시점",
-            "연말 쇼핑 시즌 실적 지표와 소비 관련주 동향"
+            "트럼프 대통령의 반도체 수출통제법 최종 서명 시점",
+            "중국 정부의 반도체 원자재 수출 제한 등 보복 수위"
           ],
           "qna": [
             {
-              "q": "뉴욕증시의 산타랠리 재개와 달리 코스피가 외국인 매도세로 부진한 현상은 어떤 수급적 괴리를 나타내는가?",
-              "a": "글로벌 자금이 미중 관계 개선의 직접적 수혜국인 미국 기술주로 쏠리면서 상대적으로 한국 등 신흥국 시장에서의 자금 이탈이 가속화된 결과이다. 이는 국내 증시의 펀더멘털보다는 글로벌 포트폴리오 조정 과정에서 발생하는 수급 불균형의 영향이 크다."
+              "q": "트럼프 대통령이 반도체 수출통제법 서명 입장을 밝히자 반도체주가 상승 폭을 반납한 메커니즘은 무엇인가?",
+              "a": "무역 휴전에 따른 거시적 호재보다 첨단 반도체 장비 및 칩의 대중 수출길이 막히는 직접적 실적 타격 공포가 더 크게 작용했기 때문이다. 정책 불확실성이 커지며 투심이 냉각됐다."
             },
             {
-              "q": "미중 무역 휴전 연장이 산타랠리의 지속성을 담보하는 핵심적인 매커니즘은 무엇인가?",
-              "a": "지정학적 리스크 감소가 기업들의 내년도 투자 계획 수립에 긍정적인 환경을 조성하고 소비 심리를 자극하기 때문이다. 특히 연말 쇼핑 시즌과 맞물려 유통 및 기술주들의 실적 기대감을 높이며 주가를 끌어올리는 동력으로 작용한다."
+              "q": "미국의 반도체 수출통제법 서명과 중국의 보복 예고가 국내 반도체 공급망에 미치는 파급 효과는 무엇인가?",
+              "a": "중국 내 생산 공장을 운영하는 국내 기업들의 장비 업그레이드가 제한될 위험이 커진다. 중국의 희토류 및 핵심 원자재 수출 제한 보복이 가시화될 경우 제조 단가 상승이 불가피하다."
             },
             {
-              "q": "향후 산타랠리가 1월 효과로 이어지기 위해 충족되어야 할 거시경제적 조건이나 지표는 무엇인가?",
-              "a": "연준의 금리 경로에 대한 시장의 확신과 함께 기업들의 4분기 실적 가이던스가 긍정적으로 제시되어야 한다. 특히 인플레이션 지표가 안정세를 유지하며 금리 인하 기대감을 뒷받침할 때 연말의 상승세가 연초까지 지속될 수 있다."
-            }
-          ]
-        },
-        "트럼프 연준 비판": {
-          "headline": "트럼프의 연준 압박과 금리 인하 요구로 시장 변동성 확대",
-          "facts": [
-            "트럼프 당선인이 미국의 최대 문제는 중국이 아닌 연준이라고 비판하며 금리를 세계 최저 수준으로 낮춰야 한다고 주장해 통화 정책 독립성 논란을 재점화했다.",
-            "연준이 AI 투자 붐에 따른 경기 상황을 과열로 오판하여 금리를 인상하는 것은 경제에 치명적인 이중 긴축이 될 것이라는 월가 전문가들의 경고가 잇따랐다.",
-            "트럼프는 반도체 수출통제법에 대한 거부권 시사와 함께 규제 완화 행보를 보이며 정치적 변수가 시장의 랠리를 이끄는 독특한 국면을 조성하고 있다.",
-            "스페이스X 주식 증정 이벤트 등 트럼프 관련 금융 상품에 가입 열풍이 부는 등 차기 행정부의 정책 방향에 따라 시장 자금이 민감하게 반응하고 있다."
-          ],
-          "watch": [
-            "트럼프의 차기 연준 의장 지명 관련 발언 및 후보군",
-            "연준의 차기 금리 결정 회의 내 AI 투자 평가 반영",
-            "규제 완화 정책 발표에 따른 기술주 및 우주항공주 반응"
-          ],
-          "qna": [
-            {
-              "q": "트럼프가 중국보다 연준을 더 큰 문제로 지목하며 금리 인하를 압박하는 정치적 의도는 무엇인가?",
-              "a": "고금리가 가계 부채 부담을 늘리고 기업 투자를 위축시켜 자신의 경제 성과를 저해한다고 판단하기 때문이다. 연준의 독립성을 흔들어서라도 저금리 기조를 강요해 단기적인 경기 부양 효과를 극대화하려는 포석으로 해석된다."
-            },
-            {
-              "q": "연준이 AI 투자 붐을 경기 과열로 판단할 경우 발생할 수 있는 정책적 오류와 시장의 피해는 무엇인가?",
-              "a": "기술 혁신에 따른 생산성 향상을 무시하고 수요 측면의 과열만 억제하려다 실물 경제를 냉각시키는 실수를 범할 수 있다. 이는 자본 조달 비용을 높여 미래 성장 동력인 AI 산업의 발전을 저해하고 증시의 밸류에이션 하락을 초래한다."
-            },
-            {
-              "q": "트럼프의 규제 완화 행보와 연준의 긴축 기조가 충돌할 때 시장의 변동성이 확대되는 분기점은 어디인가?",
-              "a": "행정부의 재정 확장 정책과 중앙은행의 통화 긴축이 엇박자를 내며 물가 상승 압력이 다시 커지는 시점이다. 정책 혼선으로 인해 국채 금리가 급등하거나 달러화 가치가 널뛰기 시작하면 금융 시장의 불확실성은 걷잡을 수 없이 커질 것이다."
+              "q": "반도체 수출통제를 둘러싼 갈등 속에서 시장의 향방을 결정짓는 핵심 분기점은 무엇인가?",
+              "a": "미국 법안의 세부 예외 규정 범위와 동맹국 기업에 대한 유예 조치 포함 여부다. 중국의 자체 반도체 자립 속도와 대체 공급망 구축 성공 여부가 글로벌 반도체 지형을 가를 기준이 된다."
             }
           ]
         }
       },
       "news": {
+        "뉴욕증시 산타랠리 상승": [
+          {
+            "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합) - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5",
+            "source": "연합뉴스",
+            "published": "12-25 04:29",
+            "snippet": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합) 연합뉴스"
+          },
+          {
+            "title": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 - 경북매일",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5SHdjSDg4WkJCRV9TUlVPWjF0anRoY0hQTk5UVHNTRk9XRFdnZzdGeDV2Y3U0WG9kUjlHS0hrR1B2RGZQVzFta2lHMk85aGs2Wm9yUHUwaWtjdw?oc=5",
+            "source": "경북매일",
+            "published": "12-25 06:17",
+            "snippet": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 경북매일"
+          },
+          {
+            "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감 - 동아일보",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zT3BXZTFqMHFOelBYdHhLY09Lakl3LWtsQVU3bUNCQk8tY01BMFNiYXVqSjZsa216a0h5djRwZGRsTGFiak1vWVljVTYzNTQ0Tkt5WFB1bW5SLTV5eFVVTjh4MktYN0dLNXR5N245Y3pHdXfSAWZBVV95cUxOdV9EUFBnSm1BbGJDazVfUmVPbm0zakVTczlWN3l4WnBhSm9xNF9hakxTTDk2WWRUTVZiY0hPWk9ESER6SXhjam44RGU0Z09Od19IME45MmFFbEdMMnBabzNaTm4tRXc?oc=5",
+            "source": "동아일보",
+            "published": "12-25 04:08",
+            "snippet": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감 동아일보"
+          },
+          {
+            "title": "뉴욕증시, ‘산타랠리’ 기대감 속 일제히 상승 마감 - KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1WTBxb3BqbTZrNHlOeE1IeS1rbHlXbnItT05BWkpzQ1NGNkxvVUQ3LUxGaElWVGpVb2hxdng5eWtXaTNVTGlMOTNfT211Y1JDM3FMWTY3SFNUQ1k?oc=5",
+            "source": "KBS 뉴스",
+            "published": "12-25 04:32",
+            "snippet": "뉴욕증시, ‘산타랠리’ 기대감 속 일제히 상승 마감 KBS 뉴스"
+          },
+          {
+            "title": "산타랠리 시작?…뉴욕증시, 미중 무역 휴전 연장에 이틀째 상승 - 디지털데일리",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14TUNjR2FxbWZycm1HbUlkTTZOb3JvSDhLdmsydEtENFAtSEtvMHItMl9FMnRtREpvMHFZaEZTeTdFRXBWNVFLNVQyZGZjNmlqbWE3SnlCWVpLc0ZybDdvek5hb24?oc=5",
+            "source": "디지털데일리",
+            "published": "12-25 05:45",
+            "snippet": "산타랠리 시작?…뉴욕증시, 미중 무역 휴전 연장에 이틀째 상승 디지털데일리"
+          },
+          {
+            "title": "[오늘의 글로벌마켓] 뉴욕증시, 산타랠리 지속...3대지수 상승세 - 오피니언뉴스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sNjBVV09QQzQ4UGZQc3VjTXhPRm5sZ3VKRnJaTmdsU2ptLUlwaUMyRVlaa282SkRTcUFwdzUwMER0SF95WC02ajgtQ2RkUUVaYmswZmdKcHVQajBFMGhMRDJXbElYMmFvSFFpQ3RCYnM?oc=5",
+            "source": "오피니언뉴스",
+            "published": "12-25 07:36",
+            "snippet": "[오늘의 글로벌마켓] 뉴욕증시, 산타랠리 지속...3대지수 상승세 오피니언뉴스"
+          }
+        ],
         "미중 무역휴전 연장": [
           {
-            "title": "미중 무역휴전 연장에 뉴욕증시 상승…앤트로픽 4%대↑ - 뉴시안",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xMkRfS0xZSThoQXBoMG1OUGJseWluZ1BhMDR0T1pEZEFUSTcwZ0pNWElQaHF4RVdkY1ZnWEdVdHVCN1ZMMVdlMTJmLXFKU3dMYXYwT2JTX1p2TEVpbTFkVk9ZdWg3dVF4bEFnYQ?oc=5",
-            "source": "뉴시안",
-            "published": "12-25 00:51",
-            "snippet": "미중 무역휴전 연장에 뉴욕증시 상승…앤트로픽 4%대↑ 뉴시안"
+            "title": "[속보]'산타랠리' 첫날 웃었다…미중 무역휴전 연장에 다우 0.86%↑ - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSnVETEJJSlJCeXJIT2k3d0hYbE05a09paTlLbEgtcUlIcXJBZzRCM1U5MkRwTnk2c1lqUVJ6NlRNUnZ6SGlLLTBlR3ZWNUx2aFExeFkxYW52Y0RYRHVTdHg0b20yT24tVTdBcWR5c3hSSGJBYUxKT0VFRE1GMjFSSw?oc=5",
+            "source": "이데일리",
+            "published": "12-25 03:06",
+            "snippet": "[속보]'산타랠리' 첫날 웃었다…미중 무역휴전 연장에 다우 0.86%↑ 이데일리"
+          },
+          {
+            "title": "뉴욕증시, 산타랠리 첫날 상승 마감…미중 무역휴전 연장에 투자심리 회복 - 뉴스핌",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyQmcwcGdtRUhOUWw1UWM0WS1jSmYxZjBOSmo4WEN5aTF5RjNzdHpqZHRhTlp2cTR5SG1pOUlPX1FpYnpaZ2NDcjdubUh4Ym5kV1g1U052cEN4dFBD?oc=5",
+            "source": "뉴스핌",
+            "published": "12-25 03:14",
+            "snippet": "뉴욕증시, 산타랠리 첫날 상승 마감…미중 무역휴전 연장에 투자심리 회복 뉴스핌"
+          },
+          {
+            "title": "미중 무역휴전 연장에 산타랠리 탄력…반도체만 울상[뉴욕마감] - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWV0phWXBrTFNwMGx2V01GTUhreFpWZnVOQ3FzVnFDa3QzcEdkcEdDNmota3VNRWhkZWZ0M2dVNnBBcVlYc0dEdTR6d0xQNmRKUGRvcDdOOUE4ci00OVI5OXo0VXY3R2050gFuQVVfeXFMTUM1WEwxdmoyajNPVmloS3hOR2FpZ1JySHdhWnRUcGFFQWJOY1dzZW55b21NR0txRTNkNFJ6Z0xrcWhFM0V5Q3ZBUXJHUG9WVU5UVVFMXy1abzllRXFNTy1mc3J4WjM5aTd5VnAzZkE?oc=5",
+            "source": "머니투데이",
+            "published": "12-25 03:48",
+            "snippet": "미중 무역휴전 연장에 산타랠리 탄력…반도체만 울상[뉴욕마감] 머니투데이"
           },
           {
             "title": "미중 무역휴전 6개월 연장…트럼프 \"긴장 피해\" - 연합뉴스TV",
@@ -371,11 +416,34 @@
             "snippet": "미중 무역휴전 6개월 연장…트럼프 \"긴장 피해\" 연합뉴스TV"
           },
           {
+            "title": "미중 무역휴전 연장에 뉴욕증시 상승…앤트로픽 4%대↑ - 뉴시안",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xMkRfS0xZSThoQXBoMG1OUGJseWluZ1BhMDR0T1pEZEFUSTcwZ0pNWElQaHF4RVdkY1ZnWEdVdHVCN1ZMMVdlMTJmLXFKU3dMYXYwT2JTX1p2TEVpbTFkVk9ZdWg3dVF4bEFnYQ?oc=5",
+            "source": "뉴시안",
+            "published": "12-25 00:51",
+            "snippet": "미중 무역휴전 연장에 뉴욕증시 상승…앤트로픽 4%대↑ 뉴시안"
+          },
+          {
             "title": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 - 연합뉴스TV",
             "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSll1WVBMeTRUUWFmVnZJNUpHclhTY1pJUUNNNUk4RzVaSjUtX2Q5TnVQMHp3VDN2YmNkVjhRTVZOMzZ1cXdWSURCRzdaLVlGaGwyakpISU5ubmtHdTN5ZllpX052NGM?oc=5",
             "source": "연합뉴스TV",
             "published": "12-24 13:07",
             "snippet": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 연합뉴스TV"
+          }
+        ],
+        "미 반도체 수출통제": [
+          {
+            "title": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고 - YTN",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83T2lQY0U1dDlpblNFeHN4XzQwdzFBdEZpX29uTzFYV2FtMXVnaUlGN3NDNVM3R0kwTk1RTnJaZm0xVFF1dW45TXMwTG1NdjRkcFVhZTYtVjFuYnJ1VlE?oc=5",
+            "source": "YTN",
+            "published": "12-25 06:18",
+            "snippet": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고 YTN 트럼프 \"칩통제법 세부사항 대통령에 달려\"…행정부 재량 시사 연합뉴스 트럼프 “반도체 수출통제법 서명할 것”…中 “단호히 대응” 동아일보 산타랠리 문턱서 美증시 한주간 반도체만 뒷걸음 매일경제 마켓 트럼프 “칩 통제법에 거부권 행사하지 않을 것” 경향신문"
+          },
+          {
+            "title": "미중 무역 휴전 6개월 연장…트럼프, 반도체 수출통제법 거부권 시사 - KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pRG50UnQzblEzaG04UWRncXJoTE13Wmgxd1BFVElOYUU0N2QzVWphSlNydW0xeVR4V3pacTQxZXJYMDRwOWtxaURLR0EwTmg4N3VrUFpJaGN1OWlnV1Q5X1gwXy1PQQ?oc=5",
+            "source": "KBS 뉴스",
+            "published": "12-24 18:16",
+            "snippet": "미중 무역 휴전 6개월 연장…트럼프, 반도체 수출통제법 거부권 시사 KBS 뉴스"
           },
           {
             "title": "미중 무역휴전 6개월 연장…트럼프, 반도체 수출통제법 거부권 시사 - KBS 뉴스",
@@ -385,407 +453,327 @@
             "snippet": "미중 무역휴전 6개월 연장…트럼프, 반도체 수출통제법 거부권 시사 KBS 뉴스"
           },
           {
-            "title": "[마켓뷰] 미중 무역휴전 연장·美기술주 강세…코스피 상승 이어갈까 - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjaENtMVlUbk9lV0tWekxRSEg0Qko4OUloSVRrM1VtNXZYY2lWbnhFSHEwWGxVbTJBcHk2a3U4bWh3d0dtdzhZMVAwYmJWZzNVVG03MW9xdTNsZzDSAWBBVV95cUxQeV9lZkFEU0JIdkNtaVphcXF3SzZueF9uOVZiTVZXWHJhMDcza3M5S3E1YUNwU3FmZllPMkp3NUFHSlpJWGZGdE9hMXB3ZUJsVFZRMjBSVThrOWpETW9ZcDE?oc=5",
-            "source": "연합뉴스",
-            "published": "12-24 08:11",
-            "snippet": "[마켓뷰] 미중 무역휴전 연장·美기술주 강세…코스피 상승 이어갈까 연합뉴스"
+            "title": "미·중 무역 휴전 가까스로 연장···수출통제 갈등 속 ‘6개월의 평화’ 지켜질 수 있을까 - 경향신문",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nTWVnMDB3RjlVX1ZUTzBCYmJRTGVoVHA4NGUwYlVJMzN6WDYwMl9NbXhJdUZnQzAxdFh1WXk2bWxPaHhtYWs5VUF3cGU1d3Vnczk2d2FGUFJ1d9IBX0FVX3lxTE9Rem9xODFNcUx3ZjNIc3VWZGd3V19FcXhGS3hRUzVRNy1pZ1JjRXhtVXkydW8xN0p5MmQ1V3pCejVhZHNVZTZMYkJXbXVBTGNxMjd0M0o2QVlCWmtKcW5n?oc=5",
+            "source": "경향신문",
+            "published": "12-24 12:17",
+            "snippet": "미·중 무역 휴전 가까스로 연장···수출통제 갈등 속 ‘6개월의 평화’ 지켜질 수 있을까 경향신문 주미 중국대사관, 트럼프 美칩통제법 서명 방침에 \"단호 대응\" 연합뉴스TV 매일경제TV 뉴스M 주요뉴스 (12월 24일 목요일) 매일경제 마켓 '산타랠리' 첫날 다우 0.9%↑…칩법 서명에 반도체 주춤 마켓인 트럼프의 딜레마, ‘칩’이냐 ‘콩’이냐[글로벌 모닝 브리핑] 서울경제"
           },
           {
-            "title": "미중 무역휴전 6개월 연장…\"추가 긴장 없을 것\" - 연합뉴스TV",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQXJzd0padlEteDQwT09IeFZHMnpJaVE4Y2VMOU5FM2dKSER5YW5Ua3ZNaUF0YWRPTkZLWjU1dERza0V1d2dqcFZ0N1RrVkFnVE5pSU5GTVhINjlUZms4T2N2SEg3STg?oc=5",
-            "source": "연합뉴스TV",
-            "published": "12-24 09:06",
-            "snippet": "미중 무역휴전 6개월 연장…\"추가 긴장 없을 것\" 연합뉴스TV"
-          }
-        ],
-        "뉴욕증시 산타랠리 기대": [
-          {
-            "title": "뉴욕증시, 산타랠리·미중 무역 휴전 연장 기대감에 상승 출발 - 뉴시스",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04UklaeUJFdmVkMDdEaGl1THhHaG4xSXRtV0Ezd0hMX3BlT2paV19sa1dFZG9hUW40SGJqdm51MVRXcmgtQjJxREhHbUdNU051aXdOcHJhc1BxbHBLdTNKWNIBeEFVX3lxTE1NWUVpaFpSdXNyVVlqdk4ydElWYmRydXdnUWlVVFBfWjlNN01TV0owLWlrTTVSWFBFY1M0NnJydlBKZEhqVkJfX0lPNFlaOFZBRzlCQUNVclc1M2xYZXdaekZuRlFaYWoxbThyV1pNY3pKMGZEQVNFYw?oc=5",
-            "source": "뉴시스",
-            "published": "12-24 23:55",
-            "snippet": "뉴욕증시, 산타랠리·미중 무역 휴전 연장 기대감에 상승 출발 뉴시스"
+            "title": "뉴욕증시, 일제히 상승 마감‥반도체주 상승폭 반납 - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Qekl3MDd4cnZvZ0ctVnE5SlVRa01wNmk3Q2NreXJiTEFYcHEtZ0pSeHhndVRpTEN3SUdvOXQ5RTlENVlGeEZwcXdaeXFyMkpQTVpTQl9ySFhHZ1NUR2VZT0hiWWUtVk0zdnVsTnNvblZIQzJ3c2fSAXZBVV95cUxNZ2stSEpRa2RSQld5ZFp4UlZPN1BJOU03WDRBd3c2YWc1VUN3d3pndXhOQ3gxeU93WkdNYjBQMkV1OHpERjhISmdtYlJJN1lOSjAyTGxqVGxlb2VXQlV1MXlJM2w3NkhwM0pmRFpWS1NxQ3A2blFR?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-25 07:31",
+            "snippet": "뉴욕증시, 일제히 상승 마감‥반도체주 상승폭 반납 MBC 뉴스 뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합) 연합뉴스 엔비디아 대형 수주에 뉴욕 증시 3대 지수 반등 네이버페이 머니스토리 '산타랠리' 첫날 다우 0.9%↑…칩법 서명에 반도체 주춤[월스트리트in] 이데일리TV 뉴욕증시, 성탄절 앞두고 동반 상승…나스닥 2만 5,187선 마감 제민일보"
           },
           {
-            "title": "뉴욕증시 프리마켓 일제히 상승…미중 무역 휴전에 산타랠리 기대감 - 제민일보",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13VlBObFg0Sm9nUHdmRDBnbXd6b0p3bW1jcVJKWmhXUHBsNWhRazJfRHFybG1zOEgyT09SUTFrZUx1TTNub3czUjNxMk1DS09UQ1JXQWRiNk5McUwxZm52WVRYbW9IWUk?oc=5",
-            "source": "제민일보",
-            "published": "12-24 22:20",
-            "snippet": "뉴욕증시 프리마켓 일제히 상승…미중 무역 휴전에 산타랠리 기대감 제민일보"
-          },
-          {
-            "title": "[속보]뉴욕증시, 산타랠리 기대감에 상승 출발…나스닥 0·53%↑ - 뉴시스",
-            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sOF9mUUFRRmQtNlZYM3loeVlEazYzX2R6ZlAzNUdSRzNRRUpQYkFoWDQ2bko0eFdmaHNiMjE4QTAxZ3UxX21lclJaU0djSFRqOGVnTVNPbTd4ZVBlMzJ4aVJ2TUV0Y0plX3AxaGZabWxzR3hNYll2c9IBeEFVX3lxTE9sOF9mUUFRRmQtNlZYM3loeVlEazYzX2R6ZlAzNUdSRzNRRUpQYkFoWDQ2bko0eFdmaHNiMjE4QTAxZ3UxX21lclJaU0djSFRqOGVnTVNPbTd4ZVBlMzJ4aVJ2TUV0Y0plX3AxaGZabWxzR3hNYll2cw?oc=5",
-            "source": "뉴시스",
-            "published": "12-24 23:38",
-            "snippet": "[속보]뉴욕증시, 산타랠리 기대감에 상승 출발…나스닥 0·53%↑ 뉴시스"
-          },
-          {
-            "title": "[포인트뉴스] 외국인 매도에 발목…산타랠리 기대 못 미친 코스피 外 - 연합뉴스TV",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94Y0ZYUzAwellRS0xqczM5dXd2eGZxR3hoTlZhRjk2VW5SZmpZUGZybzBaQno5VnFsMVljaDgzVDRHa2htZ096ZjZzTEFITWllbTVOamtCeHZzZ3BwZzFUVTlSaU1COXM?oc=5",
-            "source": "연합뉴스TV",
-            "published": "12-24 23:26",
-            "snippet": "[포인트뉴스] 외국인 매도에 발목…산타랠리 기대 못 미친 코스피 外 연합뉴스TV"
-          },
-          {
-            "title": "외국인 매도에 발목…산타랠리 기대 못 미친 코스피 - 연합뉴스TV",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkbWJxUDNrTTdXNkNPcURaZWxsaF9rbm1oT0FXSlVadWhZZk9LUDg5dkx5LUgwek1xQXNXZFlseU55Q1B5eGdJLTBhdHEwVEtaOWRXYWU3OFNlYU1KcmZrcHZxS0lHcW8?oc=5",
-            "source": "연합뉴스TV",
-            "published": "12-24 20:21",
-            "snippet": "외국인 매도에 발목…산타랠리 기대 못 미친 코스피 연합뉴스TV"
-          },
-          {
-            "title": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 - 연합뉴스TV",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSll1WVBMeTRUUWFmVnZJNUpHclhTY1pJUUNNNUk4RzVaSjUtX2Q5TnVQMHp3VDN2YmNkVjhRTVZOMzZ1cXdWSURCRzdaLVlGaGwyakpISU5ubmtHdTN5ZllpX052NGM?oc=5",
-            "source": "연합뉴스TV",
-            "published": "12-24 13:07",
-            "snippet": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 연합뉴스TV"
-          }
-        ],
-        "트럼프 연준 비판": [
-          {
-            "title": "트럼프 \"美 최대 문제는 중국이 아니라 연준\" - 연합뉴스TV",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rdkF0R1IwclNkclFCVlBqSG1RWjhiLWVxVjgwY0FaSFBSWFZkcnFlX2RkbHJ3b2Etd3Vndm84TzNUWHduNHBwRmV6eS1JR1ZTcXlVOHJSN1BYUThqLXAxeGlwYVlsRDA?oc=5",
-            "source": "연합뉴스TV",
-            "published": "12-24 21:33",
-            "snippet": "트럼프 \"美 최대 문제는 중국이 아니라 연준\" 연합뉴스TV"
-          },
-          {
-            "title": "트럼프 \"美 최대 문제는 중국 아닌 연준…금리 세계 최저 수준이어야\" - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5udDRoZjhvbjNCdzY0Y1BRUHlkdEdhWENwaGNBa0x5b0VycTVERjhuaTI4Tzl1NVpTS0NmWFNxanQ1NUNVT1pmUlRCVVVQVVM3MG5KN241Ni1CY0xIcTBoaW00Snh1RWhjNmhyOXQzR1jSAXRBVV95cUxNQjd2Rk5ENEY3ZmFCdFlHdy1OVU1Dclo1R0FORC1XNkZPNUNrY09yZzJGSGU3a211dXFIOE51VWpJWGQyQ2hkMkNDSjBXbFZKXzdUNHROSXpOV2Y5QmUwUGVZblZFTTVYWUEzamxzLUxxeHgxUQ?oc=5",
-            "source": "연합인포맥스",
-            "published": "12-24 10:52",
-            "snippet": "트럼프 \"美 최대 문제는 중국 아닌 연준…금리 세계 최저 수준이어야\" 연합인포맥스"
-          },
-          {
-            "title": "[뉴욕증시] 트럼프 '반도체 규제' 제동에 랠리 재개…3대 지수↑ - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lWXUwaUZzbl9WbkZxNG9TaFpLM2czNG1FczVQTVZvNHVLUWRyclpaMWJKVlNZWHl0OVZVeDVsdjVzNFZVYWptRGVqLTFZZlF3eXZxNHBjVUx4aEFWTmxxalZSaVZOdWVTWFlRTGZ1ZUo?oc=5",
-            "source": "연합인포맥스",
-            "published": "12-24 06:29",
-            "snippet": "[뉴욕증시] 트럼프 '반도체 규제' 제동에 랠리 재개…3대 지수↑ 연합인포맥스 엔비디아 대형 수주에 뉴욕 증시 3대 지수 반등 네이버페이 머니스토리 뉴욕증시, 美·中 무역 휴전 연장에 일제히 상승 출발 Chosunbiz 뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합) 연합뉴스 AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운] 한국경제"
-          },
-          {
-            "title": "스페이스X 주식 공짜로 준다…'트럼프 계좌' 가입 열풍 - 한국경제",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDZGgxZ2dmYVgwVDV5T25NOVprVXNpNzB1ZXE0amVYZHkxX25KZ0pKdS1hQV9kUHI3YjBnRnI4aW5fT01yNVl1ZHZPZ19SMi1HTHI3aElwbmtEQQ?oc=5",
-            "source": "한국경제",
-            "published": "12-24 11:49",
-            "snippet": "스페이스X 주식 공짜로 준다…'트럼프 계좌' 가입 열풍 한국경제 “이걸 왜 안 해?” 주식 통장에 133만원 넣어준다…美 부모들 우르르 개설한 ‘이 계좌’ 서울경제 머스크, 美아동 920만명에 스페이스X 2주씩 선물 동아일보 머스크·스페이스X, 미국 어린이 투자 계좌에 28억 달러 상당 주식 기부 VOA 한국어 홈페이지 트럼프, 주식 기부한 머스크에 \"위대한 사람\"…민주 '부자 증세' 고수 뉴시스"
-          },
-          {
-            "title": "월가 전문가 \"연준, AI 투자 붐을 경기 과열로 오판…금리 인상은 이중 긴축\" - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iQndBZ1Vra3NvVzZoSUk0VFB4dHlMUW91cUVDYkFHMzFqVGhWakJfd3g5SE0wNC1pNnlVaXYxa285cmZpck5OVmdnUC15ZkN3X3RLbUh4YTNRbWtFMTlCekpmTDFIcWxKYWpvc2RGNVnSAXRBVV95cUxOaVF1SkIxZTM3RXVYZFZZNmE4YlBCckxoSjR2UFVLSGJjUGE5djZHLXBveHNwNEhwMmdrQm1CZ2VSRS1EalpxY29TM3E2aS1IeXQzUkRqeDFiLUphN1lMNldZVVdncVV4RGt2WDZDeEtVYXdkbw?oc=5",
-            "source": "연합인포맥스",
-            "published": "12-24 17:00",
-            "snippet": "월가 전문가 \"연준, AI 투자 붐을 경기 과열로 오판…금리 인상은 이중 긴축\" 연합인포맥스"
-          },
-          {
-            "title": "미중 무역 휴전 6개월 연장…트럼프, 반도체 수출통제법 거부권 시사 - KBS 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pRG50UnQzblEzaG04UWRncXJoTE13Wmgxd1BFVElOYUU0N2QzVWphSlNydW0xeVR4V3pacTQxZXJYMDRwOWtxaURLR0EwTmg4N3VrUFpJaGN1OWlnV1Q5X1gwXy1PQQ?oc=5",
-            "source": "KBS 뉴스",
-            "published": "12-24 18:16",
-            "snippet": "미중 무역 휴전 6개월 연장…트럼프, 반도체 수출통제법 거부권 시사 KBS 뉴스"
+            "title": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VTEw0ZHBmZlpIbk5vQVMwSEs2MW1ROWQ2OFA3RFVyWm1lYWNsaEdFV3JvWkxWWkZkOVk0UnB2ODhHQ0xtMkZUTWdlU0lHWm5CUHdjUFJEd0pmeTN0ZEdoR3pwU01UYmptUEpkatIBckFVX3lxTE91cFNJSW9QV05Xc1JReU9GcjMyNG5BUl9UVmhtUkdrV3J0a0NVUHI2TDhodzF2R0piVmdBTTh1RTZXTjltVU5fV1pINVFyR1hrRlUtZlpXZXhkcDR1YUE2aXJZYmR1N0xNTGZCUzFqRUtfQQ?oc=5",
+            "source": "머니투데이",
+            "published": "12-24 14:06",
+            "snippet": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 머니투데이 SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 KBS 뉴스 SK하이닉스, AI·반도체 펀드에 내년 100억 달러 출자 동아일보 메모리 팔아 번 돈, AI에 다시 건다…AI 칩 제조업체들의 분산투자 한국일보 SK하닉, AI펀드에 13조 … 강남에 신사옥도 짓는다 매일경제"
           }
         ]
       },
       "queries": {
+        "뉴욕증시 산타랠리 상승": [],
         "미중 무역휴전 연장": [
           "미중 무역휴전"
         ],
-        "뉴욕증시 산타랠리 기대": [],
-        "트럼프 연준 비판": [
-          "트럼프 연준",
-          "트럼프 연준 금리",
-          "트럼프 연준 의장",
-          "트럼프 연준 의장 지명",
-          "트럼프 연준 압박",
-          "트럼프 연준 의장 후보",
-          "트럼프 연준이사",
-          "트럼프 연준의장 발표"
+        "미 반도체 수출통제": [
+          "미 반도체",
+          "미 반도체 주가",
+          "미 반도체 지수",
+          "미 반도체주",
+          "미 반도체 쇼크",
+          "미 반도체 주식 현재가",
+          "미 반도체 etf",
+          "미 반도체 관세"
         ]
       }
     },
     "keywords": [
-      "국민연금 기금운용 개편",
-      "SK하이닉스 AI 투자",
-      "생성형 AI 서비스 확산",
+      "연말 소비심리 위축",
+      "SK하이닉스 투자 확대",
+      "생성형 AI 기술 확산",
+      "뉴욕증시 산타랠리 상승",
       "미중 무역휴전 연장",
-      "뉴욕증시 산타랠리 기대",
-      "트럼프 연준 비판"
+      "미 반도체 수출통제"
     ],
     "results": {
-      "국민연금 기금운용 개편": {
-        "headline": "국민연금 국내주식 비중 24.8% 상한 및 환헤지 연장",
+      "연말 소비심리 위축": {
+        "headline": "국민소득 상승에도 연말 소비심리 8개월래 최저",
         "facts": [
-          "국민연금기금운용위원회가 전략적 자산배분 이행을 위한 허용범위 조정 조치를 종료하고 내년 국내주식 비중 상한을 24.8%로 설정하며 자산 운용의 틀을 재정비했다.",
-          "외환 시장의 변동성에 선제적으로 대응하기 위해 현재 시행 중인 외환 환헤지 전략을 1년 더 연장하기로 결정하며 기금 운용의 안정성을 최우선으로 고려했다.",
-          "국내주식 거래 증권사 선정 결과 키움증권과 메리츠증권이 최고 등급을 획득하며 대형 연기금의 자금 집행을 담당하는 증권사 간의 판도 변화가 뚜렷하게 나타났다.",
-          "자산배분 허용범위 축소와 비중 조정을 통해 시장 변화에 기민하게 대응하려는 기금운용본부의 전략적 의지가 반영되었으며 내년 1월부터 본격적인 조정이 시작된다."
+          "1인당 국민총소득(GNI) 4만 달러 진입을 눈앞에 두고 있음에도 고물가와 고금리 장기화 여파로 소비자심리지수는 8개월 만에 최저치로 떨어졌다.",
+          "연말 특수에도 외식 지출이 크게 줄며 오프라인 식당과 주점의 카드 결제액은 급감한 반면, 홈파티 수요가 몰리며 배달 앱 결제는 오히려 증가했다.",
+          "소비 위축에 대응해 프랜차이즈 업계는 가성비 및 한정판 마케팅을 강화하고 있으며 맥도날드는 연말연시 한정 메뉴 '행운버거'를 출시했다.",
+          "기업들의 사회공헌 활동은 늘어나 SK그룹이 연말 이웃사랑 성금으로 지난해의 2배 규모인 400억 원을 기부하며 소외계층 지원을 확대했다."
         ],
         "watch": [
-          "국내주식 비중 상한 준수를 위한 매도 물량 추이",
-          "환헤지 연장에 따른 원/달러 환율 방어 효과",
-          "거래 증권사 등급 조정에 따른 시장 유동성 변화"
+          "내년 1분기 소비자심리지수 반등 여부",
+          "연말연시 오프라인 외식과 배달 매출 격차"
         ],
         "qna": [
           {
-            "q": "전략적 자산배분 허용범위를 축소한 조치는 시장 변동성에 어떤 기제로 작용하는가?",
-            "a": "허용범위 축소는 기금이 정해진 비중을 엄격히 준수하게 만들어 시장 급등락 시 기계적인 매수나 매도를 유도한다. 이는 포트폴리오의 이탈을 방지하지만 시장의 유동성 공급자 역할을 제한하는 결과를 초래할 수 있다."
+            "q": "국민소득 4만 달러 달성을 앞두고도 소비심리가 8개월 만에 최저치로 떨어진 메커니즘은 무엇인가?",
+            "a": "고물가와 고금리 장기화로 가계의 실질 구매력이 악화된 점이 주요 원인이다. 소득 지표 상승에도 불구하고 미래 경기 불확실성에 대비해 가계가 외식과 내구재 소비를 선제적으로 줄였기 때문이다."
           },
           {
-            "q": "환헤지 조치를 1년 연장하기로 결정한 배경과 외환 시장에 미치는 영향은 무엇인가?",
-            "a": "환율 변동성이 높은 상황에서 해외 자산의 가치 하락 리스크를 방어하기 위해 헤지 기간을 늘린 것이다. 이는 달러 매수 수요를 조절하여 원/달러 환율의 급격한 상승을 억제하는 완충 장치 역할을 수행한다."
+            "q": "오프라인 식당 결제 감소와 배달 결제 증가 현상은 자영업 생태계에 어떤 영향을 미치는가?",
+            "a": "임대료와 인건비 부담이 큰 대형 오프라인 매장의 수익성이 가파르게 악화된다. 배달 수수료 부담에도 배달 전문 업소로 매출이 쏠리며 자영업자 간 양극화가 한층 심화된다."
           },
           {
-            "q": "국내주식 비중 상한을 24.8%로 설정한 것이 향후 연기금의 매매 패턴을 어떻게 변화시키는가?",
-            "a": "상한선이 명확해짐에 따라 주가가 상승하여 비중이 한도를 초과할 경우 연기금의 차익 실현 매물이 출회될 가능성이 커진다. 이는 국내 증시의 상단 저항선으로 작용하며 기관 투자자들의 포지션 재편을 강제하는 요인이 된다."
+            "q": "위축된 연말 소비심리가 회복세로 전환되기 위한 핵심 분기점은 무엇인가?",
+            "a": "실질 임금 상승률 개선과 함께 기준금리 인하를 통한 가계 이자 부담 완화가 선행되어야 한다. 경기 불확실성이 해소되고 가계의 가처분소득이 늘어나는 시점이 소비 회복의 분기점이다."
           }
         ]
       },
-      "SK하이닉스 AI 투자": {
-        "headline": "SK하이닉스 AI 분야 13조 원 투자로 기술 패권 도전",
+      "SK하이닉스 투자 확대": {
+        "headline": "SK하이닉스, 내년 AI·반도체 펀드 13조 투자",
         "facts": [
-          "SK하이닉스가 인공지능 반도체 경쟁력 강화를 위해 13조 원 규모의 대규모 투자를 결정하며 제2의 엔비디아로 도약하겠다는 강력한 의지를 표명했다.",
-          "월가 전문가들은 연준이 AI 투자 열풍을 단순한 경기 과열로 오판하여 금리를 인상할 경우 경제에 치명적인 이중 긴축이 될 수 있다고 경고하고 나섰다.",
-          "AI 서버 성장률이 둔화될 것이라는 전망과 함께 2028년이 반도체 기업들의 실적 향방과 투자 지속 여부를 가를 중요한 변곡점이 될 것으로 분석된다.",
-          "골드만삭스가 티맵 경영권을 6000억 원에 인수하는 계약을 체결하는 등 AI 연관 산업 전반에 걸쳐 글로벌 자본의 유입과 사업 재편이 가속화되고 있다."
+          "SK하이닉스는 인공지능(AI) 및 반도체 시장 주도권을 강화하기 위해 내년 관련 펀드에 총 13조 원 규모의 투자를 집행하기로 결정했다.",
+          "수도권 연구개발 인프라 확충과 인재 확보 차원에서 서울 강남의 옛 르메르디앙 호텔 부지를 매입해 신사옥 건립을 추진하고 있다.",
+          "글로벌 투자은행 골드만삭스가 SK그룹 계열 티맵모빌리티 경영권을 6,000억 원에 인수하는 계약을 체결하며 그룹 자산 재편이 병행됐다.",
+          "정부가 대미 투자금 10조 원을 추가 송금한 가운데, SK하이닉스의 대규모 AI 투자가 반도체 경쟁력 유지의 핵심 변수로 부각됐다."
         ],
         "watch": [
-          "13조 원 투자 집행에 따른 HBM 생산 능력 확대",
-          "2028년 AI 서버 수요 둔화 여부 및 실적 지표",
-          "연준의 AI 투자 붐 해석과 금리 결정 방향"
+          "13조 원 규모 AI 펀드의 세부 집행 계획",
+          "서울 강남 신사옥 건립 및 인허가 진행 상황"
         ],
         "qna": [
           {
-            "q": "13조 원이라는 대규모 투자가 SK하이닉스의 재무 구조와 반도체 공급망에 미치는 영향은 무엇인가?",
-            "a": "대규모 자본 지출은 단기적인 현금 흐름 부담을 주지만 차세대 HBM 등 고부가가치 제품의 선점 동력을 확보하게 한다. 이는 엔비디아와의 협력 관계를 공고히 하며 글로벌 AI 반도체 공급망 내에서의 지배력을 강화하는 핵심 기제로 작용한다."
+            "q": "SK하이닉스가 내년 AI 및 반도체 펀드에 13조 원이라는 거액을 집행하는 전략적 배경은 무엇인가?",
+            "a": "차세대 고대역폭메모리(HBM) 등 AI 반도체 수요 폭증에 선제 대응하기 위한 공격적 투동이다. 설비 및 소부장 생태계를 선점하여 경쟁사들과의 기술 격차를 넓히려는 목적이다."
           },
           {
-            "q": "월가 전문가들이 지적한 연준의 AI 투자 붐 오판과 이중 긴축의 구체적인 경로는 어떻게 형성되는가?",
-            "a": "AI 투자를 생산성 향상이 아닌 단순 소비 과열로 해석해 금리를 올릴 경우 기업의 조달 비용이 급증하게 된다. 이는 기술 혁신 속도를 늦추고 경기 침체를 유발하여 실물 경제와 금융 시장 모두에 타격을 주는 경로로 이어진다."
+            "q": "서울 강남 르메르디앙 부지 매입을 통한 신사옥 건립이 사업 인프라 측면에서 가져오는 효과는 무엇인가?",
+            "a": "수도권 내 우수 R&D 인력 확보 및 글로벌 빅테크 기업들과의 협력 접근성을 획기적으로 높인다. 이천·청주 생산 거점과 수도권 연구 기지 간 시너지를 최대화하는 거점이 될 전망이다."
           },
           {
-            "q": "2028년 AI 서버 성장률 둔화 전망이 반도체 업계의 투자 전략을 바꾸는 분기점이 되는가?",
-            "a": "초기 인프라 구축 단계가 지나고 수익성 검증 단계로 접어들면서 기업들이 선별적 투자로 선회할 가능성이 높다. 2028년은 단순한 양적 팽창이 아닌 효율성 중심의 질적 성장이 요구되는 시점으로 반도체 수요의 구조적 변화가 일어날 것이다."
+            "q": "메모리 업황 변동성 속에서 13조 원 투자 성패를 가를 핵심 분기점은 무엇인가?",
+            "a": "글로벌 빅테크들의 AI 설비투자(CAPEX) 지속 여부와 차세대 HBM 수율 안정화가 관건이다. 미중 기술 갈등 및 통제 리스크 속에서도 안정적 고객사를 확보하는지가 투자의 수익성을 결정한다."
           }
         ]
       },
-      "생성형 AI 서비스 확산": {
-        "headline": "생성형 AI 기술 변곡점 진입과 고용 시장의 역설적 변화",
+      "생성형 AI 기술 확산": {
+        "headline": "앤트로픽 신모델 출시와 생성형 AI 산업 확산",
         "facts": [
-          "생성형 AI 솔루션 전문 기업 제논이 코스닥 상장 첫날 공모가 대비 180% 급등하며 AI 기술의 상업적 가치에 대한 시장의 높은 기대감을 입증했다.",
-          "앤트로픽이 공개한 신형 AI 모델이 10년 내 최대 기술 변곡점으로 평가받으며 월가 투자자들의 대규모 자금 유입과 기술 경쟁을 촉발하고 있다.",
-          "기업들이 신입 사원의 업무를 AI로 대체하기 시작하면서 청년층의 경력을 쌓을 첫 일자리가 줄어드는 고용 시장의 역설적 현상이 사회적 문제로 부상했다.",
-          "중국산 오픈 웨이트 AI 모델을 악용한 해킹 사례가 급증하며 단 25분 만에 기업 기밀이 탈취되는 등 AI 확산에 따른 보안 리스크가 새로운 과제로 떠올랐다."
+          "앤트로픽이 공개한 신형 AI 모델에 대해 월가는 지난 10년래 가장 중요한 기술적 변곡점이라 평가하며 높은 기대감을 표시했다.",
+          "생성형 AI 솔루션 전문 기업 제논이 코스닥 상장 첫날 공모가 대비 180% 급등하며 시장의 뜨거운 관심을 증명했다.",
+          "세계 로봇 시장의 97%를 점유한 중국이 핵심 로봇 기술의 해외 수출 통제를 전격 시행하며 글로벌 기술 공급망에 변수가 생겼다.",
+          "네덜란드 당국이 사생활 침해 우려를 이유로 메타의 AI 스마트 안경 판매 중단을 명령하면서 기술 혁신과 규제 간 마찰이 커졌다."
         ],
         "watch": [
-          "제논 등 AI 상장사들의 실적 기반 주가 안착 여부",
-          "앤트로픽 신형 모델의 산업별 실제 도입 속도",
-          "오픈 웨이트 AI 모델 규제 및 보안 가이드라인"
+          "앤트로픽 신형 모델의 기업용 시장 침투 속도",
+          "EU 등 주요국 정부의 AI 웨어러블 기기 규제 동향"
         ],
         "qna": [
           {
-            "q": "제논의 상장 첫날 급등과 신입 일자리 감소 현상은 기술 확산 과정에서 어떤 역설을 보여주는가?",
-            "a": "AI 기술 기업의 가치는 폭등하지만 실제 산업 현장에서는 저숙련 노동 수요가 급감하는 자본과 노동의 비대칭적 성장을 보여준다. 이는 기술 혁신이 기업의 효율성을 극대화하는 동시에 사회적 고용 구조를 근본적으로 재편하고 있음을 의미한다."
+            "q": "앤트로픽의 신형 AI 모델 공개에 월가가 '10년래 최대 기술 변곡점'이라며 반응한 원인은 무엇인가?",
+            "a": "단순 대화형 수준을 넘어 복잡한 기업 업무 자동화와 추론 능력이 비약적으로 향상됐기 때문이다. 기업들의 실질적 생산성 증대로 이어져 AI의 산업적 수익화 시점을 앞당겼다는 평가다."
           },
           {
-            "q": "앤트로픽의 신형 모델이 10년 내 최대 변곡점으로 평가받는 기술적 근거와 산업적 파급력은 무엇인가?",
-            "a": "기존 모델보다 추론 능력과 처리 속도가 비약적으로 향상되어 복잡한 비즈니스 의사결정을 자동화할 수 있는 수준에 도달했기 때문이다. 이는 소프트웨어 산업뿐만 아니라 금융, 의료 등 전문직 서비스 전반의 비용 구조를 혁신적으로 낮추는 결과를 가져온다."
+            "q": "중국의 로봇 기술 수출 통제와 유럽의 AI 안경 판매 중단은 생성형 AI 확산에 어떤 리스크를 가져오는가?",
+            "a": "중국의 조치는 AI 융합 하드웨어 공급망을 단절시켜 피지컬 AI 발전을 저해할 수 있다. 유럽의 사생활 규제는 개인용 AI 웨어러블 기기 시장 확대에 직접적인 법적 장애물로 작용한다."
           },
           {
-            "q": "중국산 오픈 웨이트 AI 모델의 보안 취약성이 글로벌 AI 생태계의 개방성 논의에 어떤 영향을 미치는가?",
-            "a": "누구나 접근 가능한 모델이 사이버 공격 도구로 전락하면서 기술 공유의 위험성이 부각되고 규제 강화 목소리가 커질 것이다. 이는 향후 AI 모델 배포 방식이 폐쇄형으로 회귀하거나 국가 차원의 강력한 보안 인증 절차가 도입되는 분기점이 될 수 있다."
+            "q": "생성형 AI 서비스 평가 기준이 단순 방문자 수에서 '해결한 과제'로 전환되는 의미는 무엇인가?",
+            "a": "트래픽 중심의 거품 단계를 지나 유료 구독과 B2B 가치 창출을 입증하는 실용성 중심 단계로 진입했음을 뜻한다. 실제 투자대비수익률(ROI)을 증명하지 못하는 AI 서비스는 시장에서 도태될 수 있다."
+          }
+        ]
+      },
+      "뉴욕증시 산타랠리 상승": {
+        "headline": "무역휴전 연장 호재에 뉴욕증시 산타랠리 본격화",
+        "facts": [
+          "뉴욕증시 3대 지수가 미중 무역 휴전 연장 소식과 연말 투자심리 개선에 힘입어 일제히 상승하며 산타랠리를 이어갔다.",
+          "미중 양국의 무역 갈등 완화 합의가 지정학적 불확실성을 가라앉히며 이틀 연속 증시 상승세를 견인했다.",
+          "연말 연휴를 앞두고 투자자들의 위험자산 선호 심리가 회복되어 다우, S&P500, 나스닥 지수가 동반 상승했다.",
+          "주요 대형 기술주를 중심으로 매수세가 유입되면서 글로벌 주식 시장 전반에 연말 훈풍이 지속되고 있다."
+        ],
+        "watch": [
+          "연말 연휴 기간 거래량 축소에 따른 변동성",
+          "내년 초 발표될 미국의 주요 경제지표 방향성"
+        ],
+        "qna": [
+          {
+            "q": "이번 뉴욕증시 산타랠리를 이끈 핵심 촉매제와 거래 메커니즘은 무엇인가?",
+            "a": "미중 무역휴전 6개월 연장 합의로 글로벌 공급망 불안이 급격히 완화된 점이 주효했다. 연말 기관투자가들의 포트폴리오 재조정 물량과 개인 매수세가 맞물려 지수를 끌어올렸다."
+          },
+          {
+            "q": "산타랠리 국면에서 무역휴전 호재가 지수별 구성 종목에 미친 파급 효과는 무엇인가?",
+            "a": "중국 매출 비중이 높은 대형 기술주와 제조 대형주들이 강한 반등을 주도했다. 관세 리스크 완화로 글로벌 교역량이 개선될 것이라는 기대감이 3대 지수 전반에 호재로 작용했다."
+          },
+          {
+            "q": "연말 산타랠리가 내년 초 상승세인 '일월 효과'로 이어지기 위한 분기점은 무엇인가?",
+            "a": "연휴 이후 시장 거래량이 정상화되는 시점에서 대형주들의 실적 가이드라인이 핵심이다. 미 연준의 금리 인하 경로 전망과 무역 협상의 실질적 타결 여부가 상승세 지속성을 결정짓는다."
           }
         ]
       },
       "미중 무역휴전 연장": {
-        "headline": "미중 무역휴전 6개월 연장으로 글로벌 증시 안도 랠리",
+        "headline": "미중 무역휴전 6개월 연장에 증시 투자심리 회복",
         "facts": [
-          "미국과 중국이 무역 휴전 기간을 6개월 연장하기로 합의하면서 연말 뉴욕증시의 산타랠리가 재개되는 결정적인 동력을 제공하며 시장의 불안을 잠재웠다.",
-          "트럼프 당선인은 추가적인 긴장을 피하기 위해 휴전을 연장했으며 반도체 수출통제법에 대한 거부권 행사 가능성까지 시사하며 규제 완화 기대감을 높였다.",
-          "이번 합의 소식에 기술주 중심의 나스닥 지수가 상승하고 앤트로픽 등 주요 AI 관련 기업들의 주가가 4% 이상 오르는 등 위험 자산 선호 심리가 회복되었다.",
-          "시장 전문가들은 무역 휴전 연장이 글로벌 공급망의 불확실성을 일시적으로 해소하며 코스피를 비롯한 아시아 증시 전반에 긍정적인 영향을 줄 것으로 전망한다."
+          "미국과 중국이 무역 휴전을 6개월 연장하기로 전격 합의하면서 양국 간 무역 전면전 우려를 일단 가라앉혔다.",
+          "불필요한 경제적 긴장을 피하기 위해 무역 휴전 연장 결정을 내렸다.",
+          "무역 휴전 연장 소식에 다우지수가 0.86% 상승하는 등 뉴욕증시 전반의 투자심리가 회복되었다.",
+          "앤트로픽 등 기술주가 상승세를 탔으나 반도체 업종은 별도 수출 통제 우려로 상승 폭을 제한받는 혼조세를 보였다."
         ],
         "watch": [
-          "6개월 휴전 기간 내 미중 세부 통상 협상 진전",
-          "트럼프의 반도체 수출통제법 거부권 실제 행사 여부",
-          "글로벌 공급망 내 반도체 기업들의 실적 회복세"
+          "6개월 무역 휴전 기간 내 양국 실무 협상 경과",
+          "첨단기술 및 반도체 부문 별도 규제 적용 여부"
         ],
         "qna": [
           {
-            "q": "6개월이라는 한시적 무역 휴전 연장이 시장의 불확실성을 완전히 해소하지 못함에도 증시가 환호하는 이유는 무엇인가?",
-            "a": "당장의 관세 폭탄이나 수출 규제 강화라는 최악의 시나리오가 유예되면서 연말 결산 시기의 투자 심리를 안정시켰기 때문이다. 단기적인 정책 가시성이 확보됨에 따라 위험 자산에 대한 선호도가 회복되며 산타랠리의 발판이 마련된 것으로 풀이된다."
+            "q": "미중 무역 휴전 6개월 연합의에도 불구하고 반도체 업종 지수가 울상을 지은 역설적 이유는 무엇인가?",
+            "a": "일반 무역 관세 유예와 별개로 첨단 반도체 및 AI 기술에 대한 미 정부의 핀셋 규제는 강화될 가능성이 남았기 때문이다. 글로벌 공급망 불확실성이 반도체 섹터에는 완전히 해소되지 않았다."
           },
           {
-            "q": "트럼프가 반도체 수출통제법에 대해 거부권 시사를 언급한 것이 글로벌 반도체 밸류체인에 어떤 변화를 주는가?",
-            "a": "대중국 규제 강도가 예상보다 완화될 수 있다는 신호를 주어 엔비디아와 SK하이닉스 등 주요 반도체 기업들의 매출 불확실성을 낮춘다. 이는 중국 시장 비중이 높은 장비 및 부품 업체들에게 실적 회복의 기회를 제공하며 공급망 재편 속도를 조절하게 한다."
+            "q": "6개월의 무역 휴전 연장이 글로벌 산업 밸류체인과 환율 시장에 미치는 구체적 영향은 무엇인가?",
+            "a": "기업들이 6개월의 유예 기간을 확보하며 공급망 다변화와 물량 사전 확보 작업에 속도를 낼 수 있게 됐다. 위안화 및 신흥국 통화 가치가 안정세를 찾으며 글로벌 교역 위축 공포가 완화됐다."
           },
           {
-            "q": "이번 휴전 연장이 향후 미중 간의 근본적인 통상 갈등 해결을 위한 협상 테이블에 어떤 변수로 작용하는가?",
-            "a": "6개월의 유예 기간은 양국이 서로의 경제적 타격을 확인하며 협상력을 조율하는 냉각기 역할을 할 것이다. 이 기간 내에 기술 패권과 무역 불균형에 대한 구체적인 합의안이 도출되지 않을 경우 휴전 종료 시점에 더 큰 시장 충격이 발생할 수 있다."
+            "q": "6개월의 무역 휴전이 근본적 협정 타결로 전환될지 다시 충돌할지를 가를 분기점은 무엇인가?",
+            "a": "중국의 미국산 물품 구매 이행 실적과 함께 지식재산권 보호 관련 법제화 성과가 핵심이다. 트럼프 행정부의 반도체 수출통제법 서명 여부도 양국 협상의 판도를 뒤흔들 변수다."
           }
         ]
       },
-      "뉴욕증시 산타랠리 기대": {
-        "headline": "미중 휴전 훈풍에 뉴욕증시 연말 산타랠리 본격 재개",
+      "미 반도체 수출통제": {
+        "headline": "미 반도체 수출통제법 서명 추진에 중국 보복 예고",
         "facts": [
-          "미중 무역 휴전 연장 소식에 힘입어 뉴욕증시 3대 지수가 일제히 상승 출발하며 연말 산타랠리에 대한 투자자들의 기대감이 최고조에 달하고 있다.",
-          "나스닥 지수가 개장 초반 0.53% 상승하는 등 기술주를 중심으로 강력한 매수세가 유입되며 시장 전반의 투자 심리가 뚜렷하게 개선되는 양상을 보였다.",
-          "반면 국내 증시는 외국인 투자자들의 지속적인 매도세에 발목이 잡히며 뉴욕증시의 훈풍을 온전히 이어받지 못하고 보합권에서 등락을 반복했다.",
-          "전문가들은 미중 관계 완화와 기술주 강세가 결합된 이번 랠리가 연말까지 지속될 수 있을지 여부와 외국인 수급의 방향성을 예의주시하고 있다."
+          "미중 무역 휴전 6개월 연장 합의 직후, 트럼프 미국 대통령은 반도체 수출통제법에 곧 서명할 것다.",
+          "미 정부의 반도체 제재 강행 방침에 대해 중국 정부는 즉각 강경한 보복 조치를 취할 것임을 예고하며 맞섰다.",
+          "무역 휴전 호재에도 불구하고 반도체 핀셋 통제가 구체화되자 뉴욕증시 내 주요 반도체 종목들은 상승 폭을 반납했다.",
+          "국내외 반도체 기업들은 대미 투자금 집행과 투자 펀드 조성을 확대하며 강화되는 미 관세 및 수출 통제 리스크 대응에 나섰다."
         ],
         "watch": [
-          "나스닥 기술주 중심의 추가 상승 여력 및 거래량",
-          "코스피 내 외국인 매도세 진정 및 순매수 전환 시점",
-          "연말 쇼핑 시즌 실적 지표와 소비 관련주 동향"
+          "트럼프 대통령의 반도체 수출통제법 최종 서명 시점",
+          "중국 정부의 반도체 원자재 수출 제한 등 보복 수위"
         ],
         "qna": [
           {
-            "q": "뉴욕증시의 산타랠리 재개와 달리 코스피가 외국인 매도세로 부진한 현상은 어떤 수급적 괴리를 나타내는가?",
-            "a": "글로벌 자금이 미중 관계 개선의 직접적 수혜국인 미국 기술주로 쏠리면서 상대적으로 한국 등 신흥국 시장에서의 자금 이탈이 가속화된 결과이다. 이는 국내 증시의 펀더멘털보다는 글로벌 포트폴리오 조정 과정에서 발생하는 수급 불균형의 영향이 크다."
+            "q": "트럼프 대통령이 반도체 수출통제법 서명 입장을 밝히자 반도체주가 상승 폭을 반납한 메커니즘은 무엇인가?",
+            "a": "무역 휴전에 따른 거시적 호재보다 첨단 반도체 장비 및 칩의 대중 수출길이 막히는 직접적 실적 타격 공포가 더 크게 작용했기 때문이다. 정책 불확실성이 커지며 투심이 냉각됐다."
           },
           {
-            "q": "미중 무역 휴전 연장이 산타랠리의 지속성을 담보하는 핵심적인 매커니즘은 무엇인가?",
-            "a": "지정학적 리스크 감소가 기업들의 내년도 투자 계획 수립에 긍정적인 환경을 조성하고 소비 심리를 자극하기 때문이다. 특히 연말 쇼핑 시즌과 맞물려 유통 및 기술주들의 실적 기대감을 높이며 주가를 끌어올리는 동력으로 작용한다."
+            "q": "미국의 반도체 수출통제법 서명과 중국의 보복 예고가 국내 반도체 공급망에 미치는 파급 효과는 무엇인가?",
+            "a": "중국 내 생산 공장을 운영하는 국내 기업들의 장비 업그레이드가 제한될 위험이 커진다. 중국의 희토류 및 핵심 원자재 수출 제한 보복이 가시화될 경우 제조 단가 상승이 불가피하다."
           },
           {
-            "q": "향후 산타랠리가 1월 효과로 이어지기 위해 충족되어야 할 거시경제적 조건이나 지표는 무엇인가?",
-            "a": "연준의 금리 경로에 대한 시장의 확신과 함께 기업들의 4분기 실적 가이던스가 긍정적으로 제시되어야 한다. 특히 인플레이션 지표가 안정세를 유지하며 금리 인하 기대감을 뒷받침할 때 연말의 상승세가 연초까지 지속될 수 있다."
-          }
-        ]
-      },
-      "트럼프 연준 비판": {
-        "headline": "트럼프의 연준 압박과 금리 인하 요구로 시장 변동성 확대",
-        "facts": [
-          "트럼프 당선인이 미국의 최대 문제는 중국이 아닌 연준이라고 비판하며 금리를 세계 최저 수준으로 낮춰야 한다고 주장해 통화 정책 독립성 논란을 재점화했다.",
-          "연준이 AI 투자 붐에 따른 경기 상황을 과열로 오판하여 금리를 인상하는 것은 경제에 치명적인 이중 긴축이 될 것이라는 월가 전문가들의 경고가 잇따랐다.",
-          "트럼프는 반도체 수출통제법에 대한 거부권 시사와 함께 규제 완화 행보를 보이며 정치적 변수가 시장의 랠리를 이끄는 독특한 국면을 조성하고 있다.",
-          "스페이스X 주식 증정 이벤트 등 트럼프 관련 금융 상품에 가입 열풍이 부는 등 차기 행정부의 정책 방향에 따라 시장 자금이 민감하게 반응하고 있다."
-        ],
-        "watch": [
-          "트럼프의 차기 연준 의장 지명 관련 발언 및 후보군",
-          "연준의 차기 금리 결정 회의 내 AI 투자 평가 반영",
-          "규제 완화 정책 발표에 따른 기술주 및 우주항공주 반응"
-        ],
-        "qna": [
-          {
-            "q": "트럼프가 중국보다 연준을 더 큰 문제로 지목하며 금리 인하를 압박하는 정치적 의도는 무엇인가?",
-            "a": "고금리가 가계 부채 부담을 늘리고 기업 투자를 위축시켜 자신의 경제 성과를 저해한다고 판단하기 때문이다. 연준의 독립성을 흔들어서라도 저금리 기조를 강요해 단기적인 경기 부양 효과를 극대화하려는 포석으로 해석된다."
-          },
-          {
-            "q": "연준이 AI 투자 붐을 경기 과열로 판단할 경우 발생할 수 있는 정책적 오류와 시장의 피해는 무엇인가?",
-            "a": "기술 혁신에 따른 생산성 향상을 무시하고 수요 측면의 과열만 억제하려다 실물 경제를 냉각시키는 실수를 범할 수 있다. 이는 자본 조달 비용을 높여 미래 성장 동력인 AI 산업의 발전을 저해하고 증시의 밸류에이션 하락을 초래한다."
-          },
-          {
-            "q": "트럼프의 규제 완화 행보와 연준의 긴축 기조가 충돌할 때 시장의 변동성이 확대되는 분기점은 어디인가?",
-            "a": "행정부의 재정 확장 정책과 중앙은행의 통화 긴축이 엇박자를 내며 물가 상승 압력이 다시 커지는 시점이다. 정책 혼선으로 인해 국채 금리가 급등하거나 달러화 가치가 널뛰기 시작하면 금융 시장의 불확실성은 걷잡을 수 없이 커질 것이다."
+            "q": "반도체 수출통제를 둘러싼 갈등 속에서 시장의 향방을 결정짓는 핵심 분기점은 무엇인가?",
+            "a": "미국 법안의 세부 예외 규정 범위와 동맹국 기업에 대한 유예 조치 포함 여부다. 중국의 자체 반도체 자립 속도와 대체 공급망 구축 성공 여부가 글로벌 반도체 지형을 가를 기준이 된다."
           }
         ]
       }
     },
     "news": {
-      "국민연금 기금운용 개편": [
+      "연말 소비심리 위축": [
         {
-          "title": "국민연금기금위, 전략적자산배분 확대 조치 종료...허용범위도 조정 - YTN",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wcldnYUtyYmRMaGZhaXI2N0NFSzVSRzJhTHl4MzBUQ3IxTld3WDN5ZE84YUMydENiRVNwaUh0VWhJa29hYXZhZVVRNXRnZEJDRmxkaVhxQ0k2Skg2T3MwUGtlY3R1Q29EQTNvVEgxSjVYTTh0dGc?oc=5",
+          "title": "국민소득 4만불 눈앞인데 소비심리는 8개월來 최저 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12eGoyRjI2a1NMZUk5ZjhJb3lodElwYU9VcVRoblF5UGFlWW5YWldJQkF3UWo4LVpRWmt5TVdrNzlPNl9VeDFwVGRuWG8tbnYzQVQ1Wg?oc=5",
+          "source": "매일경제",
+          "published": "12-24 17:49",
+          "snippet": "국민소득 4만불 눈앞인데 소비심리는 8개월來 최저 매일경제 연말인데 ‘식당-주점’ 카드결제 감소…‘주식 쪽박’에 지갑 닫아 동아일보 인천지역 ‘취업기대 심리’ 20개월 만에 최저...집값 전망도 내리막 중부일보 소비심리 석 달째 ↓…“주가 하락 등 영향” KBS 뉴스 소비심리 석 달째 후퇴…집값 상승 기대 9개월 만에 최대폭 하락 SBS 뉴스"
+        },
+        {
+          "title": "올 연말은 \"집에서\"…식당·주점 결제 ‘뚝’ 배달은 ‘쑥’ - JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iUGNaM3Y5WDlsRWNIa1c3QzdKVGp1WXdtcXVJdnp5S1BvcjNOR3o5Qy1FcmJ6UDA2UUJGOUlxaHN2cC1lSFV5Ym50NVpoMldzVnd2aA?oc=5",
+          "source": "JTBC",
+          "published": "12-24 20:40",
+          "snippet": "올 연말은 \"집에서\"…식당·주점 결제 ‘뚝’ 배달은 ‘쑥’ JTBC 식당·주점 카드액 줄고 배달은 증가…데이터로 본 송년회 변화 연합뉴스 나가서 먹으면 우습게 10만원…그래서 뜬 연말 새 풍경 미주중앙일보 “연말에 술 한잔해야지”…2030에겐 달갑지 않은 말? [이코노픽] KBS 뉴스 외식 대신 배달음식·홈파티로… 달라진 송년회 세계일보"
+        },
+        {
+          "title": "[기업] SK그룹, 연말 성금 400억 원 기부...지난해 2배 - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tNW5QWVFPeUFQVzJXWHZfZXdoQmFHTV94aGhqWjJVY1hMZEdFOFk3V0ZKcmpsX1NMejUxUkRmWlIzdlB3Zkswdi1JQUxnQS1rZ3RNT2ZMMDdoZzNwSFE?oc=5",
           "source": "YTN",
-          "published": "12-24 20:28",
-          "snippet": "국민연금기금위, 전략적자산배분 확대 조치 종료...허용범위도 조정 YTN '피같은 내 노후자금'…108조 날아간 국민연금 결단 내렸다 한국경제 국민연금 기금운용위원회에서 발언하는 정은경 장관 연합뉴스 국민연금, 주식·채권 투자 허용범위 조정‥환헤지 1년 연장 MBC 뉴스 국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은 매일경제 마켓"
+          "published": "12-24 18:21",
+          "snippet": "[기업] SK그룹, 연말 성금 400억 원 기부...지난해 2배 YTN SK, 희망2027나눔캠페인 성금 400억 원 기부 연합뉴스 현대자동차그룹, 연말 이웃사랑 성금 250억 원 전달 - 취약계층 지원 및 인재 육성 위한 다양한 사회공헌 사업 함께 전개 블로그 현대차 노사, 지역 아동 초청 ‘파란산타 페스티벌’ 개최 헤럴드경제 SK, 연말 이웃사랑 성금 400억 기탁…삼성·현대차·LG 이어 나눔 동참 메트로신문"
         },
         {
-          "title": "노연홍 제약바이오협회장 \"약가제도 개편 우려에도 R&D 투자 매진해야\" - KB Think",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QWXp0eXpQY0ZiRXlyQ2R4NWtXSlV4RGJjeW1UMXFGTTlLNW10ci1rT2tEUDNmd0QtdFYzYjdmNU02M1drRDNjMXBHS0VxQWZaQ3E1TFFkZFVYbjhzRE40aEJ2dC04eEJBWmZ2cWVJTzlLQQ?oc=5",
-          "source": "KB Think",
-          "published": "12-24 12:02",
-          "snippet": "노연홍 제약바이오협회장 \"약가제도 개편 우려에도 R&D 투자 매진해야\" KB Think Google 뉴스에서 헤드라인 및 의견 더보기"
+          "title": "맥도날드, 연말연시 한정 메뉴 '행운버거' 출시…모델 카리나 발탁 - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hWjh3ZFFaTUdFRmJIREQ0bE8zYXlKQl9HUEhKWHhNZl9BVk9oeXcxYlhnaGEzazQ5c3NDcjk5RjE5d2c5Z1N4dEVlUmdpcVZSTVpveEQySEJTZ1Z1bUJv?oc=5",
+          "source": "뉴스1",
+          "published": "12-24 08:54",
+          "snippet": "맥도날드, 연말연시 한정 메뉴 '행운버거' 출시…모델 카리나 발탁 뉴스1 맥도날드, '행운버거' 출시…캠페인 모델에 카리나 연합뉴스 맥도날드, 연말 한정 '행운버거' 출시…판매액 100원씩 기부 전자신문 맥도날드, 연말 한정 메뉴 ‘행운버거’ 2종 출시 Chosunbiz 맥도날드, 연말 한정 ‘행운버거’ 2종 출시…판매액 일부 기부 로이슈"
         },
         {
-          "title": "국민연금 국내주식 거래증권사 판도 '흔들'…키움·메리츠 최고등급 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FdlNGbHFkVTFDTXRDNUFTbDJqdFU2NXYxb05SVkNEMkdkVE8xMFZ1R3BQR1p3Und5ZHVrd1NPUnd6bjRjNG9uQjJkT2VObXpTenZMSjA5WTdHd0xqVEk4TGlJQWZsQ1RvVUhCN0h6V1E?oc=5",
-          "source": "연합인포맥스",
-          "published": "12-24 11:04",
-          "snippet": "국민연금 국내주식 거래증권사 판도 '흔들'…키움·메리츠 최고등급 연합인포맥스 전주에 사무소 내면 국민연금 거래證 유리할까…성적표 뜯어보니 [fn마켓워치] 파이낸셜뉴스 국민연금, 내년 상반기 거래증권사 선정…메리츠·미래에셋·키움·한투 1등급 뉴스핌 기업 분석 배점 깎고 전문가 세미나 신설…국민연금이 원하는 리서치는 인베스트조선 국민연금, 거래증권사 1등급 5곳 교체…메리츠·미래에셋·키움 약진 헬스케어N"
+          "title": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSll1WVBMeTRUUWFmVnZJNUpHclhTY1pJUUNNNUk4RzVaSjUtX2Q5TnVQMHp3VDN2YmNkVjhRTVZOMzZ1cXdWSURCRzdaLVlGaGwyakpISU5ubmtHdTN5ZllpX052NGM?oc=5",
+          "source": "연합뉴스TV",
+          "published": "12-24 13:07",
+          "snippet": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 연합뉴스TV"
         },
         {
-          "title": "국민연금, 내년 국내주식 비중 상한 24.8%…환헤지 1년 연장(종합) - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90NFM0OHhlUW9pcU9QamNFQm54YWplcmMzX2xBT3ZRSXdsci0wNXpHYWFrSmpUa3BxdGFva0hZaDJDTDFBS0xzSXlvcm42Z3JRTEd3dlpFRFFXZDjSAWBBVV95cUxPUEdpVE9EeWNPaUNYRnh2QUxHWDV5QjF3dTBYdG5Sejl3LXNELUhEeFJCUU5kYnpLM0F0MXZjMzF3bjM5VjlPZUF4bHk3dEctd3YyaHFidFpoZ1B6bUZ4dEw?oc=5",
-          "source": "연합뉴스",
-          "published": "12-24 21:10",
-          "snippet": "국민연금, 내년 국내주식 비중 상한 24.8%…환헤지 1년 연장(종합) 연합뉴스"
-        },
-        {
-          "title": "국민연금, 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장 - Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSF9fSTRJbXRPelJFbC14ZHd0ODY4el9kcTJRbGRVb21ScTZLTDVKbFVWNlpnR3VCdmFmZ3A3czJRbWNWNXF2SzQtdGRQR2VEQ0hYMUthcWsteWM3U1prQnJnc0xoRUFSbzIteU9sX29pZThVc0tUTGtrekxIMnFZQmpLNUFINDA1?oc=5",
-          "source": "Chosunbiz",
-          "published": "12-24 21:08",
-          "snippet": "국민연금, 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장 Chosunbiz"
-        },
-        {
-          "title": "국민연금, 내년 1월부터 국내 주식 보유 한도 조정 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40RVYyTDRnUWJEYjU4Y1pDdW5DNmI5cWJZNUgzdVR3UTJfbkdBdGxIV1drYVFJRF9IanRDSzZWcl90OTFReUhWMGtsWV9hYU1LZVJOMTBZWXZqcURiQk1vcFdvWjJrUXppTXdCd3dzeXQxYktWV1HSAWZBVV95cUxOeHU3WmxZTXRPVkVkOTBxV3J0RldlQTU0UzRCN25FZlVZUGJoWHNza1NBVG51V2hPQ2UwclNibTJST2J2OWlnMVFJZmsxNUpvdGFtTnZsZERlV2IyMEoxT2pBbDlhc0E?oc=5",
-          "source": "동아일보",
-          "published": "12-24 21:34",
-          "snippet": "국민연금, 내년 1월부터 국내 주식 보유 한도 조정 동아일보"
+          "title": "[뉴욕증시] 미·중 무역휴전 호재에 ‘연말 훈풍’… 3대 지수 동반 상승 - 데일리톱텐",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XRDRrbVVzSGlCNmxTbXRVejBrUW1OWThKX2s1Q0MyeDJrQlRvc0JuMTRMVGJLSWE3bHV4YXJual9hQTdKeUp5VVdvQkRVbFJYY255bUNlODl2NWhISHRUNlBFODhpdFE?oc=5",
+          "source": "데일리톱텐",
+          "published": "12-25 07:23",
+          "snippet": "[뉴욕증시] 미·중 무역휴전 호재에 ‘연말 훈풍’… 3대 지수 동반 상승 데일리톱텐"
         }
       ],
-      "SK하이닉스 AI 투자": [
+      "SK하이닉스 투자 확대": [
         {
-          "title": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzRWVnNG9wUzFNUjR6aW5fbG5TbFBnc3RlOHVJMTRrWUxHekF6dGl3clRDd0NVYkYzektzSW1LMVF5STFQMVdVQUZNT2UwaUxqR1B6aWM0OHpmM0E?oc=5",
-          "source": "KBS 뉴스",
-          "published": "12-24 21:25",
-          "snippet": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 KBS 뉴스 SK하이닉스 ”AI 생태계 키운다“…13.4조원 AI·반도체 펀드에 출자 JTBC 하이닉스 “AI-반도체 펀드 100억달러 출자”… 분산투자 목적 펀드 조성 자금운용은 처음 동아일보 메모리 팔아 번 돈, AI에 다시 건다…AI 칩 제조업체들의 분산투자 한국일보 SK하이닉스, 실리콘밸리에 ‘AI 테스트베드’ 짓는다 에너지경제신문"
-        },
-        {
-          "title": "월가 전문가 \"연준, AI 투자 붐을 경기 과열로 오판…금리 인상은 이중 긴축\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iQndBZ1Vra3NvVzZoSUk0VFB4dHlMUW91cUVDYkFHMzFqVGhWakJfd3g5SE0wNC1pNnlVaXYxa285cmZpck5OVmdnUC15ZkN3X3RLbUh4YTNRbWtFMTlCekpmTDFIcWxKYWpvc2RGNVnSAXRBVV95cUxOaVF1SkIxZTM3RXVYZFZZNmE4YlBCckxoSjR2UFVLSGJjUGE5djZHLXBveHNwNEhwMmdrQm1CZ2VSRS1EalpxY29TM3E2aS1IeXQzUkRqeDFiLUphN1lMNldZVVdncVV4RGt2WDZDeEtVYXdkbw?oc=5",
-          "source": "연합인포맥스",
-          "published": "12-24 17:00",
-          "snippet": "월가 전문가 \"연준, AI 투자 붐을 경기 과열로 오판…금리 인상은 이중 긴축\" 연합인포맥스"
-        },
-        {
-          "title": "AI 시대에 웬 원숭이?…마리당 3800만원, 월가가 눈독 들인 투자처 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGE0bzJTZHBBc2lFZDl2R1JOMEpYTUhRX1c1dXpiYjlMWFZTa1pSTkJENjhXVWlMdXc4STlwZnJWSnNMV2swbHFIbFRqRkxxY1dWcUhoNDduUQ?oc=5",
-          "source": "한국경제",
-          "published": "12-24 14:25",
-          "snippet": "AI 시대에 웬 원숭이?…마리당 3800만원, 월가가 눈독 들인 투자처 한국경제"
-        },
-        {
-          "title": "[2026 투자 결산] 미국주식·AI 반도체·금리·주가, 투자자가 반드시 알아야 할 12가지 Q&A - 네이버 프리미엄콘텐츠",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNGw3Ujg4Sl9pY1VoSTRSNDZ5dzdsdWVnRGRHdks4Z3BrLUZsekRtZU9SemNlOGlKcXUyaUp2Ml9EY0swNXlRd1pVaWRwQ2tpUzZTQXdaVXozcHFtWDdPM2xoX0x0NC1hNnJnTC11UW1lQUxMeDVvNFM3eGQ0c0l1Z0NCa0dTSXhDZFUydE93Y1U5QQ?oc=5",
-          "source": "네이버 프리미엄콘텐츠",
-          "published": "12-24 17:46",
-          "snippet": "[2026 투자 결산] 미국주식·AI 반도체·금리·주가, 투자자가 반드시 알아야 할 12가지 Q&A 네이버 프리미엄콘텐츠"
+          "title": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VTEw0ZHBmZlpIbk5vQVMwSEs2MW1ROWQ2OFA3RFVyWm1lYWNsaEdFV3JvWkxWWkZkOVk0UnB2ODhHQ0xtMkZUTWdlU0lHWm5CUHdjUFJEd0pmeTN0ZEdoR3pwU01UYmptUEpkatIBckFVX3lxTE91cFNJSW9QV05Xc1JReU9GcjMyNG5BUl9UVmhtUkdrV3J0a0NVUHI2TDhodzF2R0piVmdBTTh1RTZXTjltVU5fV1pINVFyR1hrRlUtZlpXZXhkcDR1YUE2aXJZYmR1N0xNTGZCUzFqRUtfQQ?oc=5",
+          "source": "머니투데이",
+          "published": "12-24 14:06",
+          "snippet": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 머니투데이 SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 KBS 뉴스 SK하이닉스, AI·반도체 펀드에 내년 100억 달러 출자 동아일보 메모리 팔아 번 돈, AI에 다시 건다…AI 칩 제조업체들의 분산투자 한국일보 SK하닉, AI펀드에 13조 … 강남에 신사옥도 짓는다 매일경제"
         },
         {
           "title": "골드만삭스 ‘티맵’ 경영권 인수 계약 체결...6000억원 투자 - 조선일보",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZDhmRVdjbmx2akpXZ00yZWFRUDR6bnI0MnVzRVd1cXNQczlja3pjd0dWYnBKeC05NlVpeGZ5S3JQRUVkVThfaHlGc0I0TXVHNUNUdnBwZFpmaHp4Q2t2SWowb1ppT3pEZ3RvcVVMdlR6NU0yRkZvellQaFJpZFhLVDZ0UQ?oc=5",
           "source": "조선일보",
           "published": "12-24 19:09",
-          "snippet": "골드만삭스 ‘티맵’ 경영권 인수 계약 체결...6000억원 투자 조선일보 골드만삭스, 티맵모빌리티 경영권 인수…10년 만에 韓 바이아웃 성사 인베스트조선 ‘국내 1위 내비’ 티맵, 美골드만삭스 품으로 동아일보 [유미의 시선] 6000억 확보한 SK스퀘어, AI 반도체 소부장 사냥 본격화 블로터 韓 내비 1위 티맵…6000억에 글로벌 IB 골드만삭스 품으로 [시그널] 서울경제"
+          "snippet": "골드만삭스 ‘티맵’ 경영권 인수 계약 체결...6000억원 투자 조선일보 골드만삭스, 티맵모빌리티 경영권 인수…10년 만에 韓 바이아웃 성사 인베스트조선 [유미의 시선] 6000억 확보한 SK스퀘어, AI 반도체 소부장 사냥 본격화 Daum 韓 내비 1위 티맵…6000억에 글로벌 IB 골드만삭스 품으로 [시그널] 서울경제 [티맵 M&A] 어펄마·이스트브릿지, 5년 만에 엑시트 블로터"
         },
         {
-          "title": "AI 서버 성장률 '뚝'→삼전닉스도 흔들?…변수는 2028년, 왜? - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zQjJBajQtMEw1aVdTSUVWZDZNYThxQk1zeXN1UXI0YlFEX2J1eFZjdTlRZVNLMmd2YzdpTDJqQ1FlZFpvNC04aDlKVmxtQTZ3N3hqSDVyVHJ2U2R2WEpoeldtcXFmWEnSAWxBVV95cUxOLW9YV2FyMjB0UXpuVkNRY2hMWE14dktHTHpGQW9lNjNhMDJ0RU1zV2JlVVE0azBpaFlLeTNzY2JfdW9rMzNtUzNzQTJhdUpBUlBrbmFlcjBPUWI4Zko0eW4zdnVCM2dGWW10OW4?oc=5",
-          "source": "머니투데이",
-          "published": "12-24 08:48",
-          "snippet": "AI 서버 성장률 '뚝'→삼전닉스도 흔들?…변수는 2028년, 왜? 머니투데이 \"내년 AI 서버 출하량 증가율 전망치 28∼29%로 하향 조정\" 연합뉴스 “AI서버 투자했는데 불안합니다”…이달에만 두 차례 전망치 하향 매일경제 맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박 AI타임스 급성장 ‘제동’ 걸린 AI 서버 시장… 규제·공급망·정책 불확실성 겹쳤다 조선일보"
+          "title": "배용준 투자 내세워 300억대 사기‥퀸비코인 실운영자 징역 6년 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82dW1NVl9oN2phSDVlYjlnSkQ2OGVKR0hSVzU3VjlmeGVOWUFCVmdNM0JkU1RaT21YWUlKZS1rN2lhVUlHTTJfcEg2bTJXUncyNzhwcUh2U0w3anBLYXlmaFpWUGs4cG9FSGk5TGtiV01NZ2hUdmlyRNIBeEFVX3lxTE4wcmhvVUVscUNHNFRVcFVqRWg2S1lFVzh0a19mTmlTVDNTOTBaWHduXzZwdzVZbXZlMEZ3bWQ1TFVaV25YMmNma3BSNVN3RF84T1o1NVNGUTlqSEs0dDJUSmMyTjFLMzBabVdLMTAwaDFtcTdNRFVoNg?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-24 16:06",
+          "snippet": "배용준 투자 내세워 300억대 사기‥퀸비코인 실운영자 징역 6년 MBC 뉴스 “배용준이 나한테 투자했거든”…300억원 코인 사기범 징역 6년 동아일보 '욘사마 코인' 내세워 300억원대 사기… '퀸비 코인' 실운영자 징역 6년 뉴스핌 ‘배용준 코인’ 300억 사기극… 스캠의 결말은 징역 6년 조선일보 배용준 투자 내세워 300억대 사기…퀸비코인 실운영자 징역 6년 연합뉴스"
+        },
+        {
+          "title": "[단독] 정부, 22일 대미투자금 또 10조 보냈다…15% 관세 사수 최대변수는 쿠팡? - 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaek90bFhXZ1o3ak1YdVhYdEc0aWVZdWdLTTJJSVkySjBoWXZzZ3RLU0QydXU3cmx3bl9BVkZYbnVHYThRRTNtRjlXMVhDbEtpUkg5WGNB?oc=5",
+          "source": "헤럴드경제",
+          "published": "12-24 10:54",
+          "snippet": "[단독] 정부, 22일 대미투자금 또 10조 보냈다…15% 관세 사수 최대변수는 쿠팡? 헤럴드경제 100억弗 대미투자에도 핵잠 논의는 제자리..韓 협상력은 어디에 파이낸셜뉴스 “미국의 알래스카 투자 압박…상업적 합리성 여부 따질 것” 경향신문 김정관 “15% 관세 약속 지켜질 것으로 생각” 세계일보 한미 정상회담 30분 전 뿌린 자료... 트럼프의 진짜 노림수 OhmyNews"
+        },
+        {
+          "title": "SK하이닉스, 강남에 신사옥 짓는다…옛 르메르디앙호텔 부지 매입 - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53bUY2WThRWEZtZEhVRFZhSEpVVUpDaVpFZEV1cXBQTldneTZORGhqb2R5ZUl0RFZsQnc2dXg0NW5DeGZobXJHU1FFbmtOQ2M5TFU5Wm12ZVBUODJST2w2T29TSEU?oc=5",
+          "source": "뉴스1",
+          "published": "12-24 11:24",
+          "snippet": "SK하이닉스, 강남에 신사옥 짓는다…옛 르메르디앙호텔 부지 매입 뉴스1 SK하이닉스, 옛 르메르디앙호텔 부지 매입…강남 신사옥 추진 연합뉴스 서울 오피스 시장의 큰손으로 등극한 곳간 풍부한 대기업들, 다음은 ‘HD현대’ SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스 SK하이닉스, 강남 르메르디앙 부지 샀다… 1.3조 신용공여 현대건설 숨통 Chosunbiz SK하이닉스, 강남에 신사옥 짓는다…11년 만 복귀 추진 서울경제"
+        },
+        {
+          "title": "국민연금, 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장 - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSF9fSTRJbXRPelJFbC14ZHd0ODY4el9kcTJRbGRVb21ScTZLTDVKbFVWNlpnR3VCdmFmZ3A3czJRbWNWNXF2SzQtdGRQR2VEQ0hYMUthcWsteWM3U1prQnJnc0xoRUFSbzIteU9sX29pZThVc0tUTGtrekxIMnFZQmpLNUFINDA10gGcAUFVX3lxTE1PMWU1RGxPekFDQTktckt3S2V5OFUxWlNFa3R0TVl5MUwtaXB5azlHQzJ6UG5YU1VIUXJoU2xHaVpQXzA5Sm5XbXVIdkVkMkY3dkt0N0dKVEJSZk9FR0NzWGpaZGU2QmxiZTRId1dRZ1puZmZQNmpRVU5qRGxMWm9ad05ERmI3aDhKWlVZYU95QU1RbGFqZlU1Xy1FNQ?oc=5",
+          "source": "Chosunbiz",
+          "published": "12-24 21:08",
+          "snippet": "국민연금, 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장 Chosunbiz"
         }
       ],
-      "생성형 AI 서비스 확산": [
+      "생성형 AI 기술 확산": [
+        {
+          "title": "앤트로픽 신형 AI 모델에 월가 환호…\"10년래 최대 기술 변곡점\" - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1N1E1WU5ud0pOS3JhX1NYVnNGNWl6ZmY1dmZfS0VjajVMb0dxSnVyMGJBNnFBWnY4bmQ1U0daaEJpNDRlMWhnWGhqSjJVQXRtekpqdXFXeDR2X2k1N2lqcVdaaWtVVTVIbWRlNl9rZEXSAXRBVV95cUxNOW5HanctOHI5MV94M0ZWblBzRjB1M29aVS1XbW4tSjNqa1RTN2RFMVVCNHplNW9abUt2c1NSdmFFdmJMNEdxVTNWNzJFaEVRM28yWFA0c0hral9OcTlJSlJfWEdBbmpRbi1ySFYwV2taWGRMNg?oc=5",
+          "source": "연합인포맥스",
+          "published": "12-24 09:25",
+          "snippet": "앤트로픽 신형 AI 모델에 월가 환호…\"10년래 최대 기술 변곡점\" 연합인포맥스 ‘앤트로픽 통제 못 참겠다’···부글부글 끓는 개발자들, 오픈소스 진영 뭉친다 경향신문 '안전장치' 클로드 수학풀이 거부에 \"연구 검열\" 지적 YTN 사이언스 잘못 저지르고 \"안 했다\" 거짓말… 가동 멈추려하자 \"당신 불륜 폭로\" 조선일보 앤트로픽 \"클로드 오퍼스 5.6에는 작업 방법 대신 목표를 제시하라\" AI타임스"
+        },
         {
           "title": "생성형 AI 솔루션 기업 제논, 코스닥 상장 첫날 180% 급등 - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QMTlmeDIzLXFiTDZycmRzamxHbzE4VXpBalVpZGliOUR1dXZhWnVhN3NtRkJHSUFmRXRnU3lmVWVZR3JzVDBIRWJrTVhxZi04Yk0yOTNWZzhkbm5jOURRNE9YNDFJWVNm0gFuQVVfeXFMT2U2NnNkckhRLXM0eFZDdkkzSWdLZUVGVUNFTHdyUlBXWnMyVXpnR3Fvb2c2SEItV1Q1UXl3SmNuU1JVaUdkaHVkQnFjZG1uNjVBbzduZUlwS2s5WjE0QW1hYXRUb3BqdmlxZWdCVHc?oc=5",
           "source": "머니투데이",
           "published": "12-24 09:08",
-          "snippet": "생성형 AI 솔루션 기업 제논, 코스닥 상장 첫날 180% 급등 머니투데이 [특징주] AI솔루션 기업 제논, 코스닥 입성 첫날 185% 상승(종합) 연합뉴스 제논, 24일 코스닥 상장...\"실적과 수익으로 AI 경쟁력 입증할 것\" AI타임스 제논 “멀티·퍼스널 에이전트, 기업 AI 시장 주도할 것” 전자신문 제논, 증시 입성에 매수세 집중…AI 플랫폼 성장 기대 속 150%대 상승 제민일보"
+          "snippet": "생성형 AI 솔루션 기업 제논, 코스닥 상장 첫날 180% 급등 머니투데이 [특징주] AI솔루션 기업 제논, 코스닥 입성 첫날 185% 상승(종합) 연합뉴스 제논, 코스닥 상장…피지컬 AI·AX 플랫폼·에이전트 사업 확대 전자신문 제논, 증시 입성에 매수세 집중…AI 플랫폼 성장 기대 속 150%대 상승 제민일보 올해 마지막 IPO 제논, 상장 첫날 공모가 132% 웃돌아 [이런국장 저런주식] 서울경제"
         },
         {
-          "title": "AI가 신입 일 대신하는 기업들…경력 쌓을 ‘첫 일자리’ 줄어든다 [이귀전의 왜-AI의 역설 ⑦] - 세계일보",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVTlNOLTB6d0xfOF9BeFBMT1F5TXdQRzBtbDVrMmRqelpYWVRMVEM3cUJJdjdnVDZNaDBJUmdpeFZEd0tCdGRGa2d2TUlkS3V4WU1BWERhaEU?oc=5",
-          "source": "세계일보",
-          "published": "12-24 08:00",
-          "snippet": "AI가 신입 일 대신하는 기업들…경력 쌓을 ‘첫 일자리’ 줄어든다 [이귀전의 왜-AI의 역설 ⑦] 세계일보 \"AI로 일자리 사라지면 직무전환 교육은\"…녹서 국민 질문 1위 연합뉴스 “AI 확산으로 2035년 총고용은 AI 미도입 대비 0.04% 감소 전망” 부산일보 청년 ‘첫 일자리’·중장년 ‘고용안정’…AI 시대 앞두고도 갈라진 세대 서울경제 자르기보다 덜 뽑았다…AI가 대체하기 쉬운 美 일자리 2% 줄어 동아일보"
+          "title": "세계 로봇 97% 장악한 中, 핵심기술 수출 막았다 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzZoZkkwRnJWVXp5Xy1HbHhrVzEyREVfbV8tQjN0S2w2VGh2Q0VMTmFwWDJHb2hFRG1KYVF6MGJ6ZEliaWd4Z3NSU0g4bEczaFlfQnh4bEs0Q1FWMnk5Z0F4RDBsMGtxNHY5bUt0TloyeFJ5THB4RnRTWUVwM2RQZkVJdw?oc=5",
+          "source": "조선일보",
+          "published": "12-25 00:39",
+          "snippet": "세계 로봇 97% 장악한 中, 핵심기술 수출 막았다 조선일보 中 휴머노이드 절반 내년 망한다?…로봇기업 CEO의 경고 마켓인 [ETF 시황] 中 휴머노이드 ETF 7%대 '급등'…AI·팔라듐도 강세 뉴스핌 [테크] 로봇이 로봇을 만든다...中, 휴머노이드 로봇 양산 기술 구현 내외뉴스통신 中, 휴머노이드 로봇 개발 박차…'표준화' 조직 신설 연합뉴스"
         },
         {
           "title": "'모두의 AI' 성적표, 방문자 수치보다 해결한 일로 따져야 - 지디넷코리아",
@@ -795,34 +783,85 @@
           "snippet": "'모두의 AI' 성적표, 방문자 수치보다 해결한 일로 따져야 지디넷코리아 [단독] '모두의 AI' 3사 LLM 구성 확인해보니…국산 모델 100% 적용 아이뉴스24 [기고] 세 개의 무대, 객석은 우리가 채운다 제주의소리 KTX 예매부터 증명서 발급까지··· '모두의 AI' 주요 기능 및 이용 방법 블로그 SKT ‘에이닷’ AI 통화앱 ‘모두의 AI’로 전환…이용자 불만·비판 확산 조선일보"
         },
         {
-          "title": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzRWVnNG9wUzFNUjR6aW5fbG5TbFBnc3RlOHVJMTRrWUxHekF6dGl3clRDd0NVYkYzektzSW1LMVF5STFQMVdVQUZNT2UwaUxqR1B6aWM0OHpmM0E?oc=5",
+          "title": "네덜란드, 메타 AI안경 판매 중단 명령…“사생활 침해”vs“잘못된 평가” - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nN1V6ZUg1ZWU5Z3ZhUE1obGo2NlJBRTN1MG9PYWJkZFo3QXJ6emUyVVNLOTc4TmRUbnZOMzkydjM4RFJIOTdWYnZUejRpZ3FySDJmTy1uaHJYNjA?oc=5",
           "source": "KBS 뉴스",
-          "published": "12-24 21:25",
-          "snippet": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 KBS 뉴스 SK하이닉스 ”AI 생태계 키운다“…13.4조원 AI·반도체 펀드에 출자 JTBC 하이닉스 “AI-반도체 펀드 100억달러 출자”… 분산투자 목적 펀드 조성 자금운용은 처음 동아일보 메모리 팔아 번 돈, AI에 다시 건다…AI 칩 제조업체들의 분산투자 한국일보 SK하이닉스, 실리콘밸리에 ‘AI 테스트베드’ 짓는다 에너지경제신문"
+          "published": "12-25 07:12",
+          "snippet": "네덜란드, 메타 AI안경 판매 중단 명령…“사생활 침해”vs“잘못된 평가” KBS 뉴스 메타 AI안경 네덜란드서 판매 중단 명령‥\"사생활 침해 우려\" MBC 뉴스 메타, 네덜란드서 스마트 글래스 판매 즉각 중단…개장전 '약보합' 마켓인 '나도 몰래 찍힐라'…스마트안경에 세계 각국 규제 칼날 한국경제 \"몰카 촬영 너무 쉽다”…네덜란드, 메타 AI글래스 판매금지 지디넷코리아"
         },
         {
-          "title": "앤트로픽 신형 AI 모델에 월가 환호…\"10년래 최대 기술 변곡점\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1N1E1WU5ud0pOS3JhX1NYVnNGNWl6ZmY1dmZfS0VjajVMb0dxSnVyMGJBNnFBWnY4bmQ1U0daaEJpNDRlMWhnWGhqSjJVQXRtekpqdXFXeDR2X2k1N2lqcVdaaWtVVTVIbWRlNl9rZEXSAXRBVV95cUxNOW5HanctOHI5MV94M0ZWblBzRjB1M29aVS1XbW4tSjNqa1RTN2RFMVVCNHplNW9abUt2c1NSdmFFdmJMNEdxVTNWNzJFaEVRM28yWFA0c0hral9OcTlJSlJfWEdBbmpRbi1ySFYwV2taWGRMNg?oc=5",
-          "source": "연합인포맥스",
-          "published": "12-24 09:25",
-          "snippet": "앤트로픽 신형 AI 모델에 월가 환호…\"10년래 최대 기술 변곡점\" 연합인포맥스 ‘앤트로픽 통제 못 참겠다’···부글부글 끓는 개발자들, 오픈소스 진영 뭉친다 경향신문 잘못 저지르고 \"안 했다\" 거짓말… 가동 멈추려하자 \"당신 불륜 폭로\" 조선일보 앤트로픽 \"클로드 오퍼스 5.6에는 작업 방법 대신 목표를 제시하라\" AI타임스 모의 공격 85%가 차단망 통과... METR “앤트로픽 AI 에이전트, 감시 무력화할 수도” 보안뉴스"
+          "title": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VTEw0ZHBmZlpIbk5vQVMwSEs2MW1ROWQ2OFA3RFVyWm1lYWNsaEdFV3JvWkxWWkZkOVk0UnB2ODhHQ0xtMkZUTWdlU0lHWm5CUHdjUFJEd0pmeTN0ZEdoR3pwU01UYmptUEpkatIBckFVX3lxTE91cFNJSW9QV05Xc1JReU9GcjMyNG5BUl9UVmhtUkdrV3J0a0NVUHI2TDhodzF2R0piVmdBTTh1RTZXTjltVU5fV1pINVFyR1hrRlUtZlpXZXhkcDR1YUE2aXJZYmR1N0xNTGZCUzFqRUtfQQ?oc=5",
+          "source": "머니투데이",
+          "published": "12-24 14:06",
+          "snippet": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 머니투데이 SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 KBS 뉴스 SK하이닉스, AI·반도체 펀드에 내년 100억 달러 출자 동아일보 메모리 팔아 번 돈, AI에 다시 건다…AI 칩 제조업체들의 분산투자 한국일보 SK하닉, AI펀드에 13조 … 강남에 신사옥도 짓는다 매일경제"
+        }
+      ],
+      "뉴욕증시 산타랠리 상승": [
+        {
+          "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합) - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5",
+          "source": "연합뉴스",
+          "published": "12-25 04:29",
+          "snippet": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합) 연합뉴스"
         },
         {
-          "title": "\"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증 - YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NTWd5MDl3ZWdUVkpkYVRyS3JlakJDSWhnM284LVRMUWNYbXVSR0pIRUhsQnRLbmwzQjBOZnBneloyOWJjZTZkMi1GVndkM1Nxa2E5WXBRVHZQdlFyLWc?oc=5",
-          "source": "YTN",
-          "published": "12-24 11:12",
-          "snippet": "\"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증 YTN Google 뉴스에서 헤드라인 및 의견 더보기"
+          "title": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 - 경북매일",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5SHdjSDg4WkJCRV9TUlVPWjF0anRoY0hQTk5UVHNTRk9XRFdnZzdGeDV2Y3U0WG9kUjlHS0hrR1B2RGZQVzFta2lHMk85aGs2Wm9yUHUwaWtjdw?oc=5",
+          "source": "경북매일",
+          "published": "12-25 06:17",
+          "snippet": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 경북매일"
+        },
+        {
+          "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감 - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zT3BXZTFqMHFOelBYdHhLY09Lakl3LWtsQVU3bUNCQk8tY01BMFNiYXVqSjZsa216a0h5djRwZGRsTGFiak1vWVljVTYzNTQ0Tkt5WFB1bW5SLTV5eFVVTjh4MktYN0dLNXR5N245Y3pHdXfSAWZBVV95cUxOdV9EUFBnSm1BbGJDazVfUmVPbm0zakVTczlWN3l4WnBhSm9xNF9hakxTTDk2WWRUTVZiY0hPWk9ESER6SXhjam44RGU0Z09Od19IME45MmFFbEdMMnBabzNaTm4tRXc?oc=5",
+          "source": "동아일보",
+          "published": "12-25 04:08",
+          "snippet": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감 동아일보"
+        },
+        {
+          "title": "뉴욕증시, ‘산타랠리’ 기대감 속 일제히 상승 마감 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1WTBxb3BqbTZrNHlOeE1IeS1rbHlXbnItT05BWkpzQ1NGNkxvVUQ3LUxGaElWVGpVb2hxdng5eWtXaTNVTGlMOTNfT211Y1JDM3FMWTY3SFNUQ1k?oc=5",
+          "source": "KBS 뉴스",
+          "published": "12-25 04:32",
+          "snippet": "뉴욕증시, ‘산타랠리’ 기대감 속 일제히 상승 마감 KBS 뉴스"
+        },
+        {
+          "title": "산타랠리 시작?…뉴욕증시, 미중 무역 휴전 연장에 이틀째 상승 - 디지털데일리",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14TUNjR2FxbWZycm1HbUlkTTZOb3JvSDhLdmsydEtENFAtSEtvMHItMl9FMnRtREpvMHFZaEZTeTdFRXBWNVFLNVQyZGZjNmlqbWE3SnlCWVpLc0ZybDdvek5hb24?oc=5",
+          "source": "디지털데일리",
+          "published": "12-25 05:45",
+          "snippet": "산타랠리 시작?…뉴욕증시, 미중 무역 휴전 연장에 이틀째 상승 디지털데일리"
+        },
+        {
+          "title": "[오늘의 글로벌마켓] 뉴욕증시, 산타랠리 지속...3대지수 상승세 - 오피니언뉴스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sNjBVV09QQzQ4UGZQc3VjTXhPRm5sZ3VKRnJaTmdsU2ptLUlwaUMyRVlaa282SkRTcUFwdzUwMER0SF95WC02ajgtQ2RkUUVaYmswZmdKcHVQajBFMGhMRDJXbElYMmFvSFFpQ3RCYnM?oc=5",
+          "source": "오피니언뉴스",
+          "published": "12-25 07:36",
+          "snippet": "[오늘의 글로벌마켓] 뉴욕증시, 산타랠리 지속...3대지수 상승세 오피니언뉴스"
         }
       ],
       "미중 무역휴전 연장": [
         {
-          "title": "미중 무역휴전 연장에 뉴욕증시 상승…앤트로픽 4%대↑ - 뉴시안",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xMkRfS0xZSThoQXBoMG1OUGJseWluZ1BhMDR0T1pEZEFUSTcwZ0pNWElQaHF4RVdkY1ZnWEdVdHVCN1ZMMVdlMTJmLXFKU3dMYXYwT2JTX1p2TEVpbTFkVk9ZdWg3dVF4bEFnYQ?oc=5",
-          "source": "뉴시안",
-          "published": "12-25 00:51",
-          "snippet": "미중 무역휴전 연장에 뉴욕증시 상승…앤트로픽 4%대↑ 뉴시안"
+          "title": "[속보]'산타랠리' 첫날 웃었다…미중 무역휴전 연장에 다우 0.86%↑ - 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSnVETEJJSlJCeXJIT2k3d0hYbE05a09paTlLbEgtcUlIcXJBZzRCM1U5MkRwTnk2c1lqUVJ6NlRNUnZ6SGlLLTBlR3ZWNUx2aFExeFkxYW52Y0RYRHVTdHg0b20yT24tVTdBcWR5c3hSSGJBYUxKT0VFRE1GMjFSSw?oc=5",
+          "source": "이데일리",
+          "published": "12-25 03:06",
+          "snippet": "[속보]'산타랠리' 첫날 웃었다…미중 무역휴전 연장에 다우 0.86%↑ 이데일리"
+        },
+        {
+          "title": "뉴욕증시, 산타랠리 첫날 상승 마감…미중 무역휴전 연장에 투자심리 회복 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyQmcwcGdtRUhOUWw1UWM0WS1jSmYxZjBOSmo4WEN5aTF5RjNzdHpqZHRhTlp2cTR5SG1pOUlPX1FpYnpaZ2NDcjdubUh4Ym5kV1g1U052cEN4dFBD?oc=5",
+          "source": "뉴스핌",
+          "published": "12-25 03:14",
+          "snippet": "뉴욕증시, 산타랠리 첫날 상승 마감…미중 무역휴전 연장에 투자심리 회복 뉴스핌"
+        },
+        {
+          "title": "미중 무역휴전 연장에 산타랠리 탄력…반도체만 울상[뉴욕마감] - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWV0phWXBrTFNwMGx2V01GTUhreFpWZnVOQ3FzVnFDa3QzcEdkcEdDNmota3VNRWhkZWZ0M2dVNnBBcVlYc0dEdTR6d0xQNmRKUGRvcDdOOUE4ci00OVI5OXo0VXY3R2050gFuQVVfeXFMTUM1WEwxdmoyajNPVmloS3hOR2FpZ1JySHdhWnRUcGFFQWJOY1dzZW55b21NR0txRTNkNFJ6Z0xrcWhFM0V5Q3ZBUXJHUG9WVU5UVVFMXy1abzllRXFNTy1mc3J4WjM5aTd5VnAzZkE?oc=5",
+          "source": "머니투데이",
+          "published": "12-25 03:48",
+          "snippet": "미중 무역휴전 연장에 산타랠리 탄력…반도체만 울상[뉴욕마감] 머니투데이"
         },
         {
           "title": "미중 무역휴전 6개월 연장…트럼프 \"긴장 피해\" - 연합뉴스TV",
@@ -832,11 +871,34 @@
           "snippet": "미중 무역휴전 6개월 연장…트럼프 \"긴장 피해\" 연합뉴스TV"
         },
         {
+          "title": "미중 무역휴전 연장에 뉴욕증시 상승…앤트로픽 4%대↑ - 뉴시안",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xMkRfS0xZSThoQXBoMG1OUGJseWluZ1BhMDR0T1pEZEFUSTcwZ0pNWElQaHF4RVdkY1ZnWEdVdHVCN1ZMMVdlMTJmLXFKU3dMYXYwT2JTX1p2TEVpbTFkVk9ZdWg3dVF4bEFnYQ?oc=5",
+          "source": "뉴시안",
+          "published": "12-25 00:51",
+          "snippet": "미중 무역휴전 연장에 뉴욕증시 상승…앤트로픽 4%대↑ 뉴시안"
+        },
+        {
           "title": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 - 연합뉴스TV",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSll1WVBMeTRUUWFmVnZJNUpHclhTY1pJUUNNNUk4RzVaSjUtX2Q5TnVQMHp3VDN2YmNkVjhRTVZOMzZ1cXdWSURCRzdaLVlGaGwyakpISU5ubmtHdTN5ZllpX052NGM?oc=5",
           "source": "연합뉴스TV",
           "published": "12-24 13:07",
           "snippet": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 연합뉴스TV"
+        }
+      ],
+      "미 반도체 수출통제": [
+        {
+          "title": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고 - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83T2lQY0U1dDlpblNFeHN4XzQwdzFBdEZpX29uTzFYV2FtMXVnaUlGN3NDNVM3R0kwTk1RTnJaZm0xVFF1dW45TXMwTG1NdjRkcFVhZTYtVjFuYnJ1VlE?oc=5",
+          "source": "YTN",
+          "published": "12-25 06:18",
+          "snippet": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고 YTN 트럼프 \"칩통제법 세부사항 대통령에 달려\"…행정부 재량 시사 연합뉴스 트럼프 “반도체 수출통제법 서명할 것”…中 “단호히 대응” 동아일보 산타랠리 문턱서 美증시 한주간 반도체만 뒷걸음 매일경제 마켓 트럼프 “칩 통제법에 거부권 행사하지 않을 것” 경향신문"
+        },
+        {
+          "title": "미중 무역 휴전 6개월 연장…트럼프, 반도체 수출통제법 거부권 시사 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pRG50UnQzblEzaG04UWRncXJoTE13Wmgxd1BFVElOYUU0N2QzVWphSlNydW0xeVR4V3pacTQxZXJYMDRwOWtxaURLR0EwTmg4N3VrUFpJaGN1OWlnV1Q5X1gwXy1PQQ?oc=5",
+          "source": "KBS 뉴스",
+          "published": "12-24 18:16",
+          "snippet": "미중 무역 휴전 6개월 연장…트럼프, 반도체 수출통제법 거부권 시사 KBS 뉴스"
         },
         {
           "title": "미중 무역휴전 6개월 연장…트럼프, 반도체 수출통제법 거부권 시사 - KBS 뉴스",
@@ -846,131 +908,43 @@
           "snippet": "미중 무역휴전 6개월 연장…트럼프, 반도체 수출통제법 거부권 시사 KBS 뉴스"
         },
         {
-          "title": "[마켓뷰] 미중 무역휴전 연장·美기술주 강세…코스피 상승 이어갈까 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjaENtMVlUbk9lV0tWekxRSEg0Qko4OUloSVRrM1VtNXZYY2lWbnhFSHEwWGxVbTJBcHk2a3U4bWh3d0dtdzhZMVAwYmJWZzNVVG03MW9xdTNsZzDSAWBBVV95cUxQeV9lZkFEU0JIdkNtaVphcXF3SzZueF9uOVZiTVZXWHJhMDcza3M5S3E1YUNwU3FmZllPMkp3NUFHSlpJWGZGdE9hMXB3ZUJsVFZRMjBSVThrOWpETW9ZcDE?oc=5",
-          "source": "연합뉴스",
-          "published": "12-24 08:11",
-          "snippet": "[마켓뷰] 미중 무역휴전 연장·美기술주 강세…코스피 상승 이어갈까 연합뉴스"
+          "title": "미·중 무역 휴전 가까스로 연장···수출통제 갈등 속 ‘6개월의 평화’ 지켜질 수 있을까 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nTWVnMDB3RjlVX1ZUTzBCYmJRTGVoVHA4NGUwYlVJMzN6WDYwMl9NbXhJdUZnQzAxdFh1WXk2bWxPaHhtYWs5VUF3cGU1d3Vnczk2d2FGUFJ1d9IBX0FVX3lxTE9Rem9xODFNcUx3ZjNIc3VWZGd3V19FcXhGS3hRUzVRNy1pZ1JjRXhtVXkydW8xN0p5MmQ1V3pCejVhZHNVZTZMYkJXbXVBTGNxMjd0M0o2QVlCWmtKcW5n?oc=5",
+          "source": "경향신문",
+          "published": "12-24 12:17",
+          "snippet": "미·중 무역 휴전 가까스로 연장···수출통제 갈등 속 ‘6개월의 평화’ 지켜질 수 있을까 경향신문 주미 중국대사관, 트럼프 美칩통제법 서명 방침에 \"단호 대응\" 연합뉴스TV 매일경제TV 뉴스M 주요뉴스 (12월 24일 목요일) 매일경제 마켓 '산타랠리' 첫날 다우 0.9%↑…칩법 서명에 반도체 주춤 마켓인 트럼프의 딜레마, ‘칩’이냐 ‘콩’이냐[글로벌 모닝 브리핑] 서울경제"
         },
         {
-          "title": "미중 무역휴전 6개월 연장…\"추가 긴장 없을 것\" - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQXJzd0padlEteDQwT09IeFZHMnpJaVE4Y2VMOU5FM2dKSER5YW5Ua3ZNaUF0YWRPTkZLWjU1dERza0V1d2dqcFZ0N1RrVkFnVE5pSU5GTVhINjlUZms4T2N2SEg3STg?oc=5",
-          "source": "연합뉴스TV",
-          "published": "12-24 09:06",
-          "snippet": "미중 무역휴전 6개월 연장…\"추가 긴장 없을 것\" 연합뉴스TV"
-        }
-      ],
-      "뉴욕증시 산타랠리 기대": [
-        {
-          "title": "뉴욕증시, 산타랠리·미중 무역 휴전 연장 기대감에 상승 출발 - 뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04UklaeUJFdmVkMDdEaGl1THhHaG4xSXRtV0Ezd0hMX3BlT2paV19sa1dFZG9hUW40SGJqdm51MVRXcmgtQjJxREhHbUdNU051aXdOcHJhc1BxbHBLdTNKWNIBeEFVX3lxTE1NWUVpaFpSdXNyVVlqdk4ydElWYmRydXdnUWlVVFBfWjlNN01TV0owLWlrTTVSWFBFY1M0NnJydlBKZEhqVkJfX0lPNFlaOFZBRzlCQUNVclc1M2xYZXdaekZuRlFaYWoxbThyV1pNY3pKMGZEQVNFYw?oc=5",
-          "source": "뉴시스",
-          "published": "12-24 23:55",
-          "snippet": "뉴욕증시, 산타랠리·미중 무역 휴전 연장 기대감에 상승 출발 뉴시스"
+          "title": "뉴욕증시, 일제히 상승 마감‥반도체주 상승폭 반납 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Qekl3MDd4cnZvZ0ctVnE5SlVRa01wNmk3Q2NreXJiTEFYcHEtZ0pSeHhndVRpTEN3SUdvOXQ5RTlENVlGeEZwcXdaeXFyMkpQTVpTQl9ySFhHZ1NUR2VZT0hiWWUtVk0zdnVsTnNvblZIQzJ3c2fSAXZBVV95cUxNZ2stSEpRa2RSQld5ZFp4UlZPN1BJOU03WDRBd3c2YWc1VUN3d3pndXhOQ3gxeU93WkdNYjBQMkV1OHpERjhISmdtYlJJN1lOSjAyTGxqVGxlb2VXQlV1MXlJM2w3NkhwM0pmRFpWS1NxQ3A2blFR?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-25 07:31",
+          "snippet": "뉴욕증시, 일제히 상승 마감‥반도체주 상승폭 반납 MBC 뉴스 뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합) 연합뉴스 엔비디아 대형 수주에 뉴욕 증시 3대 지수 반등 네이버페이 머니스토리 '산타랠리' 첫날 다우 0.9%↑…칩법 서명에 반도체 주춤[월스트리트in] 이데일리TV 뉴욕증시, 성탄절 앞두고 동반 상승…나스닥 2만 5,187선 마감 제민일보"
         },
         {
-          "title": "뉴욕증시 프리마켓 일제히 상승…미중 무역 휴전에 산타랠리 기대감 - 제민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13VlBObFg0Sm9nUHdmRDBnbXd6b0p3bW1jcVJKWmhXUHBsNWhRazJfRHFybG1zOEgyT09SUTFrZUx1TTNub3czUjNxMk1DS09UQ1JXQWRiNk5McUwxZm52WVRYbW9IWUk?oc=5",
-          "source": "제민일보",
-          "published": "12-24 22:20",
-          "snippet": "뉴욕증시 프리마켓 일제히 상승…미중 무역 휴전에 산타랠리 기대감 제민일보"
-        },
-        {
-          "title": "[속보]뉴욕증시, 산타랠리 기대감에 상승 출발…나스닥 0·53%↑ - 뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sOF9mUUFRRmQtNlZYM3loeVlEazYzX2R6ZlAzNUdSRzNRRUpQYkFoWDQ2bko0eFdmaHNiMjE4QTAxZ3UxX21lclJaU0djSFRqOGVnTVNPbTd4ZVBlMzJ4aVJ2TUV0Y0plX3AxaGZabWxzR3hNYll2c9IBeEFVX3lxTE9sOF9mUUFRRmQtNlZYM3loeVlEazYzX2R6ZlAzNUdSRzNRRUpQYkFoWDQ2bko0eFdmaHNiMjE4QTAxZ3UxX21lclJaU0djSFRqOGVnTVNPbTd4ZVBlMzJ4aVJ2TUV0Y0plX3AxaGZabWxzR3hNYll2cw?oc=5",
-          "source": "뉴시스",
-          "published": "12-24 23:38",
-          "snippet": "[속보]뉴욕증시, 산타랠리 기대감에 상승 출발…나스닥 0·53%↑ 뉴시스"
-        },
-        {
-          "title": "[포인트뉴스] 외국인 매도에 발목…산타랠리 기대 못 미친 코스피 外 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94Y0ZYUzAwellRS0xqczM5dXd2eGZxR3hoTlZhRjk2VW5SZmpZUGZybzBaQno5VnFsMVljaDgzVDRHa2htZ096ZjZzTEFITWllbTVOamtCeHZzZ3BwZzFUVTlSaU1COXM?oc=5",
-          "source": "연합뉴스TV",
-          "published": "12-24 23:26",
-          "snippet": "[포인트뉴스] 외국인 매도에 발목…산타랠리 기대 못 미친 코스피 外 연합뉴스TV"
-        },
-        {
-          "title": "외국인 매도에 발목…산타랠리 기대 못 미친 코스피 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkbWJxUDNrTTdXNkNPcURaZWxsaF9rbm1oT0FXSlVadWhZZk9LUDg5dkx5LUgwek1xQXNXZFlseU55Q1B5eGdJLTBhdHEwVEtaOWRXYWU3OFNlYU1KcmZrcHZxS0lHcW8?oc=5",
-          "source": "연합뉴스TV",
-          "published": "12-24 20:21",
-          "snippet": "외국인 매도에 발목…산타랠리 기대 못 미친 코스피 연합뉴스TV"
-        },
-        {
-          "title": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSll1WVBMeTRUUWFmVnZJNUpHclhTY1pJUUNNNUk4RzVaSjUtX2Q5TnVQMHp3VDN2YmNkVjhRTVZOMzZ1cXdWSURCRzdaLVlGaGwyakpISU5ubmtHdTN5ZllpX052NGM?oc=5",
-          "source": "연합뉴스TV",
-          "published": "12-24 13:07",
-          "snippet": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 연합뉴스TV"
-        }
-      ],
-      "트럼프 연준 비판": [
-        {
-          "title": "트럼프 \"美 최대 문제는 중국이 아니라 연준\" - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rdkF0R1IwclNkclFCVlBqSG1RWjhiLWVxVjgwY0FaSFBSWFZkcnFlX2RkbHJ3b2Etd3Vndm84TzNUWHduNHBwRmV6eS1JR1ZTcXlVOHJSN1BYUThqLXAxeGlwYVlsRDA?oc=5",
-          "source": "연합뉴스TV",
-          "published": "12-24 21:33",
-          "snippet": "트럼프 \"美 최대 문제는 중국이 아니라 연준\" 연합뉴스TV"
-        },
-        {
-          "title": "트럼프 \"美 최대 문제는 중국 아닌 연준…금리 세계 최저 수준이어야\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5udDRoZjhvbjNCdzY0Y1BRUHlkdEdhWENwaGNBa0x5b0VycTVERjhuaTI4Tzl1NVpTS0NmWFNxanQ1NUNVT1pmUlRCVVVQVVM3MG5KN241Ni1CY0xIcTBoaW00Snh1RWhjNmhyOXQzR1jSAXRBVV95cUxNQjd2Rk5ENEY3ZmFCdFlHdy1OVU1Dclo1R0FORC1XNkZPNUNrY09yZzJGSGU3a211dXFIOE51VWpJWGQyQ2hkMkNDSjBXbFZKXzdUNHROSXpOV2Y5QmUwUGVZblZFTTVYWUEzamxzLUxxeHgxUQ?oc=5",
-          "source": "연합인포맥스",
-          "published": "12-24 10:52",
-          "snippet": "트럼프 \"美 최대 문제는 중국 아닌 연준…금리 세계 최저 수준이어야\" 연합인포맥스"
-        },
-        {
-          "title": "[뉴욕증시] 트럼프 '반도체 규제' 제동에 랠리 재개…3대 지수↑ - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lWXUwaUZzbl9WbkZxNG9TaFpLM2czNG1FczVQTVZvNHVLUWRyclpaMWJKVlNZWHl0OVZVeDVsdjVzNFZVYWptRGVqLTFZZlF3eXZxNHBjVUx4aEFWTmxxalZSaVZOdWVTWFlRTGZ1ZUo?oc=5",
-          "source": "연합인포맥스",
-          "published": "12-24 06:29",
-          "snippet": "[뉴욕증시] 트럼프 '반도체 규제' 제동에 랠리 재개…3대 지수↑ 연합인포맥스 엔비디아 대형 수주에 뉴욕 증시 3대 지수 반등 네이버페이 머니스토리 뉴욕증시, 美·中 무역 휴전 연장에 일제히 상승 출발 Chosunbiz 뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합) 연합뉴스 AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운] 한국경제"
-        },
-        {
-          "title": "스페이스X 주식 공짜로 준다…'트럼프 계좌' 가입 열풍 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDZGgxZ2dmYVgwVDV5T25NOVprVXNpNzB1ZXE0amVYZHkxX25KZ0pKdS1hQV9kUHI3YjBnRnI4aW5fT01yNVl1ZHZPZ19SMi1HTHI3aElwbmtEQQ?oc=5",
-          "source": "한국경제",
-          "published": "12-24 11:49",
-          "snippet": "스페이스X 주식 공짜로 준다…'트럼프 계좌' 가입 열풍 한국경제 “이걸 왜 안 해?” 주식 통장에 133만원 넣어준다…美 부모들 우르르 개설한 ‘이 계좌’ 서울경제 머스크, 美아동 920만명에 스페이스X 2주씩 선물 동아일보 머스크·스페이스X, 미국 어린이 투자 계좌에 28억 달러 상당 주식 기부 VOA 한국어 홈페이지 트럼프, 주식 기부한 머스크에 \"위대한 사람\"…민주 '부자 증세' 고수 뉴시스"
-        },
-        {
-          "title": "월가 전문가 \"연준, AI 투자 붐을 경기 과열로 오판…금리 인상은 이중 긴축\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iQndBZ1Vra3NvVzZoSUk0VFB4dHlMUW91cUVDYkFHMzFqVGhWakJfd3g5SE0wNC1pNnlVaXYxa285cmZpck5OVmdnUC15ZkN3X3RLbUh4YTNRbWtFMTlCekpmTDFIcWxKYWpvc2RGNVnSAXRBVV95cUxOaVF1SkIxZTM3RXVYZFZZNmE4YlBCckxoSjR2UFVLSGJjUGE5djZHLXBveHNwNEhwMmdrQm1CZ2VSRS1EalpxY29TM3E2aS1IeXQzUkRqeDFiLUphN1lMNldZVVdncVV4RGt2WDZDeEtVYXdkbw?oc=5",
-          "source": "연합인포맥스",
-          "published": "12-24 17:00",
-          "snippet": "월가 전문가 \"연준, AI 투자 붐을 경기 과열로 오판…금리 인상은 이중 긴축\" 연합인포맥스"
-        },
-        {
-          "title": "미중 무역 휴전 6개월 연장…트럼프, 반도체 수출통제법 거부권 시사 - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pRG50UnQzblEzaG04UWRncXJoTE13Wmgxd1BFVElOYUU0N2QzVWphSlNydW0xeVR4V3pacTQxZXJYMDRwOWtxaURLR0EwTmg4N3VrUFpJaGN1OWlnV1Q5X1gwXy1PQQ?oc=5",
-          "source": "KBS 뉴스",
-          "published": "12-24 18:16",
-          "snippet": "미중 무역 휴전 6개월 연장…트럼프, 반도체 수출통제법 거부권 시사 KBS 뉴스"
+          "title": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VTEw0ZHBmZlpIbk5vQVMwSEs2MW1ROWQ2OFA3RFVyWm1lYWNsaEdFV3JvWkxWWkZkOVk0UnB2ODhHQ0xtMkZUTWdlU0lHWm5CUHdjUFJEd0pmeTN0ZEdoR3pwU01UYmptUEpkatIBckFVX3lxTE91cFNJSW9QV05Xc1JReU9GcjMyNG5BUl9UVmhtUkdrV3J0a0NVUHI2TDhodzF2R0piVmdBTTh1RTZXTjltVU5fV1pINVFyR1hrRlUtZlpXZXhkcDR1YUE2aXJZYmR1N0xNTGZCUzFqRUtfQQ?oc=5",
+          "source": "머니투데이",
+          "published": "12-24 14:06",
+          "snippet": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 머니투데이 SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 KBS 뉴스 SK하이닉스, AI·반도체 펀드에 내년 100억 달러 출자 동아일보 메모리 팔아 번 돈, AI에 다시 건다…AI 칩 제조업체들의 분산투자 한국일보 SK하닉, AI펀드에 13조 … 강남에 신사옥도 짓는다 매일경제"
         }
       ]
     },
     "queries": {
-      "국민연금 기금운용 개편": [
-        "국민연금 기금운용본부",
-        "국민연금 기금운용본부 채용",
-        "국민연금 기금운용본부 스펙",
-        "국민연금 기금운용위원회",
-        "국민연금 기금운용본부 연봉",
-        "국민연금 기금운용",
-        "국민연금 기금운용본부장",
-        "국민연금 기금운용본부 블라인드"
+      "연말 소비심리 위축": [
+        "연말 소비심리"
       ],
-      "SK하이닉스 AI 투자": [
-        "sk하이닉스 ai 투자",
-        "sk하이닉스 ai 해커톤",
-        "sk하이닉스 ai",
-        "sk하이닉스 ai 해커톤 2026",
-        "sk하이닉스 ai 채용",
-        "sk하이닉스 ai 교육",
-        "sk하이닉스 ai 해커 톤 공모전",
-        "sk하이닉스 ai환경연구소"
+      "SK하이닉스 투자 확대": [
+        "sk하이닉스 투자",
+        "sk하이닉스 투자자별 매매동향",
+        "sk하이닉스 투자 경고",
+        "sk하이닉스 투자 경고 해제",
+        "sk하이닉스 투자계획",
+        "sk하이닉스 투자주의",
+        "sk하이닉스 투자 경고 지정",
+        "sk하이닉스 투자경고종목"
       ],
-      "생성형 AI 서비스 확산": [
+      "생성형 AI 기술 확산": [
         "생성형 ai",
         "생성형 ai 종류",
         "생성형 ai 추천",
@@ -980,22 +954,22 @@
         "생성형 ai 활용 사례",
         "생성형 ai 과제 제출 반대 근거"
       ],
+      "뉴욕증시 산타랠리 상승": [],
       "미중 무역휴전 연장": [
         "미중 무역휴전"
       ],
-      "뉴욕증시 산타랠리 기대": [],
-      "트럼프 연준 비판": [
-        "트럼프 연준",
-        "트럼프 연준 금리",
-        "트럼프 연준 의장",
-        "트럼프 연준 의장 지명",
-        "트럼프 연준 압박",
-        "트럼프 연준 의장 후보",
-        "트럼프 연준이사",
-        "트럼프 연준의장 발표"
+      "미 반도체 수출통제": [
+        "미 반도체",
+        "미 반도체 주가",
+        "미 반도체 지수",
+        "미 반도체주",
+        "미 반도체 쇼크",
+        "미 반도체 주식 현재가",
+        "미 반도체 etf",
+        "미 반도체 관세"
       ]
     },
-    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-25 이슈 · 발행 2026-12-25_\n\n🇰🇷 **국내 경제:** `국민연금 기금운용 개편` · `SK하이닉스 AI 투자` · `생성형 AI 서비스 확산`\n🌐 **해외 경제:** `미중 무역휴전 연장` · `뉴욕증시 산타랠리 기대` · `트럼프 연준 비판`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 국민연금 국내주식 비중 24.8% 상한 및 환헤지 연장\n> 키워드: 국민연금 기금운용 개편\n\n**📌 무슨 일이 있었나**\n- 국민연금기금운용위원회가 전략적 자산배분 이행을 위한 허용범위 조정 조치를 종료하고 내년 국내주식 비중 상한을 24.8%로 설정하며 자산 운용의 틀을 재정비했다.\n- 외환 시장의 변동성에 선제적으로 대응하기 위해 현재 시행 중인 외환 환헤지 전략을 1년 더 연장하기로 결정하며 기금 운용의 안정성을 최우선으로 고려했다.\n- 국내주식 거래 증권사 선정 결과 키움증권과 메리츠증권이 최고 등급을 획득하며 대형 연기금의 자금 집행을 담당하는 증권사 간의 판도 변화가 뚜렷하게 나타났다.\n- 자산배분 허용범위 축소와 비중 조정을 통해 시장 변화에 기민하게 대응하려는 기금운용본부의 전략적 의지가 반영되었으며 내년 1월부터 본격적인 조정이 시작된다.\n\n**💬 핵심 Q&A**\n- **Q. 전략적 자산배분 허용범위를 축소한 조치는 시장 변동성에 어떤 기제로 작용하는가?**\n  A. 허용범위 축소는 기금이 정해진 비중을 엄격히 준수하게 만들어 시장 급등락 시 기계적인 매수나 매도를 유도한다. 이는 포트폴리오의 이탈을 방지하지만 시장의 유동성 공급자 역할을 제한하는 결과를 초래할 수 있다.\n- **Q. 환헤지 조치를 1년 연장하기로 결정한 배경과 외환 시장에 미치는 영향은 무엇인가?**\n  A. 환율 변동성이 높은 상황에서 해외 자산의 가치 하락 리스크를 방어하기 위해 헤지 기간을 늘린 것이다. 이는 달러 매수 수요를 조절하여 원/달러 환율의 급격한 상승을 억제하는 완충 장치 역할을 수행한다.\n- **Q. 국내주식 비중 상한을 24.8%로 설정한 것이 향후 연기금의 매매 패턴을 어떻게 변화시키는가?**\n  A. 상한선이 명확해짐에 따라 주가가 상승하여 비중이 한도를 초과할 경우 연기금의 차익 실현 매물이 출회될 가능성이 커진다. 이는 국내 증시의 상단 저항선으로 작용하며 기관 투자자들의 포지션 재편을 강제하는 요인이 된다.\n\n**👀 앞으로 볼 포인트**\n- 국내주식 비중 상한 준수를 위한 매도 물량 추이\n- 환헤지 연장에 따른 원/달러 환율 방어 효과\n- 거래 증권사 등급 조정에 따른 시장 유동성 변화\n\n<sub>참고: [YTN](https://news.google.com/rss/articles/CBMidkFVX3lxTE0wcldnYUtyYmRMaGZhaXI2N0NFSzVSRzJhTHl4MzBUQ3IxTld3WDN5ZE84YUMydENiRVNwaUh0VWhJa29hYXZhZVVRNXRnZEJDRmxkaVhxQ0k2Skg2T3MwUGtlY3R1Q29EQTNvVEgxSjVYTTh0dGc?oc=5) / [KB Think](https://news.google.com/rss/articles/CBMickFVX3lxTE9QWXp0eXpQY0ZiRXlyQ2R4NWtXSlV4RGJjeW1UMXFGTTlLNW10ci1rT2tEUDNmd0QtdFYzYjdmNU02M1drRDNjMXBHS0VxQWZaQ3E1TFFkZFVYbjhzRE40aEJ2dC04eEJBWmZ2cWVJTzlLQQ?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9FdlNGbHFkVTFDTXRDNUFTbDJqdFU2NXYxb05SVkNEMkdkVE8xMFZ1R3BQR1p3Und5ZHVrd1NPUnd6bjRjNG9uQjJkT2VObXpTenZMSjA5WTdHd0xqVEk4TGlJQWZsQ1RvVUhCN0h6V1E?oc=5)</sub>\n\n---\n\n### 2. SK하이닉스 AI 분야 13조 원 투자로 기술 패권 도전\n> 키워드: SK하이닉스 AI 투자\n\n**📌 무슨 일이 있었나**\n- SK하이닉스가 인공지능 반도체 경쟁력 강화를 위해 13조 원 규모의 대규모 투자를 결정하며 제2의 엔비디아로 도약하겠다는 강력한 의지를 표명했다.\n- 월가 전문가들은 연준이 AI 투자 열풍을 단순한 경기 과열로 오판하여 금리를 인상할 경우 경제에 치명적인 이중 긴축이 될 수 있다고 경고하고 나섰다.\n- AI 서버 성장률이 둔화될 것이라는 전망과 함께 2028년이 반도체 기업들의 실적 향방과 투자 지속 여부를 가를 중요한 변곡점이 될 것으로 분석된다.\n- 골드만삭스가 티맵 경영권을 6000억 원에 인수하는 계약을 체결하는 등 AI 연관 산업 전반에 걸쳐 글로벌 자본의 유입과 사업 재편이 가속화되고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 13조 원이라는 대규모 투자가 SK하이닉스의 재무 구조와 반도체 공급망에 미치는 영향은 무엇인가?**\n  A. 대규모 자본 지출은 단기적인 현금 흐름 부담을 주지만 차세대 HBM 등 고부가가치 제품의 선점 동력을 확보하게 한다. 이는 엔비디아와의 협력 관계를 공고히 하며 글로벌 AI 반도체 공급망 내에서의 지배력을 강화하는 핵심 기제로 작용한다.\n- **Q. 월가 전문가들이 지적한 연준의 AI 투자 붐 오판과 이중 긴축의 구체적인 경로는 어떻게 형성되는가?**\n  A. AI 투자를 생산성 향상이 아닌 단순 소비 과열로 해석해 금리를 올릴 경우 기업의 조달 비용이 급증하게 된다. 이는 기술 혁신 속도를 늦추고 경기 침체를 유발하여 실물 경제와 금융 시장 모두에 타격을 주는 경로로 이어진다.\n- **Q. 2028년 AI 서버 성장률 둔화 전망이 반도체 업계의 투자 전략을 바꾸는 분기점이 되는가?**\n  A. 초기 인프라 구축 단계가 지나고 수익성 검증 단계로 접어들면서 기업들이 선별적 투자로 선회할 가능성이 높다. 2028년은 단순한 양적 팽창이 아닌 효율성 중심의 질적 성장이 요구되는 시점으로 반도체 수요의 구조적 변화가 일어날 것이다.\n\n**👀 앞으로 볼 포인트**\n- 13조 원 투자 집행에 따른 HBM 생산 능력 확대\n- 2028년 AI 서버 수요 둔화 여부 및 실적 지표\n- 연준의 AI 투자 붐 해석과 금리 결정 방향\n\n<sub>참고: [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzRWVnNG9wUzFNUjR6aW5fbG5TbFBnc3RlOHVJMTRrWUxHekF6dGl3clRDd0NVYkYzektzSW1LMVF5STFQMVdVQUZNT2UwaUxqR1B6aWM0OHpmM0E?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE1iQndBZ1Vra3NvVzZoSUk0VFB4dHlMUW91cUVDYkFHMzFqVGhWakJfd3g5SE0wNC1pNnlVaXYxa285cmZpck5OVmdnUC15ZkN3X3RLbUh4YTNRbWtFMTlCekpmTDFIcWxKYWpvc2RGNVnSAXRBVV95cUxOaVF1SkIxZTM3RXVYZFZZNmE4YlBCckxoSjR2UFVLSGJjUGE5djZHLXBveHNwNEhwMmdrQm1CZ2VSRS1EalpxY29TM3E2aS1IeXQzUkRqeDFiLUphN1lMNldZVVdncVV4RGt2WDZDeEtVYXdkbw?oc=5) / [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGE0bzJTZHBBc2lFZDl2R1JOMEpYTUhRX1c1dXpiYjlMWFZTa1pSTkJENjhXVWlMdXc4STlwZnJWSnNMV2swbHFIbFRqRkxxY1dWcUhoNDduUQ?oc=5)</sub>\n\n---\n\n### 3. 생성형 AI 기술 변곡점 진입과 고용 시장의 역설적 변화\n> 키워드: 생성형 AI 서비스 확산\n\n**📌 무슨 일이 있었나**\n- 생성형 AI 솔루션 전문 기업 제논이 코스닥 상장 첫날 공모가 대비 180% 급등하며 AI 기술의 상업적 가치에 대한 시장의 높은 기대감을 입증했다.\n- 앤트로픽이 공개한 신형 AI 모델이 10년 내 최대 기술 변곡점으로 평가받으며 월가 투자자들의 대규모 자금 유입과 기술 경쟁을 촉발하고 있다.\n- 기업들이 신입 사원의 업무를 AI로 대체하기 시작하면서 청년층의 경력을 쌓을 첫 일자리가 줄어드는 고용 시장의 역설적 현상이 사회적 문제로 부상했다.\n- 중국산 오픈 웨이트 AI 모델을 악용한 해킹 사례가 급증하며 단 25분 만에 기업 기밀이 탈취되는 등 AI 확산에 따른 보안 리스크가 새로운 과제로 떠올랐다.\n\n**💬 핵심 Q&A**\n- **Q. 제논의 상장 첫날 급등과 신입 일자리 감소 현상은 기술 확산 과정에서 어떤 역설을 보여주는가?**\n  A. AI 기술 기업의 가치는 폭등하지만 실제 산업 현장에서는 저숙련 노동 수요가 급감하는 자본과 노동의 비대칭적 성장을 보여준다. 이는 기술 혁신이 기업의 효율성을 극대화하는 동시에 사회적 고용 구조를 근본적으로 재편하고 있음을 의미한다.\n- **Q. 앤트로픽의 신형 모델이 10년 내 최대 변곡점으로 평가받는 기술적 근거와 산업적 파급력은 무엇인가?**\n  A. 기존 모델보다 추론 능력과 처리 속도가 비약적으로 향상되어 복잡한 비즈니스 의사결정을 자동화할 수 있는 수준에 도달했기 때문이다. 이는 소프트웨어 산업뿐만 아니라 금융, 의료 등 전문직 서비스 전반의 비용 구조를 혁신적으로 낮추는 결과를 가져온다.\n- **Q. 중국산 오픈 웨이트 AI 모델의 보안 취약성이 글로벌 AI 생태계의 개방성 논의에 어떤 영향을 미치는가?**\n  A. 누구나 접근 가능한 모델이 사이버 공격 도구로 전락하면서 기술 공유의 위험성이 부각되고 규제 강화 목소리가 커질 것이다. 이는 향후 AI 모델 배포 방식이 폐쇄형으로 회귀하거나 국가 차원의 강력한 보안 인증 절차가 도입되는 분기점이 될 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 제논 등 AI 상장사들의 실적 기반 주가 안착 여부\n- 앤트로픽 신형 모델의 산업별 실제 도입 속도\n- 오픈 웨이트 AI 모델 규제 및 보안 가이드라인\n\n<sub>참고: [머니투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QMTlmeDIzLXFiTDZycmRzamxHbzE4VXpBalVpZGliOUR1dXZhWnVhN3NtRkJHSUFmRXRnU3lmVWVZR3JzVDBIRWJrTVhxZi04Yk0yOTNWZzhkbm5jOURRNE9YNDFJWVNm0gFuQVVfeXFMT2U2NnNkckhRLXM0eFZDdkkzSWdLZUVGVUNFTHdyUlBXWnMyVXpnR3Fvb2c2SEItV1Q1UXl3SmNuU1JVaUdkaHVkQnFjZG1uNjVBbzduZUlwS2s5WjE0QW1hYXRUb3BqdmlxZWdCVHc?oc=5) / [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVTlNOLTB6d0xfOF9BeFBMT1F5TXdQRzBtbDVrMmRqelpYWVRMVEM3cUJJdjdnVDZNaDBJUmdpeFZEd0tCdGRGa2d2TUlkS3V4WU1BWERhaEU?oc=5) / [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QY2ZnZnIyU29OR3NPMzZOa3BubzlFdkpjRUV0bHZtcGd1M0tHM1VSN3NCVHp1QWZfU1JIMzJSeXItQjhndXctWk5oRllraWIxT1pKMVlB?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 미중 무역휴전 6개월 연장으로 글로벌 증시 안도 랠리\n> 키워드: 미중 무역휴전 연장\n\n**📌 무슨 일이 있었나**\n- 미국과 중국이 무역 휴전 기간을 6개월 연장하기로 합의하면서 연말 뉴욕증시의 산타랠리가 재개되는 결정적인 동력을 제공하며 시장의 불안을 잠재웠다.\n- 트럼프 당선인은 추가적인 긴장을 피하기 위해 휴전을 연장했으며 반도체 수출통제법에 대한 거부권 행사 가능성까지 시사하며 규제 완화 기대감을 높였다.\n- 이번 합의 소식에 기술주 중심의 나스닥 지수가 상승하고 앤트로픽 등 주요 AI 관련 기업들의 주가가 4% 이상 오르는 등 위험 자산 선호 심리가 회복되었다.\n- 시장 전문가들은 무역 휴전 연장이 글로벌 공급망의 불확실성을 일시적으로 해소하며 코스피를 비롯한 아시아 증시 전반에 긍정적인 영향을 줄 것으로 전망한다.\n\n**💬 핵심 Q&A**\n- **Q. 6개월이라는 한시적 무역 휴전 연장이 시장의 불확실성을 완전히 해소하지 못함에도 증시가 환호하는 이유는 무엇인가?**\n  A. 당장의 관세 폭탄이나 수출 규제 강화라는 최악의 시나리오가 유예되면서 연말 결산 시기의 투자 심리를 안정시켰기 때문이다. 단기적인 정책 가시성이 확보됨에 따라 위험 자산에 대한 선호도가 회복되며 산타랠리의 발판이 마련된 것으로 풀이된다.\n- **Q. 트럼프가 반도체 수출통제법에 대해 거부권 시사를 언급한 것이 글로벌 반도체 밸류체인에 어떤 변화를 주는가?**\n  A. 대중국 규제 강도가 예상보다 완화될 수 있다는 신호를 주어 엔비디아와 SK하이닉스 등 주요 반도체 기업들의 매출 불확실성을 낮춘다. 이는 중국 시장 비중이 높은 장비 및 부품 업체들에게 실적 회복의 기회를 제공하며 공급망 재편 속도를 조절하게 한다.\n- **Q. 이번 휴전 연장이 향후 미중 간의 근본적인 통상 갈등 해결을 위한 협상 테이블에 어떤 변수로 작용하는가?**\n  A. 6개월의 유예 기간은 양국이 서로의 경제적 타격을 확인하며 협상력을 조율하는 냉각기 역할을 할 것이다. 이 기간 내에 기술 패권과 무역 불균형에 대한 구체적인 합의안이 도출되지 않을 경우 휴전 종료 시점에 더 큰 시장 충격이 발생할 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 6개월 휴전 기간 내 미중 세부 통상 협상 진전\n- 트럼프의 반도체 수출통제법 거부권 실제 행사 여부\n- 글로벌 공급망 내 반도체 기업들의 실적 회복세\n\n<sub>참고: [뉴시안](https://news.google.com/rss/articles/CBMibEFVX3lxTE1xMkRfS0xZSThoQXBoMG1OUGJseWluZ1BhMDR0T1pEZEFUSTcwZ0pNWElQaHF4RVdkY1ZnWEdVdHVCN1ZMMVdlMTJmLXFKU3dMYXYwT2JTX1p2TEVpbTFkVk9ZdWg3dVF4bEFnYQ?oc=5) / [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sckEzNENZVTNpQlExSmdCSmFTMnJmN3k0bzQxc1Q2bklUOXRuWllpcmlwVFhqNDhqdE1mTW5RZWN1bkpnTkFlNk1oOGFsdW5SbWlBYnNlcEQ4bFpOWFVzQVY1RGt6RE0?oc=5) / [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSll1WVBMeTRUUWFmVnZJNUpHclhTY1pJUUNNNUk4RzVaSjUtX2Q5TnVQMHp3VDN2YmNkVjhRTVZOMzZ1cXdWSURCRzdaLVlGaGwyakpISU5ubmtHdTN5ZllpX052NGM?oc=5)</sub>\n\n---\n\n### 2. 미중 휴전 훈풍에 뉴욕증시 연말 산타랠리 본격 재개\n> 키워드: 뉴욕증시 산타랠리 기대\n\n**📌 무슨 일이 있었나**\n- 미중 무역 휴전 연장 소식에 힘입어 뉴욕증시 3대 지수가 일제히 상승 출발하며 연말 산타랠리에 대한 투자자들의 기대감이 최고조에 달하고 있다.\n- 나스닥 지수가 개장 초반 0.53% 상승하는 등 기술주를 중심으로 강력한 매수세가 유입되며 시장 전반의 투자 심리가 뚜렷하게 개선되는 양상을 보였다.\n- 반면 국내 증시는 외국인 투자자들의 지속적인 매도세에 발목이 잡히며 뉴욕증시의 훈풍을 온전히 이어받지 못하고 보합권에서 등락을 반복했다.\n- 전문가들은 미중 관계 완화와 기술주 강세가 결합된 이번 랠리가 연말까지 지속될 수 있을지 여부와 외국인 수급의 방향성을 예의주시하고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 뉴욕증시의 산타랠리 재개와 달리 코스피가 외국인 매도세로 부진한 현상은 어떤 수급적 괴리를 나타내는가?**\n  A. 글로벌 자금이 미중 관계 개선의 직접적 수혜국인 미국 기술주로 쏠리면서 상대적으로 한국 등 신흥국 시장에서의 자금 이탈이 가속화된 결과이다. 이는 국내 증시의 펀더멘털보다는 글로벌 포트폴리오 조정 과정에서 발생하는 수급 불균형의 영향이 크다.\n- **Q. 미중 무역 휴전 연장이 산타랠리의 지속성을 담보하는 핵심적인 매커니즘은 무엇인가?**\n  A. 지정학적 리스크 감소가 기업들의 내년도 투자 계획 수립에 긍정적인 환경을 조성하고 소비 심리를 자극하기 때문이다. 특히 연말 쇼핑 시즌과 맞물려 유통 및 기술주들의 실적 기대감을 높이며 주가를 끌어올리는 동력으로 작용한다.\n- **Q. 향후 산타랠리가 1월 효과로 이어지기 위해 충족되어야 할 거시경제적 조건이나 지표는 무엇인가?**\n  A. 연준의 금리 경로에 대한 시장의 확신과 함께 기업들의 4분기 실적 가이던스가 긍정적으로 제시되어야 한다. 특히 인플레이션 지표가 안정세를 유지하며 금리 인하 기대감을 뒷받침할 때 연말의 상승세가 연초까지 지속될 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 나스닥 기술주 중심의 추가 상승 여력 및 거래량\n- 코스피 내 외국인 매도세 진정 및 순매수 전환 시점\n- 연말 쇼핑 시즌 실적 지표와 소비 관련주 동향\n\n<sub>참고: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE04UklaeUJFdmVkMDdEaGl1THhHaG4xSXRtV0Ezd0hMX3BlT2paV19sa1dFZG9hUW40SGJqdm51MVRXcmgtQjJxREhHbUdNU051aXdOcHJhc1BxbHBLdTNKWNIBeEFVX3lxTE1NWUVpaFpSdXNyVVlqdk4ydElWYmRydXdnUWlVVFBfWjlNN01TV0owLWlrTTVSWFBFY1M0NnJydlBKZEhqVkJfX0lPNFlaOFZBRzlCQUNVclc1M2xYZXdaekZuRlFaYWoxbThyV1pNY3pKMGZEQVNFYw?oc=5) / [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13VlBObFg0Sm9nUHdmRDBnbXd6b0p3bW1jcVJKWmhXUHBsNWhRazJfRHFybG1zOEgyT09SUTFrZUx1TTNub3czUjNxMk1DS09UQ1JXQWRiNk5McUwxZm52WVRYbW9IWUk?oc=5) / [뉴시스](https://news.google.com/rss/articles/CBMieEFVX3lxTE9sOF9mUUFRRmQtNlZYM3loeVlEazYzX2R6ZlAzNUdSRzNRRUpQYkFoWDQ2bko0eFdmaHNiMjE4QTAxZ3UxX21lclJaU0djSFRqOGVnTVNPbTd4ZVBlMzJ4aVJ2TUV0Y0plX3AxaGZabWxzR3hNYll2c9IBeEFVX3lxTE9sOF9mUUFRRmQtNlZYM3loeVlEazYzX2R6ZlAzNUdSRzNRRUpQYkFoWDQ2bko0eFdmaHNiMjE4QTAxZ3UxX21lclJaU0djSFRqOGVnTVNPbTd4ZVBlMzJ4aVJ2TUV0Y0plX3AxaGZabWxzR3hNYll2cw?oc=5)</sub>\n\n---\n\n### 3. 트럼프의 연준 압박과 금리 인하 요구로 시장 변동성 확대\n> 키워드: 트럼프 연준 비판\n\n**📌 무슨 일이 있었나**\n- 트럼프 당선인이 미국의 최대 문제는 중국이 아닌 연준이라고 비판하며 금리를 세계 최저 수준으로 낮춰야 한다고 주장해 통화 정책 독립성 논란을 재점화했다.\n- 연준이 AI 투자 붐에 따른 경기 상황을 과열로 오판하여 금리를 인상하는 것은 경제에 치명적인 이중 긴축이 될 것이라는 월가 전문가들의 경고가 잇따랐다.\n- 트럼프는 반도체 수출통제법에 대한 거부권 시사와 함께 규제 완화 행보를 보이며 정치적 변수가 시장의 랠리를 이끄는 독특한 국면을 조성하고 있다.\n- 스페이스X 주식 증정 이벤트 등 트럼프 관련 금융 상품에 가입 열풍이 부는 등 차기 행정부의 정책 방향에 따라 시장 자금이 민감하게 반응하고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 트럼프가 중국보다 연준을 더 큰 문제로 지목하며 금리 인하를 압박하는 정치적 의도는 무엇인가?**\n  A. 고금리가 가계 부채 부담을 늘리고 기업 투자를 위축시켜 자신의 경제 성과를 저해한다고 판단하기 때문이다. 연준의 독립성을 흔들어서라도 저금리 기조를 강요해 단기적인 경기 부양 효과를 극대화하려는 포석으로 해석된다.\n- **Q. 연준이 AI 투자 붐을 경기 과열로 판단할 경우 발생할 수 있는 정책적 오류와 시장의 피해는 무엇인가?**\n  A. 기술 혁신에 따른 생산성 향상을 무시하고 수요 측면의 과열만 억제하려다 실물 경제를 냉각시키는 실수를 범할 수 있다. 이는 자본 조달 비용을 높여 미래 성장 동력인 AI 산업의 발전을 저해하고 증시의 밸류에이션 하락을 초래한다.\n- **Q. 트럼프의 규제 완화 행보와 연준의 긴축 기조가 충돌할 때 시장의 변동성이 확대되는 분기점은 어디인가?**\n  A. 행정부의 재정 확장 정책과 중앙은행의 통화 긴축이 엇박자를 내며 물가 상승 압력이 다시 커지는 시점이다. 정책 혼선으로 인해 국채 금리가 급등하거나 달러화 가치가 널뛰기 시작하면 금융 시장의 불확실성은 걷잡을 수 없이 커질 것이다.\n\n**👀 앞으로 볼 포인트**\n- 트럼프의 차기 연준 의장 지명 관련 발언 및 후보군\n- 연준의 차기 금리 결정 회의 내 AI 투자 평가 반영\n- 규제 완화 정책 발표에 따른 기술주 및 우주항공주 반응\n\n<sub>참고: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rdkF0R1IwclNkclFCVlBqSG1RWjhiLWVxVjgwY0FaSFBSWFZkcnFlX2RkbHJ3b2Etd3Vndm84TzNUWHduNHBwRmV6eS1JR1ZTcXlVOHJSN1BYUThqLXAxeGlwYVlsRDA?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE5udDRoZjhvbjNCdzY0Y1BRUHlkdEdhWENwaGNBa0x5b0VycTVERjhuaTI4Tzl1NVpTS0NmWFNxanQ1NUNVT1pmUlRCVVVQVVM3MG5KN241Ni1CY0xIcTBoaW00Snh1RWhjNmhyOXQzR1jSAXRBVV95cUxNQjd2Rk5ENEY3ZmFCdFlHdy1OVU1Dclo1R0FORC1XNkZPNUNrY09yZzJGSGU3a211dXFIOE51VWpJWGQyQ2hkMkNDSjBXbFZKXzdUNHROSXpOV2Y5QmUwUGVZblZFTTVYWUEzamxzLUxxeHgxUQ?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lWXUwaUZzbl9WbkZxNG9TaFpLM2czNG1FczVQTVZvNHVLUWRyclpaMWJKVlNZWHl0OVZVeDVsdjVzNFZVYWptRGVqLTFZZlF3eXZxNHBjVUx4aEFWTmxxalZSaVZOdWVTWFlRTGZ1ZUo?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
+    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-25 이슈 · 발행 2026-12-25_\n\n🇰🇷 **국내 경제:** `연말 소비심리 위축` · `SK하이닉스 투자 확대` · `생성형 AI 기술 확산`\n🌐 **해외 경제:** `뉴욕증시 산타랠리 상승` · `미중 무역휴전 연장` · `미 반도체 수출통제`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 국민소득 상승에도 연말 소비심리 8개월래 최저\n> 키워드: 연말 소비심리 위축\n\n**📌 무슨 일이 있었나**\n- 1인당 국민총소득(GNI) 4만 달러 진입을 눈앞에 두고 있음에도 고물가와 고금리 장기화 여파로 소비자심리지수는 8개월 만에 최저치로 떨어졌다.\n- 연말 특수에도 외식 지출이 크게 줄며 오프라인 식당과 주점의 카드 결제액은 급감한 반면, 홈파티 수요가 몰리며 배달 앱 결제는 오히려 증가했다.\n- 소비 위축에 대응해 프랜차이즈 업계는 가성비 및 한정판 마케팅을 강화하고 있으며 맥도날드는 연말연시 한정 메뉴 '행운버거'를 출시했다.\n- 기업들의 사회공헌 활동은 늘어나 SK그룹이 연말 이웃사랑 성금으로 지난해의 2배 규모인 400억 원을 기부하며 소외계층 지원을 확대했다.\n\n**💬 핵심 Q&A**\n- **Q. 국민소득 4만 달러 달성을 앞두고도 소비심리가 8개월 만에 최저치로 떨어진 메커니즘은 무엇인가?**\n  A. 고물가와 고금리 장기화로 가계의 실질 구매력이 악화된 점이 주요 원인이다. 소득 지표 상승에도 불구하고 미래 경기 불확실성에 대비해 가계가 외식과 내구재 소비를 선제적으로 줄였기 때문이다.\n- **Q. 오프라인 식당 결제 감소와 배달 결제 증가 현상은 자영업 생태계에 어떤 영향을 미치는가?**\n  A. 임대료와 인건비 부담이 큰 대형 오프라인 매장의 수익성이 가파르게 악화된다. 배달 수수료 부담에도 배달 전문 업소로 매출이 쏠리며 자영업자 간 양극화가 한층 심화된다.\n- **Q. 위축된 연말 소비심리가 회복세로 전환되기 위한 핵심 분기점은 무엇인가?**\n  A. 실질 임금 상승률 개선과 함께 기준금리 인하를 통한 가계 이자 부담 완화가 선행되어야 한다. 경기 불확실성이 해소되고 가계의 가처분소득이 늘어나는 시점이 소비 회복의 분기점이다.\n\n**👀 앞으로 볼 포인트**\n- 내년 1분기 소비자심리지수 반등 여부\n- 연말연시 오프라인 외식과 배달 매출 격차\n\n<sub>참고: [매일경제](https://news.google.com/rss/articles/CBMiVEFVX3lxTE12eGoyRjI2a1NMZUk5ZjhJb3lodElwYU9VcVRoblF5UGFlWW5YWldJQkF3UWo4LVpRWmt5TVdrNzlPNl9VeDFwVGRuWG8tbnYzQVQ1Wg?oc=5) / [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iUGNaM3Y5WDlsRWNIa1c3QzdKVGp1WXdtcXVJdnp5S1BvcjNOR3o5Qy1FcmJ6UDA2UUJGOUlxaHN2cC1lSFV5Ym50NVpoMldzVnd2aA?oc=5) / [YTN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tNW5QWVFPeUFQVzJXWHZfZXdoQmFHTV94aGhqWjJVY1hMZEdFOFk3V0ZKcmpsX1NMejUxUkRmWlIzdlB3Zkswdi1JQUxnQS1rZ3RNT2ZMMDdoZzNwSFE?oc=5)</sub>\n\n---\n\n### 2. SK하이닉스, 내년 AI·반도체 펀드 13조 투자\n> 키워드: SK하이닉스 투자 확대\n\n**📌 무슨 일이 있었나**\n- SK하이닉스는 인공지능(AI) 및 반도체 시장 주도권을 강화하기 위해 내년 관련 펀드에 총 13조 원 규모의 투자를 집행하기로 결정했다.\n- 수도권 연구개발 인프라 확충과 인재 확보 차원에서 서울 강남의 옛 르메르디앙 호텔 부지를 매입해 신사옥 건립을 추진하고 있다.\n- 글로벌 투자은행 골드만삭스가 SK그룹 계열 티맵모빌리티 경영권을 6,000억 원에 인수하는 계약을 체결하며 그룹 자산 재편이 병행됐다.\n- 정부가 대미 투자금 10조 원을 추가 송금한 가운데, SK하이닉스의 대규모 AI 투자가 반도체 경쟁력 유지의 핵심 변수로 부각됐다.\n\n**💬 핵심 Q&A**\n- **Q. SK하이닉스가 내년 AI 및 반도체 펀드에 13조 원이라는 거액을 집행하는 전략적 배경은 무엇인가?**\n  A. 차세대 고대역폭메모리(HBM) 등 AI 반도체 수요 폭증에 선제 대응하기 위한 공격적 투동이다. 설비 및 소부장 생태계를 선점하여 경쟁사들과의 기술 격차를 넓히려는 목적이다.\n- **Q. 서울 강남 르메르디앙 부지 매입을 통한 신사옥 건립이 사업 인프라 측면에서 가져오는 효과는 무엇인가?**\n  A. 수도권 내 우수 R&D 인력 확보 및 글로벌 빅테크 기업들과의 협력 접근성을 획기적으로 높인다. 이천·청주 생산 거점과 수도권 연구 기지 간 시너지를 최대화하는 거점이 될 전망이다.\n- **Q. 메모리 업황 변동성 속에서 13조 원 투자 성패를 가를 핵심 분기점은 무엇인가?**\n  A. 글로벌 빅테크들의 AI 설비투자(CAPEX) 지속 여부와 차세대 HBM 수율 안정화가 관건이다. 미중 기술 갈등 및 통제 리스크 속에서도 안정적 고객사를 확보하는지가 투자의 수익성을 결정한다.\n\n**👀 앞으로 볼 포인트**\n- 13조 원 규모 AI 펀드의 세부 집행 계획\n- 서울 강남 신사옥 건립 및 인허가 진행 상황\n\n<sub>참고: [머니투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9VTEw0ZHBmZlpIbk5vQVMwSEs2MW1ROWQ2OFA3RFVyWm1lYWNsaEdFV3JvWkxWWkZkOVk0UnB2ODhHQ0xtMkZUTWdlU0lHWm5CUHdjUFJEd0pmeTN0ZEdoR3pwU01UYmptUEpkatIBckFVX3lxTE91cFNJSW9QV05Xc1JReU9GcjMyNG5BUl9UVmhtUkdrV3J0a0NVUHI2TDhodzF2R0piVmdBTTh1RTZXTjltVU5fV1pINVFyR1hrRlUtZlpXZXhkcDR1YUE2aXJZYmR1N0xNTGZCUzFqRUtfQQ?oc=5) / [조선일보](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZDhmRVdjbmx2akpXZ00yZWFRUDR6bnI0MnVzRVd1cXNQczlja3pjd0dWYnBKeC05NlVpeGZ5S3JQRUVkVThfaHlGc0I0TXVHNUNUdnBwZFpmaHp4Q2t2SWowb1ppT3pEZ3RvcVVMdlR6NU0yRkZvellQaFJpZFhLVDZ0UQ?oc=5) / [MBC 뉴스](https://news.google.com/rss/articles/CBMieEFVX3lxTE82dW1NVl9oN2phSDVlYjlnSkQ2OGVKR0hSVzU3VjlmeGVOWUFCVmdNM0JkU1RaT21YWUlKZS1rN2lhVUlHTTJfcEg2bTJXUncyNzhwcUh2U0w3anBLYXlmaFpWUGs4cG9FSGk5TGtiV01NZ2hUdmlyRNIBeEFVX3lxTE4wcmhvVUVscUNHNFRVcFVqRWg2S1lFVzh0a19mTmlTVDNTOTBaWHduXzZwdzVZbXZlMEZ3bWQ1TFVaV25YMmNma3BSNVN3RF84T1o1NVNGUTlqSEs0dDJUSmMyTjFLMzBabVdLMTAwaDFtcTdNRFVoNg?oc=5)</sub>\n\n---\n\n### 3. 앤트로픽 신모델 출시와 생성형 AI 산업 확산\n> 키워드: 생성형 AI 기술 확산\n\n**📌 무슨 일이 있었나**\n- 앤트로픽이 공개한 신형 AI 모델에 대해 월가는 지난 10년래 가장 중요한 기술적 변곡점이라 평가하며 높은 기대감을 표시했다.\n- 생성형 AI 솔루션 전문 기업 제논이 코스닥 상장 첫날 공모가 대비 180% 급등하며 시장의 뜨거운 관심을 증명했다.\n- 세계 로봇 시장의 97%를 점유한 중국이 핵심 로봇 기술의 해외 수출 통제를 전격 시행하며 글로벌 기술 공급망에 변수가 생겼다.\n- 네덜란드 당국이 사생활 침해 우려를 이유로 메타의 AI 스마트 안경 판매 중단을 명령하면서 기술 혁신과 규제 간 마찰이 커졌다.\n\n**💬 핵심 Q&A**\n- **Q. 앤트로픽의 신형 AI 모델 공개에 월가가 '10년래 최대 기술 변곡점'이라며 반응한 원인은 무엇인가?**\n  A. 단순 대화형 수준을 넘어 복잡한 기업 업무 자동화와 추론 능력이 비약적으로 향상됐기 때문이다. 기업들의 실질적 생산성 증대로 이어져 AI의 산업적 수익화 시점을 앞당겼다는 평가다.\n- **Q. 중국의 로봇 기술 수출 통제와 유럽의 AI 안경 판매 중단은 생성형 AI 확산에 어떤 리스크를 가져오는가?**\n  A. 중국의 조치는 AI 융합 하드웨어 공급망을 단절시켜 피지컬 AI 발전을 저해할 수 있다. 유럽의 사생활 규제는 개인용 AI 웨어러블 기기 시장 확대에 직접적인 법적 장애물로 작용한다.\n- **Q. 생성형 AI 서비스 평가 기준이 단순 방문자 수에서 '해결한 과제'로 전환되는 의미는 무엇인가?**\n  A. 트래픽 중심의 거품 단계를 지나 유료 구독과 B2B 가치 창출을 입증하는 실용성 중심 단계로 진입했음을 뜻한다. 실제 투자대비수익률(ROI)을 증명하지 못하는 AI 서비스는 시장에서 도태될 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 앤트로픽 신형 모델의 기업용 시장 침투 속도\n- EU 등 주요국 정부의 AI 웨어러블 기기 규제 동향\n\n<sub>참고: [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTFA1N1E1WU5ud0pOS3JhX1NYVnNGNWl6ZmY1dmZfS0VjajVMb0dxSnVyMGJBNnFBWnY4bmQ1U0daaEJpNDRlMWhnWGhqSjJVQXRtekpqdXFXeDR2X2k1N2lqcVdaaWtVVTVIbWRlNl9rZEXSAXRBVV95cUxNOW5HanctOHI5MV94M0ZWblBzRjB1M29aVS1XbW4tSjNqa1RTN2RFMVVCNHplNW9abUt2c1NSdmFFdmJMNEdxVTNWNzJFaEVRM28yWFA0c0hral9OcTlJSlJfWEdBbmpRbi1ySFYwV2taWGRMNg?oc=5) / [머니투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QMTlmeDIzLXFiTDZycmRzamxHbzE4VXpBalVpZGliOUR1dXZhWnVhN3NtRkJHSUFmRXRnU3lmVWVZR3JzVDBIRWJrTVhxZi04Yk0yOTNWZzhkbm5jOURRNE9YNDFJWVNm0gFuQVVfeXFMT2U2NnNkckhRLXM0eFZDdkkzSWdLZUVGVUNFTHdyUlBXWnMyVXpnR3Fvb2c2SEItV1Q1UXl3SmNuU1JVaUdkaHVkQnFjZG1uNjVBbzduZUlwS2s5WjE0QW1hYXRUb3BqdmlxZWdCVHc?oc=5) / [조선일보](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzZoZkkwRnJWVXp5Xy1HbHhrVzEyREVfbV8tQjN0S2w2VGh2Q0VMTmFwWDJHb2hFRG1KYVF6MGJ6ZEliaWd4Z3NSU0g4bEczaFlfQnh4bEs0Q1FWMnk5Z0F4RDBsMGtxNHY5bUt0TloyeFJ5THB4RnRTWUVwM2RQZkVJdw?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 무역휴전 연장 호재에 뉴욕증시 산타랠리 본격화\n> 키워드: 뉴욕증시 산타랠리 상승\n\n**📌 무슨 일이 있었나**\n- 뉴욕증시 3대 지수가 미중 무역 휴전 연장 소식과 연말 투자심리 개선에 힘입어 일제히 상승하며 산타랠리를 이어갔다.\n- 미중 양국의 무역 갈등 완화 합의가 지정학적 불확실성을 가라앉히며 이틀 연속 증시 상승세를 견인했다.\n- 연말 연휴를 앞두고 투자자들의 위험자산 선호 심리가 회복되어 다우, S&P500, 나스닥 지수가 동반 상승했다.\n- 주요 대형 기술주를 중심으로 매수세가 유입되면서 글로벌 주식 시장 전반에 연말 훈풍이 지속되고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 이번 뉴욕증시 산타랠리를 이끈 핵심 촉매제와 거래 메커니즘은 무엇인가?**\n  A. 미중 무역휴전 6개월 연장 합의로 글로벌 공급망 불안이 급격히 완화된 점이 주효했다. 연말 기관투자가들의 포트폴리오 재조정 물량과 개인 매수세가 맞물려 지수를 끌어올렸다.\n- **Q. 산타랠리 국면에서 무역휴전 호재가 지수별 구성 종목에 미친 파급 효과는 무엇인가?**\n  A. 중국 매출 비중이 높은 대형 기술주와 제조 대형주들이 강한 반등을 주도했다. 관세 리스크 완화로 글로벌 교역량이 개선될 것이라는 기대감이 3대 지수 전반에 호재로 작용했다.\n- **Q. 연말 산타랠리가 내년 초 상승세인 '일월 효과'로 이어지기 위한 분기점은 무엇인가?**\n  A. 연휴 이후 시장 거래량이 정상화되는 시점에서 대형주들의 실적 가이드라인이 핵심이다. 미 연준의 금리 인하 경로 전망과 무역 협상의 실질적 타결 여부가 상승세 지속성을 결정짓는다.\n\n**👀 앞으로 볼 포인트**\n- 연말 연휴 기간 거래량 축소에 따른 변동성\n- 내년 초 발표될 미국의 주요 경제지표 방향성\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5) / [경북매일](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5SHdjSDg4WkJCRV9TUlVPWjF0anRoY0hQTk5UVHNTRk9XRFdnZzdGeDV2Y3U0WG9kUjlHS0hrR1B2RGZQVzFta2lHMk85aGs2Wm9yUHUwaWtjdw?oc=5) / [동아일보](https://news.google.com/rss/articles/CBMic0FVX3lxTE9zT3BXZTFqMHFOelBYdHhLY09Lakl3LWtsQVU3bUNCQk8tY01BMFNiYXVqSjZsa216a0h5djRwZGRsTGFiak1vWVljVTYzNTQ0Tkt5WFB1bW5SLTV5eFVVTjh4MktYN0dLNXR5N245Y3pHdXfSAWZBVV95cUxOdV9EUFBnSm1BbGJDazVfUmVPbm0zakVTczlWN3l4WnBhSm9xNF9hakxTTDk2WWRUTVZiY0hPWk9ESER6SXhjam44RGU0Z09Od19IME45MmFFbEdMMnBabzNaTm4tRXc?oc=5)</sub>\n\n---\n\n### 2. 미중 무역휴전 6개월 연장에 증시 투자심리 회복\n> 키워드: 미중 무역휴전 연장\n\n**📌 무슨 일이 있었나**\n- 미국과 중국이 무역 휴전을 6개월 연장하기로 전격 합의하면서 양국 간 무역 전면전 우려를 일단 가라앉혔다.\n- 불필요한 경제적 긴장을 피하기 위해 무역 휴전 연장 결정을 내렸다.\n- 무역 휴전 연장 소식에 다우지수가 0.86% 상승하는 등 뉴욕증시 전반의 투자심리가 회복되었다.\n- 앤트로픽 등 기술주가 상승세를 탔으나 반도체 업종은 별도 수출 통제 우려로 상승 폭을 제한받는 혼조세를 보였다.\n\n**💬 핵심 Q&A**\n- **Q. 미중 무역 휴전 6개월 연합의에도 불구하고 반도체 업종 지수가 울상을 지은 역설적 이유는 무엇인가?**\n  A. 일반 무역 관세 유예와 별개로 첨단 반도체 및 AI 기술에 대한 미 정부의 핀셋 규제는 강화될 가능성이 남았기 때문이다. 글로벌 공급망 불확실성이 반도체 섹터에는 완전히 해소되지 않았다.\n- **Q. 6개월의 무역 휴전 연장이 글로벌 산업 밸류체인과 환율 시장에 미치는 구체적 영향은 무엇인가?**\n  A. 기업들이 6개월의 유예 기간을 확보하며 공급망 다변화와 물량 사전 확보 작업에 속도를 낼 수 있게 됐다. 위안화 및 신흥국 통화 가치가 안정세를 찾으며 글로벌 교역 위축 공포가 완화됐다.\n- **Q. 6개월의 무역 휴전이 근본적 협정 타결로 전환될지 다시 충돌할지를 가를 분기점은 무엇인가?**\n  A. 중국의 미국산 물품 구매 이행 실적과 함께 지식재산권 보호 관련 법제화 성과가 핵심이다. 트럼프 행정부의 반도체 수출통제법 서명 여부도 양국 협상의 판도를 뒤흔들 변수다.\n\n**👀 앞으로 볼 포인트**\n- 6개월 무역 휴전 기간 내 양국 실무 협상 경과\n- 첨단기술 및 반도체 부문 별도 규제 적용 여부\n\n<sub>참고: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSnVETEJJSlJCeXJIT2k3d0hYbE05a09paTlLbEgtcUlIcXJBZzRCM1U5MkRwTnk2c1lqUVJ6NlRNUnZ6SGlLLTBlR3ZWNUx2aFExeFkxYW52Y0RYRHVTdHg0b20yT24tVTdBcWR5c3hSSGJBYUxKT0VFRE1GMjFSSw?oc=5) / [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyQmcwcGdtRUhOUWw1UWM0WS1jSmYxZjBOSmo4WEN5aTF5RjNzdHpqZHRhTlp2cTR5SG1pOUlPX1FpYnpaZ2NDcjdubUh4Ym5kV1g1U052cEN4dFBD?oc=5) / [머니투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWV0phWXBrTFNwMGx2V01GTUhreFpWZnVOQ3FzVnFDa3QzcEdkcEdDNmota3VNRWhkZWZ0M2dVNnBBcVlYc0dEdTR6d0xQNmRKUGRvcDdOOUE4ci00OVI5OXo0VXY3R2050gFuQVVfeXFMTUM1WEwxdmoyajNPVmloS3hOR2FpZ1JySHdhWnRUcGFFQWJOY1dzZW55b21NR0txRTNkNFJ6Z0xrcWhFM0V5Q3ZBUXJHUG9WVU5UVVFMXy1abzllRXFNTy1mc3J4WjM5aTd5VnAzZkE?oc=5)</sub>\n\n---\n\n### 3. 미 반도체 수출통제법 서명 추진에 중국 보복 예고\n> 키워드: 미 반도체 수출통제\n\n**📌 무슨 일이 있었나**\n- 미중 무역 휴전 6개월 연장 합의 직후, 트럼프 미국 대통령은 반도체 수출통제법에 곧 서명할 것다.\n- 미 정부의 반도체 제재 강행 방침에 대해 중국 정부는 즉각 강경한 보복 조치를 취할 것임을 예고하며 맞섰다.\n- 무역 휴전 호재에도 불구하고 반도체 핀셋 통제가 구체화되자 뉴욕증시 내 주요 반도체 종목들은 상승 폭을 반납했다.\n- 국내외 반도체 기업들은 대미 투자금 집행과 투자 펀드 조성을 확대하며 강화되는 미 관세 및 수출 통제 리스크 대응에 나섰다.\n\n**💬 핵심 Q&A**\n- **Q. 트럼프 대통령이 반도체 수출통제법 서명 입장을 밝히자 반도체주가 상승 폭을 반납한 메커니즘은 무엇인가?**\n  A. 무역 휴전에 따른 거시적 호재보다 첨단 반도체 장비 및 칩의 대중 수출길이 막히는 직접적 실적 타격 공포가 더 크게 작용했기 때문이다. 정책 불확실성이 커지며 투심이 냉각됐다.\n- **Q. 미국의 반도체 수출통제법 서명과 중국의 보복 예고가 국내 반도체 공급망에 미치는 파급 효과는 무엇인가?**\n  A. 중국 내 생산 공장을 운영하는 국내 기업들의 장비 업그레이드가 제한될 위험이 커진다. 중국의 희토류 및 핵심 원자재 수출 제한 보복이 가시화될 경우 제조 단가 상승이 불가피하다.\n- **Q. 반도체 수출통제를 둘러싼 갈등 속에서 시장의 향방을 결정짓는 핵심 분기점은 무엇인가?**\n  A. 미국 법안의 세부 예외 규정 범위와 동맹국 기업에 대한 유예 조치 포함 여부다. 중국의 자체 반도체 자립 속도와 대체 공급망 구축 성공 여부가 글로벌 반도체 지형을 가를 기준이 된다.\n\n**👀 앞으로 볼 포인트**\n- 트럼프 대통령의 반도체 수출통제법 최종 서명 시점\n- 중국 정부의 반도체 원자재 수출 제한 등 보복 수위\n\n<sub>참고: [YTN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE83T2lQY0U1dDlpblNFeHN4XzQwdzFBdEZpX29uTzFYV2FtMXVnaUlGN3NDNVM3R0kwTk1RTnJaZm0xVFF1dW45TXMwTG1NdjRkcFVhZTYtVjFuYnJ1VlE?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pRG50UnQzblEzaG04UWRncXJoTE13Wmgxd1BFVElOYUU0N2QzVWphSlNydW0xeVR4V3pacTQxZXJYMDRwOWtxaURLR0EwTmg4N3VrUFpJaGN1OWlnV1Q5X1gwXy1PQQ?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RbURENUg5V00weVd0cnJSdUlSQm1VQkgtTWk1YjFqa205cnRBQW5xc3FrYWpZeU16anFkc252Q0JmVXpDVUVQWWJMdGJjbHB2cVRBRE54aWU0TE5PallRUzNYdDUzQQ?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
     "generation_mode": "gemini"
   },
   "yesterday": {
@@ -2980,7 +2954,7 @@
     "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-18 ~ 2026-12-24 이슈 · 발행 2026-12-25_\n\n🇰🇷 **국내 경제:** `SK하이닉스 AI 투자` · `서울 집값 최대 낙폭` · `연말 소비심리 하락세`\n🌐 **해외 경제:** `미중 무역휴전 연장` · `美 반도체 수출규제` · `뉴욕증시 기술주 강세`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. SK하이닉스 AI 13조 원 승부수\n> 키워드: SK하이닉스 AI 투자\n\n**📌 무슨 일이 있었나**\n- SK하이닉스가 인공지능 분야에 13조 원을 투자하며 제2의 엔비디아로 도약하겠다는 청사진을 발표했다.\n- 하나증권은 리서치와 IB 수장을 전격 교체하고 AI디지털그룹을 신설하는 등 금융권의 AI 조직 개편이 가속화되고 있다.\n- 골드만삭스는 티맵 경영권을 6000억 원에 인수하는 계약을 체결하며 국내 모빌리티 및 데이터 시장에 진출했다.\n- AI 스타트업 피클은 1000억 원 규모의 대규모 투자를 유치하는 데 성공했으나 향후 수익성 입증이 핵심 과제로 남았다.\n\n**💬 핵심 Q&A**\n- **Q. 13조 원이라는 대규모 투자가 메모리 반도체 시장 판도를 어떻게 바꾸는가?**\n  A. 고대역폭메모리(HBM) 등 AI 특화 반도체 생산 능력을 획기적으로 높여 엔비디아와의 협력 관계를 공고히 하려는 전략이다. 이는 단순 메모리 공급사를 넘어 AI 연산의 핵심 파트너로 자리매김하겠다는 의지로 풀이된다.\n- **Q. 금융권에서 AI디지털그룹을 신설하고 수장을 교체한 배경은 무엇인가?**\n  A. 리서치와 IB 부문에 AI 기술을 접목해 데이터 분석의 정밀도를 높이고 업무 효율성을 극대화하기 위함이다. 전통적인 금융 업무 방식에서 탈피해 기술 중심의 경쟁력을 확보하려는 시도로 분석된다.\n- **Q. 대규모 투자를 유치한 스타트업들이 직면한 수익성 입증 과제는 어떤 의미인가?**\n  A. 유동성 공급이 풍부했던 과거와 달리 시장이 실제 현금 흐름과 비즈니스 모델의 지속 가능성을 엄격히 평가하기 시작했음을 시사한다. 투자 유치 성공이 곧 사업의 성공을 보장하지 않는 냉혹한 시장 환경이 조성되고 있다.\n\n**👀 앞으로 볼 포인트**\n- SK하이닉스 HBM 공급망 확대 여부\n- 금융권 AI 전담 조직의 실질적 성과\n- 대규모 투자 유치 기업의 흑자 전환 시점\n\n<sub>참고: [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzRWVnNG9wUzFNUjR6aW5fbG5TbFBnc3RlOHVJMTRrWUxHekF6dGl3clRDd0NVYkYzektzSW1LMVF5STFQMVdVQUZNT2UwaUxqR1B6aWM0OHpmM0E?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE1iQndBZ1Vra3NvVzZoSUk0VFB4dHlMUW91cUVDYkFHMzFqVGhWakJfd3g5SE0wNC1pNnlVaXYxa285cmZpck5OVmdnUC15ZkN3X3RLbUh4YTNRbWtFMTlCekpmTDFIcWxKYWpvc2RGNVnSAXRBVV95cUxOaVF1SkIxZTM3RXVYZFZZNmE4YlBCckxoSjR2UFVLSGJjUGE5djZHLXBveHNwNEhwMmdrQm1CZ2VSRS1EalpxY29TM3E2aS1IeXQzUkRqeDFiLUphN1lMNldZVVdncVV4RGt2WDZDeEtVYXdkbw?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9HQXQxVHNxMzBSNndScFlZeWhDUXVvamt1OThCckFNRzhKQzFIQ1psbkY0dzJxbldMWlJpMGpQaHJ6NXBxZzBOTm4tVTJUdU9URXJ2QzVoaFZBNkpUTmExTE55UHhPdlNpZHZuNERtMEw?oc=5)</sub>\n\n---\n\n### 2. 서울 집값 3년 8개월 만에 최대 하락\n> 키워드: 서울 집값 최대 낙폭\n\n**📌 무슨 일이 있었나**\n- 서울 아파트값이 0.11% 하락하며 3년 8개월 만에 가장 큰 낙폭을 기록한 가운데 전셋값 오름폭도 절반 수준으로 둔화했다.\n- 기준금리를 0.75%p 인상할 경우 서울 아파트값이 최대 11.3% 하락하는 효과가 발생한다.\n- 주택산업연구원은 내년 전국 집값이 0.6% 하락하겠으나 서울은 공급 부족 여파로 0.5% 상승할 것이라는 엇갈린 전망을 내놨다.\n- 서울 전체 하락세 속에서도 노도강 지역은 여전히 상승세를 유지하는 등 지역별 양극화 현상이 뚜렷하게 나타났다.\n\n**💬 핵심 Q&A**\n- **Q. 금리 인상이 서울 아파트값에 미치는 영향력이 11%를 상회하는 이유는 무엇인가?**\n  A. 서울 주택 시장은 대출 의존도가 높고 투자 수요가 집중되어 있어 금리 변동에 따른 이자 부담이 매수 심리를 즉각적으로 위축시키기 때문이다. 자산 가치 하락 압력이 다른 지역보다 민감하게 작용하는 구조적 특성이 반영된 결과다.\n- **Q. 전국적인 하락 전망 속에서도 서울 집값만 상승할 것으로 예측되는 근거는 무엇인가?**\n  A. 공급 부족 우려가 지속되는 가운데 핵심 입지에 대한 대기 수요가 여전히 견고하기 때문이다. 지방과의 자산 양극화가 심화되면서 안전 자산으로서의 서울 부동산 선호 현상이 강화되는 양상이다.\n- **Q. 한국은행의 세종 이전과 국책은행의 서울 잔류가 부동산 시장에 어떤 신호를 주는가?**\n  A. 주요 금융 기관의 서울 잔류는 여의도 등 핵심 업무 지구의 인프라 경쟁력을 유지시키는 요인으로 작용한다. 이는 해당 지역 및 인근 배후 주거지의 수요를 지지하는 심리적 보루 역할을 한다.\n\n**👀 앞으로 볼 포인트**\n- 한국은행 추가 금리 인상 여부\n- 노도강 지역의 가격 상승 지속 가능성\n- 내년도 서울 주택 공급 물량 변화\n\n<sub>참고: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CQWxzTnBINkhvMXhCQmhudlc4YUhWNGxIR0Q1YVVid19Ba0FNdFNqT21zODlzeHFQSk9YRFFVVjFCdEo1WW50YzhzZ0Uzc1ZrcFpocXdrN1pXdw?oc=5) / [매일경제](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YcW8yRC1jbDJZekx2VjhVSHp6VExSTVZsajZzVUxGTDhxdXhjQjdvcXpXSVRIZU1QRW9hQ2NaNnBLSzhKc3UzWWgwOHJ5aVdvOHlmTy1obHI?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5)</sub>\n\n---\n\n### 3. 꽁꽁 얼어붙은 연말 소비심리\n> 키워드: 연말 소비심리 하락세\n\n**📌 무슨 일이 있었나**\n- 12월 소비자심리지수가 3개월 연속 하락하며 연말 특수 기대감이 사라진 비관적 경제 상황을 나타냈다.\n- 경기도의 소비심리는 전국 평균보다 3배 가까이 급락하며 수도권 내수 위축 우려가 전국에서 가장 심각한 것으로 드러났다.\n- 미국 근원 물가가 3년 만에 최고치를 기록하며 글로벌 인플레이션 압력이 여전히 높은 상태임을 확인시켜 주었다.\n- 고금리 지속과 집값 하락 전망이 겹치면서 가계의 지출 여력이 급격히 둔화되어 다시 비관 모드로 진입했다.\n\n**💬 핵심 Q&A**\n- **Q. 경기도의 소비심리가 전국 평균보다 3배나 더 크게 떨어진 원인은 무엇인가?**\n  A. 경기도는 제조업 기반의 중소기업과 자영업자 비중이 높아 경기 민감도가 전국에서 가장 높기 때문이다. 고물가와 고금리로 인한 실질 소득 감소 타격이 수도권 외곽 지역에 더 집중적으로 나타나고 있다.\n- **Q. 미국 근원 물가가 3년 만에 최고치를 기록한 것이 국내 소비에 어떤 영향을 미치는가?**\n  A. 수입 물가 상승을 유발해 국내 소비자 물가를 밀어 올리고 한국은행의 금리 인하 시점을 늦추는 요인이 된다. 이는 가계의 가처분 소득을 줄여 연말연시 내수 소비를 더욱 위축시키는 악순환을 만든다.\n- **Q. 소비심리 하락과 집값 전망 하락이 동시에 나타나는 현상을 어떻게 해석해야 하는가?**\n  A. 자산 가치 하락 우려가 소비를 줄이는 역자산 효과가 본격화되고 있음을 의미한다. 미래 소득에 대한 불확실성이 커지면서 가계가 지갑을 닫고 저축이나 부채 상환에 집중하는 방어적 포지션으로 전환하고 있다.\n\n**👀 앞으로 볼 포인트**\n- 소비자심리지수 반등 여부\n- 미국 근원 물가 추이 및 연준 금리 결정\n- 가계 부채 상환 부담 변화\n\n<sub>참고: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTE94SFpfU3ZJNDlSVklNTWpsWFlfSTNrLUNrMElHNF8tX1dNdTNNNVVUd1BCRXQ4QkV6UTVDMUVNY3dHSy03dlZVODZVMkFlV3Ryb2hQWURGRmRiM2FiU09PRzFvclNGdktPNU9sSndXWl91dw?oc=5) / [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSll1WVBMeTRUUWFmVnZJNUpHclhTY1pJUUNNNUk4RzVaSjUtX2Q5TnVQMHp3VDN2YmNkVjhRTVZOMzZ1cXdWSURCRzdaLVlGaGwyakpISU5ubmtHdTN5ZllpX052NGM?oc=5) / [YTN](https://news.google.com/rss/articles/CBMidkFVX3lxTFBvUGh2MlNLcG1nTmJYWXJSSmVZa1NqYVowUnJPYVJhTTZlOTY5bXBjYkdnVDdzVFd2cTA3cjBpYm82RmZjS0x5eU1VT1FmX3gwd0RSRzFkbkx1YjNxMzJFM1UxQnlSUGgyUENJWDBhVnVMR0JueUE?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 미중 무역휴전 6개월 연장 합의\n> 키워드: 미중 무역휴전 연장\n\n**📌 무슨 일이 있었나**\n- 미국과 중국이 무역휴전을 6개월 연장하기로 합의하며 글로벌 시장의 불확실성이 일시적으로 해소되었다.\n- 트럼프 당선인은 이번 연장으로 추가적인 긴장 고조는 없을 것이라고 밝히며 시장의 불안감을 잠재웠다.\n- 트럼프는 의회를 통과한 반도체 수출통제법에 대해 거부권 행사를 시사하며 유화적 제스처를 보였다.\n- 무역휴전 소식에 뉴욕증시는 산타 랠리를 재개했고 코스피 역시 상승세를 이어갈 발판을 마련했다.\n\n**💬 핵심 Q&A**\n- **Q. 트럼프가 반도체 수출통제법에 대해 거부권을 시사한 배경은 무엇인가?**\n  A. 과도한 규제가 미국 반도체 기업들의 매출 타격으로 이어져 자국 산업 경쟁력을 약화시킬 수 있다는 우려 때문이다. 중국과의 협상에서 유리한 고지를 점하기 위한 전략적 카드로 규제 완화를 활용하려는 의도도 포함되어 있다.\n- **Q. 6개월이라는 한시적 휴전 연장이 시장에 주는 실질적인 효과는 무엇인가?**\n  A. 기업들이 단기적인 공급망 계획을 수립하고 불확실성에 따른 비용을 줄일 수 있는 숨통을 틔워주었다. 다만 근본적인 갈등 해결이 아닌 시간 벌기 성격이 강해 장기 투자 결정에는 여전히 제약이 따를 수 있다.\n- **Q. 이번 무역휴전 연장이 한국 반도체 기업들에게 어떤 기회와 위기를 동시에 주는가?**\n  A. 대중국 수출 규제 강화라는 최악의 시나리오를 피하며 단기 실적 개선을 기대할 수 있게 되었다. 그러나 미국 중심의 공급망 재편 압박은 계속될 것이므로 유예 기간 동안 포트폴리오 다변화를 서둘러야 하는 과제를 안게 되었다.\n\n**👀 앞으로 볼 포인트**\n- 트럼프의 반도체 수출통제법 거부권 행사 여부\n- 6개월 후 재협상 조건 및 추가 관세 가능성\n- 글로벌 공급망 복구 속도\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjaENtMVlUbk9lV0tWekxRSEg0Qko4OUloSVRrM1VtNXZYY2lWbnhFSHEwWGxVbTJBcHk2a3U4bWh3d0dtdzhZMVAwYmJWZzNVVG03MW9xdTNsZzDSAWBBVV95cUxQeV9lZkFEU0JIdkNtaVphcXF3SzZueF9uOVZiTVZXWHJhMDcza3M5S3E1YUNwU3FmZllPMkp3NUFHSlpJWGZGdE9hMXB3ZUJsVFZRMjBSVThrOWpETW9ZcDE?oc=5) / [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSll1WVBMeTRUUWFmVnZJNUpHclhTY1pJUUNNNUk4RzVaSjUtX2Q5TnVQMHp3VDN2YmNkVjhRTVZOMzZ1cXdWSURCRzdaLVlGaGwyakpISU5ubmtHdTN5ZllpX052NGM?oc=5) / [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sckEzNENZVTNpQlExSmdCSmFTMnJmN3k0bzQxc1Q2bklUOXRuWllpcmlwVFhqNDhqdE1mTW5RZWN1bkpnTkFlNk1oOGFsdW5SbWlBYnNlcEQ4bFpOWFVzQVY1RGt6RE0?oc=5)</sub>\n\n---\n\n### 2. 美 반도체 규제 강화에 시장 요동\n> 키워드: 美 반도체 수출규제\n\n**📌 무슨 일이 있었나**\n- 미국 의회가 대중 반도체 수출 규제 강화 법안을 통과시키며 뉴욕 3대 지수가 일제히 하락 마감했다.\n- 규제 여파로 엔비디아의 신용등급이 강등되었고 필라델피아 반도체 지수는 4.6% 급락하는 직격탄을 맞았다.\n- 중국은 이에 맞서 희토류 수출 통제를 검토하며 한국을 포함한 글로벌 산업계의 긴장감이 고조되고 있다.\n- 트럼프 당선인이 규제에 제동을 걸며 랠리가 재개되기도 했으나 정책 불확실성에 따른 변동성은 여전하다.\n\n**💬 핵심 Q&A**\n- **Q. 반도체 수출 규제 강화가 엔비디아의 신용등급 강등으로 이어진 메커니즘은 무엇인가?**\n  A. 중국 시장이라는 거대 매출처가 차단될 경우 수익성이 악화되고 재고 부담이 급증할 것이라는 우려가 반영된 결과다. 미래 현금 흐름의 불확실성이 커지면서 채무 상환 능력에 대한 평가가 보수적으로 변한 것이다.\n- **Q. 중국의 희토류 수출 통제 검토가 한국 산업계에 치명적인 이유는 무엇인가?**\n  A. 전기차, 반도체, 방산 등 첨단 산업 전반에 필수적인 원자재 공급망을 중국에 의존하고 있기 때문이다. 대체 수입선을 찾기 어려운 상황에서 공급이 끊길 경우 생산 차질과 원가 상승이 불가피하다.\n- **Q. 미 의회의 규제 강화와 트럼프의 거부권 시사 사이의 충돌은 시장에 어떤 영향을 주는가?**\n  A. 정책의 예측 가능성을 떨어뜨려 기업들의 설비 투자 결정을 지연시키는 요인이 된다. 정치적 불확실성이 해소될 때까지 반도체 섹터의 변동성은 높은 수준을 유지할 가능성이 크다.\n\n**👀 앞으로 볼 포인트**\n- 중국의 희토류 수출 통제 공식화 여부\n- 엔비디아 추가 신용 평가 결과\n- 미 의회와 트럼프 간의 법안 대립 양상\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJbG9wNmYtUzliTHVmTHRKWm5FUkJraFRnMTFXTVpmOUp1VkVtVDA0N0E2ekhmSUhicmNyQ0FheG9hUDg3a20zRzJDZGUteUhCU2MwdDZlUW1oTk3SAWBBVV95cUxOelVEbUdOX3RMVFc0VkpSZXZWeXFfdWMtbE8xM3V0SWdJYXp1Ykc0NlluWWt5NHJDN3FQOU9EVzNSTzVXVjJidGdQcENWcC03TUZlenMzUUgyU2lycTNVbmI?oc=5) / [Chosunbiz](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSHV3emtpUDlYel9nZ3ZxX01idFZSUUNrT0Y2X3J3OXZSamhGd0t4cXFvSDAzRjFQcFo4Yy1iX0FsZWZoRjdETmp6d1VTZlNmcXZhZENydTJwMnR4Z1Z2SFVOdDZLRW92eHRHTzRxcjJpVXJKTHhGTjU3LXZOMmRHSGZoY0rSAZgBQVVfeXFMUHRoNmFfWXFtYV94b2JVTWp1N05sU3FJT2IwTGJ2RlA4UXI4dUNIWDYyUDhfS0JMdlVNY25vOG83Nng5RFJ4M1F4NXBud2c1N19jWEgzbnBSU2tDT0hMZzZ2SldrNERiNWZzLVlKeS0wNVhQS05nVXo2R290SFdXSzRtZ2piVmZaYnR2ZmtzT1BMUHZwbV9tTTY?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lWXUwaUZzbl9WbkZxNG9TaFpLM2czNG1FczVQTVZvNHVLUWRyclpaMWJKVlNZWHl0OVZVeDVsdjVzNFZVYWptRGVqLTFZZlF3eXZxNHBjVUx4aEFWTmxxalZSaVZOdWVTWFlRTGZ1ZUo?oc=5)</sub>\n\n---\n\n### 3. 기술주 주도로 뉴욕증시 산타 랠리\n> 키워드: 뉴욕증시 기술주 강세\n\n**📌 무슨 일이 있었나**\n- 뉴욕증시가 엔비디아와 앤트로픽 등 주요 기술주들의 강세에 힘입어 나흘 연속 상승하며 산타 랠리 기대감을 키웠다.\n- 엔비디아는 4%, AI 스타트업 앤트로픽은 11% 급등하며 시장 전반의 투자 심리를 강력하게 견인했다.\n- 나스닥 지수는 하루 만에 1.1% 반등하는 등 기술주 중심의 매수세가 유입되며 3대 지수가 일제히 상승했다.\n- 미중 무역휴전 연장 소식과 기술 기업들의 실적 기대감이 복합적으로 작용하며 시장의 낙관론이 확산되었다.\n\n**💬 핵심 Q&A**\n- **Q. 앤트로픽이 11%나 급등하며 기술주 강세를 이끈 구체적인 동력은 무엇인가?**\n  A. 차세대 AI 모델에 대한 기술적 우위가 확인되고 대규모 투자 유치 가능성이 제기되면서 기업 가치가 재평가받았기 때문이다. 이는 상장된 빅테크 기업뿐만 아니라 AI 생태계 전반에 대한 낙관론으로 확산되었다.\n- **Q. 나흘 연속 상승세가 산타 랠리로 확정되기 위한 전제 조건은 무엇인가?**\n  A. 연말 소비 지표가 견조하게 나타나 경기 연착륙에 대한 확신을 주어야 하며 금리 경로에 대한 연준의 온건한 태도가 유지되어야 한다. 기술주들의 밸류에이션 부담을 상쇄할 만한 이익 성장세가 뒷받침되는 것도 필수적이다.\n- **Q. 기술주 강세 속에서도 시장이 경계해야 할 잠재적 리스크는 무엇인가?**\n  A. AI 투자 붐을 경기 과열로 오판한 연준의 급격한 금리 인상 가능성이 가장 큰 위협 요소다. 또한 기술주에 과도하게 쏠린 수급이 한꺼번에 빠져나갈 경우 지수 전체가 급격한 조정을 받을 수 있는 변동성 위험이 상존한다.\n\n**👀 앞으로 볼 포인트**\n- 엔비디아의 주가 추가 상승 여력\n- AI 스타트업들의 상장 및 투자 유치 소식\n- 연말 소비 지표 발표 결과\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obzZ5azdqSGh0bjd0aGZLUUJsUThYWG1Gb1MzN0w4N1ZLelFMNTBLeXNoeWZ6RWRtSk5DYy10TnBoYTZQQmQ2VXh4dUVTMmxKWEpYdGJNQjRObjDSAWBBVV95cUxQaXdfRTFxdVVoLUZyMlVYRHpUQWVTNzEwNTl1NjhqbDZxQUF2S1BuQ21Pald0U3luQTJhMDhkZ1N3T1BRenNvMEUwNjA4UGZDYWEtcmdmNHM1OFpMdWMyb2Q?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE40N2thQ0k3T1FlMWNHMVZHbFlVMHB1T0ZvaFJYdW1RTnlkbUtwR1Nzb3lzVGF0YTBOWUFHTG1MZ1E3dTE0Ui15NFo4U3JUM2FrcFpmYnQ5d3J2SjjSAWBBVV95cUxNMHo1V2xYWHY3Y2w2czJMaEVPRDEzR2VrNE5MalFZRnJ5NkhzMUt0OWIzc0tSOXpsd0g3Vkh3Y29BNGtFU25rbmpzcXpZZzhEWGkwRjZyMnliOUo0Tzd2NHc?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxal9oR3pxYm5HczJDS19adTVpR1NrX2lEbFZhZTdOQkJxYWU5TFZnZWxrNFVVUHpjcmhvRm5oNFZUVUtoaThYc2xrM2RCQzNBVHg1WFBkV2lRX1XSAWBBVV95cUxPYmFrbjhWaXhjZXJHY1FONF91RVpyNWU5bGdwUFFOWXRFdHV3ZHRhT2FEUVAzSC1mWGtCdzFpVkpXM0ZmYm5GTlFwRDJEVVFHMlpKS2JfTWdkQklTZTh2cXM?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
     "generation_mode": "gemini"
   },
-  "updated_at": "2026-12-25 02:55:11 KST",
+  "updated_at": "2026-12-25 08:43:58 KST",
   "macro_calendar": {
     "updatedAt": "2026-12-25T02:55:11.140029",
     "range": {
@@ -3212,7 +3186,7 @@
     ]
   },
   "market_snapshot": {
-    "updatedAt": "2026-12-25T02:55:11.140029",
+    "updatedAt": "2026-12-25T08:43:58.244653",
     "source": "github-4h-snapshot",
     "items": {
       "kospi": {
@@ -7241,10 +7215,10 @@
         "symbol": "KRW=X",
         "unit": "원",
         "decimals": 1,
-        "price": 1333.14,
+        "price": 1332.97,
         "prevClose": 1336.33,
-        "change": -3.189999999999827,
-        "changePct": -0.23871349142800263,
+        "change": -3.3599999999999,
+        "changePct": -0.2514349000621029,
         "high52w": 1587.7,
         "low52w": 1308.56,
         "history": [
@@ -8286,7 +8260,7 @@
           ],
           [
             "26-12-24",
-            1333.14
+            1332.97
           ]
         ]
       },
@@ -9319,10 +9293,10 @@
         "symbol": "^VIX",
         "unit": "",
         "decimals": 2,
-        "price": 14.99,
+        "price": 14.82,
         "prevClose": 15.68,
-        "change": -0.6899999999999995,
-        "changePct": -4.4005102040816295,
+        "change": -0.8599999999999994,
+        "changePct": -5.484693877551017,
         "high52w": 40.03,
         "low52w": 13.52,
         "history": [
@@ -10344,7 +10318,7 @@
           ],
           [
             "26-12-24",
-            14.99
+            14.82
           ]
         ]
       },
@@ -10354,10 +10328,10 @@
         "symbol": "BTC-USD",
         "unit": "$",
         "decimals": 0,
-        "price": 49393.53,
+        "price": 49295.58,
         "prevClose": 46998.79,
-        "change": 2394.739999999998,
-        "changePct": 5.095322666817588,
+        "change": 2296.790000000001,
+        "changePct": 4.886913046059273,
         "high52w": 97860.6,
         "low52w": 40863.93,
         "history": [
@@ -11823,7 +11797,7 @@
           ],
           [
             "26-12-24",
-            49393.53
+            49295.58
           ]
         ]
       }
@@ -11870,7 +11844,7 @@
         "label": "달러인덱스",
         "unit": "",
         "decimals": 2,
-        "price": 106.08,
+        "price": 106.06,
         "deltas": {
           "1w": "+0.0%",
           "1m": "+1.7%",
@@ -11878,37 +11852,37 @@
           "6m": "+5.0%",
           "1y": "+8.2%"
         },
-        "deltas_updated_at": "2026-12-25T02:55:11.140029"
+        "deltas_updated_at": "2026-12-25T08:43:58.244653"
       },
       "wti": {
         "key": "wti",
         "label": "WTI 유가",
         "unit": "$",
         "decimals": 2,
-        "price": 80.71,
+        "price": 80.93,
         "deltas": {
-          "1w": "-1.0%",
-          "1m": "+0.7%",
-          "3m": "-12.4%",
-          "6m": "+7.9%",
-          "1y": "+42.2%"
+          "1w": "-0.7%",
+          "1m": "+0.9%",
+          "3m": "-12.2%",
+          "6m": "+8.2%",
+          "1y": "+42.6%"
         },
-        "deltas_updated_at": "2026-12-25T02:55:11.140029"
+        "deltas_updated_at": "2026-12-25T08:43:58.244653"
       },
       "gold": {
         "key": "gold",
         "label": "금 (Gold)",
         "unit": "$",
         "decimals": 1,
-        "price": 3643.8,
+        "price": 3646.7,
         "deltas": {
           "1w": "-2.4%",
-          "1m": "-0.2%",
+          "1m": "-0.1%",
           "3m": "-15.6%",
-          "6m": "-13.3%",
-          "1y": "-20.0%"
+          "6m": "-13.2%",
+          "1y": "-19.9%"
         },
-        "deltas_updated_at": "2026-12-25T02:55:11.140029"
+        "deltas_updated_at": "2026-12-25T08:43:58.244653"
       },
       "us2y": {
         "key": "us2y",
@@ -11932,7 +11906,7 @@
           "6m": "-4.5%",
           "1y": "-5.2%"
         },
-        "deltas_updated_at": "2026-12-25T02:55:11.140029"
+        "deltas_updated_at": "2026-12-25T08:43:58.244653"
       },
       "spread_10y2y": {
         "key": "spread_10y2y",
@@ -12002,16 +11976,16 @@
       {
         "key": "vix",
         "label": "VIX 공포지수",
-        "price": "14.99",
-        "d1w": "-26.4%",
-        "d1m": "-43.1%",
-        "d3m": "-4.3%",
-        "d6m": "-19.5%"
+        "price": "14.82",
+        "d1w": "-27.3%",
+        "d1m": "-43.8%",
+        "d3m": "-5.4%",
+        "d6m": "-20.5%"
       },
       {
         "key": "usdkrw",
         "label": "원/달러",
-        "price": "1,333.1원",
+        "price": "1,333.0원",
         "d1w": "-1.5%",
         "d1m": "-0.6%",
         "d3m": "-2.2%",
@@ -12020,7 +11994,7 @@
       {
         "key": "dxy",
         "label": "달러인덱스",
-        "price": "106.08",
+        "price": "106.06",
         "d1w": "+0.0%",
         "d1m": "+1.7%",
         "d3m": "+4.9%",
@@ -12029,20 +12003,20 @@
       {
         "key": "wti",
         "label": "WTI 유가",
-        "price": "$80.71",
-        "d1w": "-1.0%",
-        "d1m": "+0.7%",
-        "d3m": "-12.4%",
-        "d6m": "+7.9%"
+        "price": "$80.93",
+        "d1w": "-0.7%",
+        "d1m": "+0.9%",
+        "d3m": "-12.2%",
+        "d6m": "+8.2%"
       },
       {
         "key": "gold",
         "label": "금 (Gold)",
-        "price": "$3,643.8",
+        "price": "$3,646.7",
         "d1w": "-2.4%",
-        "d1m": "-0.2%",
+        "d1m": "-0.1%",
         "d3m": "-15.6%",
-        "d6m": "-13.3%"
+        "d6m": "-13.2%"
       },
       {
         "key": "hyg",
