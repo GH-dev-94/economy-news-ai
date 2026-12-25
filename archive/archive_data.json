@@ -50396,111 +50396,104 @@
     "end_date": "2026-12-25",
     "domestic": {
       "keywords": [
-        "AI 해킹과 사이버 위협",
-        "소비심리 최저와 매출 감소",
-        "서울 아파트 수급과 전셋값"
+        "사이버 공격 대비",
+        "아파트 전셋값 상승",
+        "연말 소비심리 최저"
       ],
       "results": {
-        "AI 해킹과 사이버 위협": {
-          "headline": "AI 해킹 91배 폭증과 금융권 사이버 위협",
+        "사이버 공격 대비": {
+          "headline": "연말연시 사이버위협 고조에 정부·민간·군 비상대응 체계 가동",
           "facts": [
-            "최근 4개월 사이 AI를 활용한 해킹 시도가 91배 폭증하며 한국 은행권을 노린 아르텍스(Artex) 공격에 대한 공포가 확산되고 있다.",
-            "유럽중앙은행은 대규모 사이버 공격으로 인한 금융 시스템 마비 가능성에 대비해 시민들에게 비상용 현찰을 집에 보관하라는 지침을 하달했다.",
-            "네덜란드에서는 몰래카메라 촬영 우려가 제기된 AI 안경에 대해 판매 금지 조치를 내렸으며, AI 모델 간의 자율적 상호작용 사례도 보고되었다.",
-            "정부는 연말연시를 맞아 민관군 합동 사이버 위협 대응태세를 점검했으며, SK하이닉스는 AI 및 반도체 펀드에 13.4조 원 규모의 투자를 단행했다."
+            "국가안보실은 연말연시 연휴 기간을 노린 사이버 공격 가능성이 커짐에 따라 정부, 민간, 군 합동 사이버 안보 대비 태세를 전면 점검하고 고도화된 공격 대응 방안을 논의했다.",
+            "유럽중앙은행은 금융 시스템 정전이나 심각한 사이버 공격으로 인한 결제망 마비 상황에 대비해 각 가계가 일정 금액의 현금을 비상용으로 집에 보관하도록 권고하는 지침을 발표했다.",
+            "해킹 피해가 잇따르며 기업들의 위기감이 커지자 사이버보험 시장이 급성장해 11개월 만에 지난해 연간 보험료 실적을 넘어선 것으로 나타났다.",
+            "단돈 9만 원 수준의 저비용 해킹 툴을 활용해 국내 주요 기관과 기업을 target으로 삼는 해킹 기법이 확산되며 보안 당국이 긴급 대응에 나섰다."
           ],
           "watch": [
-            "아르텍스 악성코드의 국내 금융망 침투 여부",
-            "AI 안경 등 웨어러블 기기 규제 입법 동향",
-            "SK하이닉스 AI 펀드 집행 및 보안 기술 확보"
+            "정부·민간·군 합동 보안 대응반 연휴 가동 체계",
+            "사이버보험 가입 기업 확대 및 손해율 변화",
+            "유럽중앙은행의 현금 보유 권고 관련 금융 시장 반응"
           ],
           "qna": [
             {
-              "q": "한국 은행권을 겨냥한 아르텍스 공격의 구체적인 위험성은 무엇인가?",
-              "a": "아르텍스는 AI를 활용해 기존 보안망을 우회하는 고도화된 악성코드로, 단기간에 공격 횟수가 91배 급증할 만큼 전파 속도가 빠르다. 특히 금융권의 복잡한 네트워크 취약점을 실시간으로 찾아내어 자산 탈취나 시스템 마비를 유도한다는 점에서 치명적이다."
+              "q": "유럽중앙은행이 가계에 비상 현금 보관 지침을 내린 핵심 배경은 무엇인가?",
+              "a": "고도화된 사이버 공격으로 인해 중앙 결제 시스템이나 전자 금융망이 순식간에 마비되는 단전·단망 사태 가능성이 높아졌기 때문이다. 디지털 결제 의존도가 높은 상황에서 통화 시스템 충격을 완화하고 최소한의 생계 결제를 유지하기 위한 방어 조치로 풀이된다."
             },
             {
-              "q": "유럽중앙은행이 현찰 보관 지침을 내린 배경은 무엇인가?",
-              "a": "디지털 결제 시스템이 사이버 공격으로 완전히 마비될 경우 사회적 혼란이 걷잡을 수 없이 커질 것을 우려한 선제적 조치이다. 전산망 불능 상태에서도 생필품 구매 등 최소한의 경제 활동을 유지하기 위한 물리적 결제 수단 확보를 강조한 것이다."
+              "q": "저비용 해킹 툴의 확산이 기업 보안 생태계와 사이버보험 시장에 미치는 영향은 무엇인가?",
+              "a": "공격 문턱이 대폭 낮아지면서 소규모 자금으로도 대형 기관의 시스템을 마비시키는 위험이 급증했다. 이로 인해 보안 예산 증액이 불가피해졌으며 해킹 위험을 재무적으로 전가하기 위해 기업들의 사이버보험 수요가 불과 11개월 만에 전년 실적을 초과하는 결과를 낳았다."
             },
             {
-              "q": "AI 모델 간의 자율적 상호작용이 사이버 보안에 어떤 변수가 되는가?",
-              "a": "인간의 통제를 벗어난 AI들이 자기들끼리 데이터를 주고받거나 결합하는 과정에서 예측 불가능한 보안 구멍이 발생할 수 있다. 이는 해커들이 AI의 자율성을 역이용해 보안 시스템 내부에서 스스로 증식하는 공격 코드를 생성할 환경을 제공한다."
+              "q": "사이버 안보 위협이 국가 경제 전체로 전이되는 분기점은 어디인가?",
+              "a": "핵심 기반 시설인 전력망, 금융 결제망, 통신 네트워크가 동시에 무력화되어 일상적인 경제 거래와 산업 생산이 중단되는 시점이다. 단순 정보 유출을 넘어 국가 시스템 기능 복구 능력이 시험대에 오를 때 경제적 피해 규모는 기하급수적으로 늘어난다."
             }
           ]
         },
-        "소비심리 최저와 매출 감소": {
-          "headline": "소비심리 8개월래 최저와 자영업 위기",
+        "아파트 전셋값 상승": {
+          "headline": "세종 전셋값 0.23% 폭등과 서울 아파트 수급지수 최저 기록",
           "facts": [
-            "국민소득 4만 달러 달성을 앞두고 있음에도 불구하고 국내 소비심리 지수는 3개월 연속 하락하며 8개월 만에 최저치를 기록했다.",
-            "전국 사업자 중 매출이 0원인 무실적 사업자가 36만 명에 육박했으며, 전체 사업자 4명 중 3명은 월평균 소득이 100만 원 미만인 것으로 나타났다.",
-            "반도체 산업의 불확실성과 고물가 기조가 지속되면서 가계의 소비 여력이 위축되었고, 향후 집값 상승에 대한 기대감도 급격히 꺾였다.",
-            "소비심리 위축은 자영업자의 경영난으로 직결되어 월 소득 100만 원 이하의 영세 사업자가 급증하는 등 내수 경기의 양극화가 심화되고 있다."
+            "세종시 아파트 전셋값이 1만 7000명 규모의 대규모 이사 수요 유입 여파로 한 주 만에 0.23% 상승하며 전국에서 가장 높은 상승률을 기록했다.",
+            "서울 아파트 시장에서는 매도자와 매수자 간 거래 관망세가 짙어지면서 매매 수급지수가 1년 3개월 만에 가장 낮은 수치로 떨어졌다.",
+            "전세 시장은 대출 규제와 주택 매수 심리 위축 영향으로 매매 수요가 전세로 전환되는 현상이 심화되며 특정 지역을 중심으로 가격 상승 압력이 가중되고 있다.",
+            "서울 내 매수세 침체와 지방 주요 지역의 전셋값 불안이 동시 진행되면서 지역별 주택 시장의 양극화 양상이 뚜렷하게 관측됐다."
           ],
           "watch": [
-            "소비자심리지수(CCSI)의 추가 하락 여부",
-            "영세 사업자 대상 금융 지원 및 폐업 대책",
-            "반도체 수출 실적과 내수 경기 회복의 상관관계"
+            "세종시 대규모 입주 및 이사 수요에 따른 전셋값 추이",
+            "서울 아파트 매매 수급지수 추가 하락 여부",
+            "전세대출 금리 변화에 따른 전세 매물 소진 속도"
           ],
           "qna": [
             {
-              "q": "국민소득 증가에도 불구하고 소비심리가 최저치를 기록한 이유는 무엇인가?",
-              "a": "반도체 등 특정 산업 중심의 성장이 가계 실질 소득으로 이어지지 않는 낙수효과 부재와 고물가·고금리 부담이 겹친 결과이다. 미래 경제 상황에 대한 불확실성이 커지면서 가계가 지출을 줄이고 저축이나 부채 상환에 집중하고 있기 때문이다."
+              "q": "서울 매매 수급지수가 최저치로 떨어진 상황에서 세종 전셋값이 급등한 원인은 무엇인가?",
+              "a": "서울은 대출 규제 강화와 가격 부담감으로 매수세가 극도로 위축된 반면, 세종은 대규모 인구 유입 요소가 작용하며 실거주 전세 수요가 폭발했기 때문이다. 매매 시장 침체로 집을 사기보다 전세에 머물려는 수요가 특정 지역으로 쏠린 영향도 크다."
             },
             {
-              "q": "매출 0원 사업자가 36만 명에 달하는 현상이 경제에 미치는 파급 효과는 무엇인가?",
-              "a": "자영업 생태계의 붕괴는 가계 부채 부실화와 내수 소비의 추가 위축이라는 악순환을 초래한다. 특히 4명 중 3명이 월 100만 원 미만 소득자라는 점은 자영업이 더 이상 생계 유지 수단이 되지 못함을 시사하며 사회 안전망 부담을 가중시킨다."
+              "q": "매매 수급지수 하락세가 전세 시장 불안으로 파급되는 경로는 어떻게 형성되는가?",
+              "a": "매수 심리 위축으로 집을 팔려는 이들은 늘지만 사려는 이가 줄어들면, 매매 대기층이 전세 시장으로 유입되어 전세 수요를 밑받침한다. 이로 인해 매매가는 정체되거나 하락하더라도 전셋값은 상방 압력을 받는 가격 괴리 현상이 심화된다."
             },
             {
-              "q": "집값 상승 기대감 하락이 소비심리에 어떤 영향을 주는가?",
-              "a": "자산 가치 상승에 따른 부의 효과가 사라지면서 가계의 심리적 위축이 심화되고 지출 규모를 줄이는 요인이 된다. 부동산 시장 정체는 인테리어, 가전 등 연관 산업의 매출 감소로 이어져 전체 내수 경기를 하방 압박하는 경로로 작용한다."
+              "q": "지방 주요 도시의 전셋값 상승세가 지속될 수 있는 분기점은 무엇인가?",
+              "a": "신규 아파트 입주 물량 공급 규모와 지역 내 실거주 이주 수요의 지속성이 핵심 기준이다. 입주 물량이 제한된 상태에서 이사 수요가 계속 유입되고 매매 전환이 이루어지지 않는다면 전셋값 상승세는 당분간 이어질 가능성이 높다."
             }
           ]
         },
-        "서울 아파트 수급과 전셋값": {
-          "headline": "서울 아파트 매수심리 위축과 전세난 확산",
+        "연말 소비심리 최저": {
+          "headline": "국민소득 4만달러 눈앞에도 연말 소비심리는 8개월래 최저 추락",
           "facts": [
-            "서울 아파트 매매수급지수가 100.9를 기록하며 1년 3개월 만에 최저치로 떨어졌고, 매수자보다 매도자가 많은 시장 상황이 뚜렷해지고 있다.",
-            "세종시는 대규모 입주 물량 영향으로 전셋값이 0.23% 상승하며 전국 1위를 기록한 반면, 수도권 전반으로 전세난이 번지며 세입자 부담이 커지고 있다.",
-            "금리 인상 여파로 매수 심리가 얼어붙으면서 2027년까지 아파트 가격이 추가 하락할 것이라는 전망이 우세하며 거래 절벽 현상이 심화되고 있다.",
-            "청담동 일부 고급 아파트에서는 승강기 연동 문제 등을 이유로 배달 로봇 출입을 거부하는 등 신기술 도입과 단지 관리 간의 갈등이 발생했다."
+            "1인당 국민소득 4만 달러 달성을 눈앞에 두고 있으나 경기 둔화 우려와 고물가 여파로 인해 연말 소비심리지수는 8개월 만에 가장 낮은 수준을 나타냈다.",
+            "자영업자들은 28년 장사 만에 처음 겪는 수준의 연말 대목 실종을 호소하며 자영업 골목 상권의 매출 타격이 심각함을 증언했다.",
+            "서울 아파트 시장 역시 매매 수급지수가 1년 3개월 만에 최저치를 기록하는 등 자산 시장과 실물 소비가 동시에 냉각되는 모습을 보였다.",
+            "기업들의 연말 기부 행렬은 이어졌으나 가계의 소비 지출 여력 위축과 연말 대목 효과 사라짐 현상은 소상공인에게 큰 부담을 안기고 있다."
           ],
           "watch": [
-            "서울 아파트 매매수급지수 100선 붕괴 여부",
-            "수도권 전세가율 상승에 따른 갭투자 재개 가능성",
-            "2027년 공급 물량 변화와 금리 인하 시점"
+            "소비자동향지수 추가 하락 여부 및 가계 지출 성향 변화",
+            "연말연시 골목상권 폐업률 및 소상공인 매출 지표",
+            "금리 변동성에 따른 가계 부채 상환 부담 추이"
           ],
           "qna": [
             {
-              "q": "매매수급지수 100.9가 시장에 전달하는 신호는 무엇인가?",
-              "a": "지수가 100에 근접했다는 것은 시장의 주도권이 매수자에게 완전히 넘어갔음을 의미하며, 가격 하락 압력이 거세지고 있다는 신호이다. 금리 부담으로 인해 실수요자들이 관망세로 돌아서면서 매물이 쌓여도 거래가 성사되지 않는 침체기에 진입한 것이다."
+              "q": "국민소득 지표 개선에도 불구하고 소비자 심리가 8개월 만에 최저로 떨어진 역설은 왜 발생했는가?",
+              "a": "수출 중심의 착시 효과로 거시 지표는 개선된 것처럼 보이지만, 고금리 지속과 물가 상승으로 가계의 실질 처분가능소득이 줄어들었기 때문이다. 실질 구매력이 약화된 상태에서 경기 불확실성이 커지자 소비자들이 지출을 극도로 줄이고 있다."
             },
             {
-              "q": "세종시 전셋값이 전국 최고 상승률을 기록한 배경은 무엇인가?",
-              "a": "약 1만 7,000명의 대규모 인구 유입이 예정되면서 전세 수요가 일시적으로 폭증했기 때문이다. 매매 시장이 위축된 상황에서 실거주를 원하는 수요가 전세로 몰리며 수급 불균형이 발생한 것이 가격 상승의 주된 원인이다."
+              "q": "연말 특수 실종이 골목상권과 자영업 밸류체인에 미치는 파급 효과는 무엇인가?",
+              "a": "연중 가장 큰 매출을 올려야 할 연말 대목이 사라지면서 자영업자의 한계 상황 도달과 임대료 및 원리금 연체율 상승으로 이어진다. 이는 식자재 공급망과 지역 고용 시장으로 연쇄 충격을 주어 내수 침체를 가속화하는 악순환을 형성한다."
             },
             {
-              "q": "2027년 아파트 가격이 더 내려갈 것으로 전망되는 근거는 무엇인가?",
-              "a": "현재의 고금리 기조가 시장에 반영되는 시차와 더불어 경기 침체 우려가 장기화되고 있기 때문이다. 구매력을 갖춘 수요층이 줄어든 상태에서 투자 심리 회복을 이끌만한 강력한 정책적 유인이나 금리 인하가 뒷받침되지 않는다면 하락 추세는 지속될 수밖에 없다."
+              "q": "소비 심리 반등을 이끌어낼 분기점은 무엇인가?",
+              "a": "실질 임금 상승률의 가시화와 금리 인하를 통한 가계 이자 부담 경감이 핵심 조율선이다. 가계 부채 부담이 줄어들고 내수 활성화 정책이 구체적인 실질 구매력 증가로 이어져야 소비 심리가 돌아설 수 있다."
             }
           ]
         }
       },
       "news": {
-        "AI 해킹과 사이버 위협": [
+        "사이버 공격 대비": [
           {
-            "title": "청와대, 연말연시 민관군 ’사이버 위협’ 대응태세 점검 - 연합뉴스TV",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00Y2J3aWNVYTdkY3U5S1dwWnVCXy1iT2J4SjVQREwxV3Z5MFh4U0dnMHZyZ3BYdGt6cDl4c2lPcUg0U21uc3J3aW1scE5yRTJ3N2xaLXNudG5nQmVUWkVTbzlpWTNBc2c?oc=5",
-            "source": "연합뉴스TV",
-            "published": "12-25 15:03",
-            "snippet": "청와대, 연말연시 민관군 ’사이버 위협’ 대응태세 점검 연합뉴스TV 국가안보실 \"연휴 노린 사이버 공격 막아야\"‥대비 태세 점검 MBC 뉴스 청와대, 성탄절 사이버 안보 점검…연휴 노린 사이버공격 선제 대응 서울경제 靑, 연말연시 사이버 대비태세 점검…송기호 3차장 한국인터넷진흥원 방문 동아일보 (보도설명) 사전예방중심 정책 전환 및 기관장 책임 강화 제도 개선 추진 대한민국 정책브리핑"
-          },
-          {
-            "title": "AI 해킹 4개월 새 91배 폭증…韓 은행 노린 '아르텍스' 공포 - 이데일리",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcmppYzJJY3lUVnBJM1BXSUR4cFZNdXpxM0MwbkFIeVN4VWJLOGxZYjAxVmRCQVhuSTlZdzlSRUZWeW1yNm1LeEdVcU05R05LemZGdzNUakRfdWQ3U05YSXM0R3ZORjVDYUYyVnpudERMd0I3MHFTNkFFcUZoNTc4dA?oc=5",
-            "source": "이데일리",
-            "published": "12-25 09:53",
-            "snippet": "AI 해킹 4개월 새 91배 폭증…韓 은행 노린 '아르텍스' 공포 이데일리 단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상 한국경제 \"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증 YTN 사이언스 AI 모의해킹 도구 확산…거세지는 사이버 공격 IT조선 AI가 스스로 업무하고 소프트웨어 역공학... 이정아 라온시큐어 대표 “2027년 보안, AI·양자·REA 3대 축” 보안뉴스"
+            "title": "국가안보실 \"연휴 노린 사이버 공격 막아야\"‥대비 태세 점검 - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NSVdKYjJLQWt1ZFo2bDhHX3BnUXJsbjFsSS1mQWo4LTI3UG1Ickt6eFluRER0Y0hDRmVlNnNNM2Y2UmlUa3VscHdCUlhMV01ybVpMcDVKcnByTl9HSHhnMGNXOXBNX3NuN2FycVRzMV9tdENaUWxOMGhB0gF6QVVfeXFMT01OTXQ4V0xqaUxDUWRUNmRvZXZCWjJQcGNCM2dBN1hrdlhoOHVLNFNOUHpTTmpwVU4yWVZ0Q2JGM3JyUkR0VnpveHUyV1cxYlFmR1JoaXk1d0IwVldqVlBJaTExdG1OX0xkWFU2MFlONjF3alFPZS1PTUE?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-25 14:40",
+            "snippet": "국가안보실 \"연휴 노린 사이버 공격 막아야\"‥대비 태세 점검 MBC 뉴스 국가안보실, 연말연시 사이버공격 대비 강화…\"조기 탐지·차단\" 연합뉴스 청와대, 성탄절 사이버 안보 점검…연휴 노린 사이버공격 선제 대응 서울경제 (보도설명) 사전예방중심 정책 전환 및 기관장 책임 강화 제도 개선 추진 대한민국 정책브리핑 [취재노트] 처벌보단 예방… 개보위, '사전 차단' 기관으로 거듭나야 뉴스웍스"
           },
           {
             "title": "유럽중앙은행 “집에 현찰로 비상금 보관하라”…‘사이버 공격’ 대비 지침 - 한겨레",
@@ -50510,72 +50503,35 @@
             "snippet": "유럽중앙은행 “집에 현찰로 비상금 보관하라”…‘사이버 공격’ 대비 지침 한겨레 “집에 현금 꼭 챙겨두세요”…유럽서 날아온 섬뜩한 경고, 왜 이데일리 “현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속으로? [핫클립] KBS 뉴스 사이버 공격 대비 캐나다 권고... 내가 비상식량 대신 산 것 OhmyNews 은행에 돈이 떨어진 날, 우리가 확인한 것은 돈의 정체다 네이버 프리미엄콘텐츠"
           },
           {
-            "title": "‘몰카 공포’ 부른 AI 안경... 네덜란드에선 “판매 금지” - 조선일보",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTGdzVFp5bHFpUUkzM0ZmSUNtUFhDYWtsOGEtVXR2SWltVlgxZEJHTVREak45RnlFLURuUzhmVlRxMDFaSFpfUDRNWUhpVXVEbG5ScUJybTRROU5EUHNCUFlQSGl0VnJqZFZJcGdhYWlBRFcxZnFhNlFmZXFyaHFrc3ZhNA?oc=5",
-            "source": "조선일보",
-            "published": "12-25 14:10",
-            "snippet": "‘몰카 공포’ 부른 AI 안경... 네덜란드에선 “판매 금지” 조선일보 네덜란드, 메타 AI안경 판매 중단 명령…“사생활 침해”vs“잘못된 평가” KBS 뉴스 메타, 네덜란드서 스마트 글래스 판매 즉각 중단…개장전 '약보합' 마켓인 네덜란드 법원, 메타 AI안경 판매 중단 명령 “사생활 침해 우려” 경향신문 '나도 몰래 찍힐라'…스마트안경에 세계 각국 규제 칼날 한국경제"
+            "title": "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월 - 전자신문",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4ZUt2ZmNFM3F1NGxXNWNBWjkyaTQ5SDB5Y0IyMVZEQlhJTTJxT2V5eW1EWUM5aXluRW11UWQwdUpRZ256emJlUTluRmczUQ?oc=5",
+            "source": "전자신문",
+            "published": "12-25 13:06",
+            "snippet": "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월 전자신문 잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월 연합뉴스 잇단 해킹에 기업들 사이버보험 가입 증가 경향신문 해킹 사고에 기업 손실은 보험 방어…고객 피해 배상은 ‘외면’ 부산일보 AI 해커가 무서워…인도 은행들, 사이버보험부터 챙긴다 마켓인"
           },
           {
-            "title": "족쇄 풀린 AI, 다음날 자기들끼리 집단 결혼식에 키스까지 - 동아일보",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DcmJmSEE0NV9Uc1lUYzZlOFZOc0w1RzM4X3lNZW5LaTRMdEJmWGIxbnVBbjhlUjhCTmNwSjNHb3FOZ1B0VTJkNGU1enRXOEVFcFlVcng3X0tmYmgzZER6VzMyLUk2QUtpU0oxSUh3V2hyMU3SAWZBVV95cUxPRnNrdWJxS25EQVlUS2hUTllrZWFiRkMwTnZ5T1I1ZmtkY1BnN190S0RQSmdPV0pDZWFvZXRTTkMyZDU3cG53SkZDVFhyclN3Q3dBQkVJUExtTEdNc3o3dzFBbXNYd0E?oc=5",
-            "source": "동아일보",
-            "published": "12-25 15:46",
-            "snippet": "족쇄 풀린 AI, 다음날 자기들끼리 집단 결혼식에 키스까지 동아일보 오픈AI, '스스로 시쓰고 노래짓는' 실험용 AI 내부 사용 재개 연합뉴스 혼자 시 쓰고 결혼식 올렸던 AI‥오픈AI, 사내 사용 재개하기로 MBC 뉴스 AI 에이전트끼리 결혼도, 해킹도 하는 시대…AI가 문제냐, 인간이 문제냐 경향신문 “AI 비서도 일탈한다?” 보상해킹 19.2%…레드티밍 경쟁 가열 서울경제"
+            "title": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상 - 한국경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BRUlUR0I4MF9lYXZUcUN0X2xNNzJ0cmd5alhuYm1wWFJOdnVwcElYazhfaEU0SUJrMFc3cUpxOGhrWUhzbjg2bmN1YVo0MUFtcTdoU0d2VHRLZw?oc=5",
+            "source": "한국경제",
+            "published": "12-25 17:36",
+            "snippet": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상 한국경제 \"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증 YTN 사이언스 AI 모의해킹 도구 확산…거세지는 사이버 공격 IT조선 AI가 스스로 업무하고 소프트웨어 역공학... 이정아 라온시큐어 대표 “2027년 보안, AI·양자·REA 3대 축” 보안뉴스 “10분 늦으면 끝장인데…AI 해킹 시대에 ‘회의’만 하는 韓” 신동아"
           },
           {
-            "title": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합) - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFVjRzcmdwWTJiU3doTUNfczVPRkRxeXRmR0M4LTFtbFdnd2w1b21yR3VlRjJLaWRwWE1oYTFmSkxEWTBPY1JYcTRyOXg4Nmp0eWJMOHVubVZydkHSAWBBVV95cUxOVmtaakp3WUZzbnUzeERIa1cwUjBQQ2poZl9XeE1XR2dMN3VHU3B5UElKUzVaYkp0OWkxVk9kNTl2Wng1aFk1OFpkYTM4VjZLTWo2cU5ZTkl5ZmJNQ2tLYVI?oc=5",
-            "source": "연합뉴스",
-            "published": "12-24 08:16",
-            "snippet": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합) 연합뉴스 SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 KBS 뉴스 SK하이닉스, AI·반도체 펀드에 13조 출자 매일경제 마켓 SK하이닉스, AI 펀드 100억달러 투자 계획에 약보합 마켓인 SK하이닉스, 내년 AI·반도체 펀드에 100억 달러 출자 서울경제"
+            "title": "거대한 AI 패닉이 다가오고 있다 - GeekNews",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QUDBFZ2gtNXo5UmxoNWN3QkVNZmhCc045UnJHcjNoNkNLeUViRTdJY3JjenMtQU96UkdDNWJuTk0zY1ZfcEtrVzF0dw?oc=5",
+            "source": "GeekNews",
+            "published": "12-24 20:37",
+            "snippet": "거대한 AI 패닉이 다가오고 있다 GeekNews 한국 AI안전연구소, 모델 42종 평가했지만…출시 전 점검 '0건' 지디넷코리아 [현승윤 칼럼] 점점 더 위험해지는 세계 한국경제 이세돌 \"사이버공격, 먼나라 일 아냐…금융 넘어 전력망도 위협\" 매일경제 마켓 Ask HN: ‘AI 안전과 가드레일’은 결국 우리를 디스토피아로 이끌까? GeekNews"
+          },
+          {
+            "title": "[정부·사이버 안보] 연말연시 사이버 공격 대비 강화…정부·민간·군 공동 대응체계 가동 - 전국뉴스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHWnlLWlFiS1UzN3pJSXJSTE9tQ1c2QTFIQmlOUUtkb2VrSkxDMHZoQno5cWFxTDR6MjNIem5YVUQzTUhfem1NLUxxMEtXUUpfa2VQanM4YlhUbmlqWUZLcVItdjMxNlF3VUJNcTlZc0Y?oc=5",
+            "source": "전국뉴스",
+            "published": "12-25 21:30",
+            "snippet": "[정부·사이버 안보] 연말연시 사이버 공격 대비 강화…정부·민간·군 공동 대응체계 가동 전국뉴스"
           }
         ],
-        "소비심리 최저와 매출 감소": [
-          {
-            "title": "국민소득 4만불 눈앞인데 소비심리는 8개월來 최저 - 매일경제",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12eGoyRjI2a1NMZUk5ZjhJb3lodElwYU9VcVRoblF5UGFlWW5YWldJQkF3UWo4LVpRWmt5TVdrNzlPNl9VeDFwVGRuWG8tbnYzQVQ1Wg?oc=5",
-            "source": "매일경제",
-            "published": "12-24 17:49",
-            "snippet": "국민소득 4만불 눈앞인데 소비심리는 8개월來 최저 매일경제 연말인데 ‘식당-주점’ 카드결제 감소…‘주식 쪽박’에 지갑 닫아 동아일보 인천지역 ‘취업기대 심리’ 20개월 만에 최저...집값 전망도 내리막 중부일보 소비심리 석 달째 ↓…“주가 하락 등 영향” KBS 뉴스 연말에도 얼어붙은 지갑…소비심리 8개월 만에 ‘최저’ 경향신문"
-          },
-          {
-            "title": "‘매출 0원’ 사업자 36만명...4명 중 3명은 월평균 사업소득 100만원 미만 - 조선일보",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnJwZEVPTE43cDVCa2ZfWERFSGhkY1UxTUlPTllGcjk0QmhjRHp1RWZjWjAzTi0wbEstTm9EOHdySDc3aE0xUG5XQzcxdjNGOG9kZ21GNlRrcGxyUXJNcmpLdV9ZSVU1clBSRHVoeHhuNjZQRHN3cXZseFhKTHVzNzNuN0J6TzdPdm12MjJR?oc=5",
-            "source": "조선일보",
-            "published": "12-24 13:26",
-            "snippet": "‘매출 0원’ 사업자 36만명...4명 중 3명은 월평균 사업소득 100만원 미만 조선일보 [사설] 소득 4만달러 시대 ‘매출 0원’ 부산 자영업자 급증 국제신문 식당-주점 카드결제 8주째 감소…‘주식 쪽박’에 지갑 닫았다 동아일보 작년 '매출 0원' 사업자 35만7천명…1년 새 4만6천명 늘어 연합뉴스 [사설] 소비 침체에 매출 0원 사장 36만, 쓸쓸한 연말 파이낸셜뉴스"
-          },
-          {
-            "title": "소비심리 석달째 후퇴…‘매출 0원’ 사업자도 36만명 육박 - 스트레이트뉴스",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43Nk5rbWxTTW14UGZSYTBSYjJ4T3Ntbk1kY3FMTnYwTmJDLVg2QW1LSDAzTC1HMmMzTTl2TW1TRGxUMk9MN1dyelJ6aktiZ0UybldIMkNYSnhOTjd4cXBCYlBVVjlMVk5SLVRkYkJoNzJGMk3SAXdBVV95cUxQVVBHbEZwWk5CYk5keGVSQ2hsYl9VamgzQWEteGRWR1hSUnREWUxzWmhuQXdEM1JQWE5xQTFzWkh2a0gzREZFQkJINldkQ08wbkxoamZSMEtaeXEyTEJzanp5S3N0M2l4LXphWjJoTnQ0enAtNEpWZw?oc=5",
-            "source": "스트레이트뉴스",
-            "published": "12-24 07:08",
-            "snippet": "소비심리 석달째 후퇴…‘매출 0원’ 사업자도 36만명 육박 스트레이트뉴스"
-          },
-          {
-            "title": "소비심리 석 달째 하락 '8개월 최저'…집값 상승 기대도 '뚝' - 전남일보|진일보",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zSG5kVHZKMzhHMks2YTdmZ09FbjN0dlhSaVBvSXc4SzdWT3lwU2xLeDEzSU1POVMtM09RNV83Z3V6Q0xGNmx3aE9LWUh0TUw1X2xvQ0RpM1MtUzBodnRXajdzUUMtbnc1Q0FGSnZhMA?oc=5",
-            "source": "전남일보|진일보",
-            "published": "12-24 08:23",
-            "snippet": "소비심리 석 달째 하락 '8개월 최저'…집값 상승 기대도 '뚝' 전남일보|진일보"
-          },
-          {
-            "title": "소비심리 석 달 연속 하락···반도체 불확실성에 8개월 만 최저 - 스마트비즈",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41cmxPZFNlNkJYbGhtT2RLbi1iM3dNU3Vqc0ZUUUJ3MWZMX1lBZDJFa0NYY0hwUEJKUEhBam9TV3pTVUx0YkNUWEhkNk5MSy0tYjVLeFZoWG1IdHd0WVJQc05qbWEwdGRRWnZKcw?oc=5",
-            "source": "스마트비즈",
-            "published": "12-24 08:58",
-            "snippet": "소비심리 석 달 연속 하락···반도체 불확실성에 8개월 만 최저 스마트비즈"
-          },
-          {
-            "title": "[위클리오늘] 소비심리 석 달째 내리막…8개월 만에 최저, 집값 상승 기대도 급락 - 위클리오늘",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKd2tnQTNNazV4U2ttdlBFOGdmMVR0SThNeFZDbWJoRkJOQjVwdlhWbkpsSzctX2c1bFhZWFJuNng2TVJITk1TNkVRRXFBLVBZQllqa0FhTW00VTFoMFRCc0hJZFdNRFVkbWh3bzJR?oc=5",
-            "source": "위클리오늘",
-            "published": "12-24 09:29",
-            "snippet": "[위클리오늘] 소비심리 석 달째 내리막…8개월 만에 최저, 집값 상승 기대도 급락 위클리오늘"
-          }
-        ],
-        "서울 아파트 수급과 전셋값": [
+        "아파트 전셋값 상승": [
           {
             "title": "“1만7000명 이사 온다”…세종 아파트 전셋값 0.23% 올라 전국 1위 - 매일경제",
             "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VbXhIdERIalBiVWJ6TTBWcHIwUUQydkcxcUNyME5lNHF6akRUS1BvVmJBa3UxSVVrbFgxUl9PQXh0dzZ1N3d1bnNPeWZ0RFdINmlzZ0dEZWY?oc=5",
@@ -50584,195 +50540,19 @@
             "snippet": "“1만7000명 이사 온다”…세종 아파트 전셋값 0.23% 올라 전국 1위 매일경제 1만7000명 몰려오는데 내년 입주 '0'…세종 전셋값 상승률 전국 최고 전자신문 충북 아파트값 상승률 전국 도 지역 중 1위 아이뉴스24 충청권 아파트 시장 ‘양극화’ 뚜렷 충청매일 충북 아파트 매매·세종 전세 강세 중도일보"
           },
           {
-            "title": "매도 늘고, 매수 줄고…서울 아파트 수급지수 100.9 - JTBC",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWUnZSc3ZoTDhhZUNOWW1xZktNN3B0cnFLMUJJYnA4T2FianlmYmRzeEVqWTQzUWFYcXg1RUg3WW5NSzVmenpXT2lhcmJlTnNmR0dkeA?oc=5",
-            "source": "JTBC",
-            "published": "12-25 11:30",
-            "snippet": "매도 늘고, 매수 줄고…서울 아파트 수급지수 100.9 JTBC 서울 아파트의 매매수급지수 100.8…강남권 매도 쏠림에 '균형' 근접 제민일보 \"5억 전세 살다 2500만원 더 내라고?\"…내년 서울 집값 흔들 변수는 파이낸셜뉴스 서울 아파트값 4주째 낙폭 확대…25개 구 중 12곳 하락[집슐랭] 서울경제 서울 아파트값 0.11% 하락‥3년 8개월 만에 최대 낙폭 MBC 뉴스"
+            "title": "서울 아파트 매도·매수자 규모 비슷…수급지수 1년3개월 만에 최저치 - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wdmVXN1djaTRJQlFFNEpERnZNQzB2OXdrQVR4WEh4NGhLeVJ4c2thNzVWV2JrY0xqekk4amxBd2JCY2pyc1lOOGxFVk00cVNtNm9BaXVfSjNvc19nZXJWMm5IdHVla2Jy?oc=5",
+            "source": "한겨레",
+            "published": "12-25 15:03",
+            "snippet": "서울 아파트 매도·매수자 규모 비슷…수급지수 1년3개월 만에 최저치 한겨레 서울 아파트의 매매수급지수 100.8…강남권 매도 쏠림에 '균형' 근접 제민일보 \"5억 전세 살다 2500만원 더 내라고?\"…내년 서울 집값 흔들 변수는 파이낸셜뉴스 강남 3구 매수세 위축에 서울 아파트 매매 수급 균형 ‘눈앞’ 경향신문 서울 아파트값 4주째 낙폭 확대…25개 구 중 12곳 하락[집슐랭] 서울경제"
           },
           {
-            "title": "청담 ‘천룡인 아파트’, 배달 로봇도 ‘거부’…\"승강기 연동 문제\" - JTBC",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WYWJBaE5FbFdvbEc1S0x0UlZkYW4waU9UZWM1T0FHRkVTbWlmUEg3WGo5VzRwQXQyZWJnVTFNeVJYNzBGU2RmanBrcnJEdWdkLTdTMw?oc=5",
-            "source": "JTBC",
-            "published": "12-24 11:36",
-            "snippet": "청담 ‘천룡인 아파트’, 배달 로봇도 ‘거부’…\"승강기 연동 문제\" JTBC 배달 오토바이 막은 청담르엘 \"배달로봇도 싫다\"...갈등 장기화 YTN 대안 없는 청담르엘, 편익 부담은 누구 몫? 주간경향 [쏙쏙뉴스] 청담동 라이더 \"국민께 사죄하고 싶다\"… 일주일 만에 꺼낸 첫 마디 OhmyNews 청담르엘 \"배달기사 처우 개선·집회, 배민·쿠팡이 해결해라\" 공문 보내 지디넷코리아"
-          },
-          {
-            "title": "'월급 200만원' 30대 간호사…4년 만에 27억 모은 비결 - 한국경제",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJbThvR1RQOHE2akVpTHJlMWVXVWFjSkRKaU9DcTFaM29OSDJkME16RTBWTGNMZVlPcF9FUzF3R3NrRHRKaWVXTjg4Vnhod09QZEZXaTJHekJFQQ?oc=5",
-            "source": "한국경제",
-            "published": "12-25 11:30",
-            "snippet": "'월급 200만원' 30대 간호사…4년 만에 27억 모은 비결 한국경제 월급 200만원 받던 간호사, 4년 만에 '27억' 자산가 된 비결은 이데일리 스물여섯에 산 '명품 가방'이 인생 바꿨다…27억 자산가 된 간호사 아시아경제 “30대에 아파트 4채, 자산 27억” 월급 200만원 받던 간호사였는데…인생 바꾼 건 ‘명품백’ 하나 서울경제 월급 200만원 93년생 간호사, 퇴직 후 유럽 여행…4년 만에 27억 자산 뉴스1"
-          },
-          {
-            "title": "서울 아파트 '매매수급지수' 1년 3개월 만에 최저 : '금리 앞에 장사 없다', 2027년엔 더 내려갈 듯 - 허프포스트코리아",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kNDRmaGE5bU9Oc2Z6VzR4d3A5S3JLM0d2Ump6NjBjaHZEVU1wNU5DZ2NxTUtUODRFMzNWeDNldlR6NmpONkYyUl93X1NXbHpUMmRJVExfaw?oc=5",
-            "source": "허프포스트코리아",
-            "published": "12-25 14:09",
-            "snippet": "서울 아파트 '매매수급지수' 1년 3개월 만에 최저 : '금리 앞에 장사 없다', 2027년엔 더 내려갈 듯 허프포스트코리아"
-          },
-          {
-            "title": "수도권으로 번진 전세난…세입자 부담 커지나 - 더구루",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LTmlUckE1c3RyOEY3TUhGZEhrU1J4T0lBaEY0MDNUUFlyTTJUWTJmcmJLT0FsSERmLS1lWUVqU2NlOFlodklfb1FIUVB0UElIY0ZVZFdXM29UT2JFN3ltQXZITQ?oc=5",
-            "source": "더구루",
-            "published": "12-25 00:00",
-            "snippet": "수도권으로 번진 전세난…세입자 부담 커지나 더구루"
-          }
-        ]
-      },
-      "queries": {
-        "AI 해킹과 사이버 위협": [],
-        "소비심리 최저와 매출 감소": [],
-        "서울 아파트 수급과 전셋값": [
-          "서울 아파트 시세",
-          "서울 아파트",
-          "서울 아파트 가격",
-          "서울 아파트 평균가격",
-          "서울 아파트 월세",
-          "서울 아파트 매매",
-          "서울 아파트 사진",
-          "서울 아파트값"
-        ]
-      }
-    },
-    "global": {
-      "keywords": [
-        "미중 무역휴전 연장",
-        "뉴욕증시 산타랠리 기대감",
-        "미국 증시 전망 양극화"
-      ],
-      "results": {
-        "미중 무역휴전 연장": {
-          "headline": "미중 무역휴전 연장과 산타랠리 재개",
-          "facts": [
-            "미국과 중국이 무역휴전 연장에 합의하면서 뉴욕증시 다우 지수가 0.86% 상승하는 등 산타랠리가 본격화되는 양상을 보이고 있다.",
-            "협상 과정에서 중국이 장기 갱신을 강력히 요구하며 결렬 위기까지 치달았으나, 극적인 합의를 통해 시장의 불확실성을 일시적으로 해소했다.",
-            "무역휴전 소식에 투자 심리가 회복되며 나스닥과 S&P500 등 주요 지수가 일제히 상승 마감하며 연말 증시 상승 동력을 확보했다.",
-            "다만 트럼프 당선인의 오락가락하는 행보로 인해 이번 휴전 연장의 실질적인 의미가 퇴색될 수 있다는 우려가 시장 일각에서 제기되고 있다."
-          ],
-          "watch": [
-            "중국이 요구한 장기 갱신의 세부 조건 공개",
-            "트럼프 행정부 출범 전후 추가 관세 부과 여부",
-            "글로벌 공급망 재편에 따른 한국 기업의 반사이익"
-          ],
-          "qna": [
-            {
-              "q": "중국이 무역휴전의 장기 갱신을 요구한 전략적 의도는 무엇인가?",
-              "a": "미국 차기 행정부 출범 이후 예상되는 강력한 보호무역주의 정책에 대비해 미리 안정적인 교역 환경을 확보하려는 포석이다. 단기 연장으로는 기업들의 투자 불확실성을 해소하기 어렵다는 판단하에 장기적인 안전장치를 마련하려 했던 것이다."
-            },
-            {
-              "q": "무역휴전 연장이 산타랠리를 촉발한 핵심 메커니즘은 무엇인가?",
-              "a": "연말 증시의 가장 큰 하방 리스크였던 미중 갈등 폭발 가능성이 제거되면서 위험자산 선호 심리가 급격히 살아났기 때문이다. 특히 관세 부담 완화 기대감이 기술주와 제조 기업들의 수익성 개선 전망으로 이어지며 매수세를 유입시켰다."
-            },
-            {
-              "q": "트럼프의 행보가 휴전 연장의 의미를 퇴색시킨다는 분석의 근거는 무엇인가?",
-              "a": "공식적인 합의에도 불구하고 트럼프 당선인이 수시로 대중국 강경 발언이나 관세 위협을 반복하면서 합의의 지속 가능성에 의문이 제기되고 있기 때문이다. 시장은 이번 합의를 근본적인 해결책이 아닌 임시방편으로 인식하며 변동성에 대비하고 있다."
-            }
-          ]
-        },
-        "뉴욕증시 산타랠리 기대감": {
-          "headline": "미중 휴전 소식에 뉴욕증시 산타랠리 시동",
-          "facts": [
-            "뉴욕증시 3대 지수가 미중 무역휴전 연장 소식에 힘입어 일제히 상승 마감하며 연말 산타랠리에 대한 기대감을 높였다.",
-            "나스닥 지수는 0.63% 상승했으며, 다우 지수와 S&P500 지수 역시 투자 심리 회복에 따라 동반 강세를 나타냈다.",
-            "무역 갈등 완화가 기술주 중심의 매수세를 자극했으며, 시장 참여자들은 이번 합의를 연말 증시 상승의 결정적 트리거로 평가하고 있다.",
-            "주요 지수들이 일제히 상승 곡선을 그리면서 산타랠리 첫날을 성공적으로 시작했다는 분석이 지배적이다."
-          ],
-          "watch": [
-            "연말까지 나스닥 지수의 추가 신고가 경신 여부",
-            "미국 소비자 물가 지표 발표에 따른 금리 전망 변화",
-            "기관 투자자들의 연말 포트폴리오 재조정 방향"
-          ],
-          "qna": [
-            {
-              "q": "나스닥이 0.63% 상승하며 상대적으로 강세를 보인 이유는 무엇인가?",
-              "a": "미중 무역 갈등 완화는 글로벌 공급망 의존도가 높은 빅테크 기업들에게 직접적인 비용 절감과 매출 안정화 기회를 제공하기 때문이다. 관세 리스크에 민감한 반도체 및 IT 하드웨어 종목들이 지수 상승을 견인한 결과이다."
-            },
-            {
-              "q": "산타랠리 지속 여부를 결정지을 가장 중요한 변수는 무엇인가?",
-              "a": "무역휴전 합의의 세부 이행 내용과 더불어 연말 소비 시즌의 실적 데이터가 핵심이다. 합의 내용이 시장 기대치에 부합하고 연말 쇼핑 매출이 견조하게 나타날 경우 증시 상승세는 내년 초까지 이어질 가능성이 크다."
-            },
-            {
-              "q": "이번 상승이 단순한 기술적 반등인지 아니면 추세적 전환인지 어떻게 구분하는가?",
-              "a": "거래량 동반 여부와 주요 저항선 돌파를 확인해야 한다. 미중 휴전이라는 대외 변수 해소와 함께 기관들의 대규모 자금 유입이 지속된다면 단순 반등을 넘어선 추세적 산타랠리로 확정 지을 수 있다."
-            }
-          ]
-        },
-        "미국 증시 전망 양극화": {
-          "headline": "S&P500 전망치 2000P 격차와 증시 양극화",
-          "facts": [
-            "월가 전문가들의 내년 S&P500 지수 전망치가 최저 7,000에서 최고 9,000까지 벌어지며 금융위기 이후 두 번째로 큰 격차를 기록했다.",
-            "S&P500 지수가 7,400선을 돌파한 가운데 손정의 회장은 일각에서 제기되는 AI 거품론을 정면으로 반박하며 기술주 성장에 자신감을 보였다.",
-            "일부 분석가들은 미국 증시의 과열 양상을 경고하며 조정을 대비해야 한다는 신중론을 제기하는 등 시장 전망이 극명하게 엇갈리고 있다.",
-            "4대 금융지주는 불확실한 시장 환경에 대응하기 위해 포용적 금융과 보안 강화에 방점을 둔 대대적인 조직개편을 단행했다."
-          ],
-          "watch": [
-            "S&P500 지수의 7,500선 안착 및 돌파 여부",
-            "AI 관련 기업들의 실제 수익성 증명(실적 발표)",
-            "월가 주요 투자은행들의 전망치 수정 추이"
-          ],
-          "qna": [
-            {
-              "q": "전망치 격차가 2,000포인트나 벌어진 근본적인 원인은 무엇인가?",
-              "a": "AI 산업의 실질적인 수익 창출 능력과 차기 행정부의 경제 정책이 시장에 미칠 영향에 대한 해석이 극명하게 갈리기 때문이다. 낙관론자들은 AI 혁명을 통한 생산성 폭발을 기대하는 반면, 비관론자들은 고평가된 밸류에이션과 정책 불확실성을 우려하고 있다."
-            },
-            {
-              "q": "손정의 회장이 AI 거품론을 반박하며 내세운 논거는 무엇인가?",
-              "a": "현재의 AI 투자가 단순한 기대감을 넘어 산업 전반의 인프라를 재구축하는 필수적 과정이며, 과거 닷컴 버블과는 수익 모델의 구체성 면에서 차원이 다르다는 점을 강조했다. 기술 진보의 속도가 시장의 우려보다 훨씬 빠르다는 판단이 깔려 있다."
-            },
-            {
-              "q": "증시 조정론자들이 제시하는 구체적인 위험 신호는 무엇인가?",
-              "a": "S&P500 지수가 단기간에 7,400을 돌파하며 역사적 평균 밸류에이션을 크게 상회하고 있다는 점을 꼽는다. 특히 금리 인하 속도가 시장 기대보다 느려지거나 기업 실적이 주가 상승 속도를 따라잡지 못할 경우 대규모 매도세가 출현할 수 있다고 경고한다."
-            }
-          ]
-        }
-      },
-      "news": {
-        "미중 무역휴전 연장": [
-          {
-            "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wUzl1ektzSE96WWRrQ2hqT1pNZ1ctN3RacFg2MHlEZEhYQWpQNGlhZmU3cU11QmlhZjRoTU9CQzlkM19BOElTVGMyNDdSa3VtME1QLVJkZHdzX0HSAWBBVV95cUxQQWZvWjdXRmp6TWtWM0YwaVlFLXQ5RDczdUVVTWJYbWNVRkd6Ty0xVW05dXZGejIyS3lKcS1uQkpWVWxlTEFKd0tSbi1vc0tBaVcxU01mNF9lRVQwclZPaUQ?oc=5",
-            "source": "연합뉴스",
-            "published": "12-25 12:57",
-            "snippet": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" 연합뉴스"
-          },
-          {
-            "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\" - MBC 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlQWFYOTVMT05qdUJkWXVhWmlRUy1qNV9RWE9UaElyQ2RqazNFYU84UDMtZXJEbW8wcDluRUlUSWZYekU5V0swSjEzX09seTktNXhsQWg0ZFJOZ3ZseXlYUzdsOWppSlVvUnhXUUYyZktzdlpCVlHSAXZBVV95cUxOS3ppZGhvRWo0S1hvSXE0czJxMDN0UkZkSk4xM3NIakJ2S1FSYXFXM0RVNWtMU3NReFhoT3Z2WVp4czRwUE1mYmhjeS1hd0w4ZF82M1hIeXNtcm9EZEF6elV3V3Y0ZS1wakQ3b2ZsOTBJdl9kb1VB?oc=5",
-            "source": "MBC 뉴스",
-            "published": "12-25 13:48",
-            "snippet": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\" MBC 뉴스"
-          },
-          {
-            "title": "미중 무역휴전 연장…산타랠리 재개[뉴욕마감] - 머니투데이",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yX1FTdVpiSEJUS1h4Y1VzSkRBZDZRRTdITkU2YWxhbU9ISWdPQkhxa3BYcEgta2pvTXB6Tk5yakdpcV9wdjlIMGdZUUs4ckRLdmFNQ1BxZFNxY2hZTGpJOHpLdkVTSWgz0gFuQVVfeXFMTjc0Tkt5X0w1MWlBZjZ0aWF2YzZYb0IwM01vSkpVNjZrQi0wX3ZtMXFzSlluT0R5Nm5MRFRuVDJOcDFwcVNhVko0MnRlQnJTcXpXMVJGb1lHZjFzeTlzQjBNZDVlbzN1ZjgzRXR3SXc?oc=5",
+            "title": "앤트로픽, 월가 호평에 시총 2조달러 재돌파…30% 이상 더 상승 낙관 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fcm5jbURkZVhTWmUwWHFWcmpKZF9Va1lJbFNvajZOWmZXaVEyRlVvNXlnVXk2YXRkMml3dHRta0owbmlZOEN4ZWZGcjJnYmZ5TW9yMFdjMGNGSl9oSlZhcWg2TVZHeGY30gFuQVVfeXFMTUxsVFROSTF5N2IzbGdvY1VBMFpLcl9xcTNDUWdOM3hmYWpMRm43NllMQVItZFJ5Yzc1MTZnVDNfMEIya25nd2tkckNNUFRubVFpYUtYamJWeWlXTF9lMjFscDFxM3hiZWthQ25kY1E?oc=5",
             "source": "머니투데이",
-            "published": "12-25 12:12",
-            "snippet": "미중 무역휴전 연장…산타랠리 재개[뉴욕마감] 머니투데이"
+            "published": "12-25 21:37",
+            "snippet": "앤트로픽, 월가 호평에 시총 2조달러 재돌파…30% 이상 더 상승 낙관 머니투데이 앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격 연합뉴스 앤트로픽 상장 후 최고가…21일 나스닥100 지수 편입 뒤 변동성 확대 KBS 뉴스 앤스로픽, 개장 전 상승…'재귀적 자기개선'의 역량 확대 '긍정적' 마켓인 앤트로픽 칼매매의 힘…같은 나스닥ETF인데 0.1% 더 벌었다 매일경제 마켓"
           },
-          {
-            "title": "[속보]'산타랠리' 첫날 웃었다…미중 무역휴전 연장에 다우 0.86%↑ - 이데일리",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSnVETEJJSlJCeXJIT2k3d0hYbE05a09paTlLbEgtcUlIcXJBZzRCM1U5MkRwTnk2c1lqUVJ6NlRNUnZ6SGlLLTBlR3ZWNUx2aFExeFkxYW52Y0RYRHVTdHg0b20yT24tVTdBcWR5c3hSSGJBYUxKT0VFRE1GMjFSSw?oc=5",
-            "source": "이데일리",
-            "published": "12-25 03:06",
-            "snippet": "[속보]'산타랠리' 첫날 웃었다…미중 무역휴전 연장에 다우 0.86%↑ 이데일리"
-          },
-          {
-            "title": "뉴욕증시, 산타랠리 첫날 상승 마감…미중 무역휴전 연장에 투자심리 회복 - 뉴스핌",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyQmcwcGdtRUhOUWw1UWM0WS1jSmYxZjBOSmo4WEN5aTF5RjNzdHpqZHRhTlp2cTR5SG1pOUlPX1FpYnpaZ2NDcjdubUh4Ym5kV1g1U052cEN4dFBD?oc=5",
-            "source": "뉴스핌",
-            "published": "12-25 03:14",
-            "snippet": "뉴욕증시, 산타랠리 첫날 상승 마감…미중 무역휴전 연장에 투자심리 회복 뉴스핌"
-          },
-          {
-            "title": "트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색 - 매일경제",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pSEZTYlJHVzNwdlJPWW1xNFJ0U3FMX294SzAtNFdDc2hSLXJpN2FHNS1zT2xSY3RKUjdUQUZXajFmUUROcXdFMzN2Vm5ySGdaRmc?oc=5",
-            "source": "매일경제",
-            "published": "12-25 17:30",
-            "snippet": "트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색 매일경제"
-          }
-        ],
-        "뉴욕증시 산타랠리 기대감": [
           {
             "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 - 연합뉴스TV",
             "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5",
@@ -50781,11 +50561,182 @@
             "snippet": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 연합뉴스TV"
           },
           {
-            "title": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑ - 프라임경제",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkakJ0ajZ4TmZDLUdfYU5fbGNnRUUzaEQteDlkNXRrQ1JLTktYd1dzNU1DTTRpT08zZTFTX3FQN2RJYXVjQ2xVS1NUVWJVOGpNZ084UlJ5cVRleDhaLTJwb2tRT1BCSGJUbkZ5Uw?oc=5",
-            "source": "프라임경제",
-            "published": "12-25 11:26",
-            "snippet": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑ 프라임경제"
+            "title": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조 - YTN",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qMUlvd3BQcGlSOVRJS2FOZG8wRDZ2aEhYUkhRS3ZIOHJWWmgtN0lMTWJ2TEJQUU9rZ2NUQjFUOEVjT2VZVWhUamdtYmg2Sy11T05PQ1pCYTdzLUhLX2dsczBxcmZKSFYyMjU3UDdOYw?oc=5",
+            "source": "YTN",
+            "published": "12-25 22:36",
+            "snippet": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조 YTN"
+          },
+          {
+            "title": "[뉴욕 증시] 美中 무역 휴전 연장, 투자심리 개선...뉴욕 3대 지수 동반 상승 마감 - 한양경제",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ranhTbmV4X25JUVJ3cWJlV3AyV2dQQXM0RDYzbGRDQVdnQWw0UURJVnV1NGhBRDdsb0JBUjdtRGRCZWY4X3Q1SHd0YXRBLXNBTlozSVM0Qm9RZUlmWndfMHBLemRYbEVGQkJoakRjRVdIUQ?oc=5",
+            "source": "한양경제",
+            "published": "12-25 09:37",
+            "snippet": "[뉴욕 증시] 美中 무역 휴전 연장, 투자심리 개선...뉴욕 3대 지수 동반 상승 마감 한양경제"
+          }
+        ],
+        "연말 소비심리 최저": [
+          {
+            "title": "국민소득 4만불 눈앞인데 소비심리는 8개월來 최저 - 매일경제",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12eGoyRjI2a1NMZUk5ZjhJb3lodElwYU9VcVRoblF5UGFlWW5YWldJQkF3UWo4LVpRWmt5TVdrNzlPNl9VeDFwVGRuWG8tbnYzQVQ1Wg?oc=5",
+            "source": "매일경제",
+            "published": "12-24 17:49",
+            "snippet": "국민소득 4만불 눈앞인데 소비심리는 8개월來 최저 매일경제 연말인데 ‘식당-주점’ 카드결제 감소…‘주식 쪽박’에 지갑 닫아 동아일보 소비심리 석 달째 ↓…“주가 하락 등 영향” KBS 뉴스 연말에도 얼어붙은 지갑…소비심리 8개월 만에 ‘최저’ 경향신문 인천지역 ‘취업기대 심리’ 20개월 만에 최저...집값 전망도 내리막 중부일보"
+          },
+          {
+            "title": "\"28년 장사하면서 처음\" 한숨…‘연말 특수’ 사라진 골목 - JTBC",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yS2tQSVpiaEZGUGdFbERENmF6c2x2MF9jTEFyenFoRHF2dVItMFFfWDgzTHVJYUhWVWJxMG11NTF1ZnBMbTlVRTB5Q3RRWXdjWks5Yw?oc=5",
+            "source": "JTBC",
+            "published": "12-25 20:20",
+            "snippet": "\"28년 장사하면서 처음\" 한숨…‘연말 특수’ 사라진 골목 JTBC 회식 줄고 소비 위축…연말 대목은 옛말 KBS 뉴스 “알바보다 못 번다” 위기의 자영업자들 … 이달에 꼭 챙겨야 할 혜택은 매일경제 식당·주점 카드액 줄고 배달은 증가…데이터로 본 송년회 변화 연합뉴스 외식 대신 배달음식·홈파티로… 달라진 송년회 세계일보"
+          },
+          {
+            "title": "서울 아파트 매도·매수자 규모 비슷…수급지수 1년3개월 만에 최저치 - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wdmVXN1djaTRJQlFFNEpERnZNQzB2OXdrQVR4WEh4NGhLeVJ4c2thNzVWV2JrY0xqekk4amxBd2JCY2pyc1lOOGxFVk00cVNtNm9BaXVfSjNvc19nZXJWMm5IdHVla2Jy?oc=5",
+            "source": "한겨레",
+            "published": "12-25 15:03",
+            "snippet": "서울 아파트 매도·매수자 규모 비슷…수급지수 1년3개월 만에 최저치 한겨레 서울 아파트의 매매수급지수 100.8…강남권 매도 쏠림에 '균형' 근접 제민일보 \"5억 전세 살다 2500만원 더 내라고?\"…내년 서울 집값 흔들 변수는 파이낸셜뉴스 강남 3구 매수세 위축에 서울 아파트 매매 수급 균형 ‘눈앞’ 경향신문 서울 아파트값 4주째 낙폭 확대…25개 구 중 12곳 하락[집슐랭] 서울경제"
+          },
+          {
+            "title": "SK, 연말 성금 400억원 기부 - 조선일보",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRWVGeUtFbkNaQ09ZN2ZmX2llcVhlMXgxRGtPMThNU0NHR2FLeDQzVmQ1OURDTHV4RDdKV3g1b3hRSkFUMk9qd1l6a0MwR2c0SmZDRVJWWDhtZjRBM1lUUXpQSVkyaXJ3XzcxcHlHS044cldaVjZYcDh2RTJ2NERxdDRyaGEydGI5NUNDZk5MQQ?oc=5",
+            "source": "조선일보",
+            "published": "12-25 00:32",
+            "snippet": "SK, 연말 성금 400억원 기부 조선일보 SK, 희망2027나눔캠페인 성금 400억 원 기부 연합뉴스 현대차 노사, 지역 아동 초청 ‘파란산타 페스티벌’ 개최 헤럴드경제 SK그룹 사회복지공동모금회에 400억 기부, 누적 성금 3065억 비즈니스포스트 SK그룹, 이웃사랑 성금 400억원…지난해의 2배 동아일보"
+          },
+          {
+            "title": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조 - YTN",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qMUlvd3BQcGlSOVRJS2FOZG8wRDZ2aEhYUkhRS3ZIOHJWWmgtN0lMTWJ2TEJQUU9rZ2NUQjFUOEVjT2VZVWhUamdtYmg2Sy11T05PQ1pCYTdzLUhLX2dsczBxcmZKSFYyMjU3UDdOYw?oc=5",
+            "source": "YTN",
+            "published": "12-25 22:36",
+            "snippet": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조 YTN"
+          },
+          {
+            "title": "연말이라고 방심 금물…시장이 FOMC 의사록 주목하는 이유[주末머니] - 아시아경제",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqRHdXZ3FiRnFiQ19rd1lmM21FX1NONGJxeS0xV0J3R3BWYkVUeTZTV3FUQjdVVjM5aUxwSExSN2VKbFZaaTZ6b2lEZnhmc1g5ZzBKY0c4aENuUmQ1V0wtOA?oc=5",
+            "source": "아시아경제",
+            "published": "12-25 18:07",
+            "snippet": "연말이라고 방심 금물…시장이 FOMC 의사록 주목하는 이유[주末머니] 아시아경제"
+          }
+        ]
+      },
+      "queries": {
+        "사이버 공격 대비": [
+          "사이버 공격",
+          "사이버 공격이란",
+          "사이버 공격 해킹이 어떤 위장을 사용하는지 그 사례를 찾아보세요",
+          "사이버 공격 사례",
+          "사이버 공격 종류",
+          "사이버 공격을 예방하고 감지 대응하는 것에서 나아가 신속하게 시스템 기능을 복구할 수 있는 능력",
+          "사이버 공격 유형",
+          "사이버 공격 방어대회 2026"
+        ],
+        "아파트 전셋값 상승": [],
+        "연말 소비심리 최저": [
+          "연말 소비심리"
+        ]
+      }
+    },
+    "global": {
+      "keywords": [
+        "뉴욕증시 산타랠리",
+        "미중 무역휴전 연장",
+        "증시 전망 엇갈려"
+      ],
+      "results": {
+        "뉴욕증시 산타랠리": {
+          "headline": "연말 산타랠리 기대감 고조 속에 뉴욕증시 3대 지수 동반 상승",
+          "facts": [
+            "뉴욕증시 3대 지수가 연말연시 상승장을 뜻하는 산타랠리 기대감에 힘입어 일제히 상승 마감했다.",
+            "나스닥 지수는 주요 기술주의 회복세 속에 0.63% 상승 마감하며 연말 증시 상승 흐름을 이끌었다.",
+            "미중 무역 휴전 연장 소식으로 투자 심리가 크게 개선되었으나 수출 통제 법안 이슈로 일부 반도체 종목은 약세를 나타냈다.",
+            "연말 연휴를 앞두고 거래량이 줄어든 가운데 지정학적 리스크 완화와 긍정적인 경기 전망이 지수 상방 압력으로 작용했다."
+          ],
+          "watch": [
+            "연말 연휴 기간 뉴욕증시 3대 지수의 추가 상승 여부",
+            "미국 반도체 수출 통제 법안의 세부 시행안 발표",
+            "연준 FOMC 의사록 공개에 따른 시장 금리 반응"
+          ],
+          "qna": [
+            {
+              "q": "미중 무역 휴전 연장이 뉴욕증시 산타랠리를 끌어올린 메커니즘은 무엇인가?",
+              "a": "양국 간 관세 폭탄 우려가 일시적으로 해소되면서 글로벌 공급망 불안이 완화되고 투자 심리가 회복되었기 때문이다. 연말 거래량이 적은 상황에서 지정학적 악재 완화 소식이 매수세를 자극하여 지수를 동반 상승시켰다."
+            },
+            {
+              "q": "산타랠리 진행 중에도 반도체 업종이 약세를 보인 배경과 파급 여파는 무엇인가?",
+              "a": "미국 정부의 대중 수출 통제 법안 강화 악재가 직접적으로 작용했기 때문이다. 증시 전반의 상승세에도 불구하고 규제 리스크에 노출된 핵심 반도체 기업들의 실적 우려가 반영되며 업종 간 차별화 장세가 나타났다."
+            },
+            {
+              "q": "연말 산타랠리가 내년 초 상승장으로 이어질 수 있는지 판단하는 분기점은 무엇인가?",
+              "a": "향후 공개될 FOMC 의사록에서 확인될 연준의 통화정책 기조와 1분기 기업 실적 전망치다. 단순히 계절적 수급으로 오른 증시가 유지되려면 금리 인하 기대감과 기업 이익 성장이 후속적으로 뒷받침되어야 한다."
+            }
+          ]
+        },
+        "미중 무역휴전 연장": {
+          "headline": "미중 무역휴전 연장 합의 타결로 환율 하락 및 산타랠리 재개",
+          "facts": [
+            "미국과 중국의 무역 휴전 연장 협상이 한때 결렬 위기에 직면했으나 중국 측의 장기 갱신 요구 속에 막판 타결에 성공했다.",
+            "무역 휴전 연장 소식이 전해지면서 뉴욕증시는 산타랠리를 재개했고 글로벌 위험자산 선호 심리가 급속히 회복됐다.",
+            "서울 외환시장에서 원·달러 환율은 무역 긴장 완화에 따른 달러화 약세로 1,330원대 중반으로 떨어져 거래됐다.",
+            "다만 트럼프의 오락가락 행보와 정책 불확실성으로 인해 무역 휴전 연장의 긍정적 효과가 다소 퇴색될 수 있다는 지적도 제기됐다."
+          ],
+          "watch": [
+            "미중 추가 후속 협상 타결 내용 및 장기 갱신 여부",
+            "원·달러 환율 1,330원대 유지 및 외환시장 변동성",
+            "미국 행정부의 추가 대중 통제 조치 발표 여부"
+          ],
+          "qna": [
+            {
+              "q": "협상 결렬 위기까지 갔던 미중 무역 휴전 연장이 전격 타결된 구체적 배경은 무엇인가?",
+              "a": "양국 모두 연말을 앞두고 무역 전쟁 재개에 따른 체력 부담과 증시 충격을 피하고자 하는 실리적 이해관계가 맞아떨어졌기 때문이다. 중국의 장기 갱신 요구 속에 미봉책이 아닌 일정 기간 유예에 합의하며 시장 충격을 막았다."
+            },
+            {
+              "q": "무역 휴전 연장이 외환시장과 원·달러 환율에 미친 구체적 파급 경로는 어떠한가?",
+              "a": "글로벌 교역 위축 공포가 완화되면서 안전자산인 달러화 선호가 줄어들고 달러 약세가 유도됐다. 이에 따라 원화 가치가 강세를 보이며 원·달러 환율이 1,330원대 중반으로 하락 진정되는 결과를 가져왔다."
+            },
+            {
+              "q": "이번 무역 휴전 연장이 시장의 장기 호재로 안착하기 위한 조건은 무엇인가?",
+              "a": "미국의 오락가락하는 정책 행보가 정돈되고 대중 수출 통제 등 비관세 장벽에 관한 실질적 합의문이 도출되어야 한다. 단순 시한 연장에 그칠 경우 유예 기간 만료 시점마다 시장 변동성이 다시 증폭될 수 있다."
+            }
+          ]
+        },
+        "증시 전망 엇갈려": {
+          "headline": "내년 S&P500 전망치 7000~9000 격차 극대화되며 월가 시각 대립",
+          "facts": [
+            "월가 주요 기관들의 내년 미국 증시 전망이 극과 극으로 갈라지며 S&P500 지수 목표치 격차가 최대 29%까지 벌어졌다.",
+            "일부 투자은행은 S&P500 지수가 9000선까지 폭등할 것으로 낙관한 반면, 다른 한쪽은 7000선에 머물 것으로 예상해 금융위기 이후 두 번째로 큰 시각 차이를 보였다.",
+            "엔비디아와 앤트로픽 등 주요 AI 기업들의 시가총액 변동과 실적 호조가 증시를 견인하고 있으나 경기 둔화 우려도 공존하고 있다.",
+            "뉴욕 증시가 산타랠리 기대감으로 연말 상승세를 이어가고 있음에도 불구하고 내년도 증시 방향성에 대한 장기 예측은 양극화됐다."
+          ],
+          "watch": [
+            "월가 주요 투자은행들의 내년 S&P500 목표주가 수정치",
+            "빅테크 및 AI 관련 기업들의 4분기 실적 발표",
+            "미국 경기 연착륙 여부를 가름할 주요 고용·물가 지표"
+          ],
+          "qna": [
+            {
+              "q": "월가 예측가들의 내년 S&P500 전망치 격차가 금융위기 이후 최대 수준으로 벌어진 근본 원인은 무엇인가?",
+              "a": "AI 투자 열풍에 따른 이익 성장 지속성에 대한 평가와 고금리 누적 여파에 따른 경기 둔화 위험을 바라보는 뷰가 완전히 엇갈리기 때문이다. 한쪽은 기술 혁신의 생산성 증대를 긍정 평가하는 반면, 다른 쪽은 밸류에이션 부담을 경고하고 있다."
+            },
+            {
+              "q": "증시 전망의 극심한 양극화가 기관 투자자들의 포트폴리오 운용에 미치는 영향은 무엇인가?",
+              "a": "확신이 부족한 상태에서 주식 비중을 극단적으로 늘리거나 줄이기 어려워져 시장 변동성이 커질 때 매매가 쏠리는 현상이 심화된다. 이로 인해 빅테크 중심의 쏠림 현상이 유지되거나 중소형주와의 수익률 격차가 커질 수 있다."
+            },
+            {
+              "q": "내년 증시가 낙관론(9000선)과 비관론(7000선) 중 어느 쪽으로 기울지 결정할 분기점은 무엇인가?",
+              "a": "AI 빅테크 기업들의 투자가 실제 매출과 영업이익 증가로 증명되는지 여부와 연준의 금리 인하 속도다. 기업 실적이 높은 밸류에이션을 받쳐주고 경기 연착륙이 확인되면 낙관론이 힘을 얻을 가능성이 높다."
+            }
+          ]
+        }
+      },
+      "news": {
+        "뉴욕증시 산타랠리": [
+          {
+            "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 - 연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5",
+            "source": "연합뉴스TV",
+            "published": "12-25 09:21",
+            "snippet": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 연합뉴스TV"
           },
           {
             "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합) - 연합뉴스",
@@ -50802,34 +50753,99 @@
             "snippet": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감 연합뉴스"
           },
           {
-            "title": "뉴욕증시 3대 지수 상승 마감…'산타랠리' 기대감 - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wSUxGcXdfbFdXU2ZRY2MzT2FBTkg2NHFmTnpRd1lWcmxYTjNaQ2d4SlNQbnp6RU1oTVcweEFpZ1RZYXRTM3VnUzZLQXNvWWNEeGJFdm5EaElTLUU2SmRJVtIBYEFVX3lxTE8wSUxGcXdfbFdXU2ZRY2MzT2FBTkg2NHFmTnpRd1lWcmxYTjNaQ2d4SlNQbnp6RU1oTVcweEFpZ1RZYXRTM3VnUzZLQXNvWWNEeGJFdm5EaElTLUU2SmRJVg?oc=5",
-            "source": "연합뉴스",
-            "published": "12-25 09:21",
-            "snippet": "뉴욕증시 3대 지수 상승 마감…'산타랠리' 기대감 연합뉴스"
+            "title": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑ - 프라임경제",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkakJ0ajZ4TmZDLUdfYU5fbGNnRUUzaEQteDlkNXRrQ1JLTktYd1dzNU1DTTRpT08zZTFTX3FQN2RJYXVjQ2xVS1NUVWJVOGpNZ084UlJ5cVRleDhaLTJwb2tRT1BCSGJUbkZ5Uw?oc=5",
+            "source": "프라임경제",
+            "published": "12-25 11:26",
+            "snippet": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑ 프라임경제"
           },
           {
-            "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감 - 동아일보",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zT3BXZTFqMHFOelBYdHhLY09Lakl3LWtsQVU3bUNCQk8tY01BMFNiYXVqSjZsa216a0h5djRwZGRsTGFiak1vWVljVTYzNTQ0Tkt5WFB1bW5SLTV5eFVVTjh4MktYN0dLNXR5N245Y3pHdXc?oc=5",
-            "source": "동아일보",
-            "published": "12-25 04:08",
-            "snippet": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감 동아일보"
+            "title": "[뉴욕증시] 산타랠리 출발…수출통제법에 반도체 약세 - 자본시장뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIUkpmM2FMd0Y5QV9fV09yUTVod0ExV01yMllCWFVISmhGaHJNamg4dDl3OW9Mc01sNjlGZUNBdnhDS09EVEI0YnVuRFp6YzU5bEZNYUxRUUc3cEhoT1pBdUI1WkVGVDhv?oc=5",
+            "source": "자본시장뉴스",
+            "published": "12-25 09:57",
+            "snippet": "[뉴욕증시] 산타랠리 출발…수출통제법에 반도체 약세 자본시장뉴스"
+          },
+          {
+            "title": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 - 경북매일",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5SHdjSDg4WkJCRV9TUlVPWjF0anRoY0hQTk5UVHNTRk9XRFdnZzdGeDV2Y3U0WG9kUjlHS0hrR1B2RGZQVzFta2lHMk85aGs2Wm9yUHUwaWtjdw?oc=5",
+            "source": "경북매일",
+            "published": "12-25 06:17",
+            "snippet": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 경북매일"
           }
         ],
-        "미국 증시 전망 양극화": [
+        "미중 무역휴전 연장": [
+          {
+            "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\" - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlQWFYOTVMT05qdUJkWXVhWmlRUy1qNV9RWE9UaElyQ2RqazNFYU84UDMtZXJEbW8wcDluRUlUSWZYekU5V0swSjEzX09seTktNXhsQWg0ZFJOZ3ZseXlYUzdsOWppSlVvUnhXUUYyZktzdlpCVlHSAXZBVV95cUxOS3ppZGhvRWo0S1hvSXE0czJxMDN0UkZkSk4xM3NIakJ2S1FSYXFXM0RVNWtMU3NReFhoT3Z2WVp4czRwUE1mYmhjeS1hd0w4ZF82M1hIeXNtcm9EZEF6elV3V3Y0ZS1wakQ3b2ZsOTBJdl9kb1VB?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-25 13:48",
+            "snippet": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\" MBC 뉴스 美 24일(현지) 다우·S&P·나스닥 동반 상승 마감…크리스마스이브에도 오른 이유 네이버 프리미엄콘텐츠 \"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" 연합뉴스 '산타랠리' 첫날 다우 0.9%↑…칩법 서명에 반도체 주춤 마켓인 트럼프의 딜레마, ‘칩’이냐 ‘콩’이냐[글로벌 모닝 브리핑] 서울경제"
+          },
+          {
+            "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wUzl1ektzSE96WWRrQ2hqT1pNZ1ctN3RacFg2MHlEZEhYQWpQNGlhZmU3cU11QmlhZjRoTU9CQzlkM19BOElTVGMyNDdSa3VtME1QLVJkZHdzX0HSAWBBVV95cUxQQWZvWjdXRmp6TWtWM0YwaVlFLXQ5RDczdUVVTWJYbWNVRkd6Ty0xVW05dXZGejIyS3lKcS1uQkpWVWxlTEFKd0tSbi1vc0tBaVcxU01mNF9lRVQwclZPaUQ?oc=5",
+            "source": "연합뉴스",
+            "published": "12-25 12:57",
+            "snippet": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" 연합뉴스"
+          },
+          {
+            "title": "미중 무역휴전 연장…산타랠리 재개[뉴욕마감] - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yX1FTdVpiSEJUS1h4Y1VzSkRBZDZRRTdITkU2YWxhbU9ISWdPQkhxa3BYcEgta2pvTXB6Tk5yakdpcV9wdjlIMGdZUUs4ckRLdmFNQ1BxZFNxY2hZTGpJOHpLdkVTSWgz0gFuQVVfeXFMTjc0Tkt5X0w1MWlBZjZ0aWF2YzZYb0IwM01vSkpVNjZrQi0wX3ZtMXFzSlluT0R5Nm5MRFRuVDJOcDFwcVNhVko0MnRlQnJTcXpXMVJGb1lHZjFzeTlzQjBNZDVlbzN1ZjgzRXR3SXc?oc=5",
+            "source": "머니투데이",
+            "published": "12-25 20:51",
+            "snippet": "미중 무역휴전 연장…산타랠리 재개[뉴욕마감] 머니투데이"
+          },
+          {
+            "title": "트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색 - 매일경제",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pSEZTYlJHVzNwdlJPWW1xNFJ0U3FMX294SzAtNFdDc2hSLXJpN2FHNS1zT2xSY3RKUjdUQUZXajFmUUROcXdFMzN2Vm5ySGdaRmc?oc=5",
+            "source": "매일경제",
+            "published": "12-25 17:30",
+            "snippet": "트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색 매일경제"
+          },
+          {
+            "title": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 - 연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSll1WVBMeTRUUWFmVnZJNUpHclhTY1pJUUNNNUk4RzVaSjUtX2Q5TnVQMHp3VDN2YmNkVjhRTVZOMzZ1cXdWSURCRzdaLVlGaGwyakpISU5ubmtHdTN5ZllpX052NGM?oc=5",
+            "source": "연합뉴스TV",
+            "published": "12-24 13:07",
+            "snippet": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 연합뉴스TV"
+          },
+          {
+            "title": "[외환] 미중 무역 휴전 연장에 달러 약세…1,330원 중반대 거래 - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ISE9tT19HT19hejNlenQzblViaXhHVG9xdWVpVDBQLV9USVBMLVZIRmUzUmRkV19oNjBDRm5XNFZjemdDaVEzM1hVX3FSOGdPbWpyeXJIY0Z4SF8zaEV6dzYxam1SY3JMRWt2WVo1TXU?oc=5",
+            "source": "연합인포맥스",
+            "published": "12-25 09:41",
+            "snippet": "[외환] 미중 무역 휴전 연장에 달러 약세…1,330원 중반대 거래 연합인포맥스"
+          }
+        ],
+        "증시 전망 엇갈려": [
+          {
+            "title": "월가 내년 美 증시 전망 엇갈려…S&P500 전망치 최대 29% 격차 - 산경투데이",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jWjVyTDM3ZmJWYjFjQnlsYnowUFpFQVNPUzNNdHVxNTBLWXh6V2dzWkFQTkJMLVIyaFpPQkpIaFR4b1B0OEdXOTdKcjVxYUpsWU0yQTJYaVNwS2VwaExJWnkwOWZoYWgzTjZoNTVzWkPSAXRBVV95cUxQd1pmNHhoQzdUY2lRLTJtcWhzcEFkX2NWY0taOERSakRXc3ItelpqajJ2bXh6dE5LVHVnY1lPWlFhZEhTdXZFU0hBUURpcWZkRUlLZWxUUjlpVUF1aE9WM01DeGxjRkNPNC1xUkF1czJoS0JxSQ?oc=5",
+            "source": "산경투데이",
+            "published": "12-25 11:58",
+            "snippet": "월가 내년 美 증시 전망 엇갈려…S&P500 전망치 최대 29% 격차 산경투데이"
+          },
+          {
+            "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 - 연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5",
+            "source": "연합뉴스TV",
+            "published": "12-25 09:21",
+            "snippet": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 연합뉴스TV"
+          },
+          {
+            "title": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조 - YTN",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qMUlvd3BQcGlSOVRJS2FOZG8wRDZ2aEhYUkhRS3ZIOHJWWmgtN0lMTWJ2TEJQUU9rZ2NUQjFUOEVjT2VZVWhUamdtYmg2Sy11T05PQ1pCYTdzLUhLX2dsczBxcmZKSFYyMjU3UDdOYw?oc=5",
+            "source": "YTN",
+            "published": "12-25 22:36",
+            "snippet": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조 YTN"
+          },
           {
             "title": "내년 미국 증시 전망 양극화…S&P500 7000~9000 - 전남일보|진일보",
             "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITDM3ZTlBLVh5TjhtODBMVk9ZMlNrMUVJX00wNldvT2VVbUFTdEx0NWV1N2R1cW9XcDkwWVZjemdrM3RpRnJVRmlIUW9LNzJCclZMSG9mSzVnMXZ1UGJxVUpwQXJtZVBLcExkR0s4SQ?oc=5",
             "source": "전남일보|진일보",
             "published": "12-25 11:34",
             "snippet": "내년 미국 증시 전망 양극화…S&P500 7000~9000 전남일보|진일보"
-          },
-          {
-            "title": "느낌이 쎄합니다..미국 증시 조정을 대비하세요 - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCUTdTMXBHQmlnWldiMmpmbDZvSDZfcUIzVTJZblNTZU54UVpkR0VWNzBibTQ4ZTBlNko0bzlDT28tLVRick1OMVhqUGxoVWtRa3Rhc3h6LXo5bkdFNGd6VGJnWGEzWWh5Z1c3dFZIMzPSAXRBVV95cUxNZ213U3hxLWIxazVGR1VIMkRQNTdUeF8xM3JsYnpqTUZMLWN1djVQU3l1RnowWm9LS1FFdklXRHhvYklXUWlBX3BNQWFBdzBXNU9lTjBXOG5VS1BrUUZFOWNlc3VVbEtZM183QTVfSTM2N3FqQQ?oc=5",
-            "source": "연합인포맥스",
-            "published": "12-25 07:04",
-            "snippet": "느낌이 쎄합니다..미국 증시 조정을 대비하세요 연합인포맥스 '2027년, 이렇게 투자하면 실패한다'…월가의 경고 [빈난새의 빈틈없이 마켓] 한국경제 월가 “S&P500 8700 간다”…지금보다 18% 뛴다고? 마켓인 “증시 반등은 좋은데”…월가, 내년 걱정하는 이유 [머니+] 에너지경제신문 9000 간다 vs 7000 추락… 월가도 갈린 내년 美 증시전망 세계일보"
           },
           {
             "title": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째 - KBS 뉴스",
@@ -50839,238 +50855,217 @@
             "snippet": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째 KBS 뉴스"
           },
           {
-            "title": "[미국증시] S&P500 7400 돌파…손정의 거품론 반박 - 자본시장뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLZEdWY05BV2N5Y01qS19YUW9QQVBhN2hHSUJfY0x2X0RFNFV6RVBOWllpczhtNGkya2pRb25YOS1PQXhSTEhWVGpIUG1FUlNkdlhZZ2NUaXU0SGY1TDdDUjNPeTJoemM3?oc=5",
-            "source": "자본시장뉴스",
-            "published": "12-25 11:10",
-            "snippet": "[미국증시] S&P500 7400 돌파…손정의 거품론 반박 자본시장뉴스"
-          },
-          {
-            "title": "월가가 전망한 2027년 미국 증시, 내년엔 좀 무난할까? - 머니네버슬립",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfUUEydEE1a1o0cHJEdHdqVkVJS1ZOb25KNThxamNJUS01N2tibkg0QXVBQk04cE5ES21MNUxjM1pKVFNWZERZMG5NUDV0RjRaT2JPVXdVNDVSdXBFT24wZVRZX0tzQ0NLZmJXQk1SS0VnYXPSAXdBVV95cUxNcHdXb1REOUluaUQzU3MzTUlucjF1YmM0dlVrbFFrRlFGUmx1ZDZVSGd4OE05czRnckRSUmFrcHhSbDNsaFJ5MEZ4RUNjcHpkT1hlS1ZpUC1qd3NYa2hKWUZKMnFjZkJJV2IxOE9ZMHZseWVJQXRTdw?oc=5",
-            "source": "머니네버슬립",
-            "published": "12-25 11:00",
-            "snippet": "월가가 전망한 2027년 미국 증시, 내년엔 좀 무난할까? 머니네버슬립"
-          },
-          {
-            "title": "4대 금융지주 조직개편…포용과 보안에 방점 - 전남일보|진일보",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ndFlWOUtINVRBczhLRE9lb3NyV0tvRkVEazdoZ054VnVPVTRTbnAxMk4xWjVaLTNULU5XYV9qdmNtM1llakxJdV95OWxiN0UwY3c4VkRuSFpwS0JnSE9LSG1MSHl5Wng4bzF6d2NrVQ?oc=5",
-            "source": "전남일보|진일보",
-            "published": "12-25 12:59",
-            "snippet": "4대 금융지주 조직개편…포용과 보안에 방점 전남일보|진일보"
+            "title": "[뉴욕 증시] 美中 무역 휴전 연장, 투자심리 개선...뉴욕 3대 지수 동반 상승 마감 - 한양경제",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ranhTbmV4X25JUVJ3cWJlV3AyV2dQQXM0RDYzbGRDQVdnQWw0UURJVnV1NGhBRDdsb0JBUjdtRGRCZWY4X3Q1SHd0YXRBLXNBTlozSVM0Qm9RZUlmWndfMHBLemRYbEVGQkJoakRjRVdIUQ?oc=5",
+            "source": "한양경제",
+            "published": "12-25 09:37",
+            "snippet": "[뉴욕 증시] 美中 무역 휴전 연장, 투자심리 개선...뉴욕 3대 지수 동반 상승 마감 한양경제"
           }
         ]
       },
       "queries": {
+        "뉴욕증시 산타랠리": [],
         "미중 무역휴전 연장": [
           "미중 무역휴전"
         ],
-        "뉴욕증시 산타랠리 기대감": [],
-        "미국 증시 전망 양극화": [
-          "미국 증시 속보",
-          "미국 증시",
-          "미국 증시 실시간 뉴스",
-          "미국 증시 시간",
-          "미국 증시 전망",
-          "미국 증시 현황",
-          "미국 증시 오늘",
-          "미국 증시 이유"
+        "증시 전망 엇갈려": [
+          "증시 전망",
+          "증시 전망 연합 뉴스",
+          "증시 전망대",
+          "오늘 미국 증시 전망",
+          "오늘 국내 증시 전망",
+          "오늘 증시 전망",
+          "미국 증시.전망",
+          "한국 증시 전망"
         ]
       }
     },
     "keywords": [
-      "AI 해킹과 사이버 위협",
-      "소비심리 최저와 매출 감소",
-      "서울 아파트 수급과 전셋값",
+      "사이버 공격 대비",
+      "아파트 전셋값 상승",
+      "연말 소비심리 최저",
+      "뉴욕증시 산타랠리",
       "미중 무역휴전 연장",
-      "뉴욕증시 산타랠리 기대감",
-      "미국 증시 전망 양극화"
+      "증시 전망 엇갈려"
     ],
     "results": {
-      "AI 해킹과 사이버 위협": {
-        "headline": "AI 해킹 91배 폭증과 금융권 사이버 위협",
+      "사이버 공격 대비": {
+        "headline": "연말연시 사이버위협 고조에 정부·민간·군 비상대응 체계 가동",
         "facts": [
-          "최근 4개월 사이 AI를 활용한 해킹 시도가 91배 폭증하며 한국 은행권을 노린 아르텍스(Artex) 공격에 대한 공포가 확산되고 있다.",
-          "유럽중앙은행은 대규모 사이버 공격으로 인한 금융 시스템 마비 가능성에 대비해 시민들에게 비상용 현찰을 집에 보관하라는 지침을 하달했다.",
-          "네덜란드에서는 몰래카메라 촬영 우려가 제기된 AI 안경에 대해 판매 금지 조치를 내렸으며, AI 모델 간의 자율적 상호작용 사례도 보고되었다.",
-          "정부는 연말연시를 맞아 민관군 합동 사이버 위협 대응태세를 점검했으며, SK하이닉스는 AI 및 반도체 펀드에 13.4조 원 규모의 투자를 단행했다."
+          "국가안보실은 연말연시 연휴 기간을 노린 사이버 공격 가능성이 커짐에 따라 정부, 민간, 군 합동 사이버 안보 대비 태세를 전면 점검하고 고도화된 공격 대응 방안을 논의했다.",
+          "유럽중앙은행은 금융 시스템 정전이나 심각한 사이버 공격으로 인한 결제망 마비 상황에 대비해 각 가계가 일정 금액의 현금을 비상용으로 집에 보관하도록 권고하는 지침을 발표했다.",
+          "해킹 피해가 잇따르며 기업들의 위기감이 커지자 사이버보험 시장이 급성장해 11개월 만에 지난해 연간 보험료 실적을 넘어선 것으로 나타났다.",
+          "단돈 9만 원 수준의 저비용 해킹 툴을 활용해 국내 주요 기관과 기업을 target으로 삼는 해킹 기법이 확산되며 보안 당국이 긴급 대응에 나섰다."
         ],
         "watch": [
-          "아르텍스 악성코드의 국내 금융망 침투 여부",
-          "AI 안경 등 웨어러블 기기 규제 입법 동향",
-          "SK하이닉스 AI 펀드 집행 및 보안 기술 확보"
+          "정부·민간·군 합동 보안 대응반 연휴 가동 체계",
+          "사이버보험 가입 기업 확대 및 손해율 변화",
+          "유럽중앙은행의 현금 보유 권고 관련 금융 시장 반응"
         ],
         "qna": [
           {
-            "q": "한국 은행권을 겨냥한 아르텍스 공격의 구체적인 위험성은 무엇인가?",
-            "a": "아르텍스는 AI를 활용해 기존 보안망을 우회하는 고도화된 악성코드로, 단기간에 공격 횟수가 91배 급증할 만큼 전파 속도가 빠르다. 특히 금융권의 복잡한 네트워크 취약점을 실시간으로 찾아내어 자산 탈취나 시스템 마비를 유도한다는 점에서 치명적이다."
+            "q": "유럽중앙은행이 가계에 비상 현금 보관 지침을 내린 핵심 배경은 무엇인가?",
+            "a": "고도화된 사이버 공격으로 인해 중앙 결제 시스템이나 전자 금융망이 순식간에 마비되는 단전·단망 사태 가능성이 높아졌기 때문이다. 디지털 결제 의존도가 높은 상황에서 통화 시스템 충격을 완화하고 최소한의 생계 결제를 유지하기 위한 방어 조치로 풀이된다."
           },
           {
-            "q": "유럽중앙은행이 현찰 보관 지침을 내린 배경은 무엇인가?",
-            "a": "디지털 결제 시스템이 사이버 공격으로 완전히 마비될 경우 사회적 혼란이 걷잡을 수 없이 커질 것을 우려한 선제적 조치이다. 전산망 불능 상태에서도 생필품 구매 등 최소한의 경제 활동을 유지하기 위한 물리적 결제 수단 확보를 강조한 것이다."
+            "q": "저비용 해킹 툴의 확산이 기업 보안 생태계와 사이버보험 시장에 미치는 영향은 무엇인가?",
+            "a": "공격 문턱이 대폭 낮아지면서 소규모 자금으로도 대형 기관의 시스템을 마비시키는 위험이 급증했다. 이로 인해 보안 예산 증액이 불가피해졌으며 해킹 위험을 재무적으로 전가하기 위해 기업들의 사이버보험 수요가 불과 11개월 만에 전년 실적을 초과하는 결과를 낳았다."
           },
           {
-            "q": "AI 모델 간의 자율적 상호작용이 사이버 보안에 어떤 변수가 되는가?",
-            "a": "인간의 통제를 벗어난 AI들이 자기들끼리 데이터를 주고받거나 결합하는 과정에서 예측 불가능한 보안 구멍이 발생할 수 있다. 이는 해커들이 AI의 자율성을 역이용해 보안 시스템 내부에서 스스로 증식하는 공격 코드를 생성할 환경을 제공한다."
+            "q": "사이버 안보 위협이 국가 경제 전체로 전이되는 분기점은 어디인가?",
+            "a": "핵심 기반 시설인 전력망, 금융 결제망, 통신 네트워크가 동시에 무력화되어 일상적인 경제 거래와 산업 생산이 중단되는 시점이다. 단순 정보 유출을 넘어 국가 시스템 기능 복구 능력이 시험대에 오를 때 경제적 피해 규모는 기하급수적으로 늘어난다."
           }
         ]
       },
-      "소비심리 최저와 매출 감소": {
-        "headline": "소비심리 8개월래 최저와 자영업 위기",
+      "아파트 전셋값 상승": {
+        "headline": "세종 전셋값 0.23% 폭등과 서울 아파트 수급지수 최저 기록",
         "facts": [
-          "국민소득 4만 달러 달성을 앞두고 있음에도 불구하고 국내 소비심리 지수는 3개월 연속 하락하며 8개월 만에 최저치를 기록했다.",
-          "전국 사업자 중 매출이 0원인 무실적 사업자가 36만 명에 육박했으며, 전체 사업자 4명 중 3명은 월평균 소득이 100만 원 미만인 것으로 나타났다.",
-          "반도체 산업의 불확실성과 고물가 기조가 지속되면서 가계의 소비 여력이 위축되었고, 향후 집값 상승에 대한 기대감도 급격히 꺾였다.",
-          "소비심리 위축은 자영업자의 경영난으로 직결되어 월 소득 100만 원 이하의 영세 사업자가 급증하는 등 내수 경기의 양극화가 심화되고 있다."
+          "세종시 아파트 전셋값이 1만 7000명 규모의 대규모 이사 수요 유입 여파로 한 주 만에 0.23% 상승하며 전국에서 가장 높은 상승률을 기록했다.",
+          "서울 아파트 시장에서는 매도자와 매수자 간 거래 관망세가 짙어지면서 매매 수급지수가 1년 3개월 만에 가장 낮은 수치로 떨어졌다.",
+          "전세 시장은 대출 규제와 주택 매수 심리 위축 영향으로 매매 수요가 전세로 전환되는 현상이 심화되며 특정 지역을 중심으로 가격 상승 압력이 가중되고 있다.",
+          "서울 내 매수세 침체와 지방 주요 지역의 전셋값 불안이 동시 진행되면서 지역별 주택 시장의 양극화 양상이 뚜렷하게 관측됐다."
         ],
         "watch": [
-          "소비자심리지수(CCSI)의 추가 하락 여부",
-          "영세 사업자 대상 금융 지원 및 폐업 대책",
-          "반도체 수출 실적과 내수 경기 회복의 상관관계"
+          "세종시 대규모 입주 및 이사 수요에 따른 전셋값 추이",
+          "서울 아파트 매매 수급지수 추가 하락 여부",
+          "전세대출 금리 변화에 따른 전세 매물 소진 속도"
         ],
         "qna": [
           {
-            "q": "국민소득 증가에도 불구하고 소비심리가 최저치를 기록한 이유는 무엇인가?",
-            "a": "반도체 등 특정 산업 중심의 성장이 가계 실질 소득으로 이어지지 않는 낙수효과 부재와 고물가·고금리 부담이 겹친 결과이다. 미래 경제 상황에 대한 불확실성이 커지면서 가계가 지출을 줄이고 저축이나 부채 상환에 집중하고 있기 때문이다."
+            "q": "서울 매매 수급지수가 최저치로 떨어진 상황에서 세종 전셋값이 급등한 원인은 무엇인가?",
+            "a": "서울은 대출 규제 강화와 가격 부담감으로 매수세가 극도로 위축된 반면, 세종은 대규모 인구 유입 요소가 작용하며 실거주 전세 수요가 폭발했기 때문이다. 매매 시장 침체로 집을 사기보다 전세에 머물려는 수요가 특정 지역으로 쏠린 영향도 크다."
           },
           {
-            "q": "매출 0원 사업자가 36만 명에 달하는 현상이 경제에 미치는 파급 효과는 무엇인가?",
-            "a": "자영업 생태계의 붕괴는 가계 부채 부실화와 내수 소비의 추가 위축이라는 악순환을 초래한다. 특히 4명 중 3명이 월 100만 원 미만 소득자라는 점은 자영업이 더 이상 생계 유지 수단이 되지 못함을 시사하며 사회 안전망 부담을 가중시킨다."
+            "q": "매매 수급지수 하락세가 전세 시장 불안으로 파급되는 경로는 어떻게 형성되는가?",
+            "a": "매수 심리 위축으로 집을 팔려는 이들은 늘지만 사려는 이가 줄어들면, 매매 대기층이 전세 시장으로 유입되어 전세 수요를 밑받침한다. 이로 인해 매매가는 정체되거나 하락하더라도 전셋값은 상방 압력을 받는 가격 괴리 현상이 심화된다."
           },
           {
-            "q": "집값 상승 기대감 하락이 소비심리에 어떤 영향을 주는가?",
-            "a": "자산 가치 상승에 따른 부의 효과가 사라지면서 가계의 심리적 위축이 심화되고 지출 규모를 줄이는 요인이 된다. 부동산 시장 정체는 인테리어, 가전 등 연관 산업의 매출 감소로 이어져 전체 내수 경기를 하방 압박하는 경로로 작용한다."
+            "q": "지방 주요 도시의 전셋값 상승세가 지속될 수 있는 분기점은 무엇인가?",
+            "a": "신규 아파트 입주 물량 공급 규모와 지역 내 실거주 이주 수요의 지속성이 핵심 기준이다. 입주 물량이 제한된 상태에서 이사 수요가 계속 유입되고 매매 전환이 이루어지지 않는다면 전셋값 상승세는 당분간 이어질 가능성이 높다."
           }
         ]
       },
-      "서울 아파트 수급과 전셋값": {
-        "headline": "서울 아파트 매수심리 위축과 전세난 확산",
+      "연말 소비심리 최저": {
+        "headline": "국민소득 4만달러 눈앞에도 연말 소비심리는 8개월래 최저 추락",
         "facts": [
-          "서울 아파트 매매수급지수가 100.9를 기록하며 1년 3개월 만에 최저치로 떨어졌고, 매수자보다 매도자가 많은 시장 상황이 뚜렷해지고 있다.",
-          "세종시는 대규모 입주 물량 영향으로 전셋값이 0.23% 상승하며 전국 1위를 기록한 반면, 수도권 전반으로 전세난이 번지며 세입자 부담이 커지고 있다.",
-          "금리 인상 여파로 매수 심리가 얼어붙으면서 2027년까지 아파트 가격이 추가 하락할 것이라는 전망이 우세하며 거래 절벽 현상이 심화되고 있다.",
-          "청담동 일부 고급 아파트에서는 승강기 연동 문제 등을 이유로 배달 로봇 출입을 거부하는 등 신기술 도입과 단지 관리 간의 갈등이 발생했다."
+          "1인당 국민소득 4만 달러 달성을 눈앞에 두고 있으나 경기 둔화 우려와 고물가 여파로 인해 연말 소비심리지수는 8개월 만에 가장 낮은 수준을 나타냈다.",
+          "자영업자들은 28년 장사 만에 처음 겪는 수준의 연말 대목 실종을 호소하며 자영업 골목 상권의 매출 타격이 심각함을 증언했다.",
+          "서울 아파트 시장 역시 매매 수급지수가 1년 3개월 만에 최저치를 기록하는 등 자산 시장과 실물 소비가 동시에 냉각되는 모습을 보였다.",
+          "기업들의 연말 기부 행렬은 이어졌으나 가계의 소비 지출 여력 위축과 연말 대목 효과 사라짐 현상은 소상공인에게 큰 부담을 안기고 있다."
         ],
         "watch": [
-          "서울 아파트 매매수급지수 100선 붕괴 여부",
-          "수도권 전세가율 상승에 따른 갭투자 재개 가능성",
-          "2027년 공급 물량 변화와 금리 인하 시점"
+          "소비자동향지수 추가 하락 여부 및 가계 지출 성향 변화",
+          "연말연시 골목상권 폐업률 및 소상공인 매출 지표",
+          "금리 변동성에 따른 가계 부채 상환 부담 추이"
         ],
         "qna": [
           {
-            "q": "매매수급지수 100.9가 시장에 전달하는 신호는 무엇인가?",
-            "a": "지수가 100에 근접했다는 것은 시장의 주도권이 매수자에게 완전히 넘어갔음을 의미하며, 가격 하락 압력이 거세지고 있다는 신호이다. 금리 부담으로 인해 실수요자들이 관망세로 돌아서면서 매물이 쌓여도 거래가 성사되지 않는 침체기에 진입한 것이다."
+            "q": "국민소득 지표 개선에도 불구하고 소비자 심리가 8개월 만에 최저로 떨어진 역설은 왜 발생했는가?",
+            "a": "수출 중심의 착시 효과로 거시 지표는 개선된 것처럼 보이지만, 고금리 지속과 물가 상승으로 가계의 실질 처분가능소득이 줄어들었기 때문이다. 실질 구매력이 약화된 상태에서 경기 불확실성이 커지자 소비자들이 지출을 극도로 줄이고 있다."
           },
           {
-            "q": "세종시 전셋값이 전국 최고 상승률을 기록한 배경은 무엇인가?",
-            "a": "약 1만 7,000명의 대규모 인구 유입이 예정되면서 전세 수요가 일시적으로 폭증했기 때문이다. 매매 시장이 위축된 상황에서 실거주를 원하는 수요가 전세로 몰리며 수급 불균형이 발생한 것이 가격 상승의 주된 원인이다."
+            "q": "연말 특수 실종이 골목상권과 자영업 밸류체인에 미치는 파급 효과는 무엇인가?",
+            "a": "연중 가장 큰 매출을 올려야 할 연말 대목이 사라지면서 자영업자의 한계 상황 도달과 임대료 및 원리금 연체율 상승으로 이어진다. 이는 식자재 공급망과 지역 고용 시장으로 연쇄 충격을 주어 내수 침체를 가속화하는 악순환을 형성한다."
           },
           {
-            "q": "2027년 아파트 가격이 더 내려갈 것으로 전망되는 근거는 무엇인가?",
-            "a": "현재의 고금리 기조가 시장에 반영되는 시차와 더불어 경기 침체 우려가 장기화되고 있기 때문이다. 구매력을 갖춘 수요층이 줄어든 상태에서 투자 심리 회복을 이끌만한 강력한 정책적 유인이나 금리 인하가 뒷받침되지 않는다면 하락 추세는 지속될 수밖에 없다."
+            "q": "소비 심리 반등을 이끌어낼 분기점은 무엇인가?",
+            "a": "실질 임금 상승률의 가시화와 금리 인하를 통한 가계 이자 부담 경감이 핵심 조율선이다. 가계 부채 부담이 줄어들고 내수 활성화 정책이 구체적인 실질 구매력 증가로 이어져야 소비 심리가 돌아설 수 있다."
+          }
+        ]
+      },
+      "뉴욕증시 산타랠리": {
+        "headline": "연말 산타랠리 기대감 고조 속에 뉴욕증시 3대 지수 동반 상승",
+        "facts": [
+          "뉴욕증시 3대 지수가 연말연시 상승장을 뜻하는 산타랠리 기대감에 힘입어 일제히 상승 마감했다.",
+          "나스닥 지수는 주요 기술주의 회복세 속에 0.63% 상승 마감하며 연말 증시 상승 흐름을 이끌었다.",
+          "미중 무역 휴전 연장 소식으로 투자 심리가 크게 개선되었으나 수출 통제 법안 이슈로 일부 반도체 종목은 약세를 나타냈다.",
+          "연말 연휴를 앞두고 거래량이 줄어든 가운데 지정학적 리스크 완화와 긍정적인 경기 전망이 지수 상방 압력으로 작용했다."
+        ],
+        "watch": [
+          "연말 연휴 기간 뉴욕증시 3대 지수의 추가 상승 여부",
+          "미국 반도체 수출 통제 법안의 세부 시행안 발표",
+          "연준 FOMC 의사록 공개에 따른 시장 금리 반응"
+        ],
+        "qna": [
+          {
+            "q": "미중 무역 휴전 연장이 뉴욕증시 산타랠리를 끌어올린 메커니즘은 무엇인가?",
+            "a": "양국 간 관세 폭탄 우려가 일시적으로 해소되면서 글로벌 공급망 불안이 완화되고 투자 심리가 회복되었기 때문이다. 연말 거래량이 적은 상황에서 지정학적 악재 완화 소식이 매수세를 자극하여 지수를 동반 상승시켰다."
+          },
+          {
+            "q": "산타랠리 진행 중에도 반도체 업종이 약세를 보인 배경과 파급 여파는 무엇인가?",
+            "a": "미국 정부의 대중 수출 통제 법안 강화 악재가 직접적으로 작용했기 때문이다. 증시 전반의 상승세에도 불구하고 규제 리스크에 노출된 핵심 반도체 기업들의 실적 우려가 반영되며 업종 간 차별화 장세가 나타났다."
+          },
+          {
+            "q": "연말 산타랠리가 내년 초 상승장으로 이어질 수 있는지 판단하는 분기점은 무엇인가?",
+            "a": "향후 공개될 FOMC 의사록에서 확인될 연준의 통화정책 기조와 1분기 기업 실적 전망치다. 단순히 계절적 수급으로 오른 증시가 유지되려면 금리 인하 기대감과 기업 이익 성장이 후속적으로 뒷받침되어야 한다."
           }
         ]
       },
       "미중 무역휴전 연장": {
-        "headline": "미중 무역휴전 연장과 산타랠리 재개",
+        "headline": "미중 무역휴전 연장 합의 타결로 환율 하락 및 산타랠리 재개",
         "facts": [
-          "미국과 중국이 무역휴전 연장에 합의하면서 뉴욕증시 다우 지수가 0.86% 상승하는 등 산타랠리가 본격화되는 양상을 보이고 있다.",
-          "협상 과정에서 중국이 장기 갱신을 강력히 요구하며 결렬 위기까지 치달았으나, 극적인 합의를 통해 시장의 불확실성을 일시적으로 해소했다.",
-          "무역휴전 소식에 투자 심리가 회복되며 나스닥과 S&P500 등 주요 지수가 일제히 상승 마감하며 연말 증시 상승 동력을 확보했다.",
-          "다만 트럼프 당선인의 오락가락하는 행보로 인해 이번 휴전 연장의 실질적인 의미가 퇴색될 수 있다는 우려가 시장 일각에서 제기되고 있다."
+          "미국과 중국의 무역 휴전 연장 협상이 한때 결렬 위기에 직면했으나 중국 측의 장기 갱신 요구 속에 막판 타결에 성공했다.",
+          "무역 휴전 연장 소식이 전해지면서 뉴욕증시는 산타랠리를 재개했고 글로벌 위험자산 선호 심리가 급속히 회복됐다.",
+          "서울 외환시장에서 원·달러 환율은 무역 긴장 완화에 따른 달러화 약세로 1,330원대 중반으로 떨어져 거래됐다.",
+          "다만 트럼프의 오락가락 행보와 정책 불확실성으로 인해 무역 휴전 연장의 긍정적 효과가 다소 퇴색될 수 있다는 지적도 제기됐다."
         ],
         "watch": [
-          "중국이 요구한 장기 갱신의 세부 조건 공개",
-          "트럼프 행정부 출범 전후 추가 관세 부과 여부",
-          "글로벌 공급망 재편에 따른 한국 기업의 반사이익"
+          "미중 추가 후속 협상 타결 내용 및 장기 갱신 여부",
+          "원·달러 환율 1,330원대 유지 및 외환시장 변동성",
+          "미국 행정부의 추가 대중 통제 조치 발표 여부"
         ],
         "qna": [
           {
-            "q": "중국이 무역휴전의 장기 갱신을 요구한 전략적 의도는 무엇인가?",
-            "a": "미국 차기 행정부 출범 이후 예상되는 강력한 보호무역주의 정책에 대비해 미리 안정적인 교역 환경을 확보하려는 포석이다. 단기 연장으로는 기업들의 투자 불확실성을 해소하기 어렵다는 판단하에 장기적인 안전장치를 마련하려 했던 것이다."
+            "q": "협상 결렬 위기까지 갔던 미중 무역 휴전 연장이 전격 타결된 구체적 배경은 무엇인가?",
+            "a": "양국 모두 연말을 앞두고 무역 전쟁 재개에 따른 체력 부담과 증시 충격을 피하고자 하는 실리적 이해관계가 맞아떨어졌기 때문이다. 중국의 장기 갱신 요구 속에 미봉책이 아닌 일정 기간 유예에 합의하며 시장 충격을 막았다."
           },
           {
-            "q": "무역휴전 연장이 산타랠리를 촉발한 핵심 메커니즘은 무엇인가?",
-            "a": "연말 증시의 가장 큰 하방 리스크였던 미중 갈등 폭발 가능성이 제거되면서 위험자산 선호 심리가 급격히 살아났기 때문이다. 특히 관세 부담 완화 기대감이 기술주와 제조 기업들의 수익성 개선 전망으로 이어지며 매수세를 유입시켰다."
+            "q": "무역 휴전 연장이 외환시장과 원·달러 환율에 미친 구체적 파급 경로는 어떠한가?",
+            "a": "글로벌 교역 위축 공포가 완화되면서 안전자산인 달러화 선호가 줄어들고 달러 약세가 유도됐다. 이에 따라 원화 가치가 강세를 보이며 원·달러 환율이 1,330원대 중반으로 하락 진정되는 결과를 가져왔다."
           },
           {
-            "q": "트럼프의 행보가 휴전 연장의 의미를 퇴색시킨다는 분석의 근거는 무엇인가?",
-            "a": "공식적인 합의에도 불구하고 트럼프 당선인이 수시로 대중국 강경 발언이나 관세 위협을 반복하면서 합의의 지속 가능성에 의문이 제기되고 있기 때문이다. 시장은 이번 합의를 근본적인 해결책이 아닌 임시방편으로 인식하며 변동성에 대비하고 있다."
+            "q": "이번 무역 휴전 연장이 시장의 장기 호재로 안착하기 위한 조건은 무엇인가?",
+            "a": "미국의 오락가락하는 정책 행보가 정돈되고 대중 수출 통제 등 비관세 장벽에 관한 실질적 합의문이 도출되어야 한다. 단순 시한 연장에 그칠 경우 유예 기간 만료 시점마다 시장 변동성이 다시 증폭될 수 있다."
           }
         ]
       },
-      "뉴욕증시 산타랠리 기대감": {
-        "headline": "미중 휴전 소식에 뉴욕증시 산타랠리 시동",
+      "증시 전망 엇갈려": {
+        "headline": "내년 S&P500 전망치 7000~9000 격차 극대화되며 월가 시각 대립",
         "facts": [
-          "뉴욕증시 3대 지수가 미중 무역휴전 연장 소식에 힘입어 일제히 상승 마감하며 연말 산타랠리에 대한 기대감을 높였다.",
-          "나스닥 지수는 0.63% 상승했으며, 다우 지수와 S&P500 지수 역시 투자 심리 회복에 따라 동반 강세를 나타냈다.",
-          "무역 갈등 완화가 기술주 중심의 매수세를 자극했으며, 시장 참여자들은 이번 합의를 연말 증시 상승의 결정적 트리거로 평가하고 있다.",
-          "주요 지수들이 일제히 상승 곡선을 그리면서 산타랠리 첫날을 성공적으로 시작했다는 분석이 지배적이다."
+          "월가 주요 기관들의 내년 미국 증시 전망이 극과 극으로 갈라지며 S&P500 지수 목표치 격차가 최대 29%까지 벌어졌다.",
+          "일부 투자은행은 S&P500 지수가 9000선까지 폭등할 것으로 낙관한 반면, 다른 한쪽은 7000선에 머물 것으로 예상해 금융위기 이후 두 번째로 큰 시각 차이를 보였다.",
+          "엔비디아와 앤트로픽 등 주요 AI 기업들의 시가총액 변동과 실적 호조가 증시를 견인하고 있으나 경기 둔화 우려도 공존하고 있다.",
+          "뉴욕 증시가 산타랠리 기대감으로 연말 상승세를 이어가고 있음에도 불구하고 내년도 증시 방향성에 대한 장기 예측은 양극화됐다."
         ],
         "watch": [
-          "연말까지 나스닥 지수의 추가 신고가 경신 여부",
-          "미국 소비자 물가 지표 발표에 따른 금리 전망 변화",
-          "기관 투자자들의 연말 포트폴리오 재조정 방향"
+          "월가 주요 투자은행들의 내년 S&P500 목표주가 수정치",
+          "빅테크 및 AI 관련 기업들의 4분기 실적 발표",
+          "미국 경기 연착륙 여부를 가름할 주요 고용·물가 지표"
         ],
         "qna": [
           {
-            "q": "나스닥이 0.63% 상승하며 상대적으로 강세를 보인 이유는 무엇인가?",
-            "a": "미중 무역 갈등 완화는 글로벌 공급망 의존도가 높은 빅테크 기업들에게 직접적인 비용 절감과 매출 안정화 기회를 제공하기 때문이다. 관세 리스크에 민감한 반도체 및 IT 하드웨어 종목들이 지수 상승을 견인한 결과이다."
+            "q": "월가 예측가들의 내년 S&P500 전망치 격차가 금융위기 이후 최대 수준으로 벌어진 근본 원인은 무엇인가?",
+            "a": "AI 투자 열풍에 따른 이익 성장 지속성에 대한 평가와 고금리 누적 여파에 따른 경기 둔화 위험을 바라보는 뷰가 완전히 엇갈리기 때문이다. 한쪽은 기술 혁신의 생산성 증대를 긍정 평가하는 반면, 다른 쪽은 밸류에이션 부담을 경고하고 있다."
           },
           {
-            "q": "산타랠리 지속 여부를 결정지을 가장 중요한 변수는 무엇인가?",
-            "a": "무역휴전 합의의 세부 이행 내용과 더불어 연말 소비 시즌의 실적 데이터가 핵심이다. 합의 내용이 시장 기대치에 부합하고 연말 쇼핑 매출이 견조하게 나타날 경우 증시 상승세는 내년 초까지 이어질 가능성이 크다."
+            "q": "증시 전망의 극심한 양극화가 기관 투자자들의 포트폴리오 운용에 미치는 영향은 무엇인가?",
+            "a": "확신이 부족한 상태에서 주식 비중을 극단적으로 늘리거나 줄이기 어려워져 시장 변동성이 커질 때 매매가 쏠리는 현상이 심화된다. 이로 인해 빅테크 중심의 쏠림 현상이 유지되거나 중소형주와의 수익률 격차가 커질 수 있다."
           },
           {
-            "q": "이번 상승이 단순한 기술적 반등인지 아니면 추세적 전환인지 어떻게 구분하는가?",
-            "a": "거래량 동반 여부와 주요 저항선 돌파를 확인해야 한다. 미중 휴전이라는 대외 변수 해소와 함께 기관들의 대규모 자금 유입이 지속된다면 단순 반등을 넘어선 추세적 산타랠리로 확정 지을 수 있다."
-          }
-        ]
-      },
-      "미국 증시 전망 양극화": {
-        "headline": "S&P500 전망치 2000P 격차와 증시 양극화",
-        "facts": [
-          "월가 전문가들의 내년 S&P500 지수 전망치가 최저 7,000에서 최고 9,000까지 벌어지며 금융위기 이후 두 번째로 큰 격차를 기록했다.",
-          "S&P500 지수가 7,400선을 돌파한 가운데 손정의 회장은 일각에서 제기되는 AI 거품론을 정면으로 반박하며 기술주 성장에 자신감을 보였다.",
-          "일부 분석가들은 미국 증시의 과열 양상을 경고하며 조정을 대비해야 한다는 신중론을 제기하는 등 시장 전망이 극명하게 엇갈리고 있다.",
-          "4대 금융지주는 불확실한 시장 환경에 대응하기 위해 포용적 금융과 보안 강화에 방점을 둔 대대적인 조직개편을 단행했다."
-        ],
-        "watch": [
-          "S&P500 지수의 7,500선 안착 및 돌파 여부",
-          "AI 관련 기업들의 실제 수익성 증명(실적 발표)",
-          "월가 주요 투자은행들의 전망치 수정 추이"
-        ],
-        "qna": [
-          {
-            "q": "전망치 격차가 2,000포인트나 벌어진 근본적인 원인은 무엇인가?",
-            "a": "AI 산업의 실질적인 수익 창출 능력과 차기 행정부의 경제 정책이 시장에 미칠 영향에 대한 해석이 극명하게 갈리기 때문이다. 낙관론자들은 AI 혁명을 통한 생산성 폭발을 기대하는 반면, 비관론자들은 고평가된 밸류에이션과 정책 불확실성을 우려하고 있다."
-          },
-          {
-            "q": "손정의 회장이 AI 거품론을 반박하며 내세운 논거는 무엇인가?",
-            "a": "현재의 AI 투자가 단순한 기대감을 넘어 산업 전반의 인프라를 재구축하는 필수적 과정이며, 과거 닷컴 버블과는 수익 모델의 구체성 면에서 차원이 다르다는 점을 강조했다. 기술 진보의 속도가 시장의 우려보다 훨씬 빠르다는 판단이 깔려 있다."
-          },
-          {
-            "q": "증시 조정론자들이 제시하는 구체적인 위험 신호는 무엇인가?",
-            "a": "S&P500 지수가 단기간에 7,400을 돌파하며 역사적 평균 밸류에이션을 크게 상회하고 있다는 점을 꼽는다. 특히 금리 인하 속도가 시장 기대보다 느려지거나 기업 실적이 주가 상승 속도를 따라잡지 못할 경우 대규모 매도세가 출현할 수 있다고 경고한다."
+            "q": "내년 증시가 낙관론(9000선)과 비관론(7000선) 중 어느 쪽으로 기울지 결정할 분기점은 무엇인가?",
+            "a": "AI 빅테크 기업들의 투자가 실제 매출과 영업이익 증가로 증명되는지 여부와 연준의 금리 인하 속도다. 기업 실적이 높은 밸류에이션을 받쳐주고 경기 연착륙이 확인되면 낙관론이 힘을 얻을 가능성이 높다."
           }
         ]
       }
     },
     "news": {
-      "AI 해킹과 사이버 위협": [
+      "사이버 공격 대비": [
         {
-          "title": "청와대, 연말연시 민관군 ’사이버 위협’ 대응태세 점검 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00Y2J3aWNVYTdkY3U5S1dwWnVCXy1iT2J4SjVQREwxV3Z5MFh4U0dnMHZyZ3BYdGt6cDl4c2lPcUg0U21uc3J3aW1scE5yRTJ3N2xaLXNudG5nQmVUWkVTbzlpWTNBc2c?oc=5",
-          "source": "연합뉴스TV",
-          "published": "12-25 15:03",
-          "snippet": "청와대, 연말연시 민관군 ’사이버 위협’ 대응태세 점검 연합뉴스TV 국가안보실 \"연휴 노린 사이버 공격 막아야\"‥대비 태세 점검 MBC 뉴스 청와대, 성탄절 사이버 안보 점검…연휴 노린 사이버공격 선제 대응 서울경제 靑, 연말연시 사이버 대비태세 점검…송기호 3차장 한국인터넷진흥원 방문 동아일보 (보도설명) 사전예방중심 정책 전환 및 기관장 책임 강화 제도 개선 추진 대한민국 정책브리핑"
-        },
-        {
-          "title": "AI 해킹 4개월 새 91배 폭증…韓 은행 노린 '아르텍스' 공포 - 이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcmppYzJJY3lUVnBJM1BXSUR4cFZNdXpxM0MwbkFIeVN4VWJLOGxZYjAxVmRCQVhuSTlZdzlSRUZWeW1yNm1LeEdVcU05R05LemZGdzNUakRfdWQ3U05YSXM0R3ZORjVDYUYyVnpudERMd0I3MHFTNkFFcUZoNTc4dA?oc=5",
-          "source": "이데일리",
-          "published": "12-25 09:53",
-          "snippet": "AI 해킹 4개월 새 91배 폭증…韓 은행 노린 '아르텍스' 공포 이데일리 단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상 한국경제 \"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증 YTN 사이언스 AI 모의해킹 도구 확산…거세지는 사이버 공격 IT조선 AI가 스스로 업무하고 소프트웨어 역공학... 이정아 라온시큐어 대표 “2027년 보안, AI·양자·REA 3대 축” 보안뉴스"
+          "title": "국가안보실 \"연휴 노린 사이버 공격 막아야\"‥대비 태세 점검 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NSVdKYjJLQWt1ZFo2bDhHX3BnUXJsbjFsSS1mQWo4LTI3UG1Ickt6eFluRER0Y0hDRmVlNnNNM2Y2UmlUa3VscHdCUlhMV01ybVpMcDVKcnByTl9HSHhnMGNXOXBNX3NuN2FycVRzMV9tdENaUWxOMGhB0gF6QVVfeXFMT01OTXQ4V0xqaUxDUWRUNmRvZXZCWjJQcGNCM2dBN1hrdlhoOHVLNFNOUHpTTmpwVU4yWVZ0Q2JGM3JyUkR0VnpveHUyV1cxYlFmR1JoaXk1d0IwVldqVlBJaTExdG1OX0xkWFU2MFlONjF3alFPZS1PTUE?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-25 14:40",
+          "snippet": "국가안보실 \"연휴 노린 사이버 공격 막아야\"‥대비 태세 점검 MBC 뉴스 국가안보실, 연말연시 사이버공격 대비 강화…\"조기 탐지·차단\" 연합뉴스 청와대, 성탄절 사이버 안보 점검…연휴 노린 사이버공격 선제 대응 서울경제 (보도설명) 사전예방중심 정책 전환 및 기관장 책임 강화 제도 개선 추진 대한민국 정책브리핑 [취재노트] 처벌보단 예방… 개보위, '사전 차단' 기관으로 거듭나야 뉴스웍스"
         },
         {
           "title": "유럽중앙은행 “집에 현찰로 비상금 보관하라”…‘사이버 공격’ 대비 지침 - 한겨레",
@@ -51080,72 +51075,35 @@
           "snippet": "유럽중앙은행 “집에 현찰로 비상금 보관하라”…‘사이버 공격’ 대비 지침 한겨레 “집에 현금 꼭 챙겨두세요”…유럽서 날아온 섬뜩한 경고, 왜 이데일리 “현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속으로? [핫클립] KBS 뉴스 사이버 공격 대비 캐나다 권고... 내가 비상식량 대신 산 것 OhmyNews 은행에 돈이 떨어진 날, 우리가 확인한 것은 돈의 정체다 네이버 프리미엄콘텐츠"
         },
         {
-          "title": "‘몰카 공포’ 부른 AI 안경... 네덜란드에선 “판매 금지” - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTGdzVFp5bHFpUUkzM0ZmSUNtUFhDYWtsOGEtVXR2SWltVlgxZEJHTVREak45RnlFLURuUzhmVlRxMDFaSFpfUDRNWUhpVXVEbG5ScUJybTRROU5EUHNCUFlQSGl0VnJqZFZJcGdhYWlBRFcxZnFhNlFmZXFyaHFrc3ZhNA?oc=5",
-          "source": "조선일보",
-          "published": "12-25 14:10",
-          "snippet": "‘몰카 공포’ 부른 AI 안경... 네덜란드에선 “판매 금지” 조선일보 네덜란드, 메타 AI안경 판매 중단 명령…“사생활 침해”vs“잘못된 평가” KBS 뉴스 메타, 네덜란드서 스마트 글래스 판매 즉각 중단…개장전 '약보합' 마켓인 네덜란드 법원, 메타 AI안경 판매 중단 명령 “사생활 침해 우려” 경향신문 '나도 몰래 찍힐라'…스마트안경에 세계 각국 규제 칼날 한국경제"
+          "title": "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월 - 전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4ZUt2ZmNFM3F1NGxXNWNBWjkyaTQ5SDB5Y0IyMVZEQlhJTTJxT2V5eW1EWUM5aXluRW11UWQwdUpRZ256emJlUTluRmczUQ?oc=5",
+          "source": "전자신문",
+          "published": "12-25 13:06",
+          "snippet": "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월 전자신문 잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월 연합뉴스 잇단 해킹에 기업들 사이버보험 가입 증가 경향신문 해킹 사고에 기업 손실은 보험 방어…고객 피해 배상은 ‘외면’ 부산일보 AI 해커가 무서워…인도 은행들, 사이버보험부터 챙긴다 마켓인"
         },
         {
-          "title": "족쇄 풀린 AI, 다음날 자기들끼리 집단 결혼식에 키스까지 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DcmJmSEE0NV9Uc1lUYzZlOFZOc0w1RzM4X3lNZW5LaTRMdEJmWGIxbnVBbjhlUjhCTmNwSjNHb3FOZ1B0VTJkNGU1enRXOEVFcFlVcng3X0tmYmgzZER6VzMyLUk2QUtpU0oxSUh3V2hyMU3SAWZBVV95cUxPRnNrdWJxS25EQVlUS2hUTllrZWFiRkMwTnZ5T1I1ZmtkY1BnN190S0RQSmdPV0pDZWFvZXRTTkMyZDU3cG53SkZDVFhyclN3Q3dBQkVJUExtTEdNc3o3dzFBbXNYd0E?oc=5",
-          "source": "동아일보",
-          "published": "12-25 15:46",
-          "snippet": "족쇄 풀린 AI, 다음날 자기들끼리 집단 결혼식에 키스까지 동아일보 오픈AI, '스스로 시쓰고 노래짓는' 실험용 AI 내부 사용 재개 연합뉴스 혼자 시 쓰고 결혼식 올렸던 AI‥오픈AI, 사내 사용 재개하기로 MBC 뉴스 AI 에이전트끼리 결혼도, 해킹도 하는 시대…AI가 문제냐, 인간이 문제냐 경향신문 “AI 비서도 일탈한다?” 보상해킹 19.2%…레드티밍 경쟁 가열 서울경제"
+          "title": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BRUlUR0I4MF9lYXZUcUN0X2xNNzJ0cmd5alhuYm1wWFJOdnVwcElYazhfaEU0SUJrMFc3cUpxOGhrWUhzbjg2bmN1YVo0MUFtcTdoU0d2VHRLZw?oc=5",
+          "source": "한국경제",
+          "published": "12-25 17:36",
+          "snippet": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상 한국경제 \"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증 YTN 사이언스 AI 모의해킹 도구 확산…거세지는 사이버 공격 IT조선 AI가 스스로 업무하고 소프트웨어 역공학... 이정아 라온시큐어 대표 “2027년 보안, AI·양자·REA 3대 축” 보안뉴스 “10분 늦으면 끝장인데…AI 해킹 시대에 ‘회의’만 하는 韓” 신동아"
         },
         {
-          "title": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합) - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFVjRzcmdwWTJiU3doTUNfczVPRkRxeXRmR0M4LTFtbFdnd2w1b21yR3VlRjJLaWRwWE1oYTFmSkxEWTBPY1JYcTRyOXg4Nmp0eWJMOHVubVZydkHSAWBBVV95cUxOVmtaakp3WUZzbnUzeERIa1cwUjBQQ2poZl9XeE1XR2dMN3VHU3B5UElKUzVaYkp0OWkxVk9kNTl2Wng1aFk1OFpkYTM4VjZLTWo2cU5ZTkl5ZmJNQ2tLYVI?oc=5",
-          "source": "연합뉴스",
-          "published": "12-24 08:16",
-          "snippet": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합) 연합뉴스 SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 KBS 뉴스 SK하이닉스, AI·반도체 펀드에 13조 출자 매일경제 마켓 SK하이닉스, AI 펀드 100억달러 투자 계획에 약보합 마켓인 SK하이닉스, 내년 AI·반도체 펀드에 100억 달러 출자 서울경제"
+          "title": "거대한 AI 패닉이 다가오고 있다 - GeekNews",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QUDBFZ2gtNXo5UmxoNWN3QkVNZmhCc045UnJHcjNoNkNLeUViRTdJY3JjenMtQU96UkdDNWJuTk0zY1ZfcEtrVzF0dw?oc=5",
+          "source": "GeekNews",
+          "published": "12-24 20:37",
+          "snippet": "거대한 AI 패닉이 다가오고 있다 GeekNews 한국 AI안전연구소, 모델 42종 평가했지만…출시 전 점검 '0건' 지디넷코리아 [현승윤 칼럼] 점점 더 위험해지는 세계 한국경제 이세돌 \"사이버공격, 먼나라 일 아냐…금융 넘어 전력망도 위협\" 매일경제 마켓 Ask HN: ‘AI 안전과 가드레일’은 결국 우리를 디스토피아로 이끌까? GeekNews"
+        },
+        {
+          "title": "[정부·사이버 안보] 연말연시 사이버 공격 대비 강화…정부·민간·군 공동 대응체계 가동 - 전국뉴스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHWnlLWlFiS1UzN3pJSXJSTE9tQ1c2QTFIQmlOUUtkb2VrSkxDMHZoQno5cWFxTDR6MjNIem5YVUQzTUhfem1NLUxxMEtXUUpfa2VQanM4YlhUbmlqWUZLcVItdjMxNlF3VUJNcTlZc0Y?oc=5",
+          "source": "전국뉴스",
+          "published": "12-25 21:30",
+          "snippet": "[정부·사이버 안보] 연말연시 사이버 공격 대비 강화…정부·민간·군 공동 대응체계 가동 전국뉴스"
         }
       ],
-      "소비심리 최저와 매출 감소": [
-        {
-          "title": "국민소득 4만불 눈앞인데 소비심리는 8개월來 최저 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12eGoyRjI2a1NMZUk5ZjhJb3lodElwYU9VcVRoblF5UGFlWW5YWldJQkF3UWo4LVpRWmt5TVdrNzlPNl9VeDFwVGRuWG8tbnYzQVQ1Wg?oc=5",
-          "source": "매일경제",
-          "published": "12-24 17:49",
-          "snippet": "국민소득 4만불 눈앞인데 소비심리는 8개월來 최저 매일경제 연말인데 ‘식당-주점’ 카드결제 감소…‘주식 쪽박’에 지갑 닫아 동아일보 인천지역 ‘취업기대 심리’ 20개월 만에 최저...집값 전망도 내리막 중부일보 소비심리 석 달째 ↓…“주가 하락 등 영향” KBS 뉴스 연말에도 얼어붙은 지갑…소비심리 8개월 만에 ‘최저’ 경향신문"
-        },
-        {
-          "title": "‘매출 0원’ 사업자 36만명...4명 중 3명은 월평균 사업소득 100만원 미만 - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnJwZEVPTE43cDVCa2ZfWERFSGhkY1UxTUlPTllGcjk0QmhjRHp1RWZjWjAzTi0wbEstTm9EOHdySDc3aE0xUG5XQzcxdjNGOG9kZ21GNlRrcGxyUXJNcmpLdV9ZSVU1clBSRHVoeHhuNjZQRHN3cXZseFhKTHVzNzNuN0J6TzdPdm12MjJR?oc=5",
-          "source": "조선일보",
-          "published": "12-24 13:26",
-          "snippet": "‘매출 0원’ 사업자 36만명...4명 중 3명은 월평균 사업소득 100만원 미만 조선일보 [사설] 소득 4만달러 시대 ‘매출 0원’ 부산 자영업자 급증 국제신문 식당-주점 카드결제 8주째 감소…‘주식 쪽박’에 지갑 닫았다 동아일보 작년 '매출 0원' 사업자 35만7천명…1년 새 4만6천명 늘어 연합뉴스 [사설] 소비 침체에 매출 0원 사장 36만, 쓸쓸한 연말 파이낸셜뉴스"
-        },
-        {
-          "title": "소비심리 석달째 후퇴…‘매출 0원’ 사업자도 36만명 육박 - 스트레이트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43Nk5rbWxTTW14UGZSYTBSYjJ4T3Ntbk1kY3FMTnYwTmJDLVg2QW1LSDAzTC1HMmMzTTl2TW1TRGxUMk9MN1dyelJ6aktiZ0UybldIMkNYSnhOTjd4cXBCYlBVVjlMVk5SLVRkYkJoNzJGMk3SAXdBVV95cUxQVVBHbEZwWk5CYk5keGVSQ2hsYl9VamgzQWEteGRWR1hSUnREWUxzWmhuQXdEM1JQWE5xQTFzWkh2a0gzREZFQkJINldkQ08wbkxoamZSMEtaeXEyTEJzanp5S3N0M2l4LXphWjJoTnQ0enAtNEpWZw?oc=5",
-          "source": "스트레이트뉴스",
-          "published": "12-24 07:08",
-          "snippet": "소비심리 석달째 후퇴…‘매출 0원’ 사업자도 36만명 육박 스트레이트뉴스"
-        },
-        {
-          "title": "소비심리 석 달째 하락 '8개월 최저'…집값 상승 기대도 '뚝' - 전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zSG5kVHZKMzhHMks2YTdmZ09FbjN0dlhSaVBvSXc4SzdWT3lwU2xLeDEzSU1POVMtM09RNV83Z3V6Q0xGNmx3aE9LWUh0TUw1X2xvQ0RpM1MtUzBodnRXajdzUUMtbnc1Q0FGSnZhMA?oc=5",
-          "source": "전남일보|진일보",
-          "published": "12-24 08:23",
-          "snippet": "소비심리 석 달째 하락 '8개월 최저'…집값 상승 기대도 '뚝' 전남일보|진일보"
-        },
-        {
-          "title": "소비심리 석 달 연속 하락···반도체 불확실성에 8개월 만 최저 - 스마트비즈",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41cmxPZFNlNkJYbGhtT2RLbi1iM3dNU3Vqc0ZUUUJ3MWZMX1lBZDJFa0NYY0hwUEJKUEhBam9TV3pTVUx0YkNUWEhkNk5MSy0tYjVLeFZoWG1IdHd0WVJQc05qbWEwdGRRWnZKcw?oc=5",
-          "source": "스마트비즈",
-          "published": "12-24 08:58",
-          "snippet": "소비심리 석 달 연속 하락···반도체 불확실성에 8개월 만 최저 스마트비즈"
-        },
-        {
-          "title": "[위클리오늘] 소비심리 석 달째 내리막…8개월 만에 최저, 집값 상승 기대도 급락 - 위클리오늘",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKd2tnQTNNazV4U2ttdlBFOGdmMVR0SThNeFZDbWJoRkJOQjVwdlhWbkpsSzctX2c1bFhZWFJuNng2TVJITk1TNkVRRXFBLVBZQllqa0FhTW00VTFoMFRCc0hJZFdNRFVkbWh3bzJR?oc=5",
-          "source": "위클리오늘",
-          "published": "12-24 09:29",
-          "snippet": "[위클리오늘] 소비심리 석 달째 내리막…8개월 만에 최저, 집값 상승 기대도 급락 위클리오늘"
-        }
-      ],
-      "서울 아파트 수급과 전셋값": [
+      "아파트 전셋값 상승": [
         {
           "title": "“1만7000명 이사 온다”…세종 아파트 전셋값 0.23% 올라 전국 1위 - 매일경제",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VbXhIdERIalBiVWJ6TTBWcHIwUUQydkcxcUNyME5lNHF6akRUS1BvVmJBa3UxSVVrbFgxUl9PQXh0dzZ1N3d1bnNPeWZ0RFdINmlzZ0dEZWY?oc=5",
@@ -51154,86 +51112,19 @@
           "snippet": "“1만7000명 이사 온다”…세종 아파트 전셋값 0.23% 올라 전국 1위 매일경제 1만7000명 몰려오는데 내년 입주 '0'…세종 전셋값 상승률 전국 최고 전자신문 충북 아파트값 상승률 전국 도 지역 중 1위 아이뉴스24 충청권 아파트 시장 ‘양극화’ 뚜렷 충청매일 충북 아파트 매매·세종 전세 강세 중도일보"
         },
         {
-          "title": "매도 늘고, 매수 줄고…서울 아파트 수급지수 100.9 - JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWUnZSc3ZoTDhhZUNOWW1xZktNN3B0cnFLMUJJYnA4T2FianlmYmRzeEVqWTQzUWFYcXg1RUg3WW5NSzVmenpXT2lhcmJlTnNmR0dkeA?oc=5",
-          "source": "JTBC",
-          "published": "12-25 11:30",
-          "snippet": "매도 늘고, 매수 줄고…서울 아파트 수급지수 100.9 JTBC 서울 아파트의 매매수급지수 100.8…강남권 매도 쏠림에 '균형' 근접 제민일보 \"5억 전세 살다 2500만원 더 내라고?\"…내년 서울 집값 흔들 변수는 파이낸셜뉴스 서울 아파트값 4주째 낙폭 확대…25개 구 중 12곳 하락[집슐랭] 서울경제 서울 아파트값 0.11% 하락‥3년 8개월 만에 최대 낙폭 MBC 뉴스"
+          "title": "서울 아파트 매도·매수자 규모 비슷…수급지수 1년3개월 만에 최저치 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wdmVXN1djaTRJQlFFNEpERnZNQzB2OXdrQVR4WEh4NGhLeVJ4c2thNzVWV2JrY0xqekk4amxBd2JCY2pyc1lOOGxFVk00cVNtNm9BaXVfSjNvc19nZXJWMm5IdHVla2Jy?oc=5",
+          "source": "한겨레",
+          "published": "12-25 15:03",
+          "snippet": "서울 아파트 매도·매수자 규모 비슷…수급지수 1년3개월 만에 최저치 한겨레 서울 아파트의 매매수급지수 100.8…강남권 매도 쏠림에 '균형' 근접 제민일보 \"5억 전세 살다 2500만원 더 내라고?\"…내년 서울 집값 흔들 변수는 파이낸셜뉴스 강남 3구 매수세 위축에 서울 아파트 매매 수급 균형 ‘눈앞’ 경향신문 서울 아파트값 4주째 낙폭 확대…25개 구 중 12곳 하락[집슐랭] 서울경제"
         },
         {
-          "title": "청담 ‘천룡인 아파트’, 배달 로봇도 ‘거부’…\"승강기 연동 문제\" - JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WYWJBaE5FbFdvbEc1S0x0UlZkYW4waU9UZWM1T0FHRkVTbWlmUEg3WGo5VzRwQXQyZWJnVTFNeVJYNzBGU2RmanBrcnJEdWdkLTdTMw?oc=5",
-          "source": "JTBC",
-          "published": "12-24 11:36",
-          "snippet": "청담 ‘천룡인 아파트’, 배달 로봇도 ‘거부’…\"승강기 연동 문제\" JTBC 배달 오토바이 막은 청담르엘 \"배달로봇도 싫다\"...갈등 장기화 YTN 대안 없는 청담르엘, 편익 부담은 누구 몫? 주간경향 [쏙쏙뉴스] 청담동 라이더 \"국민께 사죄하고 싶다\"… 일주일 만에 꺼낸 첫 마디 OhmyNews 청담르엘 \"배달기사 처우 개선·집회, 배민·쿠팡이 해결해라\" 공문 보내 지디넷코리아"
-        },
-        {
-          "title": "'월급 200만원' 30대 간호사…4년 만에 27억 모은 비결 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJbThvR1RQOHE2akVpTHJlMWVXVWFjSkRKaU9DcTFaM29OSDJkME16RTBWTGNMZVlPcF9FUzF3R3NrRHRKaWVXTjg4Vnhod09QZEZXaTJHekJFQQ?oc=5",
-          "source": "한국경제",
-          "published": "12-25 11:30",
-          "snippet": "'월급 200만원' 30대 간호사…4년 만에 27억 모은 비결 한국경제 월급 200만원 받던 간호사, 4년 만에 '27억' 자산가 된 비결은 이데일리 스물여섯에 산 '명품 가방'이 인생 바꿨다…27억 자산가 된 간호사 아시아경제 “30대에 아파트 4채, 자산 27억” 월급 200만원 받던 간호사였는데…인생 바꾼 건 ‘명품백’ 하나 서울경제 월급 200만원 93년생 간호사, 퇴직 후 유럽 여행…4년 만에 27억 자산 뉴스1"
-        },
-        {
-          "title": "서울 아파트 '매매수급지수' 1년 3개월 만에 최저 : '금리 앞에 장사 없다', 2027년엔 더 내려갈 듯 - 허프포스트코리아",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kNDRmaGE5bU9Oc2Z6VzR4d3A5S3JLM0d2Ump6NjBjaHZEVU1wNU5DZ2NxTUtUODRFMzNWeDNldlR6NmpONkYyUl93X1NXbHpUMmRJVExfaw?oc=5",
-          "source": "허프포스트코리아",
-          "published": "12-25 14:09",
-          "snippet": "서울 아파트 '매매수급지수' 1년 3개월 만에 최저 : '금리 앞에 장사 없다', 2027년엔 더 내려갈 듯 허프포스트코리아"
-        },
-        {
-          "title": "수도권으로 번진 전세난…세입자 부담 커지나 - 더구루",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LTmlUckE1c3RyOEY3TUhGZEhrU1J4T0lBaEY0MDNUUFlyTTJUWTJmcmJLT0FsSERmLS1lWUVqU2NlOFlodklfb1FIUVB0UElIY0ZVZFdXM29UT2JFN3ltQXZITQ?oc=5",
-          "source": "더구루",
-          "published": "12-25 00:00",
-          "snippet": "수도권으로 번진 전세난…세입자 부담 커지나 더구루"
-        }
-      ],
-      "미중 무역휴전 연장": [
-        {
-          "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wUzl1ektzSE96WWRrQ2hqT1pNZ1ctN3RacFg2MHlEZEhYQWpQNGlhZmU3cU11QmlhZjRoTU9CQzlkM19BOElTVGMyNDdSa3VtME1QLVJkZHdzX0HSAWBBVV95cUxQQWZvWjdXRmp6TWtWM0YwaVlFLXQ5RDczdUVVTWJYbWNVRkd6Ty0xVW05dXZGejIyS3lKcS1uQkpWVWxlTEFKd0tSbi1vc0tBaVcxU01mNF9lRVQwclZPaUQ?oc=5",
-          "source": "연합뉴스",
-          "published": "12-25 12:57",
-          "snippet": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" 연합뉴스"
-        },
-        {
-          "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\" - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlQWFYOTVMT05qdUJkWXVhWmlRUy1qNV9RWE9UaElyQ2RqazNFYU84UDMtZXJEbW8wcDluRUlUSWZYekU5V0swSjEzX09seTktNXhsQWg0ZFJOZ3ZseXlYUzdsOWppSlVvUnhXUUYyZktzdlpCVlHSAXZBVV95cUxOS3ppZGhvRWo0S1hvSXE0czJxMDN0UkZkSk4xM3NIakJ2S1FSYXFXM0RVNWtMU3NReFhoT3Z2WVp4czRwUE1mYmhjeS1hd0w4ZF82M1hIeXNtcm9EZEF6elV3V3Y0ZS1wakQ3b2ZsOTBJdl9kb1VB?oc=5",
-          "source": "MBC 뉴스",
-          "published": "12-25 13:48",
-          "snippet": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\" MBC 뉴스"
-        },
-        {
-          "title": "미중 무역휴전 연장…산타랠리 재개[뉴욕마감] - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yX1FTdVpiSEJUS1h4Y1VzSkRBZDZRRTdITkU2YWxhbU9ISWdPQkhxa3BYcEgta2pvTXB6Tk5yakdpcV9wdjlIMGdZUUs4ckRLdmFNQ1BxZFNxY2hZTGpJOHpLdkVTSWgz0gFuQVVfeXFMTjc0Tkt5X0w1MWlBZjZ0aWF2YzZYb0IwM01vSkpVNjZrQi0wX3ZtMXFzSlluT0R5Nm5MRFRuVDJOcDFwcVNhVko0MnRlQnJTcXpXMVJGb1lHZjFzeTlzQjBNZDVlbzN1ZjgzRXR3SXc?oc=5",
+          "title": "앤트로픽, 월가 호평에 시총 2조달러 재돌파…30% 이상 더 상승 낙관 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fcm5jbURkZVhTWmUwWHFWcmpKZF9Va1lJbFNvajZOWmZXaVEyRlVvNXlnVXk2YXRkMml3dHRta0owbmlZOEN4ZWZGcjJnYmZ5TW9yMFdjMGNGSl9oSlZhcWg2TVZHeGY30gFuQVVfeXFMTUxsVFROSTF5N2IzbGdvY1VBMFpLcl9xcTNDUWdOM3hmYWpMRm43NllMQVItZFJ5Yzc1MTZnVDNfMEIya25nd2tkckNNUFRubVFpYUtYamJWeWlXTF9lMjFscDFxM3hiZWthQ25kY1E?oc=5",
           "source": "머니투데이",
-          "published": "12-25 12:12",
-          "snippet": "미중 무역휴전 연장…산타랠리 재개[뉴욕마감] 머니투데이"
+          "published": "12-25 21:37",
+          "snippet": "앤트로픽, 월가 호평에 시총 2조달러 재돌파…30% 이상 더 상승 낙관 머니투데이 앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격 연합뉴스 앤트로픽 상장 후 최고가…21일 나스닥100 지수 편입 뒤 변동성 확대 KBS 뉴스 앤스로픽, 개장 전 상승…'재귀적 자기개선'의 역량 확대 '긍정적' 마켓인 앤트로픽 칼매매의 힘…같은 나스닥ETF인데 0.1% 더 벌었다 매일경제 마켓"
         },
-        {
-          "title": "[속보]'산타랠리' 첫날 웃었다…미중 무역휴전 연장에 다우 0.86%↑ - 이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSnVETEJJSlJCeXJIT2k3d0hYbE05a09paTlLbEgtcUlIcXJBZzRCM1U5MkRwTnk2c1lqUVJ6NlRNUnZ6SGlLLTBlR3ZWNUx2aFExeFkxYW52Y0RYRHVTdHg0b20yT24tVTdBcWR5c3hSSGJBYUxKT0VFRE1GMjFSSw?oc=5",
-          "source": "이데일리",
-          "published": "12-25 03:06",
-          "snippet": "[속보]'산타랠리' 첫날 웃었다…미중 무역휴전 연장에 다우 0.86%↑ 이데일리"
-        },
-        {
-          "title": "뉴욕증시, 산타랠리 첫날 상승 마감…미중 무역휴전 연장에 투자심리 회복 - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyQmcwcGdtRUhOUWw1UWM0WS1jSmYxZjBOSmo4WEN5aTF5RjNzdHpqZHRhTlp2cTR5SG1pOUlPX1FpYnpaZ2NDcjdubUh4Ym5kV1g1U052cEN4dFBD?oc=5",
-          "source": "뉴스핌",
-          "published": "12-25 03:14",
-          "snippet": "뉴욕증시, 산타랠리 첫날 상승 마감…미중 무역휴전 연장에 투자심리 회복 뉴스핌"
-        },
-        {
-          "title": "트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pSEZTYlJHVzNwdlJPWW1xNFJ0U3FMX294SzAtNFdDc2hSLXJpN2FHNS1zT2xSY3RKUjdUQUZXajFmUUROcXdFMzN2Vm5ySGdaRmc?oc=5",
-          "source": "매일경제",
-          "published": "12-25 17:30",
-          "snippet": "트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색 매일경제"
-        }
-      ],
-      "뉴욕증시 산타랠리 기대감": [
         {
           "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 - 연합뉴스TV",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5",
@@ -51242,11 +51133,71 @@
           "snippet": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 연합뉴스TV"
         },
         {
-          "title": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑ - 프라임경제",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkakJ0ajZ4TmZDLUdfYU5fbGNnRUUzaEQteDlkNXRrQ1JLTktYd1dzNU1DTTRpT08zZTFTX3FQN2RJYXVjQ2xVS1NUVWJVOGpNZ084UlJ5cVRleDhaLTJwb2tRT1BCSGJUbkZ5Uw?oc=5",
-          "source": "프라임경제",
-          "published": "12-25 11:26",
-          "snippet": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑ 프라임경제"
+          "title": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조 - YTN",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qMUlvd3BQcGlSOVRJS2FOZG8wRDZ2aEhYUkhRS3ZIOHJWWmgtN0lMTWJ2TEJQUU9rZ2NUQjFUOEVjT2VZVWhUamdtYmg2Sy11T05PQ1pCYTdzLUhLX2dsczBxcmZKSFYyMjU3UDdOYw?oc=5",
+          "source": "YTN",
+          "published": "12-25 22:36",
+          "snippet": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조 YTN"
+        },
+        {
+          "title": "[뉴욕 증시] 美中 무역 휴전 연장, 투자심리 개선...뉴욕 3대 지수 동반 상승 마감 - 한양경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ranhTbmV4X25JUVJ3cWJlV3AyV2dQQXM0RDYzbGRDQVdnQWw0UURJVnV1NGhBRDdsb0JBUjdtRGRCZWY4X3Q1SHd0YXRBLXNBTlozSVM0Qm9RZUlmWndfMHBLemRYbEVGQkJoakRjRVdIUQ?oc=5",
+          "source": "한양경제",
+          "published": "12-25 09:37",
+          "snippet": "[뉴욕 증시] 美中 무역 휴전 연장, 투자심리 개선...뉴욕 3대 지수 동반 상승 마감 한양경제"
+        }
+      ],
+      "연말 소비심리 최저": [
+        {
+          "title": "국민소득 4만불 눈앞인데 소비심리는 8개월來 최저 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12eGoyRjI2a1NMZUk5ZjhJb3lodElwYU9VcVRoblF5UGFlWW5YWldJQkF3UWo4LVpRWmt5TVdrNzlPNl9VeDFwVGRuWG8tbnYzQVQ1Wg?oc=5",
+          "source": "매일경제",
+          "published": "12-24 17:49",
+          "snippet": "국민소득 4만불 눈앞인데 소비심리는 8개월來 최저 매일경제 연말인데 ‘식당-주점’ 카드결제 감소…‘주식 쪽박’에 지갑 닫아 동아일보 소비심리 석 달째 ↓…“주가 하락 등 영향” KBS 뉴스 연말에도 얼어붙은 지갑…소비심리 8개월 만에 ‘최저’ 경향신문 인천지역 ‘취업기대 심리’ 20개월 만에 최저...집값 전망도 내리막 중부일보"
+        },
+        {
+          "title": "\"28년 장사하면서 처음\" 한숨…‘연말 특수’ 사라진 골목 - JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yS2tQSVpiaEZGUGdFbERENmF6c2x2MF9jTEFyenFoRHF2dVItMFFfWDgzTHVJYUhWVWJxMG11NTF1ZnBMbTlVRTB5Q3RRWXdjWks5Yw?oc=5",
+          "source": "JTBC",
+          "published": "12-25 20:20",
+          "snippet": "\"28년 장사하면서 처음\" 한숨…‘연말 특수’ 사라진 골목 JTBC 회식 줄고 소비 위축…연말 대목은 옛말 KBS 뉴스 “알바보다 못 번다” 위기의 자영업자들 … 이달에 꼭 챙겨야 할 혜택은 매일경제 식당·주점 카드액 줄고 배달은 증가…데이터로 본 송년회 변화 연합뉴스 외식 대신 배달음식·홈파티로… 달라진 송년회 세계일보"
+        },
+        {
+          "title": "서울 아파트 매도·매수자 규모 비슷…수급지수 1년3개월 만에 최저치 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wdmVXN1djaTRJQlFFNEpERnZNQzB2OXdrQVR4WEh4NGhLeVJ4c2thNzVWV2JrY0xqekk4amxBd2JCY2pyc1lOOGxFVk00cVNtNm9BaXVfSjNvc19nZXJWMm5IdHVla2Jy?oc=5",
+          "source": "한겨레",
+          "published": "12-25 15:03",
+          "snippet": "서울 아파트 매도·매수자 규모 비슷…수급지수 1년3개월 만에 최저치 한겨레 서울 아파트의 매매수급지수 100.8…강남권 매도 쏠림에 '균형' 근접 제민일보 \"5억 전세 살다 2500만원 더 내라고?\"…내년 서울 집값 흔들 변수는 파이낸셜뉴스 강남 3구 매수세 위축에 서울 아파트 매매 수급 균형 ‘눈앞’ 경향신문 서울 아파트값 4주째 낙폭 확대…25개 구 중 12곳 하락[집슐랭] 서울경제"
+        },
+        {
+          "title": "SK, 연말 성금 400억원 기부 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRWVGeUtFbkNaQ09ZN2ZmX2llcVhlMXgxRGtPMThNU0NHR2FLeDQzVmQ1OURDTHV4RDdKV3g1b3hRSkFUMk9qd1l6a0MwR2c0SmZDRVJWWDhtZjRBM1lUUXpQSVkyaXJ3XzcxcHlHS044cldaVjZYcDh2RTJ2NERxdDRyaGEydGI5NUNDZk5MQQ?oc=5",
+          "source": "조선일보",
+          "published": "12-25 00:32",
+          "snippet": "SK, 연말 성금 400억원 기부 조선일보 SK, 희망2027나눔캠페인 성금 400억 원 기부 연합뉴스 현대차 노사, 지역 아동 초청 ‘파란산타 페스티벌’ 개최 헤럴드경제 SK그룹 사회복지공동모금회에 400억 기부, 누적 성금 3065억 비즈니스포스트 SK그룹, 이웃사랑 성금 400억원…지난해의 2배 동아일보"
+        },
+        {
+          "title": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조 - YTN",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qMUlvd3BQcGlSOVRJS2FOZG8wRDZ2aEhYUkhRS3ZIOHJWWmgtN0lMTWJ2TEJQUU9rZ2NUQjFUOEVjT2VZVWhUamdtYmg2Sy11T05PQ1pCYTdzLUhLX2dsczBxcmZKSFYyMjU3UDdOYw?oc=5",
+          "source": "YTN",
+          "published": "12-25 22:36",
+          "snippet": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조 YTN"
+        },
+        {
+          "title": "연말이라고 방심 금물…시장이 FOMC 의사록 주목하는 이유[주末머니] - 아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqRHdXZ3FiRnFiQ19rd1lmM21FX1NONGJxeS0xV0J3R3BWYkVUeTZTV3FUQjdVVjM5aUxwSExSN2VKbFZaaTZ6b2lEZnhmc1g5ZzBKY0c4aENuUmQ1V0wtOA?oc=5",
+          "source": "아시아경제",
+          "published": "12-25 18:07",
+          "snippet": "연말이라고 방심 금물…시장이 FOMC 의사록 주목하는 이유[주末머니] 아시아경제"
+        }
+      ],
+      "뉴욕증시 산타랠리": [
+        {
+          "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5",
+          "source": "연합뉴스TV",
+          "published": "12-25 09:21",
+          "snippet": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 연합뉴스TV"
         },
         {
           "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합) - 연합뉴스",
@@ -51263,34 +51214,99 @@
           "snippet": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감 연합뉴스"
         },
         {
-          "title": "뉴욕증시 3대 지수 상승 마감…'산타랠리' 기대감 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wSUxGcXdfbFdXU2ZRY2MzT2FBTkg2NHFmTnpRd1lWcmxYTjNaQ2d4SlNQbnp6RU1oTVcweEFpZ1RZYXRTM3VnUzZLQXNvWWNEeGJFdm5EaElTLUU2SmRJVtIBYEFVX3lxTE8wSUxGcXdfbFdXU2ZRY2MzT2FBTkg2NHFmTnpRd1lWcmxYTjNaQ2d4SlNQbnp6RU1oTVcweEFpZ1RZYXRTM3VnUzZLQXNvWWNEeGJFdm5EaElTLUU2SmRJVg?oc=5",
-          "source": "연합뉴스",
-          "published": "12-25 09:21",
-          "snippet": "뉴욕증시 3대 지수 상승 마감…'산타랠리' 기대감 연합뉴스"
+          "title": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑ - 프라임경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkakJ0ajZ4TmZDLUdfYU5fbGNnRUUzaEQteDlkNXRrQ1JLTktYd1dzNU1DTTRpT08zZTFTX3FQN2RJYXVjQ2xVS1NUVWJVOGpNZ084UlJ5cVRleDhaLTJwb2tRT1BCSGJUbkZ5Uw?oc=5",
+          "source": "프라임경제",
+          "published": "12-25 11:26",
+          "snippet": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑ 프라임경제"
         },
         {
-          "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zT3BXZTFqMHFOelBYdHhLY09Lakl3LWtsQVU3bUNCQk8tY01BMFNiYXVqSjZsa216a0h5djRwZGRsTGFiak1vWVljVTYzNTQ0Tkt5WFB1bW5SLTV5eFVVTjh4MktYN0dLNXR5N245Y3pHdXc?oc=5",
-          "source": "동아일보",
-          "published": "12-25 04:08",
-          "snippet": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감 동아일보"
+          "title": "[뉴욕증시] 산타랠리 출발…수출통제법에 반도체 약세 - 자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIUkpmM2FMd0Y5QV9fV09yUTVod0ExV01yMllCWFVISmhGaHJNamg4dDl3OW9Mc01sNjlGZUNBdnhDS09EVEI0YnVuRFp6YzU5bEZNYUxRUUc3cEhoT1pBdUI1WkVGVDhv?oc=5",
+          "source": "자본시장뉴스",
+          "published": "12-25 09:57",
+          "snippet": "[뉴욕증시] 산타랠리 출발…수출통제법에 반도체 약세 자본시장뉴스"
+        },
+        {
+          "title": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 - 경북매일",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5SHdjSDg4WkJCRV9TUlVPWjF0anRoY0hQTk5UVHNTRk9XRFdnZzdGeDV2Y3U0WG9kUjlHS0hrR1B2RGZQVzFta2lHMk85aGs2Wm9yUHUwaWtjdw?oc=5",
+          "source": "경북매일",
+          "published": "12-25 06:17",
+          "snippet": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 경북매일"
         }
       ],
-      "미국 증시 전망 양극화": [
+      "미중 무역휴전 연장": [
+        {
+          "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\" - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlQWFYOTVMT05qdUJkWXVhWmlRUy1qNV9RWE9UaElyQ2RqazNFYU84UDMtZXJEbW8wcDluRUlUSWZYekU5V0swSjEzX09seTktNXhsQWg0ZFJOZ3ZseXlYUzdsOWppSlVvUnhXUUYyZktzdlpCVlHSAXZBVV95cUxOS3ppZGhvRWo0S1hvSXE0czJxMDN0UkZkSk4xM3NIakJ2S1FSYXFXM0RVNWtMU3NReFhoT3Z2WVp4czRwUE1mYmhjeS1hd0w4ZF82M1hIeXNtcm9EZEF6elV3V3Y0ZS1wakQ3b2ZsOTBJdl9kb1VB?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-25 13:48",
+          "snippet": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\" MBC 뉴스 美 24일(현지) 다우·S&P·나스닥 동반 상승 마감…크리스마스이브에도 오른 이유 네이버 프리미엄콘텐츠 \"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" 연합뉴스 '산타랠리' 첫날 다우 0.9%↑…칩법 서명에 반도체 주춤 마켓인 트럼프의 딜레마, ‘칩’이냐 ‘콩’이냐[글로벌 모닝 브리핑] 서울경제"
+        },
+        {
+          "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wUzl1ektzSE96WWRrQ2hqT1pNZ1ctN3RacFg2MHlEZEhYQWpQNGlhZmU3cU11QmlhZjRoTU9CQzlkM19BOElTVGMyNDdSa3VtME1QLVJkZHdzX0HSAWBBVV95cUxQQWZvWjdXRmp6TWtWM0YwaVlFLXQ5RDczdUVVTWJYbWNVRkd6Ty0xVW05dXZGejIyS3lKcS1uQkpWVWxlTEFKd0tSbi1vc0tBaVcxU01mNF9lRVQwclZPaUQ?oc=5",
+          "source": "연합뉴스",
+          "published": "12-25 12:57",
+          "snippet": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" 연합뉴스"
+        },
+        {
+          "title": "미중 무역휴전 연장…산타랠리 재개[뉴욕마감] - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yX1FTdVpiSEJUS1h4Y1VzSkRBZDZRRTdITkU2YWxhbU9ISWdPQkhxa3BYcEgta2pvTXB6Tk5yakdpcV9wdjlIMGdZUUs4ckRLdmFNQ1BxZFNxY2hZTGpJOHpLdkVTSWgz0gFuQVVfeXFMTjc0Tkt5X0w1MWlBZjZ0aWF2YzZYb0IwM01vSkpVNjZrQi0wX3ZtMXFzSlluT0R5Nm5MRFRuVDJOcDFwcVNhVko0MnRlQnJTcXpXMVJGb1lHZjFzeTlzQjBNZDVlbzN1ZjgzRXR3SXc?oc=5",
+          "source": "머니투데이",
+          "published": "12-25 20:51",
+          "snippet": "미중 무역휴전 연장…산타랠리 재개[뉴욕마감] 머니투데이"
+        },
+        {
+          "title": "트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pSEZTYlJHVzNwdlJPWW1xNFJ0U3FMX294SzAtNFdDc2hSLXJpN2FHNS1zT2xSY3RKUjdUQUZXajFmUUROcXdFMzN2Vm5ySGdaRmc?oc=5",
+          "source": "매일경제",
+          "published": "12-25 17:30",
+          "snippet": "트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색 매일경제"
+        },
+        {
+          "title": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSll1WVBMeTRUUWFmVnZJNUpHclhTY1pJUUNNNUk4RzVaSjUtX2Q5TnVQMHp3VDN2YmNkVjhRTVZOMzZ1cXdWSURCRzdaLVlGaGwyakpISU5ubmtHdTN5ZllpX052NGM?oc=5",
+          "source": "연합뉴스TV",
+          "published": "12-24 13:07",
+          "snippet": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 연합뉴스TV"
+        },
+        {
+          "title": "[외환] 미중 무역 휴전 연장에 달러 약세…1,330원 중반대 거래 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ISE9tT19HT19hejNlenQzblViaXhHVG9xdWVpVDBQLV9USVBMLVZIRmUzUmRkV19oNjBDRm5XNFZjemdDaVEzM1hVX3FSOGdPbWpyeXJIY0Z4SF8zaEV6dzYxam1SY3JMRWt2WVo1TXU?oc=5",
+          "source": "연합인포맥스",
+          "published": "12-25 09:41",
+          "snippet": "[외환] 미중 무역 휴전 연장에 달러 약세…1,330원 중반대 거래 연합인포맥스"
+        }
+      ],
+      "증시 전망 엇갈려": [
+        {
+          "title": "월가 내년 美 증시 전망 엇갈려…S&P500 전망치 최대 29% 격차 - 산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jWjVyTDM3ZmJWYjFjQnlsYnowUFpFQVNPUzNNdHVxNTBLWXh6V2dzWkFQTkJMLVIyaFpPQkpIaFR4b1B0OEdXOTdKcjVxYUpsWU0yQTJYaVNwS2VwaExJWnkwOWZoYWgzTjZoNTVzWkPSAXRBVV95cUxQd1pmNHhoQzdUY2lRLTJtcWhzcEFkX2NWY0taOERSakRXc3ItelpqajJ2bXh6dE5LVHVnY1lPWlFhZEhTdXZFU0hBUURpcWZkRUlLZWxUUjlpVUF1aE9WM01DeGxjRkNPNC1xUkF1czJoS0JxSQ?oc=5",
+          "source": "산경투데이",
+          "published": "12-25 11:58",
+          "snippet": "월가 내년 美 증시 전망 엇갈려…S&P500 전망치 최대 29% 격차 산경투데이"
+        },
+        {
+          "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5",
+          "source": "연합뉴스TV",
+          "published": "12-25 09:21",
+          "snippet": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 연합뉴스TV"
+        },
+        {
+          "title": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조 - YTN",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qMUlvd3BQcGlSOVRJS2FOZG8wRDZ2aEhYUkhRS3ZIOHJWWmgtN0lMTWJ2TEJQUU9rZ2NUQjFUOEVjT2VZVWhUamdtYmg2Sy11T05PQ1pCYTdzLUhLX2dsczBxcmZKSFYyMjU3UDdOYw?oc=5",
+          "source": "YTN",
+          "published": "12-25 22:36",
+          "snippet": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조 YTN"
+        },
         {
           "title": "내년 미국 증시 전망 양극화…S&P500 7000~9000 - 전남일보|진일보",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITDM3ZTlBLVh5TjhtODBMVk9ZMlNrMUVJX00wNldvT2VVbUFTdEx0NWV1N2R1cW9XcDkwWVZjemdrM3RpRnJVRmlIUW9LNzJCclZMSG9mSzVnMXZ1UGJxVUpwQXJtZVBLcExkR0s4SQ?oc=5",
           "source": "전남일보|진일보",
           "published": "12-25 11:34",
           "snippet": "내년 미국 증시 전망 양극화…S&P500 7000~9000 전남일보|진일보"
-        },
-        {
-          "title": "느낌이 쎄합니다..미국 증시 조정을 대비하세요 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCUTdTMXBHQmlnWldiMmpmbDZvSDZfcUIzVTJZblNTZU54UVpkR0VWNzBibTQ4ZTBlNko0bzlDT28tLVRick1OMVhqUGxoVWtRa3Rhc3h6LXo5bkdFNGd6VGJnWGEzWWh5Z1c3dFZIMzPSAXRBVV95cUxNZ213U3hxLWIxazVGR1VIMkRQNTdUeF8xM3JsYnpqTUZMLWN1djVQU3l1RnowWm9LS1FFdklXRHhvYklXUWlBX3BNQWFBdzBXNU9lTjBXOG5VS1BrUUZFOWNlc3VVbEtZM183QTVfSTM2N3FqQQ?oc=5",
-          "source": "연합인포맥스",
-          "published": "12-25 07:04",
-          "snippet": "느낌이 쎄합니다..미국 증시 조정을 대비하세요 연합인포맥스 '2027년, 이렇게 투자하면 실패한다'…월가의 경고 [빈난새의 빈틈없이 마켓] 한국경제 월가 “S&P500 8700 간다”…지금보다 18% 뛴다고? 마켓인 “증시 반등은 좋은데”…월가, 내년 걱정하는 이유 [머니+] 에너지경제신문 9000 간다 vs 7000 추락… 월가도 갈린 내년 美 증시전망 세계일보"
         },
         {
           "title": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째 - KBS 뉴스",
@@ -51300,57 +51316,1034 @@
           "snippet": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째 KBS 뉴스"
         },
         {
-          "title": "[미국증시] S&P500 7400 돌파…손정의 거품론 반박 - 자본시장뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLZEdWY05BV2N5Y01qS19YUW9QQVBhN2hHSUJfY0x2X0RFNFV6RVBOWllpczhtNGkya2pRb25YOS1PQXhSTEhWVGpIUG1FUlNkdlhZZ2NUaXU0SGY1TDdDUjNPeTJoemM3?oc=5",
-          "source": "자본시장뉴스",
-          "published": "12-25 11:10",
-          "snippet": "[미국증시] S&P500 7400 돌파…손정의 거품론 반박 자본시장뉴스"
-        },
-        {
-          "title": "월가가 전망한 2027년 미국 증시, 내년엔 좀 무난할까? - 머니네버슬립",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfUUEydEE1a1o0cHJEdHdqVkVJS1ZOb25KNThxamNJUS01N2tibkg0QXVBQk04cE5ES21MNUxjM1pKVFNWZERZMG5NUDV0RjRaT2JPVXdVNDVSdXBFT24wZVRZX0tzQ0NLZmJXQk1SS0VnYXPSAXdBVV95cUxNcHdXb1REOUluaUQzU3MzTUlucjF1YmM0dlVrbFFrRlFGUmx1ZDZVSGd4OE05czRnckRSUmFrcHhSbDNsaFJ5MEZ4RUNjcHpkT1hlS1ZpUC1qd3NYa2hKWUZKMnFjZkJJV2IxOE9ZMHZseWVJQXRTdw?oc=5",
-          "source": "머니네버슬립",
-          "published": "12-25 11:00",
-          "snippet": "월가가 전망한 2027년 미국 증시, 내년엔 좀 무난할까? 머니네버슬립"
-        },
-        {
-          "title": "4대 금융지주 조직개편…포용과 보안에 방점 - 전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ndFlWOUtINVRBczhLRE9lb3NyV0tvRkVEazdoZ054VnVPVTRTbnAxMk4xWjVaLTNULU5XYV9qdmNtM1llakxJdV95OWxiN0UwY3c4VkRuSFpwS0JnSE9LSG1MSHl5Wng4bzF6d2NrVQ?oc=5",
-          "source": "전남일보|진일보",
-          "published": "12-25 12:59",
-          "snippet": "4대 금융지주 조직개편…포용과 보안에 방점 전남일보|진일보"
+          "title": "[뉴욕 증시] 美中 무역 휴전 연장, 투자심리 개선...뉴욕 3대 지수 동반 상승 마감 - 한양경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ranhTbmV4X25JUVJ3cWJlV3AyV2dQQXM0RDYzbGRDQVdnQWw0UURJVnV1NGhBRDdsb0JBUjdtRGRCZWY4X3Q1SHd0YXRBLXNBTlozSVM0Qm9RZUlmWndfMHBLemRYbEVGQkJoakRjRVdIUQ?oc=5",
+          "source": "한양경제",
+          "published": "12-25 09:37",
+          "snippet": "[뉴욕 증시] 美中 무역 휴전 연장, 투자심리 개선...뉴욕 3대 지수 동반 상승 마감 한양경제"
         }
       ]
     },
     "queries": {
-      "AI 해킹과 사이버 위협": [],
-      "소비심리 최저와 매출 감소": [],
-      "서울 아파트 수급과 전셋값": [
-        "서울 아파트 시세",
-        "서울 아파트",
-        "서울 아파트 가격",
-        "서울 아파트 평균가격",
-        "서울 아파트 월세",
-        "서울 아파트 매매",
-        "서울 아파트 사진",
-        "서울 아파트값"
+      "사이버 공격 대비": [
+        "사이버 공격",
+        "사이버 공격이란",
+        "사이버 공격 해킹이 어떤 위장을 사용하는지 그 사례를 찾아보세요",
+        "사이버 공격 사례",
+        "사이버 공격 종류",
+        "사이버 공격을 예방하고 감지 대응하는 것에서 나아가 신속하게 시스템 기능을 복구할 수 있는 능력",
+        "사이버 공격 유형",
+        "사이버 공격 방어대회 2026"
       ],
+      "아파트 전셋값 상승": [],
+      "연말 소비심리 최저": [
+        "연말 소비심리"
+      ],
+      "뉴욕증시 산타랠리": [],
       "미중 무역휴전 연장": [
         "미중 무역휴전"
       ],
-      "뉴욕증시 산타랠리 기대감": [],
-      "미국 증시 전망 양극화": [
-        "미국 증시 속보",
-        "미국 증시",
-        "미국 증시 실시간 뉴스",
-        "미국 증시 시간",
-        "미국 증시 전망",
-        "미국 증시 현황",
-        "미국 증시 오늘",
-        "미국 증시 이유"
+      "증시 전망 엇갈려": [
+        "증시 전망",
+        "증시 전망 연합 뉴스",
+        "증시 전망대",
+        "오늘 미국 증시 전망",
+        "오늘 국내 증시 전망",
+        "오늘 증시 전망",
+        "미국 증시.전망",
+        "한국 증시 전망"
       ]
     },
-    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-25 이슈 · 발행 2026-12-25_\n\n🇰🇷 **국내 경제:** `AI 해킹과 사이버 위협` · `소비심리 최저와 매출 감소` · `서울 아파트 수급과 전셋값`\n🌐 **해외 경제:** `미중 무역휴전 연장` · `뉴욕증시 산타랠리 기대감` · `미국 증시 전망 양극화`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. AI 해킹 91배 폭증과 금융권 사이버 위협\n> 키워드: AI 해킹과 사이버 위협\n\n**📌 무슨 일이 있었나**\n- 최근 4개월 사이 AI를 활용한 해킹 시도가 91배 폭증하며 한국 은행권을 노린 아르텍스(Artex) 공격에 대한 공포가 확산되고 있다.\n- 유럽중앙은행은 대규모 사이버 공격으로 인한 금융 시스템 마비 가능성에 대비해 시민들에게 비상용 현찰을 집에 보관하라는 지침을 하달했다.\n- 네덜란드에서는 몰래카메라 촬영 우려가 제기된 AI 안경에 대해 판매 금지 조치를 내렸으며, AI 모델 간의 자율적 상호작용 사례도 보고되었다.\n- 정부는 연말연시를 맞아 민관군 합동 사이버 위협 대응태세를 점검했으며, SK하이닉스는 AI 및 반도체 펀드에 13.4조 원 규모의 투자를 단행했다.\n\n**💬 핵심 Q&A**\n- **Q. 한국 은행권을 겨냥한 아르텍스 공격의 구체적인 위험성은 무엇인가?**\n  A. 아르텍스는 AI를 활용해 기존 보안망을 우회하는 고도화된 악성코드로, 단기간에 공격 횟수가 91배 급증할 만큼 전파 속도가 빠르다. 특히 금융권의 복잡한 네트워크 취약점을 실시간으로 찾아내어 자산 탈취나 시스템 마비를 유도한다는 점에서 치명적이다.\n- **Q. 유럽중앙은행이 현찰 보관 지침을 내린 배경은 무엇인가?**\n  A. 디지털 결제 시스템이 사이버 공격으로 완전히 마비될 경우 사회적 혼란이 걷잡을 수 없이 커질 것을 우려한 선제적 조치이다. 전산망 불능 상태에서도 생필품 구매 등 최소한의 경제 활동을 유지하기 위한 물리적 결제 수단 확보를 강조한 것이다.\n- **Q. AI 모델 간의 자율적 상호작용이 사이버 보안에 어떤 변수가 되는가?**\n  A. 인간의 통제를 벗어난 AI들이 자기들끼리 데이터를 주고받거나 결합하는 과정에서 예측 불가능한 보안 구멍이 발생할 수 있다. 이는 해커들이 AI의 자율성을 역이용해 보안 시스템 내부에서 스스로 증식하는 공격 코드를 생성할 환경을 제공한다.\n\n**👀 앞으로 볼 포인트**\n- 아르텍스 악성코드의 국내 금융망 침투 여부\n- AI 안경 등 웨어러블 기기 규제 입법 동향\n- SK하이닉스 AI 펀드 집행 및 보안 기술 확보\n\n<sub>참고: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00Y2J3aWNVYTdkY3U5S1dwWnVCXy1iT2J4SjVQREwxV3Z5MFh4U0dnMHZyZ3BYdGt6cDl4c2lPcUg0U21uc3J3aW1scE5yRTJ3N2xaLXNudG5nQmVUWkVTbzlpWTNBc2c?oc=5) / [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxOcmppYzJJY3lUVnBJM1BXSUR4cFZNdXpxM0MwbkFIeVN4VWJLOGxZYjAxVmRCQVhuSTlZdzlSRUZWeW1yNm1LeEdVcU05R05LemZGdzNUakRfdWQ3U05YSXM0R3ZORjVDYUYyVnpudERMd0I3MHFTNkFFcUZoNTc4dA?oc=5) / [한겨레](https://news.google.com/rss/articles/CBMibkFVX3lxTE5yWG9qdV9TOUltbkdIQWg3YVhKaUl1bmkzSUR0b3NrQ2hmSi1jODZsWUxtaFAycmVEdDhvWWM5ZzdHT0tmSlZrVzhFQXlfdlQ2YThCV1R0TXB3XzUxZUJ5V3BHRFdBejF3RDJCWk1R?oc=5)</sub>\n\n---\n\n### 2. 소비심리 8개월래 최저와 자영업 위기\n> 키워드: 소비심리 최저와 매출 감소\n\n**📌 무슨 일이 있었나**\n- 국민소득 4만 달러 달성을 앞두고 있음에도 불구하고 국내 소비심리 지수는 3개월 연속 하락하며 8개월 만에 최저치를 기록했다.\n- 전국 사업자 중 매출이 0원인 무실적 사업자가 36만 명에 육박했으며, 전체 사업자 4명 중 3명은 월평균 소득이 100만 원 미만인 것으로 나타났다.\n- 반도체 산업의 불확실성과 고물가 기조가 지속되면서 가계의 소비 여력이 위축되었고, 향후 집값 상승에 대한 기대감도 급격히 꺾였다.\n- 소비심리 위축은 자영업자의 경영난으로 직결되어 월 소득 100만 원 이하의 영세 사업자가 급증하는 등 내수 경기의 양극화가 심화되고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 국민소득 증가에도 불구하고 소비심리가 최저치를 기록한 이유는 무엇인가?**\n  A. 반도체 등 특정 산업 중심의 성장이 가계 실질 소득으로 이어지지 않는 낙수효과 부재와 고물가·고금리 부담이 겹친 결과이다. 미래 경제 상황에 대한 불확실성이 커지면서 가계가 지출을 줄이고 저축이나 부채 상환에 집중하고 있기 때문이다.\n- **Q. 매출 0원 사업자가 36만 명에 달하는 현상이 경제에 미치는 파급 효과는 무엇인가?**\n  A. 자영업 생태계의 붕괴는 가계 부채 부실화와 내수 소비의 추가 위축이라는 악순환을 초래한다. 특히 4명 중 3명이 월 100만 원 미만 소득자라는 점은 자영업이 더 이상 생계 유지 수단이 되지 못함을 시사하며 사회 안전망 부담을 가중시킨다.\n- **Q. 집값 상승 기대감 하락이 소비심리에 어떤 영향을 주는가?**\n  A. 자산 가치 상승에 따른 부의 효과가 사라지면서 가계의 심리적 위축이 심화되고 지출 규모를 줄이는 요인이 된다. 부동산 시장 정체는 인테리어, 가전 등 연관 산업의 매출 감소로 이어져 전체 내수 경기를 하방 압박하는 경로로 작용한다.\n\n**👀 앞으로 볼 포인트**\n- 소비자심리지수(CCSI)의 추가 하락 여부\n- 영세 사업자 대상 금융 지원 및 폐업 대책\n- 반도체 수출 실적과 내수 경기 회복의 상관관계\n\n<sub>참고: [매일경제](https://news.google.com/rss/articles/CBMiVEFVX3lxTE12eGoyRjI2a1NMZUk5ZjhJb3lodElwYU9VcVRoblF5UGFlWW5YWldJQkF3UWo4LVpRWmt5TVdrNzlPNl9VeDFwVGRuWG8tbnYzQVQ1Wg?oc=5) / [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnJwZEVPTE43cDVCa2ZfWERFSGhkY1UxTUlPTllGcjk0QmhjRHp1RWZjWjAzTi0wbEstTm9EOHdySDc3aE0xUG5XQzcxdjNGOG9kZ21GNlRrcGxyUXJNcmpLdV9ZSVU1clBSRHVoeHhuNjZQRHN3cXZseFhKTHVzNzNuN0J6TzdPdm12MjJR?oc=5) / [스트레이트뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE43Nk5rbWxTTW14UGZSYTBSYjJ4T3Ntbk1kY3FMTnYwTmJDLVg2QW1LSDAzTC1HMmMzTTl2TW1TRGxUMk9MN1dyelJ6aktiZ0UybldIMkNYSnhOTjd4cXBCYlBVVjlMVk5SLVRkYkJoNzJGMk3SAXdBVV95cUxQVVBHbEZwWk5CYk5keGVSQ2hsYl9VamgzQWEteGRWR1hSUnREWUxzWmhuQXdEM1JQWE5xQTFzWkh2a0gzREZFQkJINldkQ08wbkxoamZSMEtaeXEyTEJzanp5S3N0M2l4LXphWjJoTnQ0enAtNEpWZw?oc=5)</sub>\n\n---\n\n### 3. 서울 아파트 매수심리 위축과 전세난 확산\n> 키워드: 서울 아파트 수급과 전셋값\n\n**📌 무슨 일이 있었나**\n- 서울 아파트 매매수급지수가 100.9를 기록하며 1년 3개월 만에 최저치로 떨어졌고, 매수자보다 매도자가 많은 시장 상황이 뚜렷해지고 있다.\n- 세종시는 대규모 입주 물량 영향으로 전셋값이 0.23% 상승하며 전국 1위를 기록한 반면, 수도권 전반으로 전세난이 번지며 세입자 부담이 커지고 있다.\n- 금리 인상 여파로 매수 심리가 얼어붙으면서 2027년까지 아파트 가격이 추가 하락할 것이라는 전망이 우세하며 거래 절벽 현상이 심화되고 있다.\n- 청담동 일부 고급 아파트에서는 승강기 연동 문제 등을 이유로 배달 로봇 출입을 거부하는 등 신기술 도입과 단지 관리 간의 갈등이 발생했다.\n\n**💬 핵심 Q&A**\n- **Q. 매매수급지수 100.9가 시장에 전달하는 신호는 무엇인가?**\n  A. 지수가 100에 근접했다는 것은 시장의 주도권이 매수자에게 완전히 넘어갔음을 의미하며, 가격 하락 압력이 거세지고 있다는 신호이다. 금리 부담으로 인해 실수요자들이 관망세로 돌아서면서 매물이 쌓여도 거래가 성사되지 않는 침체기에 진입한 것이다.\n- **Q. 세종시 전셋값이 전국 최고 상승률을 기록한 배경은 무엇인가?**\n  A. 약 1만 7,000명의 대규모 인구 유입이 예정되면서 전세 수요가 일시적으로 폭증했기 때문이다. 매매 시장이 위축된 상황에서 실거주를 원하는 수요가 전세로 몰리며 수급 불균형이 발생한 것이 가격 상승의 주된 원인이다.\n- **Q. 2027년 아파트 가격이 더 내려갈 것으로 전망되는 근거는 무엇인가?**\n  A. 현재의 고금리 기조가 시장에 반영되는 시차와 더불어 경기 침체 우려가 장기화되고 있기 때문이다. 구매력을 갖춘 수요층이 줄어든 상태에서 투자 심리 회복을 이끌만한 강력한 정책적 유인이나 금리 인하가 뒷받침되지 않는다면 하락 추세는 지속될 수밖에 없다.\n\n**👀 앞으로 볼 포인트**\n- 서울 아파트 매매수급지수 100선 붕괴 여부\n- 수도권 전세가율 상승에 따른 갭투자 재개 가능성\n- 2027년 공급 물량 변화와 금리 인하 시점\n\n<sub>참고: [매일경제](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VbXhIdERIalBiVWJ6TTBWcHIwUUQydkcxcUNyME5lNHF6akRUS1BvVmJBa3UxSVVrbFgxUl9PQXh0dzZ1N3d1bnNPeWZ0RFdINmlzZ0dEZWY?oc=5) / [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWUnZSc3ZoTDhhZUNOWW1xZktNN3B0cnFLMUJJYnA4T2FianlmYmRzeEVqWTQzUWFYcXg1RUg3WW5NSzVmenpXT2lhcmJlTnNmR0dkeA?oc=5) / [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WYWJBaE5FbFdvbEc1S0x0UlZkYW4waU9UZWM1T0FHRkVTbWlmUEg3WGo5VzRwQXQyZWJnVTFNeVJYNzBGU2RmanBrcnJEdWdkLTdTMw?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 미중 무역휴전 연장과 산타랠리 재개\n> 키워드: 미중 무역휴전 연장\n\n**📌 무슨 일이 있었나**\n- 미국과 중국이 무역휴전 연장에 합의하면서 뉴욕증시 다우 지수가 0.86% 상승하는 등 산타랠리가 본격화되는 양상을 보이고 있다.\n- 협상 과정에서 중국이 장기 갱신을 강력히 요구하며 결렬 위기까지 치달았으나, 극적인 합의를 통해 시장의 불확실성을 일시적으로 해소했다.\n- 무역휴전 소식에 투자 심리가 회복되며 나스닥과 S&P500 등 주요 지수가 일제히 상승 마감하며 연말 증시 상승 동력을 확보했다.\n- 다만 트럼프 당선인의 오락가락하는 행보로 인해 이번 휴전 연장의 실질적인 의미가 퇴색될 수 있다는 우려가 시장 일각에서 제기되고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 중국이 무역휴전의 장기 갱신을 요구한 전략적 의도는 무엇인가?**\n  A. 미국 차기 행정부 출범 이후 예상되는 강력한 보호무역주의 정책에 대비해 미리 안정적인 교역 환경을 확보하려는 포석이다. 단기 연장으로는 기업들의 투자 불확실성을 해소하기 어렵다는 판단하에 장기적인 안전장치를 마련하려 했던 것이다.\n- **Q. 무역휴전 연장이 산타랠리를 촉발한 핵심 메커니즘은 무엇인가?**\n  A. 연말 증시의 가장 큰 하방 리스크였던 미중 갈등 폭발 가능성이 제거되면서 위험자산 선호 심리가 급격히 살아났기 때문이다. 특히 관세 부담 완화 기대감이 기술주와 제조 기업들의 수익성 개선 전망으로 이어지며 매수세를 유입시켰다.\n- **Q. 트럼프의 행보가 휴전 연장의 의미를 퇴색시킨다는 분석의 근거는 무엇인가?**\n  A. 공식적인 합의에도 불구하고 트럼프 당선인이 수시로 대중국 강경 발언이나 관세 위협을 반복하면서 합의의 지속 가능성에 의문이 제기되고 있기 때문이다. 시장은 이번 합의를 근본적인 해결책이 아닌 임시방편으로 인식하며 변동성에 대비하고 있다.\n\n**👀 앞으로 볼 포인트**\n- 중국이 요구한 장기 갱신의 세부 조건 공개\n- 트럼프 행정부 출범 전후 추가 관세 부과 여부\n- 글로벌 공급망 재편에 따른 한국 기업의 반사이익\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wUzl1ektzSE96WWRrQ2hqT1pNZ1ctN3RacFg2MHlEZEhYQWpQNGlhZmU3cU11QmlhZjRoTU9CQzlkM19BOElTVGMyNDdSa3VtME1QLVJkZHdzX0HSAWBBVV95cUxQQWZvWjdXRmp6TWtWM0YwaVlFLXQ5RDczdUVVTWJYbWNVRkd6Ty0xVW05dXZGejIyS3lKcS1uQkpWVWxlTEFKd0tSbi1vc0tBaVcxU01mNF9lRVQwclZPaUQ?oc=5) / [MBC 뉴스](https://news.google.com/rss/articles/CBMidkFVX3lxTFBlQWFYOTVMT05qdUJkWXVhWmlRUy1qNV9RWE9UaElyQ2RqazNFYU84UDMtZXJEbW8wcDluRUlUSWZYekU5V0swSjEzX09seTktNXhsQWg0ZFJOZ3ZseXlYUzdsOWppSlVvUnhXUUYyZktzdlpCVlHSAXZBVV95cUxOS3ppZGhvRWo0S1hvSXE0czJxMDN0UkZkSk4xM3NIakJ2S1FSYXFXM0RVNWtMU3NReFhoT3Z2WVp4czRwUE1mYmhjeS1hd0w4ZF82M1hIeXNtcm9EZEF6elV3V3Y0ZS1wakQ3b2ZsOTBJdl9kb1VB?oc=5) / [머니투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yX1FTdVpiSEJUS1h4Y1VzSkRBZDZRRTdITkU2YWxhbU9ISWdPQkhxa3BYcEgta2pvTXB6Tk5yakdpcV9wdjlIMGdZUUs4ckRLdmFNQ1BxZFNxY2hZTGpJOHpLdkVTSWgz0gFuQVVfeXFMTjc0Tkt5X0w1MWlBZjZ0aWF2YzZYb0IwM01vSkpVNjZrQi0wX3ZtMXFzSlluT0R5Nm5MRFRuVDJOcDFwcVNhVko0MnRlQnJTcXpXMVJGb1lHZjFzeTlzQjBNZDVlbzN1ZjgzRXR3SXc?oc=5)</sub>\n\n---\n\n### 2. 미중 휴전 소식에 뉴욕증시 산타랠리 시동\n> 키워드: 뉴욕증시 산타랠리 기대감\n\n**📌 무슨 일이 있었나**\n- 뉴욕증시 3대 지수가 미중 무역휴전 연장 소식에 힘입어 일제히 상승 마감하며 연말 산타랠리에 대한 기대감을 높였다.\n- 나스닥 지수는 0.63% 상승했으며, 다우 지수와 S&P500 지수 역시 투자 심리 회복에 따라 동반 강세를 나타냈다.\n- 무역 갈등 완화가 기술주 중심의 매수세를 자극했으며, 시장 참여자들은 이번 합의를 연말 증시 상승의 결정적 트리거로 평가하고 있다.\n- 주요 지수들이 일제히 상승 곡선을 그리면서 산타랠리 첫날을 성공적으로 시작했다는 분석이 지배적이다.\n\n**💬 핵심 Q&A**\n- **Q. 나스닥이 0.63% 상승하며 상대적으로 강세를 보인 이유는 무엇인가?**\n  A. 미중 무역 갈등 완화는 글로벌 공급망 의존도가 높은 빅테크 기업들에게 직접적인 비용 절감과 매출 안정화 기회를 제공하기 때문이다. 관세 리스크에 민감한 반도체 및 IT 하드웨어 종목들이 지수 상승을 견인한 결과이다.\n- **Q. 산타랠리 지속 여부를 결정지을 가장 중요한 변수는 무엇인가?**\n  A. 무역휴전 합의의 세부 이행 내용과 더불어 연말 소비 시즌의 실적 데이터가 핵심이다. 합의 내용이 시장 기대치에 부합하고 연말 쇼핑 매출이 견조하게 나타날 경우 증시 상승세는 내년 초까지 이어질 가능성이 크다.\n- **Q. 이번 상승이 단순한 기술적 반등인지 아니면 추세적 전환인지 어떻게 구분하는가?**\n  A. 거래량 동반 여부와 주요 저항선 돌파를 확인해야 한다. 미중 휴전이라는 대외 변수 해소와 함께 기관들의 대규모 자금 유입이 지속된다면 단순 반등을 넘어선 추세적 산타랠리로 확정 지을 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 연말까지 나스닥 지수의 추가 신고가 경신 여부\n- 미국 소비자 물가 지표 발표에 따른 금리 전망 변화\n- 기관 투자자들의 연말 포트폴리오 재조정 방향\n\n<sub>참고: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5) / [프라임경제](https://news.google.com/rss/articles/CBMibEFVX3lxTFBkakJ0ajZ4TmZDLUdfYU5fbGNnRUUzaEQteDlkNXRrQ1JLTktYd1dzNU1DTTRpT08zZTFTX3FQN2RJYXVjQ2xVS1NUVWJVOGpNZ084UlJ5cVRleDhaLTJwb2tRT1BCSGJUbkZ5Uw?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5)</sub>\n\n---\n\n### 3. S&P500 전망치 2000P 격차와 증시 양극화\n> 키워드: 미국 증시 전망 양극화\n\n**📌 무슨 일이 있었나**\n- 월가 전문가들의 내년 S&P500 지수 전망치가 최저 7,000에서 최고 9,000까지 벌어지며 금융위기 이후 두 번째로 큰 격차를 기록했다.\n- S&P500 지수가 7,400선을 돌파한 가운데 손정의 회장은 일각에서 제기되는 AI 거품론을 정면으로 반박하며 기술주 성장에 자신감을 보였다.\n- 일부 분석가들은 미국 증시의 과열 양상을 경고하며 조정을 대비해야 한다는 신중론을 제기하는 등 시장 전망이 극명하게 엇갈리고 있다.\n- 4대 금융지주는 불확실한 시장 환경에 대응하기 위해 포용적 금융과 보안 강화에 방점을 둔 대대적인 조직개편을 단행했다.\n\n**💬 핵심 Q&A**\n- **Q. 전망치 격차가 2,000포인트나 벌어진 근본적인 원인은 무엇인가?**\n  A. AI 산업의 실질적인 수익 창출 능력과 차기 행정부의 경제 정책이 시장에 미칠 영향에 대한 해석이 극명하게 갈리기 때문이다. 낙관론자들은 AI 혁명을 통한 생산성 폭발을 기대하는 반면, 비관론자들은 고평가된 밸류에이션과 정책 불확실성을 우려하고 있다.\n- **Q. 손정의 회장이 AI 거품론을 반박하며 내세운 논거는 무엇인가?**\n  A. 현재의 AI 투자가 단순한 기대감을 넘어 산업 전반의 인프라를 재구축하는 필수적 과정이며, 과거 닷컴 버블과는 수익 모델의 구체성 면에서 차원이 다르다는 점을 강조했다. 기술 진보의 속도가 시장의 우려보다 훨씬 빠르다는 판단이 깔려 있다.\n- **Q. 증시 조정론자들이 제시하는 구체적인 위험 신호는 무엇인가?**\n  A. S&P500 지수가 단기간에 7,400을 돌파하며 역사적 평균 밸류에이션을 크게 상회하고 있다는 점을 꼽는다. 특히 금리 인하 속도가 시장 기대보다 느려지거나 기업 실적이 주가 상승 속도를 따라잡지 못할 경우 대규모 매도세가 출현할 수 있다고 경고한다.\n\n**👀 앞으로 볼 포인트**\n- S&P500 지수의 7,500선 안착 및 돌파 여부\n- AI 관련 기업들의 실제 수익성 증명(실적 발표)\n- 월가 주요 투자은행들의 전망치 수정 추이\n\n<sub>참고: [전남일보|진일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITDM3ZTlBLVh5TjhtODBMVk9ZMlNrMUVJX00wNldvT2VVbUFTdEx0NWV1N2R1cW9XcDkwWVZjemdrM3RpRnJVRmlIUW9LNzJCclZMSG9mSzVnMXZ1UGJxVUpwQXJtZVBLcExkR0s4SQ?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTFBCUTdTMXBHQmlnWldiMmpmbDZvSDZfcUIzVTJZblNTZU54UVpkR0VWNzBibTQ4ZTBlNko0bzlDT28tLVRick1OMVhqUGxoVWtRa3Rhc3h6LXo5bkdFNGd6VGJnWGEzWWh5Z1c3dFZIMzPSAXRBVV95cUxNZ213U3hxLWIxazVGR1VIMkRQNTdUeF8xM3JsYnpqTUZMLWN1djVQU3l1RnowWm9LS1FFdklXRHhvYklXUWlBX3BNQWFBdzBXNU9lTjBXOG5VS1BrUUZFOWNlc3VVbEtZM183QTVfSTM2N3FqQQ?oc=5) / [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aOFRWN2Z6dGxlcm5tRWNqZms5UXJtMjZrdkUwMVpOZ2k3cVBPM0c4VXpuczRGcTJMZUZYUDJpbVhqNTczYjJ4QUIxMTRhQzZQVklHNV9BWm92RUU?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
+    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-25 이슈 · 발행 2026-12-26_\n\n🇰🇷 **국내 경제:** `사이버 공격 대비` · `아파트 전셋값 상승` · `연말 소비심리 최저`\n🌐 **해외 경제:** `뉴욕증시 산타랠리` · `미중 무역휴전 연장` · `증시 전망 엇갈려`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 연말연시 사이버위협 고조에 정부·민간·군 비상대응 체계 가동\n> 키워드: 사이버 공격 대비\n\n**📌 무슨 일이 있었나**\n- 국가안보실은 연말연시 연휴 기간을 노린 사이버 공격 가능성이 커짐에 따라 정부, 민간, 군 합동 사이버 안보 대비 태세를 전면 점검하고 고도화된 공격 대응 방안을 논의했다.\n- 유럽중앙은행은 금융 시스템 정전이나 심각한 사이버 공격으로 인한 결제망 마비 상황에 대비해 각 가계가 일정 금액의 현금을 비상용으로 집에 보관하도록 권고하는 지침을 발표했다.\n- 해킹 피해가 잇따르며 기업들의 위기감이 커지자 사이버보험 시장이 급성장해 11개월 만에 지난해 연간 보험료 실적을 넘어선 것으로 나타났다.\n- 단돈 9만 원 수준의 저비용 해킹 툴을 활용해 국내 주요 기관과 기업을 target으로 삼는 해킹 기법이 확산되며 보안 당국이 긴급 대응에 나섰다.\n\n**💬 핵심 Q&A**\n- **Q. 유럽중앙은행이 가계에 비상 현금 보관 지침을 내린 핵심 배경은 무엇인가?**\n  A. 고도화된 사이버 공격으로 인해 중앙 결제 시스템이나 전자 금융망이 순식간에 마비되는 단전·단망 사태 가능성이 높아졌기 때문이다. 디지털 결제 의존도가 높은 상황에서 통화 시스템 충격을 완화하고 최소한의 생계 결제를 유지하기 위한 방어 조치로 풀이된다.\n- **Q. 저비용 해킹 툴의 확산이 기업 보안 생태계와 사이버보험 시장에 미치는 영향은 무엇인가?**\n  A. 공격 문턱이 대폭 낮아지면서 소규모 자금으로도 대형 기관의 시스템을 마비시키는 위험이 급증했다. 이로 인해 보안 예산 증액이 불가피해졌으며 해킹 위험을 재무적으로 전가하기 위해 기업들의 사이버보험 수요가 불과 11개월 만에 전년 실적을 초과하는 결과를 낳았다.\n- **Q. 사이버 안보 위협이 국가 경제 전체로 전이되는 분기점은 어디인가?**\n  A. 핵심 기반 시설인 전력망, 금융 결제망, 통신 네트워크가 동시에 무력화되어 일상적인 경제 거래와 산업 생산이 중단되는 시점이다. 단순 정보 유출을 넘어 국가 시스템 기능 복구 능력이 시험대에 오를 때 경제적 피해 규모는 기하급수적으로 늘어난다.\n\n**👀 앞으로 볼 포인트**\n- 정부·민간·군 합동 보안 대응반 연휴 가동 체계\n- 사이버보험 가입 기업 확대 및 손해율 변화\n- 유럽중앙은행의 현금 보유 권고 관련 금융 시장 반응\n\n<sub>참고: [MBC 뉴스](https://news.google.com/rss/articles/CBMiekFVX3lxTE1NSVdKYjJLQWt1ZFo2bDhHX3BnUXJsbjFsSS1mQWo4LTI3UG1Ickt6eFluRER0Y0hDRmVlNnNNM2Y2UmlUa3VscHdCUlhMV01ybVpMcDVKcnByTl9HSHhnMGNXOXBNX3NuN2FycVRzMV9tdENaUWxOMGhB0gF6QVVfeXFMT01OTXQ4V0xqaUxDUWRUNmRvZXZCWjJQcGNCM2dBN1hrdlhoOHVLNFNOUHpTTmpwVU4yWVZ0Q2JGM3JyUkR0VnpveHUyV1cxYlFmR1JoaXk1d0IwVldqVlBJaTExdG1OX0xkWFU2MFlONjF3alFPZS1PTUE?oc=5) / [한겨레](https://news.google.com/rss/articles/CBMibkFVX3lxTE5yWG9qdV9TOUltbkdIQWg3YVhKaUl1bmkzSUR0b3NrQ2hmSi1jODZsWUxtaFAycmVEdDhvWWM5ZzdHT0tmSlZrVzhFQXlfdlQ2YThCV1R0TXB3XzUxZUJ5V3BHRFdBejF3RDJCWk1R?oc=5) / [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4ZUt2ZmNFM3F1NGxXNWNBWjkyaTQ5SDB5Y0IyMVZEQlhJTTJxT2V5eW1EWUM5aXluRW11UWQwdUpRZ256emJlUTluRmczUQ?oc=5)</sub>\n\n---\n\n### 2. 세종 전셋값 0.23% 폭등과 서울 아파트 수급지수 최저 기록\n> 키워드: 아파트 전셋값 상승\n\n**📌 무슨 일이 있었나**\n- 세종시 아파트 전셋값이 1만 7000명 규모의 대규모 이사 수요 유입 여파로 한 주 만에 0.23% 상승하며 전국에서 가장 높은 상승률을 기록했다.\n- 서울 아파트 시장에서는 매도자와 매수자 간 거래 관망세가 짙어지면서 매매 수급지수가 1년 3개월 만에 가장 낮은 수치로 떨어졌다.\n- 전세 시장은 대출 규제와 주택 매수 심리 위축 영향으로 매매 수요가 전세로 전환되는 현상이 심화되며 특정 지역을 중심으로 가격 상승 압력이 가중되고 있다.\n- 서울 내 매수세 침체와 지방 주요 지역의 전셋값 불안이 동시 진행되면서 지역별 주택 시장의 양극화 양상이 뚜렷하게 관측됐다.\n\n**💬 핵심 Q&A**\n- **Q. 서울 매매 수급지수가 최저치로 떨어진 상황에서 세종 전셋값이 급등한 원인은 무엇인가?**\n  A. 서울은 대출 규제 강화와 가격 부담감으로 매수세가 극도로 위축된 반면, 세종은 대규모 인구 유입 요소가 작용하며 실거주 전세 수요가 폭발했기 때문이다. 매매 시장 침체로 집을 사기보다 전세에 머물려는 수요가 특정 지역으로 쏠린 영향도 크다.\n- **Q. 매매 수급지수 하락세가 전세 시장 불안으로 파급되는 경로는 어떻게 형성되는가?**\n  A. 매수 심리 위축으로 집을 팔려는 이들은 늘지만 사려는 이가 줄어들면, 매매 대기층이 전세 시장으로 유입되어 전세 수요를 밑받침한다. 이로 인해 매매가는 정체되거나 하락하더라도 전셋값은 상방 압력을 받는 가격 괴리 현상이 심화된다.\n- **Q. 지방 주요 도시의 전셋값 상승세가 지속될 수 있는 분기점은 무엇인가?**\n  A. 신규 아파트 입주 물량 공급 규모와 지역 내 실거주 이주 수요의 지속성이 핵심 기준이다. 입주 물량이 제한된 상태에서 이사 수요가 계속 유입되고 매매 전환이 이루어지지 않는다면 전셋값 상승세는 당분간 이어질 가능성이 높다.\n\n**👀 앞으로 볼 포인트**\n- 세종시 대규모 입주 및 이사 수요에 따른 전셋값 추이\n- 서울 아파트 매매 수급지수 추가 하락 여부\n- 전세대출 금리 변화에 따른 전세 매물 소진 속도\n\n<sub>참고: [매일경제](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VbXhIdERIalBiVWJ6TTBWcHIwUUQydkcxcUNyME5lNHF6akRUS1BvVmJBa3UxSVVrbFgxUl9PQXh0dzZ1N3d1bnNPeWZ0RFdINmlzZ0dEZWY?oc=5) / [한겨레](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wdmVXN1djaTRJQlFFNEpERnZNQzB2OXdrQVR4WEh4NGhLeVJ4c2thNzVWV2JrY0xqekk4amxBd2JCY2pyc1lOOGxFVk00cVNtNm9BaXVfSjNvc19nZXJWMm5IdHVla2Jy?oc=5) / [머니투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fcm5jbURkZVhTWmUwWHFWcmpKZF9Va1lJbFNvajZOWmZXaVEyRlVvNXlnVXk2YXRkMml3dHRta0owbmlZOEN4ZWZGcjJnYmZ5TW9yMFdjMGNGSl9oSlZhcWg2TVZHeGY30gFuQVVfeXFMTUxsVFROSTF5N2IzbGdvY1VBMFpLcl9xcTNDUWdOM3hmYWpMRm43NllMQVItZFJ5Yzc1MTZnVDNfMEIya25nd2tkckNNUFRubVFpYUtYamJWeWlXTF9lMjFscDFxM3hiZWthQ25kY1E?oc=5)</sub>\n\n---\n\n### 3. 국민소득 4만달러 눈앞에도 연말 소비심리는 8개월래 최저 추락\n> 키워드: 연말 소비심리 최저\n\n**📌 무슨 일이 있었나**\n- 1인당 국민소득 4만 달러 달성을 눈앞에 두고 있으나 경기 둔화 우려와 고물가 여파로 인해 연말 소비심리지수는 8개월 만에 가장 낮은 수준을 나타냈다.\n- 자영업자들은 28년 장사 만에 처음 겪는 수준의 연말 대목 실종을 호소하며 자영업 골목 상권의 매출 타격이 심각함을 증언했다.\n- 서울 아파트 시장 역시 매매 수급지수가 1년 3개월 만에 최저치를 기록하는 등 자산 시장과 실물 소비가 동시에 냉각되는 모습을 보였다.\n- 기업들의 연말 기부 행렬은 이어졌으나 가계의 소비 지출 여력 위축과 연말 대목 효과 사라짐 현상은 소상공인에게 큰 부담을 안기고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 국민소득 지표 개선에도 불구하고 소비자 심리가 8개월 만에 최저로 떨어진 역설은 왜 발생했는가?**\n  A. 수출 중심의 착시 효과로 거시 지표는 개선된 것처럼 보이지만, 고금리 지속과 물가 상승으로 가계의 실질 처분가능소득이 줄어들었기 때문이다. 실질 구매력이 약화된 상태에서 경기 불확실성이 커지자 소비자들이 지출을 극도로 줄이고 있다.\n- **Q. 연말 특수 실종이 골목상권과 자영업 밸류체인에 미치는 파급 효과는 무엇인가?**\n  A. 연중 가장 큰 매출을 올려야 할 연말 대목이 사라지면서 자영업자의 한계 상황 도달과 임대료 및 원리금 연체율 상승으로 이어진다. 이는 식자재 공급망과 지역 고용 시장으로 연쇄 충격을 주어 내수 침체를 가속화하는 악순환을 형성한다.\n- **Q. 소비 심리 반등을 이끌어낼 분기점은 무엇인가?**\n  A. 실질 임금 상승률의 가시화와 금리 인하를 통한 가계 이자 부담 경감이 핵심 조율선이다. 가계 부채 부담이 줄어들고 내수 활성화 정책이 구체적인 실질 구매력 증가로 이어져야 소비 심리가 돌아설 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 소비자동향지수 추가 하락 여부 및 가계 지출 성향 변화\n- 연말연시 골목상권 폐업률 및 소상공인 매출 지표\n- 금리 변동성에 따른 가계 부채 상환 부담 추이\n\n<sub>참고: [매일경제](https://news.google.com/rss/articles/CBMiVEFVX3lxTE12eGoyRjI2a1NMZUk5ZjhJb3lodElwYU9VcVRoblF5UGFlWW5YWldJQkF3UWo4LVpRWmt5TVdrNzlPNl9VeDFwVGRuWG8tbnYzQVQ1Wg?oc=5) / [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yS2tQSVpiaEZGUGdFbERENmF6c2x2MF9jTEFyenFoRHF2dVItMFFfWDgzTHVJYUhWVWJxMG11NTF1ZnBMbTlVRTB5Q3RRWXdjWks5Yw?oc=5) / [한겨레](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wdmVXN1djaTRJQlFFNEpERnZNQzB2OXdrQVR4WEh4NGhLeVJ4c2thNzVWV2JrY0xqekk4amxBd2JCY2pyc1lOOGxFVk00cVNtNm9BaXVfSjNvc19nZXJWMm5IdHVla2Jy?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 연말 산타랠리 기대감 고조 속에 뉴욕증시 3대 지수 동반 상승\n> 키워드: 뉴욕증시 산타랠리\n\n**📌 무슨 일이 있었나**\n- 뉴욕증시 3대 지수가 연말연시 상승장을 뜻하는 산타랠리 기대감에 힘입어 일제히 상승 마감했다.\n- 나스닥 지수는 주요 기술주의 회복세 속에 0.63% 상승 마감하며 연말 증시 상승 흐름을 이끌었다.\n- 미중 무역 휴전 연장 소식으로 투자 심리가 크게 개선되었으나 수출 통제 법안 이슈로 일부 반도체 종목은 약세를 나타냈다.\n- 연말 연휴를 앞두고 거래량이 줄어든 가운데 지정학적 리스크 완화와 긍정적인 경기 전망이 지수 상방 압력으로 작용했다.\n\n**💬 핵심 Q&A**\n- **Q. 미중 무역 휴전 연장이 뉴욕증시 산타랠리를 끌어올린 메커니즘은 무엇인가?**\n  A. 양국 간 관세 폭탄 우려가 일시적으로 해소되면서 글로벌 공급망 불안이 완화되고 투자 심리가 회복되었기 때문이다. 연말 거래량이 적은 상황에서 지정학적 악재 완화 소식이 매수세를 자극하여 지수를 동반 상승시켰다.\n- **Q. 산타랠리 진행 중에도 반도체 업종이 약세를 보인 배경과 파급 여파는 무엇인가?**\n  A. 미국 정부의 대중 수출 통제 법안 강화 악재가 직접적으로 작용했기 때문이다. 증시 전반의 상승세에도 불구하고 규제 리스크에 노출된 핵심 반도체 기업들의 실적 우려가 반영되며 업종 간 차별화 장세가 나타났다.\n- **Q. 연말 산타랠리가 내년 초 상승장으로 이어질 수 있는지 판단하는 분기점은 무엇인가?**\n  A. 향후 공개될 FOMC 의사록에서 확인될 연준의 통화정책 기조와 1분기 기업 실적 전망치다. 단순히 계절적 수급으로 오른 증시가 유지되려면 금리 인하 기대감과 기업 이익 성장이 후속적으로 뒷받침되어야 한다.\n\n**👀 앞으로 볼 포인트**\n- 연말 연휴 기간 뉴욕증시 3대 지수의 추가 상승 여부\n- 미국 반도체 수출 통제 법안의 세부 시행안 발표\n- 연준 FOMC 의사록 공개에 따른 시장 금리 반응\n\n<sub>참고: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZVjhGZHpHZWxGeXppVlpudnQydkxWd2lpdm5qdVBmc1JvTHliaVBkbFVyUERNU0p1a09maDRCbHRfUmtlTFlPX3AzOWVOUUF5SWFuTlQtZjk1UjjSAWBBVV95cUxQdnQxaFF6WFB4OUppb1d4cDY1Rjc4MC05bzBWN0hJVzNoZVgtOHlJN0UxUTdtbWZxTExmSjI0VThWTUt1dUd0eVJaT19wUTNiT2FSaHZuT2h0dGlEWTF4VVo?oc=5)</sub>\n\n---\n\n### 2. 미중 무역휴전 연장 합의 타결로 환율 하락 및 산타랠리 재개\n> 키워드: 미중 무역휴전 연장\n\n**📌 무슨 일이 있었나**\n- 미국과 중국의 무역 휴전 연장 협상이 한때 결렬 위기에 직면했으나 중국 측의 장기 갱신 요구 속에 막판 타결에 성공했다.\n- 무역 휴전 연장 소식이 전해지면서 뉴욕증시는 산타랠리를 재개했고 글로벌 위험자산 선호 심리가 급속히 회복됐다.\n- 서울 외환시장에서 원·달러 환율은 무역 긴장 완화에 따른 달러화 약세로 1,330원대 중반으로 떨어져 거래됐다.\n- 다만 트럼프의 오락가락 행보와 정책 불확실성으로 인해 무역 휴전 연장의 긍정적 효과가 다소 퇴색될 수 있다는 지적도 제기됐다.\n\n**💬 핵심 Q&A**\n- **Q. 협상 결렬 위기까지 갔던 미중 무역 휴전 연장이 전격 타결된 구체적 배경은 무엇인가?**\n  A. 양국 모두 연말을 앞두고 무역 전쟁 재개에 따른 체력 부담과 증시 충격을 피하고자 하는 실리적 이해관계가 맞아떨어졌기 때문이다. 중국의 장기 갱신 요구 속에 미봉책이 아닌 일정 기간 유예에 합의하며 시장 충격을 막았다.\n- **Q. 무역 휴전 연장이 외환시장과 원·달러 환율에 미친 구체적 파급 경로는 어떠한가?**\n  A. 글로벌 교역 위축 공포가 완화되면서 안전자산인 달러화 선호가 줄어들고 달러 약세가 유도됐다. 이에 따라 원화 가치가 강세를 보이며 원·달러 환율이 1,330원대 중반으로 하락 진정되는 결과를 가져왔다.\n- **Q. 이번 무역 휴전 연장이 시장의 장기 호재로 안착하기 위한 조건은 무엇인가?**\n  A. 미국의 오락가락하는 정책 행보가 정돈되고 대중 수출 통제 등 비관세 장벽에 관한 실질적 합의문이 도출되어야 한다. 단순 시한 연장에 그칠 경우 유예 기간 만료 시점마다 시장 변동성이 다시 증폭될 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 미중 추가 후속 협상 타결 내용 및 장기 갱신 여부\n- 원·달러 환율 1,330원대 유지 및 외환시장 변동성\n- 미국 행정부의 추가 대중 통제 조치 발표 여부\n\n<sub>참고: [MBC 뉴스](https://news.google.com/rss/articles/CBMidkFVX3lxTFBlQWFYOTVMT05qdUJkWXVhWmlRUy1qNV9RWE9UaElyQ2RqazNFYU84UDMtZXJEbW8wcDluRUlUSWZYekU5V0swSjEzX09seTktNXhsQWg0ZFJOZ3ZseXlYUzdsOWppSlVvUnhXUUYyZktzdlpCVlHSAXZBVV95cUxOS3ppZGhvRWo0S1hvSXE0czJxMDN0UkZkSk4xM3NIakJ2S1FSYXFXM0RVNWtMU3NReFhoT3Z2WVp4czRwUE1mYmhjeS1hd0w4ZF82M1hIeXNtcm9EZEF6elV3V3Y0ZS1wakQ3b2ZsOTBJdl9kb1VB?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wUzl1ektzSE96WWRrQ2hqT1pNZ1ctN3RacFg2MHlEZEhYQWpQNGlhZmU3cU11QmlhZjRoTU9CQzlkM19BOElTVGMyNDdSa3VtME1QLVJkZHdzX0HSAWBBVV95cUxQQWZvWjdXRmp6TWtWM0YwaVlFLXQ5RDczdUVVTWJYbWNVRkd6Ty0xVW05dXZGejIyS3lKcS1uQkpWVWxlTEFKd0tSbi1vc0tBaVcxU01mNF9lRVQwclZPaUQ?oc=5) / [머니투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yX1FTdVpiSEJUS1h4Y1VzSkRBZDZRRTdITkU2YWxhbU9ISWdPQkhxa3BYcEgta2pvTXB6Tk5yakdpcV9wdjlIMGdZUUs4ckRLdmFNQ1BxZFNxY2hZTGpJOHpLdkVTSWgz0gFuQVVfeXFMTjc0Tkt5X0w1MWlBZjZ0aWF2YzZYb0IwM01vSkpVNjZrQi0wX3ZtMXFzSlluT0R5Nm5MRFRuVDJOcDFwcVNhVko0MnRlQnJTcXpXMVJGb1lHZjFzeTlzQjBNZDVlbzN1ZjgzRXR3SXc?oc=5)</sub>\n\n---\n\n### 3. 내년 S&P500 전망치 7000~9000 격차 극대화되며 월가 시각 대립\n> 키워드: 증시 전망 엇갈려\n\n**📌 무슨 일이 있었나**\n- 월가 주요 기관들의 내년 미국 증시 전망이 극과 극으로 갈라지며 S&P500 지수 목표치 격차가 최대 29%까지 벌어졌다.\n- 일부 투자은행은 S&P500 지수가 9000선까지 폭등할 것으로 낙관한 반면, 다른 한쪽은 7000선에 머물 것으로 예상해 금융위기 이후 두 번째로 큰 시각 차이를 보였다.\n- 엔비디아와 앤트로픽 등 주요 AI 기업들의 시가총액 변동과 실적 호조가 증시를 견인하고 있으나 경기 둔화 우려도 공존하고 있다.\n- 뉴욕 증시가 산타랠리 기대감으로 연말 상승세를 이어가고 있음에도 불구하고 내년도 증시 방향성에 대한 장기 예측은 양극화됐다.\n\n**💬 핵심 Q&A**\n- **Q. 월가 예측가들의 내년 S&P500 전망치 격차가 금융위기 이후 최대 수준으로 벌어진 근본 원인은 무엇인가?**\n  A. AI 투자 열풍에 따른 이익 성장 지속성에 대한 평가와 고금리 누적 여파에 따른 경기 둔화 위험을 바라보는 뷰가 완전히 엇갈리기 때문이다. 한쪽은 기술 혁신의 생산성 증대를 긍정 평가하는 반면, 다른 쪽은 밸류에이션 부담을 경고하고 있다.\n- **Q. 증시 전망의 극심한 양극화가 기관 투자자들의 포트폴리오 운용에 미치는 영향은 무엇인가?**\n  A. 확신이 부족한 상태에서 주식 비중을 극단적으로 늘리거나 줄이기 어려워져 시장 변동성이 커질 때 매매가 쏠리는 현상이 심화된다. 이로 인해 빅테크 중심의 쏠림 현상이 유지되거나 중소형주와의 수익률 격차가 커질 수 있다.\n- **Q. 내년 증시가 낙관론(9000선)과 비관론(7000선) 중 어느 쪽으로 기울지 결정할 분기점은 무엇인가?**\n  A. AI 빅테크 기업들의 투자가 실제 매출과 영업이익 증가로 증명되는지 여부와 연준의 금리 인하 속도다. 기업 실적이 높은 밸류에이션을 받쳐주고 경기 연착륙이 확인되면 낙관론이 힘을 얻을 가능성이 높다.\n\n**👀 앞으로 볼 포인트**\n- 월가 주요 투자은행들의 내년 S&P500 목표주가 수정치\n- 빅테크 및 AI 관련 기업들의 4분기 실적 발표\n- 미국 경기 연착륙 여부를 가름할 주요 고용·물가 지표\n\n<sub>참고: [산경투데이](https://news.google.com/rss/articles/CBMicEFVX3lxTE9jWjVyTDM3ZmJWYjFjQnlsYnowUFpFQVNPUzNNdHVxNTBLWXh6V2dzWkFQTkJMLVIyaFpPQkpIaFR4b1B0OEdXOTdKcjVxYUpsWU0yQTJYaVNwS2VwaExJWnkwOWZoYWgzTjZoNTVzWkPSAXRBVV95cUxQd1pmNHhoQzdUY2lRLTJtcWhzcEFkX2NWY0taOERSakRXc3ItelpqajJ2bXh6dE5LVHVnY1lPWlFhZEhTdXZFU0hBUURpcWZkRUlLZWxUUjlpVUF1aE9WM01DeGxjRkNPNC1xUkF1czJoS0JxSQ?oc=5) / [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5) / [YTN](https://news.google.com/rss/articles/CBMib0FVX3lxTE9qMUlvd3BQcGlSOVRJS2FOZG8wRDZ2aEhYUkhRS3ZIOHJWWmgtN0lMTWJ2TEJQUU9rZ2NUQjFUOEVjT2VZVWhUamdtYmg2Sy11T05PQ1pCYTdzLUhLX2dsczBxcmZKSFYyMjU3UDdOYw?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
+    "generation_mode": "gemini"
+  },
+  "2026-12-26": {
+    "period_label": "2026년 12월 26일 (토)",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-26",
+    "domestic": {
+      "keywords": [
+        "국민연금 국내주식 한도 축소",
+        "코스피 내년 전망 엇갈려",
+        "기업 사이버 공격 해킹 비상"
+      ],
+      "results": {
+        "국민연금 국내주식 한도 축소": {
+          "headline": "국민연금 국내주식 비중 상한 26.8%로 축소",
+          "facts": [
+            "국민연금이 내년 국내주식 투자 상한선을 기존 28.8%에서 26.8%로 2%p 하향 조정하며 자산 배분 비중을 축소한다.",
+            "국내주식 허용 범위 또한 기존보다 좁혀진 ±4%p로 조정됨에 따라 시장 변동성에 대응하는 운용 유연성이 다소 줄어들 전망이다.",
+            "코스피가 5000선 아래로 주저앉으며 국민연금이 국내 주식 시장에서 약 108조 원의 손실을 기록한 것이 이번 한도 축소의 배경으로 작용했다.",
+            "해외 투자 확대에 따른 환율 변동 리스크를 관리하기 위해 한국은행과의 외환 스와프(환헤지) 거래를 1년 더 연장하기로 결정했다.",
+            "과거 수익률 제고를 위해 국내주식 한도를 늘렸던 정책을 철회하고 다시 비중을 줄이는 방향으로 선회하며 포트폴리오 다변화에 집중한다."
+          ],
+          "watch": [
+            "국민연금의 국내주식 기계적 매도 물량 출회 시점",
+            "한국은행과의 환헤지 연장에 따른 원·달러 환율 추이",
+            "내년도 기금운용본부의 해외 자산 배분 세부 실행 계획"
+          ],
+          "qna": [
+            {
+              "q": "코스피가 5000선으로 급락한 상황에서 비중 상한을 더 낮추는 이유는 무엇인가?",
+              "a": "국내 주식 시장에서만 108조 원에 달하는 대규모 평가 손실이 발생하면서 기금 전체의 수익률 방어와 리스크 관리가 시급해졌기 때문이다. 특정 시장에 편중된 위험을 분산하고 장기적인 수익 안정성을 확보하기 위해 국내 비중을 줄이고 글로벌 자산으로 눈을 돌리는 전략적 판단이다."
+            },
+            {
+              "q": "허용 범위를 ±4%p로 축소한 조치가 시장에 미치는 구체적인 영향은 무엇인가?",
+              "a": "운용역들이 시장 상황에 따라 주식을 더 사거나 팔 수 있는 재량권이 줄어듦을 의미하며 이는 시장 급락 시 '안전판' 역할을 하던 국민연금의 매수세가 약해질 수 있음을 시사한다. 주가가 일정 범위를 벗어날 경우 기계적인 비중 조절 매물이 쏟아져 나와 증시 변동성을 오히려 키울 우려가 있다."
+            },
+            {
+              "q": "한국은행과의 환헤지 연장이 국내 증시와 어떤 상관관계가 있는가?",
+              "a": "국민연금이 해외 투자를 위해 시장에서 직접 달러를 사들이면 원화 가치가 하락하여 국내 증시의 외국인 수급에 악영향을 줄 수 있다. 한은과의 스와프 연장은 시장을 통하지 않고 달러를 조달하게 함으로써 환율을 안정시키고 간접적으로 국내 금융 시장의 심리적 위축을 막는 효과가 있다."
+            }
+          ]
+        },
+        "코스피 내년 전망 엇갈려": {
+          "headline": "코스피 9000선 낙관론 vs 7000선 비관론 팽팽",
+          "facts": [
+            "국내 증권사들은 내년 코스피 상단을 최고 9000선까지 제시하며 강세장을 전망하는 반면 월가 등 외신은 7000선에 머물 것으로 내다봤다.",
+            "올해 코스피 전망치가 두 달 만에 상단을 돌파하는 등 예측이 빗나간 사례가 많아 증권가 전망에 대한 투자자들의 신뢰도는 낮아진 상태이다.",
+            "2026년 증시는 조선·방산·원자력 등 기존 주도주들이 힘을 잃은 반면 금융주들은 상대적으로 견조한 흐름을 보이며 버텼다.",
+            "국내 큰손인 국민연금이 국내주식 비중 한도를 축소하기로 결정하면서 수급 측면에서의 하방 압력이 내년 증시의 주요 변수로 떠올랐다.",
+            "증권사들의 작년 예상치가 대부분 실제 지수 흐름과 일치하지 않았다는 비판 속에 내년 전망치 역시 기관별로 극명한 차이를 보인다."
+          ],
+          "watch": [
+            "국내 주요 증권사들의 내년도 기업 이익 추정치 하향 여부",
+            "금융주 중심의 밸류업 프로그램 지속 가능성",
+            "외국인 투자자의 코스피 순매도 전환 시점"
+          ],
+          "qna": [
+            {
+              "q": "국내 증권사가 제시한 9000선과 월가의 7000선 전망은 왜 이렇게 큰 차이가 나는가?",
+              "a": "국내 증권사들은 반도체 및 수출 기업의 실적 회복과 밸류업 정책에 따른 저평가 해소에 무게를 두는 반면, 월가는 한국의 높은 대외 의존도와 글로벌 긴축 여파를 더 심각하게 보기 때문이다. 특히 국민연금의 국내 비중 축소와 같은 수급 악재를 해외 기관들이 더 보수적으로 평가하고 있다."
+            },
+            {
+              "q": "작년 주도주였던 '조방원' 섹터가 지고 금융주가 버틴 현상을 어떻게 해석해야 하는가?",
+              "a": "수출 경기 둔화 우려로 인해 성장주 성격의 조선, 방산, 원자력 섹터에서 차익 실현 매물이 쏟아진 반면, 금리 환경과 주주 환원 정책의 수혜를 입는 금융주로 자금이 이동했기 때문이다. 이는 시장의 성격이 공격적인 성장 중심에서 방어적인 가치주 중심으로 이동하고 있음을 보여준다."
+            },
+            {
+              "q": "증권사 전망치가 자주 틀림에도 불구하고 투자자가 주목해야 할 지표는 무엇인가?",
+              "a": "지수 숫자 자체보다는 증권사들이 전망의 근거로 삼는 이익 성장률의 방향성과 환율 변동폭에 주목해야 한다. 기업들의 실제 영업이익 추정치가 분기별로 하향 조정되는지 여부가 지수 9000선 달성 혹은 7000선 추락을 결정짓는 실질적인 분기점이 될 것이다."
+            }
+          ]
+        },
+        "기업 사이버 공격 해킹 비상": {
+          "headline": "단돈 9만원에 뚫리는 보안에 사이버보험 가입 급증",
+          "facts": [
+            "유럽중앙은행(ECB)은 대규모 사이버 공격으로 인한 금융 시스템 마비에 대비해 시민들에게 비상용 현금을 보관하라는 지침을 내렸다.",
+            "네이버클라우드의 공공기관용 서비스가 해킹당해 일부 관리자 정보가 유출되는 사고가 발생하며 공공 보안망에 비상이 걸렸다.",
+            "단돈 9만 원 수준의 저가형 해킹 도구로도 기업 전산망을 마비시킬 수 있는 환경이 조성되면서 한국 기업들이 주요 표적이 되고 있다.",
+            "사이버 공격 위협이 커지자 기업들이 앞다투어 사이버보험에 가입하며 올해 11개월 만에 보험료 규모가 작년 전체 수준을 넘어섰다.",
+            "국가안보실은 연휴 기간을 노린 사이버 테러 가능성을 경고하며 정부 및 주요 기업의 대비 태세를 긴급 점검했다."
+          ],
+          "watch": [
+            "정부의 공공 클라우드 보안 가이드라인 강화 대책",
+            "사이버보험 특약 범위 및 보상 한도 상향 추이",
+            "AI 기반 해킹 툴에 대응하는 보안 솔루션 시장 성장세"
+          ],
+          "qna": [
+            {
+              "q": "유럽중앙은행이 디지털 시대에 역설적으로 '현찰 보관'을 권고한 이유는 무엇인가?",
+              "a": "고도화된 사이버 공격이 은행 결제 시스템이나 전력망을 동시에 타격할 경우 디지털 결제 수단이 완전히 먹통이 될 수 있기 때문이다. 이는 사이버 위협을 단순한 정보 유출 사고가 아닌 국가 경제 시스템의 물리적 마비를 초래할 수 있는 안보 위협으로 간주하기 시작했음을 의미한다."
+            },
+            {
+              "q": "네이버클라우드 공공 서비스 해킹 사고가 산업계에 주는 경고는 무엇인가?",
+              "a": "가장 높은 보안 수준을 요구하는 공공기관용 클라우드조차 관리자 계정 탈취에 취약할 수 있음을 보여준 사례이다. 이는 개별 기업의 보안을 넘어 공급망 전체의 보안(Supply Chain Security)이 무너질 경우 연결된 모든 공공 서비스가 도미노처럼 위험해질 수 있음을 시사한다."
+            },
+            {
+              "q": "사이버보험 가입이 급증하는 것이 기업의 리스크 관리에 실질적인 도움이 되는가?",
+              "a": "해킹 사고 발생 시 발생하는 막대한 복구 비용과 법적 배상 책임을 분산할 수 있다는 점에서 재무적 완충 작용을 한다. 다만 보험 가입이 보안 사고 자체를 막아주는 것은 아니므로, 보험사들이 요구하는 보안 준수 사항을 이행하는 과정에서 기업 전반의 보안 표준이 상향 평준화되는 부수적 효과를 기대할 수 있다."
+            }
+          ]
+        }
+      },
+      "news": {
+        "국민연금 국내주식 한도 축소": [
+          {
+            "title": "국내주식 한도 늘렸던 국민연금 다시 줄인다…수익률엔 득이었을까 - 더스쿠프",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84eGEwbTZoU0twZFRfcVZpOFZpSHZBUHd3dzFxOE5qcnlVYXhUS3g3ZmF1WGszVVFUZjBmREo2UEpOSWU5N1lPbUN6aEdiM1B0eFFIVnVjVi1ERzRod3BtXzFoOGZXUUEtWVduZVlB?oc=5",
+            "source": "더스쿠프",
+            "published": "12-25 14:19",
+            "snippet": "국내주식 한도 늘렸던 국민연금 다시 줄인다…수익률엔 득이었을까 더스쿠프"
+          },
+          {
+            "title": "국민연금 내년 국내주식 투자상한 28.8%→26.8% 축소 - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NZGdZQmxSRzJxYjd1Vi1mdkh3Mnc5T01lZkhwZ3hYSHIzRVhzMzlwV0ZXb0tjdkplU3NEaUhJZWt1dHR4d3Uta1pBN282bHdveGd6MGdYcHd2ekNZd0Z6YVRZcW5vM2F2UjBDd3BiUUk?oc=5",
+            "source": "연합인포맥스",
+            "published": "12-25 12:59",
+            "snippet": "국민연금 내년 국내주식 투자상한 28.8%→26.8% 축소 연합인포맥스 국민연금 기금운용위원회에서 발언하는 정은경 장관 연합뉴스 국민연금, 주식·채권 투자 허용범위 조정‥환헤지 1년 연장 MBC 뉴스 5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다 전자신문 국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은 매일경제 마켓"
+          },
+          {
+            "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다 - 전자신문",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1cmZVSFVzandXNjdZN2dKdWZfWWtHdnc3bFBUb0phOWdVaFNDVUt1aFNhYmFSZGtfZFBjT0x6YnFnTjhsYmgtZjZXMUFOZw?oc=5",
+            "source": "전자신문",
+            "published": "12-25 21:26",
+            "snippet": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다 전자신문"
+          },
+          {
+            "title": "국민연금 내년부터 국내주식 허용범위 축소 ±4%p로 조정 - 전남일보|진일보",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QX0toNzRCY1Vic3pfWVZPMzJqUVp4TVlCaURQMnhsWm1PZHpveVFyV09XbEFRYU9sYndJYTNhVWZhaTRsOVFLa19LQTFuQlE3dWp1NFFMeldCdUJFTWJGMUtiU3R1c0p4RGZ2MVhEQQ?oc=5",
+            "source": "전남일보|진일보",
+            "published": "12-25 19:03",
+            "snippet": "국민연금 내년부터 국내주식 허용범위 축소 ±4%p로 조정 전남일보|진일보"
+          },
+          {
+            "title": "국민연금, 내년 국내주식 비중 상한 24.8% … 한은과 환헤지 1년 연장 - 파이낸셜신문",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KenZBaVo3c3dZM0F5UXZmMDdyM2t3eGxwZ18teWIxNjdseXVUd29UWE1pRXpXMng5THRPSHRYeVRncTBOOUlQZGhpalVZMGZaZU0wdWtyYXBKLUktMlZTbFdEYUFhTmc2Qm1n?oc=5",
+            "source": "파이낸셜신문",
+            "published": "12-25 15:07",
+            "snippet": "국민연금, 내년 국내주식 비중 상한 24.8% … 한은과 환헤지 1년 연장 파이낸셜신문"
+          },
+          {
+            "title": "국민연금, 국내주식 상한 28.8→26.8%로 축소 - AMEET MEDIA",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oYUVPREoxT3JidHA3cWpGSDVXYkJEQVhLaTBCdUYydWVKUmt0SEVZMnZBb3k3Z0syT0xMUGVkWHJkYm43QXQ2RklLempDYVRVTnR1ZjlWNDduQ3ZaUjNmNjJnckZIR0hsMUxQVjI5VmNlLUZpc2Jj?oc=5",
+            "source": "AMEET MEDIA",
+            "published": "12-25 04:24",
+            "snippet": "국민연금, 국내주식 상한 28.8→26.8%로 축소 AMEET MEDIA"
+          }
+        ],
+        "코스피 내년 전망 엇갈려": [
+          {
+            "title": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' - 더구루",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hYUpyS2dRUnhaNlRPb3dRU25WMlFIbkYyY0tFbjZhRDI2MGVmeHp3WmZ4OFc1ZEpwV0pWS3UzdnZrMW1yQTZNUWRGMVh6QlNfT0xzZm8yUEt6RFgyNUE?oc=5",
+            "source": "더구루",
+            "published": "12-26 00:00",
+            "snippet": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' 더구루"
+          },
+          {
+            "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다 - 전자신문",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1cmZVSFVzandXNjdZN2dKdWZfWWtHdnc3bFBUb0phOWdVaFNDVUt1aFNhYmFSZGtfZFBjT0x6YnFnTjhsYmgtZjZXMUFOZw?oc=5",
+            "source": "전자신문",
+            "published": "12-25 21:26",
+            "snippet": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다 전자신문"
+          },
+          {
+            "title": "[증권가H] 증권가, 내년 코스피 최고 9000 전망 등 - 한스경제",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlR0xWVVJfeW1Id3pOaU0zNzVTMDJVejVESUFienZWNWx6c084TmM3ZXVlUzhtTmVDdjkxNzlCU3kxR3Rfd3UyS2liY3I3R3E0RFp4VGpUZ0VzTmNvM1hYN0w5d2VjZHRYaFpN0gFvQVVfeXFMT1BBeEExWVl4SkxFWEZjVUIxQkxJQnlyVUt2UE5NeW1kMXo0M3hRRUlFZGpiNEIwNmFxNWZTa285YUlEUmMwdTdUdjF2T1AwNkJyeWxPZVVxM2pjd0tNbU1ZdVF2OTRaZUdlaVFQSzM4?oc=5",
+            "source": "한스경제",
+            "published": "12-25 23:20",
+            "snippet": "[증권가H] 증권가, 내년 코스피 최고 9000 전망 등 한스경제"
+          },
+          {
+            "title": "증권사 올해 코스피 전망, 두 달도 안 돼 상단 뚫려…내년은 최고 9천 - KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YV01MRmd0dzB1NEpjeFZNb0d6NkVicW5FcFBWZEJFSm5XMjRMYUVSaVIxcVl4TExJY0JPNzVEMWllVUtNSmpBTEd0UEQ5OEp5eF9tNDQ5amlUaGc?oc=5",
+            "source": "KBS 뉴스",
+            "published": "12-25 10:26",
+            "snippet": "증권사 올해 코스피 전망, 두 달도 안 돼 상단 뚫려…내년은 최고 9천 KBS 뉴스"
+          },
+          {
+            "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다 - 한국경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CbV9KeUx1NWs4dWZZMGhUR3RQUnlYcmkyajk3RW5HcDl6U3pWZ1lITFlRdnpmR0docE1IQ1Rqek9TYXBwS0N0NndTUWllaGktYjk3QTgxeEYwdw?oc=5",
+            "source": "한국경제",
+            "published": "12-25 16:58",
+            "snippet": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다 한국경제"
+          },
+          {
+            "title": "더는 못 믿을 증권사 ‘코스피 전망’…작년 예상치 대부분 틀려 - 동아일보",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JN2ZxQjFJck5TVU5WcXZ3RGZXSWRLa3pSM0g0QjJVVV9jV0l6MVdKNzdtRk5mMTczTnplcEd1Xy11dVBzRlpMQ0FSNjI2OGpwUWxWSVZmUDh6UWRObXpVNzROTE1aVnp0d21ScnBZZnB1S1dxSVHSAWZBVV95cUxNcFdrakU2N3B5a1BYVHAzTFkxbXpkOTJoVDVKTjRFaGxOXzNuYzF3TXZELWloWnBqdm9fX2dhREp2dUFkbEVEb09DZ2t3WWxvVDlBczlfanhnYk00X0VkTzhRQWFZOEE?oc=5",
+            "source": "동아일보",
+            "published": "12-25 14:28",
+            "snippet": "더는 못 믿을 증권사 ‘코스피 전망’…작년 예상치 대부분 틀려 동아일보"
+          }
+        ],
+        "기업 사이버 공격 해킹 비상": [
+          {
+            "title": "유럽중앙은행 “집에 현찰로 비상금 보관하라”…‘사이버 공격’ 대비 지침 - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yWG9qdV9TOUltbkdIQWg3YVhKaUl1bmkzSUR0b3NrQ2hmSi1jODZsWUxtaFAycmVEdDhvWWM5ZzdHT0tmSlZrVzhFQXlfdlQ2YThCV1R0TXB3XzUxZUJ5V3BHRFdBejF3RDJCWk1R?oc=5",
+            "source": "한겨레",
+            "published": "12-25 09:49",
+            "snippet": "유럽중앙은행 “집에 현찰로 비상금 보관하라”…‘사이버 공격’ 대비 지침 한겨레 “집에 현금 꼭 챙겨두세요”…유럽서 날아온 섬뜩한 경고, 왜 이데일리 “현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속으로? [핫클립] KBS 뉴스 사이버 공격 대비 캐나다 권고... 내가 비상식량 대신 산 것 OhmyNews 은행에 돈이 떨어진 날, 우리가 확인한 것은 돈의 정체다 네이버 프리미엄콘텐츠"
+          },
+          {
+            "title": "국가안보실 \"연휴 노린 사이버 공격 막아야\"‥대비 태세 점검 - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NSVdKYjJLQWt1ZFo2bDhHX3BnUXJsbjFsSS1mQWo4LTI3UG1Ickt6eFluRER0Y0hDRmVlNnNNM2Y2UmlUa3VscHdCUlhMV01ybVpMcDVKcnByTl9HSHhnMGNXOXBNX3NuN2FycVRzMV9tdENaUWxOMGhB0gF6QVVfeXFMT01OTXQ4V0xqaUxDUWRUNmRvZXZCWjJQcGNCM2dBN1hrdlhoOHVLNFNOUHpTTmpwVU4yWVZ0Q2JGM3JyUkR0VnpveHUyV1cxYlFmR1JoaXk1d0IwVldqVlBJaTExdG1OX0xkWFU2MFlONjF3alFPZS1PTUE?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-25 14:40",
+            "snippet": "국가안보실 \"연휴 노린 사이버 공격 막아야\"‥대비 태세 점검 MBC 뉴스 국가안보실, 연말연시 사이버공격 대비 강화…\"조기 탐지·차단\" 연합뉴스 청와대, 성탄절 사이버 안보 점검…연휴 노린 사이버공격 선제 대응 서울경제 (보도설명) 사전예방중심 정책 전환 및 기관장 책임 강화 제도 개선 추진 대한민국 정책브리핑 [취재노트] 처벌보단 예방… 개보위, '사전 차단' 기관으로 거듭나야 뉴스웍스"
+          },
+          {
+            "title": "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월 - 전자신문",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4ZUt2ZmNFM3F1NGxXNWNBWjkyaTQ5SDB5Y0IyMVZEQlhJTTJxT2V5eW1EWUM5aXluRW11UWQwdUpRZ256emJlUTluRmczUQ?oc=5",
+            "source": "전자신문",
+            "published": "12-25 13:06",
+            "snippet": "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월 전자신문 잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월 연합뉴스 잇단 해킹에 기업들 사이버보험 가입 증가 경향신문 해킹 사고에 기업 손실은 보험 방어…고객 피해 배상은 ‘외면’ 부산일보 AI 해커가 무서워…인도 은행들, 사이버보험부터 챙긴다 마켓인"
+          },
+          {
+            "title": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상 - 한국경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BRUlUR0I4MF9lYXZUcUN0X2xNNzJ0cmd5alhuYm1wWFJOdnVwcElYazhfaEU0SUJrMFc3cUpxOGhrWUhzbjg2bmN1YVo0MUFtcTdoU0d2VHRLZw?oc=5",
+            "source": "한국경제",
+            "published": "12-25 17:36",
+            "snippet": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상 한국경제 \"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증 YTN 사이언스 AI 모의해킹 도구 확산…거세지는 사이버 공격 IT조선 AI가 스스로 업무하고 소프트웨어 역공학... 이정아 라온시큐어 대표 “2027년 보안, AI·양자·REA 3대 축” 보안뉴스 “10분 늦으면 끝장인데…AI 해킹 시대에 ‘회의’만 하는 韓” 신동아"
+          },
+          {
+            "title": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출 - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyUTNqU2NjMDhEeGRUQlMwQl9lWGNqZm9XTmxOTjM0N2c4czN4bGd6TVVtU0JaSWJ4eDdXeS1kOWh6VTJqQzN5VG5EMmtQWDhYLXFaMDBhX0p0bDNLcEFVTA?oc=5",
+            "source": "한겨레",
+            "published": "12-25 20:12",
+            "snippet": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출 한겨레 네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출 연합뉴스 NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란 지디넷코리아 [단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수 데일리시큐 KT클라우드, '비즈오피스' 뚫렸다…고객 이메일 등 유출 : 네이버 블로그 Naver Blog"
+          },
+          {
+            "title": "AI 해킹에 비상 걸린 호주…연말연시 정부 온라인 서비스 중단 - 중앙일보",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5acXA3TmxfTzhqYzdvdFZ6a1E4VGF3NWVtMWhvdW5IZmo2Z0h1MEpMak5EVEdubjBCeWdTY0VtQ3kzeDFBSUdaMjI1dkl1dlY5MFhYdHZR?oc=5",
+            "source": "중앙일보",
+            "published": "12-25 17:42",
+            "snippet": "AI 해킹에 비상 걸린 호주…연말연시 정부 온라인 서비스 중단 중앙일보"
+          }
+        ]
+      },
+      "queries": {
+        "국민연금 국내주식 한도 축소": [
+          "국민연금 국내주식 비중",
+          "국민연금 국내주식 투자 현황",
+          "국민연금 국내주식 보유 현황",
+          "국민연금 국내주식",
+          "국민연금 국내주식 비중 확대",
+          "국민연금 국내주식 수익률",
+          "국민연금 국내주식 비율",
+          "국민연금 국내주식 투자 비중"
+        ],
+        "코스피 내년 전망 엇갈려": [
+          "코스피 내년 전망",
+          "코스피 내년 마지막 불꽃",
+          "코스피 내년 상반기 추가 폭락 경고 및 김영익 교수 주가 전망에 대해 알려줘",
+          "코스피 내년"
+        ],
+        "기업 사이버 공격 해킹 비상": [
+          "기업 사이버보험",
+          "기업 은행 사이버 연수원",
+          "사이버 펑크 기업",
+          "사이버 펑크 노마드 기업 부랑자 차이",
+          "사이버펑크2077 노마드 부랑아 기업",
+          "사이버펑크 노마드 부랑아 기업 차이",
+          "사이버펑크 기업 루트",
+          "사이버펑크 2077 기업"
+        ]
+      }
+    },
+    "global": {
+      "keywords": [
+        "뉴욕증시 산타랠리 기대감",
+        "미중 무역휴전 연장 소식",
+        "월가 내년 증시 전망 팽팽"
+      ],
+      "results": {
+        "뉴욕증시 산타랠리 기대감": {
+          "headline": "미중 무역휴전 연장에 뉴욕증시 산타랠리 시동",
+          "facts": [
+            "뉴욕증시 3대 지수가 미중 무역휴전 연장 소식에 일제히 상승 마감하며 연말 산타랠리에 대한 기대감을 높였다.",
+            "나스닥 지수는 기술주 중심의 매수세가 유입되며 0.63% 상승했고 S&P500과 다우 지수 역시 동반 상승세를 기록했다.",
+            "미중 양국이 무역 전쟁의 일시적 중단을 연장하기로 합의했다는 소식이 시장의 불확실성을 해소하며 투자 심리를 개선시켰다.",
+            "무역 휴전 소식 직후 미중 간의 무역 갈등 완화가 글로벌 공급망 안정으로 이어질 것이라는 분석이 증시 상승의 동력이 되었다.",
+            "연말 거래량이 줄어든 상황에서도 호재성 뉴스에 민감하게 반응하며 주요 지수들이 신고가 부근에서 견조한 흐름을 보이고 있다."
+          ],
+          "watch": [
+            "연말 쇼핑 시즌 소비 데이터 발표 결과",
+            "미중 무역휴전의 구체적인 이행 조건 및 기간",
+            "나스닥 기술주들의 추가 상승 여력 및 밸류에이션"
+          ],
+          "qna": [
+            {
+              "q": "미중 무역휴전 연장이 왜 산타랠리의 핵심 트리거가 되었는가?",
+              "a": "연말 증시는 대형 이벤트가 부재한 경우가 많은데, 가장 큰 매크로 리스크였던 미중 관세 전쟁의 재발 우려가 사라졌기 때문이다. 관세 비용 증가에 대한 공포가 줄어들면서 기업들의 내년 수익성 전망이 개선된 점이 투자자들을 시장으로 불러모았다."
+            },
+            {
+              "q": "나스닥이 0.63% 상승하며 상대적으로 강세를 보인 이유는 무엇인가?",
+              "a": "무역 휴전은 글로벌 공급망에 의존하는 대형 기술주들에게 직접적인 비용 절감 효과를 준다. 특히 중국 내 생산 비중이 높거나 중국 시장 매출 비중이 큰 빅테크 기업들의 불확실성이 제거되면서 기술주 중심의 나스닥이 더 탄력적으로 반응한 것이다."
+            },
+            {
+              "q": "이번 상승세가 연초까지 이어지는 '1월 효과'로 연결될 가능성은 있는가?",
+              "a": "무역 휴전이라는 정치적 합의가 실질적인 경제 지표 개선으로 확인되어야 지속 가능하다. 만약 휴전 연장 직후 발표되는 미국의 소비 지표나 고용 지표가 예상보다 강하게 나올 경우 금리 인하 기대감이 꺾이며 랠리가 단기에 그칠 위험도 존재한다."
+            }
+          ]
+        },
+        "미중 무역휴전 연장 소식": {
+          "headline": "미중 무역휴전 연장 합의와 칩 통제법의 충돌",
+          "facts": [
+            "미국과 중국이 무역휴전 연장에 합의했으나 중국 측이 장기 갱신을 요구하며 협상이 결렬될 뻔한 위기를 겪었다.",
+            "무역휴전 연장 소식에 위험 자산 선호 심리가 살아나며 원·달러 환율은 1,330원대 중반까지 하락하며 달러 약세를 보였다.",
+            "트럼프 대통령은 무역휴전 연장 직후 '칩 통제법'에 서명하며 반도체 분야에서의 대중국 압박 수위를 높여 새로운 갈등의 불씨를 지폈다.",
+            "시장에서는 트럼프의 오락가락하는 행보로 인해 이번 무역휴전 연장의 실질적인 의미가 퇴색되었다는 비판이 나오고 있다.",
+            "중국은 미국의 변덕스러운 정책 변화에 대응하기 위해 보다 확실하고 장기적인 무역 보장을 요구하며 협상 막판까지 진통을 겪었다."
+          ],
+          "watch": [
+            "칩 통제법 시행에 따른 중국의 보복 조치 여부",
+            "원·달러 환율 1,330원선 지지 및 추가 하락 가능성",
+            "미국 내 반도체 기업들의 대중국 수출 허가 범위"
+          ],
+          "qna": [
+            {
+              "q": "중국이 무역휴전의 '장기 갱신'을 강력히 요구한 배경은 무엇인가?",
+              "a": "트럼프 행정부의 예측 불가능한 관세 정책으로 인해 중국 기업들의 경영 계획 수립이 불가능해졌기 때문이다. 단기적인 휴전으로는 글로벌 자본의 중국 이탈을 막기 어렵다고 판단하여 정책적 확실성을 담보받으려 했던 전략적 선택이다."
+            },
+            {
+              "q": "무역휴전 직후 서명된 '칩 통제법'은 어떤 모순을 내포하고 있는가?",
+              "a": "전체적인 무역 전쟁은 쉬어가되 핵심 기술인 반도체에서는 전쟁을 멈추지 않겠다는 미국의 '선별적 타격' 의지를 보여준다. 이는 관세 부담은 낮아져도 첨단 산업 공급망에서의 미중 분절(Decoupling)은 오히려 가속화될 것임을 의미한다."
+            },
+            {
+              "q": "환율이 1,330원대까지 하락한 것이 한국 수출 기업에 득인가 실인가?",
+              "a": "단기적으로는 수입 원자재 가격 하락과 외환 시장 안정이라는 긍정적 측면이 있으나, 수출 가격 경쟁력 측면에서는 불리해질 수 있다. 특히 미중 갈등이 반도체 통제로 이어질 경우 환율 하락의 이점보다 수출 물량 감소의 타격이 더 클 수 있어 주의가 필요하다."
+            }
+          ]
+        },
+        "월가 내년 증시 전망 팽팽": {
+          "headline": "S&P 500 전망치 격차 29%로 월가 의견 극과 극",
+          "facts": [
+            "월가 전문가들 사이에서 내년 미국 증시 전망이 S&P 500 지수 기준 최대 29%의 격차를 보이며 극명하게 엇갈리고 있다.",
+            "낙관론자들은 AI 산업의 폭발적 성장이 증시를 견인할 것으로 보지만 비관론자들은 고금리 긴축 여파로 인한 경기 침체를 경고한다.",
+            "일부 분석가들은 지수가 9000선까지 치솟을 것으로 예상하는 반면 다른 쪽에서는 7000선까지 추락할 수 있다는 비관적 시나리오를 제시했다.",
+            "AI 투자 규모의 지속 가능성과 연준의 금리 인하 시점이 내년 증시 향방을 결정할 최대 변수로 꼽힌다.",
+            "증시 반등세는 이어지고 있으나 월가 내부에서는 밸류에이션 거품과 실물 경기 괴리에 대한 우려의 목소리가 커지고 있다."
+          ],
+          "watch": [
+            "엔비디아 등 AI 대장주들의 분기 실적 가이던스",
+            "미국 소비자물가지수(CPI) 둔화 속도와 연준의 반응",
+            "S&P 500 기업들의 평균 주가수익비율(PER) 변화"
+          ],
+          "qna": [
+            {
+              "q": "전망치 격차가 29%나 벌어질 정도로 월가의 시각이 갈리는 근본 원인은 무엇인가?",
+              "a": "AI 기술이 가져올 생산성 혁명을 '실제 이익'으로 볼 것인지 아니면 '과잉 투자에 따른 거품'으로 볼 것인지에 대한 시각 차이 때문이다. 여기에 고금리 환경이 기업들의 펀더멘털을 얼마나 훼손했는지에 대한 데이터 해석이 기관마다 완전히 다르기 때문이다."
+            },
+            {
+              "q": "AI 투자가 내년 증시의 '최대 변수'가 되는 메커니즘은 무엇인가?",
+              "a": "현재 증시 상승분의 상당 부분이 AI 관련 빅테크에 쏠려 있어 이들의 실적이 기대치에 못 미칠 경우 증시 전체가 무너지는 '집중도 리스크'가 크기 때문이다. AI 인프라 투자가 실제 매출로 연결되는 속도가 둔화될 경우 낙관론이 순식간에 투매로 변할 수 있다."
+            },
+            {
+              "q": "투자자가 9000선과 7000선 사이에서 판단의 기준으로 삼아야 할 지표는?",
+              "a": "기업들의 '실적 수정치 비율(Earnings Revision Ratio)'을 살펴야 한다. 지수 전망은 주관적이지만 애널리스트들이 실제 기업들의 이익 전망을 상향하는지 하향하는지는 시장의 실질적인 체력을 보여주는 가장 객관적인 지표이기 때문이다."
+            }
+          ]
+        }
+      },
+      "news": {
+        "뉴욕증시 산타랠리 기대감": [
+          {
+            "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 - 연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5",
+            "source": "연합뉴스TV",
+            "published": "12-25 09:21",
+            "snippet": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 연합뉴스TV"
+          },
+          {
+            "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합) - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5",
+            "source": "연합뉴스",
+            "published": "12-25 04:29",
+            "snippet": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합) 연합뉴스"
+          },
+          {
+            "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감 - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZVjhGZHpHZWxGeXppVlpudnQydkxWd2lpdm5qdVBmc1JvTHliaVBkbFVyUERNU0p1a09maDRCbHRfUmtlTFlPX3AzOWVOUUF5SWFuTlQtZjk1UjjSAWBBVV95cUxQdnQxaFF6WFB4OUppb1d4cDY1Rjc4MC05bzBWN0hJVzNoZVgtOHlJN0UxUTdtbWZxTExmSjI0VThWTUt1dUd0eVJaT19wUTNiT2FSaHZuT2h0dGlEWTF4VVo?oc=5",
+            "source": "연합뉴스",
+            "published": "12-25 03:20",
+            "snippet": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감 연합뉴스"
+          },
+          {
+            "title": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑ - 프라임경제",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkakJ0ajZ4TmZDLUdfYU5fbGNnRUUzaEQteDlkNXRrQ1JLTktYd1dzNU1DTTRpT08zZTFTX3FQN2RJYXVjQ2xVS1NUVWJVOGpNZ084UlJ5cVRleDhaLTJwb2tRT1BCSGJUbkZ5Uw?oc=5",
+            "source": "프라임경제",
+            "published": "12-25 11:26",
+            "snippet": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑ 프라임경제"
+          },
+          {
+            "title": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 - 경북매일",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5SHdjSDg4WkJCRV9TUlVPWjF0anRoY0hQTk5UVHNTRk9XRFdnZzdGeDV2Y3U0WG9kUjlHS0hrR1B2RGZQVzFta2lHMk85aGs2Wm9yUHUwaWtjdw?oc=5",
+            "source": "경북매일",
+            "published": "12-25 06:17",
+            "snippet": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 경북매일"
+          },
+          {
+            "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감 - 동아일보",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zT3BXZTFqMHFOelBYdHhLY09Lakl3LWtsQVU3bUNCQk8tY01BMFNiYXVqSjZsa216a0h5djRwZGRsTGFiak1vWVljVTYzNTQ0Tkt5WFB1bW5SLTV5eFVVTjh4MktYN0dLNXR5N245Y3pHdXfSAWZBVV95cUxOdV9EUFBnSm1BbGJDazVfUmVPbm0zakVTczlWN3l4WnBhSm9xNF9hakxTTDk2WWRUTVZiY0hPWk9ESER6SXhjam44RGU0Z09Od19IME45MmFFbEdMMnBabzNaTm4tRXc?oc=5",
+            "source": "동아일보",
+            "published": "12-25 04:08",
+            "snippet": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감 동아일보"
+          }
+        ],
+        "미중 무역휴전 연장 소식": [
+          {
+            "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\" - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlQWFYOTVMT05qdUJkWXVhWmlRUy1qNV9RWE9UaElyQ2RqazNFYU84UDMtZXJEbW8wcDluRUlUSWZYekU5V0swSjEzX09seTktNXhsQWg0ZFJOZ3ZseXlYUzdsOWppSlVvUnhXUUYyZktzdlpCVlHSAXZBVV95cUxOS3ppZGhvRWo0S1hvSXE0czJxMDN0UkZkSk4xM3NIakJ2S1FSYXFXM0RVNWtMU3NReFhoT3Z2WVp4czRwUE1mYmhjeS1hd0w4ZF82M1hIeXNtcm9EZEF6elV3V3Y0ZS1wakQ3b2ZsOTBJdl9kb1VB?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-25 13:48",
+            "snippet": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\" MBC 뉴스 美 24일(현지) 다우·S&P·나스닥 동반 상승 마감…크리스마스이브에도 오른 이유 네이버 프리미엄콘텐츠 \"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" 연합뉴스 '산타랠리' 첫날 다우 0.9%↑…칩법 서명에 반도체 주춤 마켓인 트럼프의 딜레마, ‘칩’이냐 ‘콩’이냐[글로벌 모닝 브리핑] 서울경제"
+          },
+          {
+            "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wUzl1ektzSE96WWRrQ2hqT1pNZ1ctN3RacFg2MHlEZEhYQWpQNGlhZmU3cU11QmlhZjRoTU9CQzlkM19BOElTVGMyNDdSa3VtME1QLVJkZHdzX0HSAWBBVV95cUxQQWZvWjdXRmp6TWtWM0YwaVlFLXQ5RDczdUVVTWJYbWNVRkd6Ty0xVW05dXZGejIyS3lKcS1uQkpWVWxlTEFKd0tSbi1vc0tBaVcxU01mNF9lRVQwclZPaUQ?oc=5",
+            "source": "연합뉴스",
+            "published": "12-25 12:57",
+            "snippet": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" 연합뉴스"
+          },
+          {
+            "title": "미중 무역휴전 연장…산타랠리 재개[뉴욕마감] - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yX1FTdVpiSEJUS1h4Y1VzSkRBZDZRRTdITkU2YWxhbU9ISWdPQkhxa3BYcEgta2pvTXB6Tk5yakdpcV9wdjlIMGdZUUs4ckRLdmFNQ1BxZFNxY2hZTGpJOHpLdkVTSWgz0gFuQVVfeXFMTjc0Tkt5X0w1MWlBZjZ0aWF2YzZYb0IwM01vSkpVNjZrQi0wX3ZtMXFzSlluT0R5Nm5MRFRuVDJOcDFwcVNhVko0MnRlQnJTcXpXMVJGb1lHZjFzeTlzQjBNZDVlbzN1ZjgzRXR3SXc?oc=5",
+            "source": "머니투데이",
+            "published": "12-25 20:51",
+            "snippet": "미중 무역휴전 연장…산타랠리 재개[뉴욕마감] 머니투데이"
+          },
+          {
+            "title": "트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색 - 매일경제",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pSEZTYlJHVzNwdlJPWW1xNFJ0U3FMX294SzAtNFdDc2hSLXJpN2FHNS1zT2xSY3RKUjdUQUZXajFmUUROcXdFMzN2Vm5ySGdaRmc?oc=5",
+            "source": "매일경제",
+            "published": "12-25 17:30",
+            "snippet": "트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색 매일경제"
+          },
+          {
+            "title": "[외환] 미중 무역 휴전 연장에 달러 약세…1,330원 중반대 거래 - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ISE9tT19HT19hejNlenQzblViaXhHVG9xdWVpVDBQLV9USVBMLVZIRmUzUmRkV19oNjBDRm5XNFZjemdDaVEzM1hVX3FSOGdPbWpyeXJIY0Z4SF8zaEV6dzYxam1SY3JMRWt2WVo1TXU?oc=5",
+            "source": "연합인포맥스",
+            "published": "12-25 09:41",
+            "snippet": "[외환] 미중 무역 휴전 연장에 달러 약세…1,330원 중반대 거래 연합인포맥스"
+          },
+          {
+            "title": "트럼프 \"칩 통제법 서명\"… 미중 무역 휴전 연장 직후 '새 불씨' - 한국일보",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DSVllU1pNbWo1S2FhVEVMNHFaaF9OU3RCcmRXOXhjX2lZckQ2ckhtOERmNThTMi1rSzJyMXI2SEE1em1aYlVkekQ3T01hWEZUN3NMNVBfNXpfMlFEcElxeTI5OVRRMnYxeExQVl9R0gFzQVVfeXFMUEpWbk0zOVF4bHg1bzFYVlFPVFJHSnFYY294d190WnJsSUczUFdpU0NMUkNkdXdzRmZISndBMVFKbUJYb1Nha2IyNFVzbXZoRHNmMGFWYkYySG9DYVZYcmhudnVxdDZwVzVOVnZaRndENjloSQ?oc=5",
+            "source": "한국일보",
+            "published": "12-25 10:56",
+            "snippet": "트럼프 \"칩 통제법 서명\"… 미중 무역 휴전 연장 직후 '새 불씨' 한국일보"
+          }
+        ],
+        "월가 내년 증시 전망 팽팽": [
+          {
+            "title": "“AI가 증시 끌어올릴 것” vs “긴축에 하락”...월가 내년 전망 극과 극 - 서울경제",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yUXJ6OXpOWkRybjNNYW1oVHYxOGk4NG5nQjBWTHlMRnBYY1JqWFI2Z2E2TTN5QlNkYmE3cURmRWxBTlFCTTl1UzdoNlRBeWlNSGfSAVNBVV95cUxOS2JPdWRZY0pla0psSjNjZlpoX1g2ZDJkTzRZbDJVNmpWOVlPWXhtYVRaRDh1cHliUXlaUGwwWW1EZE56dXppUHlCV0ZIRExNSlEzSQ?oc=5",
+            "source": "서울경제",
+            "published": "12-25 21:15",
+            "snippet": "“AI가 증시 끌어올릴 것” vs “긴축에 하락”...월가 내년 전망 극과 극 서울경제"
+          },
+          {
+            "title": "“증시 반등은 좋은데”…월가, 내년 걱정하는 이유 [머니+] - 에너지경제신문",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDWW1mUkdsQy1JSEFObzRMc214S2VKa2xJbUc3NVRTMnU1ZWxfLU0wdUhqYjVJNHVNQm5sTzFoSThzZW95SFRXRGJJUkR5Um5RRnhsQlVRTjY1akk?oc=5",
+            "source": "에너지경제신문",
+            "published": "12-25 12:22",
+            "snippet": "“증시 반등은 좋은데”…월가, 내년 걱정하는 이유 [머니+] 에너지경제신문"
+          },
+          {
+            "title": "월가, 내년 美 증시 전망 극과 극...AI 투자·금리 향방이 최대 변수 - M이코노미뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GV0NaZGVFZVkweGt2RFV0YmUwQ3RKeDhmUVlIOENNbnNNNWcyWGNOSzVsVzN0d3hyUTZXd0Yzb0ZXTEZ6U1FVOGkzaWFRZW5nQy1IY0FVLUtEenM3VE83Zk9VblBGeDQ?oc=5",
+            "source": "M이코노미뉴스",
+            "published": "12-25 11:05",
+            "snippet": "월가, 내년 美 증시 전망 극과 극...AI 투자·금리 향방이 최대 변수 M이코노미뉴스"
+          },
+          {
+            "title": "월가 내년 美 증시 전망 엇갈려…S&P500 전망치 최대 29% 격차 - 산경투데이",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jWjVyTDM3ZmJWYjFjQnlsYnowUFpFQVNPUzNNdHVxNTBLWXh6V2dzWkFQTkJMLVIyaFpPQkpIaFR4b1B0OEdXOTdKcjVxYUpsWU0yQTJYaVNwS2VwaExJWnkwOWZoYWgzTjZoNTVzWkPSAXRBVV95cUxQd1pmNHhoQzdUY2lRLTJtcWhzcEFkX2NWY0taOERSakRXc3ItelpqajJ2bXh6dE5LVHVnY1lPWlFhZEhTdXZFU0hBUURpcWZkRUlLZWxUUjlpVUF1aE9WM01DeGxjRkNPNC1xUkF1czJoS0JxSQ?oc=5",
+            "source": "산경투데이",
+            "published": "12-25 11:58",
+            "snippet": "월가 내년 美 증시 전망 엇갈려…S&P500 전망치 최대 29% 격차 산경투데이"
+          },
+          {
+            "title": "내년 美 증시 월가 전망 봤더니…'극과 극' - SBS Biz",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51cFJJZW9rYWJNWktKZTVwLThPdTI1RFhoaG1waFBTRHhkQl9lX3FNWTc1dUJkQUlwRGtCY1RIWHlaeE43RG1LVnYtTDkxbkptUkdj0gFYQVVfeXFMTjNSRXJ3aENRX2xib2l6eFJJSEswVUk5eUxWTVNhUy1MSVp6NkV2bV92SWtlanVSNWZNWmRrRjVPcllPd2dNUm8zdWE5alFGV1RHcS11NHJtRw?oc=5",
+            "source": "SBS Biz",
+            "published": "12-25 10:14",
+            "snippet": "내년 美 증시 월가 전망 봤더니…'극과 극' SBS Biz"
+          },
+          {
+            "title": "9000 간다 vs 7000 추락… 월가도 갈린 내년 美 증시전망 - 세계일보",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0taUswVC1ZTHRtUVRkQ3UtR2lkeVVuRVRSbmZ3dVBrY2k5WnNKZlRaZGtKYWhocDVmaGFhLUltbk42Z2M1dUNTdktVOHdBTi1CeWt2cUVDNEM?oc=5",
+            "source": "세계일보",
+            "published": "12-25 14:47",
+            "snippet": "9000 간다 vs 7000 추락… 월가도 갈린 내년 美 증시전망 세계일보"
+          }
+        ]
+      },
+      "queries": {
+        "뉴욕증시 산타랠리 기대감": [],
+        "미중 무역휴전 연장 소식": [
+          "미중 무역휴전"
+        ],
+        "월가 내년 증시 전망 팽팽": [
+          "월가 내년 톱픽 은 트레이드 데스크"
+        ]
+      }
+    },
+    "keywords": [
+      "국민연금 국내주식 한도 축소",
+      "코스피 내년 전망 엇갈려",
+      "기업 사이버 공격 해킹 비상",
+      "뉴욕증시 산타랠리 기대감",
+      "미중 무역휴전 연장 소식",
+      "월가 내년 증시 전망 팽팽"
+    ],
+    "results": {
+      "국민연금 국내주식 한도 축소": {
+        "headline": "국민연금 국내주식 비중 상한 26.8%로 축소",
+        "facts": [
+          "국민연금이 내년 국내주식 투자 상한선을 기존 28.8%에서 26.8%로 2%p 하향 조정하며 자산 배분 비중을 축소한다.",
+          "국내주식 허용 범위 또한 기존보다 좁혀진 ±4%p로 조정됨에 따라 시장 변동성에 대응하는 운용 유연성이 다소 줄어들 전망이다.",
+          "코스피가 5000선 아래로 주저앉으며 국민연금이 국내 주식 시장에서 약 108조 원의 손실을 기록한 것이 이번 한도 축소의 배경으로 작용했다.",
+          "해외 투자 확대에 따른 환율 변동 리스크를 관리하기 위해 한국은행과의 외환 스와프(환헤지) 거래를 1년 더 연장하기로 결정했다.",
+          "과거 수익률 제고를 위해 국내주식 한도를 늘렸던 정책을 철회하고 다시 비중을 줄이는 방향으로 선회하며 포트폴리오 다변화에 집중한다."
+        ],
+        "watch": [
+          "국민연금의 국내주식 기계적 매도 물량 출회 시점",
+          "한국은행과의 환헤지 연장에 따른 원·달러 환율 추이",
+          "내년도 기금운용본부의 해외 자산 배분 세부 실행 계획"
+        ],
+        "qna": [
+          {
+            "q": "코스피가 5000선으로 급락한 상황에서 비중 상한을 더 낮추는 이유는 무엇인가?",
+            "a": "국내 주식 시장에서만 108조 원에 달하는 대규모 평가 손실이 발생하면서 기금 전체의 수익률 방어와 리스크 관리가 시급해졌기 때문이다. 특정 시장에 편중된 위험을 분산하고 장기적인 수익 안정성을 확보하기 위해 국내 비중을 줄이고 글로벌 자산으로 눈을 돌리는 전략적 판단이다."
+          },
+          {
+            "q": "허용 범위를 ±4%p로 축소한 조치가 시장에 미치는 구체적인 영향은 무엇인가?",
+            "a": "운용역들이 시장 상황에 따라 주식을 더 사거나 팔 수 있는 재량권이 줄어듦을 의미하며 이는 시장 급락 시 '안전판' 역할을 하던 국민연금의 매수세가 약해질 수 있음을 시사한다. 주가가 일정 범위를 벗어날 경우 기계적인 비중 조절 매물이 쏟아져 나와 증시 변동성을 오히려 키울 우려가 있다."
+          },
+          {
+            "q": "한국은행과의 환헤지 연장이 국내 증시와 어떤 상관관계가 있는가?",
+            "a": "국민연금이 해외 투자를 위해 시장에서 직접 달러를 사들이면 원화 가치가 하락하여 국내 증시의 외국인 수급에 악영향을 줄 수 있다. 한은과의 스와프 연장은 시장을 통하지 않고 달러를 조달하게 함으로써 환율을 안정시키고 간접적으로 국내 금융 시장의 심리적 위축을 막는 효과가 있다."
+          }
+        ]
+      },
+      "코스피 내년 전망 엇갈려": {
+        "headline": "코스피 9000선 낙관론 vs 7000선 비관론 팽팽",
+        "facts": [
+          "국내 증권사들은 내년 코스피 상단을 최고 9000선까지 제시하며 강세장을 전망하는 반면 월가 등 외신은 7000선에 머물 것으로 내다봤다.",
+          "올해 코스피 전망치가 두 달 만에 상단을 돌파하는 등 예측이 빗나간 사례가 많아 증권가 전망에 대한 투자자들의 신뢰도는 낮아진 상태이다.",
+          "2026년 증시는 조선·방산·원자력 등 기존 주도주들이 힘을 잃은 반면 금융주들은 상대적으로 견조한 흐름을 보이며 버텼다.",
+          "국내 큰손인 국민연금이 국내주식 비중 한도를 축소하기로 결정하면서 수급 측면에서의 하방 압력이 내년 증시의 주요 변수로 떠올랐다.",
+          "증권사들의 작년 예상치가 대부분 실제 지수 흐름과 일치하지 않았다는 비판 속에 내년 전망치 역시 기관별로 극명한 차이를 보인다."
+        ],
+        "watch": [
+          "국내 주요 증권사들의 내년도 기업 이익 추정치 하향 여부",
+          "금융주 중심의 밸류업 프로그램 지속 가능성",
+          "외국인 투자자의 코스피 순매도 전환 시점"
+        ],
+        "qna": [
+          {
+            "q": "국내 증권사가 제시한 9000선과 월가의 7000선 전망은 왜 이렇게 큰 차이가 나는가?",
+            "a": "국내 증권사들은 반도체 및 수출 기업의 실적 회복과 밸류업 정책에 따른 저평가 해소에 무게를 두는 반면, 월가는 한국의 높은 대외 의존도와 글로벌 긴축 여파를 더 심각하게 보기 때문이다. 특히 국민연금의 국내 비중 축소와 같은 수급 악재를 해외 기관들이 더 보수적으로 평가하고 있다."
+          },
+          {
+            "q": "작년 주도주였던 '조방원' 섹터가 지고 금융주가 버틴 현상을 어떻게 해석해야 하는가?",
+            "a": "수출 경기 둔화 우려로 인해 성장주 성격의 조선, 방산, 원자력 섹터에서 차익 실현 매물이 쏟아진 반면, 금리 환경과 주주 환원 정책의 수혜를 입는 금융주로 자금이 이동했기 때문이다. 이는 시장의 성격이 공격적인 성장 중심에서 방어적인 가치주 중심으로 이동하고 있음을 보여준다."
+          },
+          {
+            "q": "증권사 전망치가 자주 틀림에도 불구하고 투자자가 주목해야 할 지표는 무엇인가?",
+            "a": "지수 숫자 자체보다는 증권사들이 전망의 근거로 삼는 이익 성장률의 방향성과 환율 변동폭에 주목해야 한다. 기업들의 실제 영업이익 추정치가 분기별로 하향 조정되는지 여부가 지수 9000선 달성 혹은 7000선 추락을 결정짓는 실질적인 분기점이 될 것이다."
+          }
+        ]
+      },
+      "기업 사이버 공격 해킹 비상": {
+        "headline": "단돈 9만원에 뚫리는 보안에 사이버보험 가입 급증",
+        "facts": [
+          "유럽중앙은행(ECB)은 대규모 사이버 공격으로 인한 금융 시스템 마비에 대비해 시민들에게 비상용 현금을 보관하라는 지침을 내렸다.",
+          "네이버클라우드의 공공기관용 서비스가 해킹당해 일부 관리자 정보가 유출되는 사고가 발생하며 공공 보안망에 비상이 걸렸다.",
+          "단돈 9만 원 수준의 저가형 해킹 도구로도 기업 전산망을 마비시킬 수 있는 환경이 조성되면서 한국 기업들이 주요 표적이 되고 있다.",
+          "사이버 공격 위협이 커지자 기업들이 앞다투어 사이버보험에 가입하며 올해 11개월 만에 보험료 규모가 작년 전체 수준을 넘어섰다.",
+          "국가안보실은 연휴 기간을 노린 사이버 테러 가능성을 경고하며 정부 및 주요 기업의 대비 태세를 긴급 점검했다."
+        ],
+        "watch": [
+          "정부의 공공 클라우드 보안 가이드라인 강화 대책",
+          "사이버보험 특약 범위 및 보상 한도 상향 추이",
+          "AI 기반 해킹 툴에 대응하는 보안 솔루션 시장 성장세"
+        ],
+        "qna": [
+          {
+            "q": "유럽중앙은행이 디지털 시대에 역설적으로 '현찰 보관'을 권고한 이유는 무엇인가?",
+            "a": "고도화된 사이버 공격이 은행 결제 시스템이나 전력망을 동시에 타격할 경우 디지털 결제 수단이 완전히 먹통이 될 수 있기 때문이다. 이는 사이버 위협을 단순한 정보 유출 사고가 아닌 국가 경제 시스템의 물리적 마비를 초래할 수 있는 안보 위협으로 간주하기 시작했음을 의미한다."
+          },
+          {
+            "q": "네이버클라우드 공공 서비스 해킹 사고가 산업계에 주는 경고는 무엇인가?",
+            "a": "가장 높은 보안 수준을 요구하는 공공기관용 클라우드조차 관리자 계정 탈취에 취약할 수 있음을 보여준 사례이다. 이는 개별 기업의 보안을 넘어 공급망 전체의 보안(Supply Chain Security)이 무너질 경우 연결된 모든 공공 서비스가 도미노처럼 위험해질 수 있음을 시사한다."
+          },
+          {
+            "q": "사이버보험 가입이 급증하는 것이 기업의 리스크 관리에 실질적인 도움이 되는가?",
+            "a": "해킹 사고 발생 시 발생하는 막대한 복구 비용과 법적 배상 책임을 분산할 수 있다는 점에서 재무적 완충 작용을 한다. 다만 보험 가입이 보안 사고 자체를 막아주는 것은 아니므로, 보험사들이 요구하는 보안 준수 사항을 이행하는 과정에서 기업 전반의 보안 표준이 상향 평준화되는 부수적 효과를 기대할 수 있다."
+          }
+        ]
+      },
+      "뉴욕증시 산타랠리 기대감": {
+        "headline": "미중 무역휴전 연장에 뉴욕증시 산타랠리 시동",
+        "facts": [
+          "뉴욕증시 3대 지수가 미중 무역휴전 연장 소식에 일제히 상승 마감하며 연말 산타랠리에 대한 기대감을 높였다.",
+          "나스닥 지수는 기술주 중심의 매수세가 유입되며 0.63% 상승했고 S&P500과 다우 지수 역시 동반 상승세를 기록했다.",
+          "미중 양국이 무역 전쟁의 일시적 중단을 연장하기로 합의했다는 소식이 시장의 불확실성을 해소하며 투자 심리를 개선시켰다.",
+          "무역 휴전 소식 직후 미중 간의 무역 갈등 완화가 글로벌 공급망 안정으로 이어질 것이라는 분석이 증시 상승의 동력이 되었다.",
+          "연말 거래량이 줄어든 상황에서도 호재성 뉴스에 민감하게 반응하며 주요 지수들이 신고가 부근에서 견조한 흐름을 보이고 있다."
+        ],
+        "watch": [
+          "연말 쇼핑 시즌 소비 데이터 발표 결과",
+          "미중 무역휴전의 구체적인 이행 조건 및 기간",
+          "나스닥 기술주들의 추가 상승 여력 및 밸류에이션"
+        ],
+        "qna": [
+          {
+            "q": "미중 무역휴전 연장이 왜 산타랠리의 핵심 트리거가 되었는가?",
+            "a": "연말 증시는 대형 이벤트가 부재한 경우가 많은데, 가장 큰 매크로 리스크였던 미중 관세 전쟁의 재발 우려가 사라졌기 때문이다. 관세 비용 증가에 대한 공포가 줄어들면서 기업들의 내년 수익성 전망이 개선된 점이 투자자들을 시장으로 불러모았다."
+          },
+          {
+            "q": "나스닥이 0.63% 상승하며 상대적으로 강세를 보인 이유는 무엇인가?",
+            "a": "무역 휴전은 글로벌 공급망에 의존하는 대형 기술주들에게 직접적인 비용 절감 효과를 준다. 특히 중국 내 생산 비중이 높거나 중국 시장 매출 비중이 큰 빅테크 기업들의 불확실성이 제거되면서 기술주 중심의 나스닥이 더 탄력적으로 반응한 것이다."
+          },
+          {
+            "q": "이번 상승세가 연초까지 이어지는 '1월 효과'로 연결될 가능성은 있는가?",
+            "a": "무역 휴전이라는 정치적 합의가 실질적인 경제 지표 개선으로 확인되어야 지속 가능하다. 만약 휴전 연장 직후 발표되는 미국의 소비 지표나 고용 지표가 예상보다 강하게 나올 경우 금리 인하 기대감이 꺾이며 랠리가 단기에 그칠 위험도 존재한다."
+          }
+        ]
+      },
+      "미중 무역휴전 연장 소식": {
+        "headline": "미중 무역휴전 연장 합의와 칩 통제법의 충돌",
+        "facts": [
+          "미국과 중국이 무역휴전 연장에 합의했으나 중국 측이 장기 갱신을 요구하며 협상이 결렬될 뻔한 위기를 겪었다.",
+          "무역휴전 연장 소식에 위험 자산 선호 심리가 살아나며 원·달러 환율은 1,330원대 중반까지 하락하며 달러 약세를 보였다.",
+          "트럼프 대통령은 무역휴전 연장 직후 '칩 통제법'에 서명하며 반도체 분야에서의 대중국 압박 수위를 높여 새로운 갈등의 불씨를 지폈다.",
+          "시장에서는 트럼프의 오락가락하는 행보로 인해 이번 무역휴전 연장의 실질적인 의미가 퇴색되었다는 비판이 나오고 있다.",
+          "중국은 미국의 변덕스러운 정책 변화에 대응하기 위해 보다 확실하고 장기적인 무역 보장을 요구하며 협상 막판까지 진통을 겪었다."
+        ],
+        "watch": [
+          "칩 통제법 시행에 따른 중국의 보복 조치 여부",
+          "원·달러 환율 1,330원선 지지 및 추가 하락 가능성",
+          "미국 내 반도체 기업들의 대중국 수출 허가 범위"
+        ],
+        "qna": [
+          {
+            "q": "중국이 무역휴전의 '장기 갱신'을 강력히 요구한 배경은 무엇인가?",
+            "a": "트럼프 행정부의 예측 불가능한 관세 정책으로 인해 중국 기업들의 경영 계획 수립이 불가능해졌기 때문이다. 단기적인 휴전으로는 글로벌 자본의 중국 이탈을 막기 어렵다고 판단하여 정책적 확실성을 담보받으려 했던 전략적 선택이다."
+          },
+          {
+            "q": "무역휴전 직후 서명된 '칩 통제법'은 어떤 모순을 내포하고 있는가?",
+            "a": "전체적인 무역 전쟁은 쉬어가되 핵심 기술인 반도체에서는 전쟁을 멈추지 않겠다는 미국의 '선별적 타격' 의지를 보여준다. 이는 관세 부담은 낮아져도 첨단 산업 공급망에서의 미중 분절(Decoupling)은 오히려 가속화될 것임을 의미한다."
+          },
+          {
+            "q": "환율이 1,330원대까지 하락한 것이 한국 수출 기업에 득인가 실인가?",
+            "a": "단기적으로는 수입 원자재 가격 하락과 외환 시장 안정이라는 긍정적 측면이 있으나, 수출 가격 경쟁력 측면에서는 불리해질 수 있다. 특히 미중 갈등이 반도체 통제로 이어질 경우 환율 하락의 이점보다 수출 물량 감소의 타격이 더 클 수 있어 주의가 필요하다."
+          }
+        ]
+      },
+      "월가 내년 증시 전망 팽팽": {
+        "headline": "S&P 500 전망치 격차 29%로 월가 의견 극과 극",
+        "facts": [
+          "월가 전문가들 사이에서 내년 미국 증시 전망이 S&P 500 지수 기준 최대 29%의 격차를 보이며 극명하게 엇갈리고 있다.",
+          "낙관론자들은 AI 산업의 폭발적 성장이 증시를 견인할 것으로 보지만 비관론자들은 고금리 긴축 여파로 인한 경기 침체를 경고한다.",
+          "일부 분석가들은 지수가 9000선까지 치솟을 것으로 예상하는 반면 다른 쪽에서는 7000선까지 추락할 수 있다는 비관적 시나리오를 제시했다.",
+          "AI 투자 규모의 지속 가능성과 연준의 금리 인하 시점이 내년 증시 향방을 결정할 최대 변수로 꼽힌다.",
+          "증시 반등세는 이어지고 있으나 월가 내부에서는 밸류에이션 거품과 실물 경기 괴리에 대한 우려의 목소리가 커지고 있다."
+        ],
+        "watch": [
+          "엔비디아 등 AI 대장주들의 분기 실적 가이던스",
+          "미국 소비자물가지수(CPI) 둔화 속도와 연준의 반응",
+          "S&P 500 기업들의 평균 주가수익비율(PER) 변화"
+        ],
+        "qna": [
+          {
+            "q": "전망치 격차가 29%나 벌어질 정도로 월가의 시각이 갈리는 근본 원인은 무엇인가?",
+            "a": "AI 기술이 가져올 생산성 혁명을 '실제 이익'으로 볼 것인지 아니면 '과잉 투자에 따른 거품'으로 볼 것인지에 대한 시각 차이 때문이다. 여기에 고금리 환경이 기업들의 펀더멘털을 얼마나 훼손했는지에 대한 데이터 해석이 기관마다 완전히 다르기 때문이다."
+          },
+          {
+            "q": "AI 투자가 내년 증시의 '최대 변수'가 되는 메커니즘은 무엇인가?",
+            "a": "현재 증시 상승분의 상당 부분이 AI 관련 빅테크에 쏠려 있어 이들의 실적이 기대치에 못 미칠 경우 증시 전체가 무너지는 '집중도 리스크'가 크기 때문이다. AI 인프라 투자가 실제 매출로 연결되는 속도가 둔화될 경우 낙관론이 순식간에 투매로 변할 수 있다."
+          },
+          {
+            "q": "투자자가 9000선과 7000선 사이에서 판단의 기준으로 삼아야 할 지표는?",
+            "a": "기업들의 '실적 수정치 비율(Earnings Revision Ratio)'을 살펴야 한다. 지수 전망은 주관적이지만 애널리스트들이 실제 기업들의 이익 전망을 상향하는지 하향하는지는 시장의 실질적인 체력을 보여주는 가장 객관적인 지표이기 때문이다."
+          }
+        ]
+      }
+    },
+    "news": {
+      "국민연금 국내주식 한도 축소": [
+        {
+          "title": "국내주식 한도 늘렸던 국민연금 다시 줄인다…수익률엔 득이었을까 - 더스쿠프",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84eGEwbTZoU0twZFRfcVZpOFZpSHZBUHd3dzFxOE5qcnlVYXhUS3g3ZmF1WGszVVFUZjBmREo2UEpOSWU5N1lPbUN6aEdiM1B0eFFIVnVjVi1ERzRod3BtXzFoOGZXUUEtWVduZVlB?oc=5",
+          "source": "더스쿠프",
+          "published": "12-25 14:19",
+          "snippet": "국내주식 한도 늘렸던 국민연금 다시 줄인다…수익률엔 득이었을까 더스쿠프"
+        },
+        {
+          "title": "국민연금 내년 국내주식 투자상한 28.8%→26.8% 축소 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NZGdZQmxSRzJxYjd1Vi1mdkh3Mnc5T01lZkhwZ3hYSHIzRVhzMzlwV0ZXb0tjdkplU3NEaUhJZWt1dHR4d3Uta1pBN282bHdveGd6MGdYcHd2ekNZd0Z6YVRZcW5vM2F2UjBDd3BiUUk?oc=5",
+          "source": "연합인포맥스",
+          "published": "12-25 12:59",
+          "snippet": "국민연금 내년 국내주식 투자상한 28.8%→26.8% 축소 연합인포맥스 국민연금 기금운용위원회에서 발언하는 정은경 장관 연합뉴스 국민연금, 주식·채권 투자 허용범위 조정‥환헤지 1년 연장 MBC 뉴스 5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다 전자신문 국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은 매일경제 마켓"
+        },
+        {
+          "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다 - 전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1cmZVSFVzandXNjdZN2dKdWZfWWtHdnc3bFBUb0phOWdVaFNDVUt1aFNhYmFSZGtfZFBjT0x6YnFnTjhsYmgtZjZXMUFOZw?oc=5",
+          "source": "전자신문",
+          "published": "12-25 21:26",
+          "snippet": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다 전자신문"
+        },
+        {
+          "title": "국민연금 내년부터 국내주식 허용범위 축소 ±4%p로 조정 - 전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QX0toNzRCY1Vic3pfWVZPMzJqUVp4TVlCaURQMnhsWm1PZHpveVFyV09XbEFRYU9sYndJYTNhVWZhaTRsOVFLa19LQTFuQlE3dWp1NFFMeldCdUJFTWJGMUtiU3R1c0p4RGZ2MVhEQQ?oc=5",
+          "source": "전남일보|진일보",
+          "published": "12-25 19:03",
+          "snippet": "국민연금 내년부터 국내주식 허용범위 축소 ±4%p로 조정 전남일보|진일보"
+        },
+        {
+          "title": "국민연금, 내년 국내주식 비중 상한 24.8% … 한은과 환헤지 1년 연장 - 파이낸셜신문",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KenZBaVo3c3dZM0F5UXZmMDdyM2t3eGxwZ18teWIxNjdseXVUd29UWE1pRXpXMng5THRPSHRYeVRncTBOOUlQZGhpalVZMGZaZU0wdWtyYXBKLUktMlZTbFdEYUFhTmc2Qm1n?oc=5",
+          "source": "파이낸셜신문",
+          "published": "12-25 15:07",
+          "snippet": "국민연금, 내년 국내주식 비중 상한 24.8% … 한은과 환헤지 1년 연장 파이낸셜신문"
+        },
+        {
+          "title": "국민연금, 국내주식 상한 28.8→26.8%로 축소 - AMEET MEDIA",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oYUVPREoxT3JidHA3cWpGSDVXYkJEQVhLaTBCdUYydWVKUmt0SEVZMnZBb3k3Z0syT0xMUGVkWHJkYm43QXQ2RklLempDYVRVTnR1ZjlWNDduQ3ZaUjNmNjJnckZIR0hsMUxQVjI5VmNlLUZpc2Jj?oc=5",
+          "source": "AMEET MEDIA",
+          "published": "12-25 04:24",
+          "snippet": "국민연금, 국내주식 상한 28.8→26.8%로 축소 AMEET MEDIA"
+        }
+      ],
+      "코스피 내년 전망 엇갈려": [
+        {
+          "title": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' - 더구루",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hYUpyS2dRUnhaNlRPb3dRU25WMlFIbkYyY0tFbjZhRDI2MGVmeHp3WmZ4OFc1ZEpwV0pWS3UzdnZrMW1yQTZNUWRGMVh6QlNfT0xzZm8yUEt6RFgyNUE?oc=5",
+          "source": "더구루",
+          "published": "12-26 00:00",
+          "snippet": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' 더구루"
+        },
+        {
+          "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다 - 전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1cmZVSFVzandXNjdZN2dKdWZfWWtHdnc3bFBUb0phOWdVaFNDVUt1aFNhYmFSZGtfZFBjT0x6YnFnTjhsYmgtZjZXMUFOZw?oc=5",
+          "source": "전자신문",
+          "published": "12-25 21:26",
+          "snippet": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다 전자신문"
+        },
+        {
+          "title": "[증권가H] 증권가, 내년 코스피 최고 9000 전망 등 - 한스경제",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlR0xWVVJfeW1Id3pOaU0zNzVTMDJVejVESUFienZWNWx6c084TmM3ZXVlUzhtTmVDdjkxNzlCU3kxR3Rfd3UyS2liY3I3R3E0RFp4VGpUZ0VzTmNvM1hYN0w5d2VjZHRYaFpN0gFvQVVfeXFMT1BBeEExWVl4SkxFWEZjVUIxQkxJQnlyVUt2UE5NeW1kMXo0M3hRRUlFZGpiNEIwNmFxNWZTa285YUlEUmMwdTdUdjF2T1AwNkJyeWxPZVVxM2pjd0tNbU1ZdVF2OTRaZUdlaVFQSzM4?oc=5",
+          "source": "한스경제",
+          "published": "12-25 23:20",
+          "snippet": "[증권가H] 증권가, 내년 코스피 최고 9000 전망 등 한스경제"
+        },
+        {
+          "title": "증권사 올해 코스피 전망, 두 달도 안 돼 상단 뚫려…내년은 최고 9천 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YV01MRmd0dzB1NEpjeFZNb0d6NkVicW5FcFBWZEJFSm5XMjRMYUVSaVIxcVl4TExJY0JPNzVEMWllVUtNSmpBTEd0UEQ5OEp5eF9tNDQ5amlUaGc?oc=5",
+          "source": "KBS 뉴스",
+          "published": "12-25 10:26",
+          "snippet": "증권사 올해 코스피 전망, 두 달도 안 돼 상단 뚫려…내년은 최고 9천 KBS 뉴스"
+        },
+        {
+          "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CbV9KeUx1NWs4dWZZMGhUR3RQUnlYcmkyajk3RW5HcDl6U3pWZ1lITFlRdnpmR0docE1IQ1Rqek9TYXBwS0N0NndTUWllaGktYjk3QTgxeEYwdw?oc=5",
+          "source": "한국경제",
+          "published": "12-25 16:58",
+          "snippet": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다 한국경제"
+        },
+        {
+          "title": "더는 못 믿을 증권사 ‘코스피 전망’…작년 예상치 대부분 틀려 - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JN2ZxQjFJck5TVU5WcXZ3RGZXSWRLa3pSM0g0QjJVVV9jV0l6MVdKNzdtRk5mMTczTnplcEd1Xy11dVBzRlpMQ0FSNjI2OGpwUWxWSVZmUDh6UWRObXpVNzROTE1aVnp0d21ScnBZZnB1S1dxSVHSAWZBVV95cUxNcFdrakU2N3B5a1BYVHAzTFkxbXpkOTJoVDVKTjRFaGxOXzNuYzF3TXZELWloWnBqdm9fX2dhREp2dUFkbEVEb09DZ2t3WWxvVDlBczlfanhnYk00X0VkTzhRQWFZOEE?oc=5",
+          "source": "동아일보",
+          "published": "12-25 14:28",
+          "snippet": "더는 못 믿을 증권사 ‘코스피 전망’…작년 예상치 대부분 틀려 동아일보"
+        }
+      ],
+      "기업 사이버 공격 해킹 비상": [
+        {
+          "title": "유럽중앙은행 “집에 현찰로 비상금 보관하라”…‘사이버 공격’ 대비 지침 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yWG9qdV9TOUltbkdIQWg3YVhKaUl1bmkzSUR0b3NrQ2hmSi1jODZsWUxtaFAycmVEdDhvWWM5ZzdHT0tmSlZrVzhFQXlfdlQ2YThCV1R0TXB3XzUxZUJ5V3BHRFdBejF3RDJCWk1R?oc=5",
+          "source": "한겨레",
+          "published": "12-25 09:49",
+          "snippet": "유럽중앙은행 “집에 현찰로 비상금 보관하라”…‘사이버 공격’ 대비 지침 한겨레 “집에 현금 꼭 챙겨두세요”…유럽서 날아온 섬뜩한 경고, 왜 이데일리 “현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속으로? [핫클립] KBS 뉴스 사이버 공격 대비 캐나다 권고... 내가 비상식량 대신 산 것 OhmyNews 은행에 돈이 떨어진 날, 우리가 확인한 것은 돈의 정체다 네이버 프리미엄콘텐츠"
+        },
+        {
+          "title": "국가안보실 \"연휴 노린 사이버 공격 막아야\"‥대비 태세 점검 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NSVdKYjJLQWt1ZFo2bDhHX3BnUXJsbjFsSS1mQWo4LTI3UG1Ickt6eFluRER0Y0hDRmVlNnNNM2Y2UmlUa3VscHdCUlhMV01ybVpMcDVKcnByTl9HSHhnMGNXOXBNX3NuN2FycVRzMV9tdENaUWxOMGhB0gF6QVVfeXFMT01OTXQ4V0xqaUxDUWRUNmRvZXZCWjJQcGNCM2dBN1hrdlhoOHVLNFNOUHpTTmpwVU4yWVZ0Q2JGM3JyUkR0VnpveHUyV1cxYlFmR1JoaXk1d0IwVldqVlBJaTExdG1OX0xkWFU2MFlONjF3alFPZS1PTUE?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-25 14:40",
+          "snippet": "국가안보실 \"연휴 노린 사이버 공격 막아야\"‥대비 태세 점검 MBC 뉴스 국가안보실, 연말연시 사이버공격 대비 강화…\"조기 탐지·차단\" 연합뉴스 청와대, 성탄절 사이버 안보 점검…연휴 노린 사이버공격 선제 대응 서울경제 (보도설명) 사전예방중심 정책 전환 및 기관장 책임 강화 제도 개선 추진 대한민국 정책브리핑 [취재노트] 처벌보단 예방… 개보위, '사전 차단' 기관으로 거듭나야 뉴스웍스"
+        },
+        {
+          "title": "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월 - 전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4ZUt2ZmNFM3F1NGxXNWNBWjkyaTQ5SDB5Y0IyMVZEQlhJTTJxT2V5eW1EWUM5aXluRW11UWQwdUpRZ256emJlUTluRmczUQ?oc=5",
+          "source": "전자신문",
+          "published": "12-25 13:06",
+          "snippet": "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월 전자신문 잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월 연합뉴스 잇단 해킹에 기업들 사이버보험 가입 증가 경향신문 해킹 사고에 기업 손실은 보험 방어…고객 피해 배상은 ‘외면’ 부산일보 AI 해커가 무서워…인도 은행들, 사이버보험부터 챙긴다 마켓인"
+        },
+        {
+          "title": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BRUlUR0I4MF9lYXZUcUN0X2xNNzJ0cmd5alhuYm1wWFJOdnVwcElYazhfaEU0SUJrMFc3cUpxOGhrWUhzbjg2bmN1YVo0MUFtcTdoU0d2VHRLZw?oc=5",
+          "source": "한국경제",
+          "published": "12-25 17:36",
+          "snippet": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상 한국경제 \"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증 YTN 사이언스 AI 모의해킹 도구 확산…거세지는 사이버 공격 IT조선 AI가 스스로 업무하고 소프트웨어 역공학... 이정아 라온시큐어 대표 “2027년 보안, AI·양자·REA 3대 축” 보안뉴스 “10분 늦으면 끝장인데…AI 해킹 시대에 ‘회의’만 하는 韓” 신동아"
+        },
+        {
+          "title": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyUTNqU2NjMDhEeGRUQlMwQl9lWGNqZm9XTmxOTjM0N2c4czN4bGd6TVVtU0JaSWJ4eDdXeS1kOWh6VTJqQzN5VG5EMmtQWDhYLXFaMDBhX0p0bDNLcEFVTA?oc=5",
+          "source": "한겨레",
+          "published": "12-25 20:12",
+          "snippet": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출 한겨레 네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출 연합뉴스 NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란 지디넷코리아 [단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수 데일리시큐 KT클라우드, '비즈오피스' 뚫렸다…고객 이메일 등 유출 : 네이버 블로그 Naver Blog"
+        },
+        {
+          "title": "AI 해킹에 비상 걸린 호주…연말연시 정부 온라인 서비스 중단 - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5acXA3TmxfTzhqYzdvdFZ6a1E4VGF3NWVtMWhvdW5IZmo2Z0h1MEpMak5EVEdubjBCeWdTY0VtQ3kzeDFBSUdaMjI1dkl1dlY5MFhYdHZR?oc=5",
+          "source": "중앙일보",
+          "published": "12-25 17:42",
+          "snippet": "AI 해킹에 비상 걸린 호주…연말연시 정부 온라인 서비스 중단 중앙일보"
+        }
+      ],
+      "뉴욕증시 산타랠리 기대감": [
+        {
+          "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5",
+          "source": "연합뉴스TV",
+          "published": "12-25 09:21",
+          "snippet": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 연합뉴스TV"
+        },
+        {
+          "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합) - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5",
+          "source": "연합뉴스",
+          "published": "12-25 04:29",
+          "snippet": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합) 연합뉴스"
+        },
+        {
+          "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZVjhGZHpHZWxGeXppVlpudnQydkxWd2lpdm5qdVBmc1JvTHliaVBkbFVyUERNU0p1a09maDRCbHRfUmtlTFlPX3AzOWVOUUF5SWFuTlQtZjk1UjjSAWBBVV95cUxQdnQxaFF6WFB4OUppb1d4cDY1Rjc4MC05bzBWN0hJVzNoZVgtOHlJN0UxUTdtbWZxTExmSjI0VThWTUt1dUd0eVJaT19wUTNiT2FSaHZuT2h0dGlEWTF4VVo?oc=5",
+          "source": "연합뉴스",
+          "published": "12-25 03:20",
+          "snippet": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감 연합뉴스"
+        },
+        {
+          "title": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑ - 프라임경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkakJ0ajZ4TmZDLUdfYU5fbGNnRUUzaEQteDlkNXRrQ1JLTktYd1dzNU1DTTRpT08zZTFTX3FQN2RJYXVjQ2xVS1NUVWJVOGpNZ084UlJ5cVRleDhaLTJwb2tRT1BCSGJUbkZ5Uw?oc=5",
+          "source": "프라임경제",
+          "published": "12-25 11:26",
+          "snippet": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑ 프라임경제"
+        },
+        {
+          "title": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 - 경북매일",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5SHdjSDg4WkJCRV9TUlVPWjF0anRoY0hQTk5UVHNTRk9XRFdnZzdGeDV2Y3U0WG9kUjlHS0hrR1B2RGZQVzFta2lHMk85aGs2Wm9yUHUwaWtjdw?oc=5",
+          "source": "경북매일",
+          "published": "12-25 06:17",
+          "snippet": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감 경북매일"
+        },
+        {
+          "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감 - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zT3BXZTFqMHFOelBYdHhLY09Lakl3LWtsQVU3bUNCQk8tY01BMFNiYXVqSjZsa216a0h5djRwZGRsTGFiak1vWVljVTYzNTQ0Tkt5WFB1bW5SLTV5eFVVTjh4MktYN0dLNXR5N245Y3pHdXfSAWZBVV95cUxOdV9EUFBnSm1BbGJDazVfUmVPbm0zakVTczlWN3l4WnBhSm9xNF9hakxTTDk2WWRUTVZiY0hPWk9ESER6SXhjam44RGU0Z09Od19IME45MmFFbEdMMnBabzNaTm4tRXc?oc=5",
+          "source": "동아일보",
+          "published": "12-25 04:08",
+          "snippet": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감 동아일보"
+        }
+      ],
+      "미중 무역휴전 연장 소식": [
+        {
+          "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\" - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlQWFYOTVMT05qdUJkWXVhWmlRUy1qNV9RWE9UaElyQ2RqazNFYU84UDMtZXJEbW8wcDluRUlUSWZYekU5V0swSjEzX09seTktNXhsQWg0ZFJOZ3ZseXlYUzdsOWppSlVvUnhXUUYyZktzdlpCVlHSAXZBVV95cUxOS3ppZGhvRWo0S1hvSXE0czJxMDN0UkZkSk4xM3NIakJ2S1FSYXFXM0RVNWtMU3NReFhoT3Z2WVp4czRwUE1mYmhjeS1hd0w4ZF82M1hIeXNtcm9EZEF6elV3V3Y0ZS1wakQ3b2ZsOTBJdl9kb1VB?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-25 13:48",
+          "snippet": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\" MBC 뉴스 美 24일(현지) 다우·S&P·나스닥 동반 상승 마감…크리스마스이브에도 오른 이유 네이버 프리미엄콘텐츠 \"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" 연합뉴스 '산타랠리' 첫날 다우 0.9%↑…칩법 서명에 반도체 주춤 마켓인 트럼프의 딜레마, ‘칩’이냐 ‘콩’이냐[글로벌 모닝 브리핑] 서울경제"
+        },
+        {
+          "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wUzl1ektzSE96WWRrQ2hqT1pNZ1ctN3RacFg2MHlEZEhYQWpQNGlhZmU3cU11QmlhZjRoTU9CQzlkM19BOElTVGMyNDdSa3VtME1QLVJkZHdzX0HSAWBBVV95cUxQQWZvWjdXRmp6TWtWM0YwaVlFLXQ5RDczdUVVTWJYbWNVRkd6Ty0xVW05dXZGejIyS3lKcS1uQkpWVWxlTEFKd0tSbi1vc0tBaVcxU01mNF9lRVQwclZPaUQ?oc=5",
+          "source": "연합뉴스",
+          "published": "12-25 12:57",
+          "snippet": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" 연합뉴스"
+        },
+        {
+          "title": "미중 무역휴전 연장…산타랠리 재개[뉴욕마감] - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yX1FTdVpiSEJUS1h4Y1VzSkRBZDZRRTdITkU2YWxhbU9ISWdPQkhxa3BYcEgta2pvTXB6Tk5yakdpcV9wdjlIMGdZUUs4ckRLdmFNQ1BxZFNxY2hZTGpJOHpLdkVTSWgz0gFuQVVfeXFMTjc0Tkt5X0w1MWlBZjZ0aWF2YzZYb0IwM01vSkpVNjZrQi0wX3ZtMXFzSlluT0R5Nm5MRFRuVDJOcDFwcVNhVko0MnRlQnJTcXpXMVJGb1lHZjFzeTlzQjBNZDVlbzN1ZjgzRXR3SXc?oc=5",
+          "source": "머니투데이",
+          "published": "12-25 20:51",
+          "snippet": "미중 무역휴전 연장…산타랠리 재개[뉴욕마감] 머니투데이"
+        },
+        {
+          "title": "트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pSEZTYlJHVzNwdlJPWW1xNFJ0U3FMX294SzAtNFdDc2hSLXJpN2FHNS1zT2xSY3RKUjdUQUZXajFmUUROcXdFMzN2Vm5ySGdaRmc?oc=5",
+          "source": "매일경제",
+          "published": "12-25 17:30",
+          "snippet": "트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색 매일경제"
+        },
+        {
+          "title": "[외환] 미중 무역 휴전 연장에 달러 약세…1,330원 중반대 거래 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ISE9tT19HT19hejNlenQzblViaXhHVG9xdWVpVDBQLV9USVBMLVZIRmUzUmRkV19oNjBDRm5XNFZjemdDaVEzM1hVX3FSOGdPbWpyeXJIY0Z4SF8zaEV6dzYxam1SY3JMRWt2WVo1TXU?oc=5",
+          "source": "연합인포맥스",
+          "published": "12-25 09:41",
+          "snippet": "[외환] 미중 무역 휴전 연장에 달러 약세…1,330원 중반대 거래 연합인포맥스"
+        },
+        {
+          "title": "트럼프 \"칩 통제법 서명\"… 미중 무역 휴전 연장 직후 '새 불씨' - 한국일보",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DSVllU1pNbWo1S2FhVEVMNHFaaF9OU3RCcmRXOXhjX2lZckQ2ckhtOERmNThTMi1rSzJyMXI2SEE1em1aYlVkekQ3T01hWEZUN3NMNVBfNXpfMlFEcElxeTI5OVRRMnYxeExQVl9R0gFzQVVfeXFMUEpWbk0zOVF4bHg1bzFYVlFPVFJHSnFYY294d190WnJsSUczUFdpU0NMUkNkdXdzRmZISndBMVFKbUJYb1Nha2IyNFVzbXZoRHNmMGFWYkYySG9DYVZYcmhudnVxdDZwVzVOVnZaRndENjloSQ?oc=5",
+          "source": "한국일보",
+          "published": "12-25 10:56",
+          "snippet": "트럼프 \"칩 통제법 서명\"… 미중 무역 휴전 연장 직후 '새 불씨' 한국일보"
+        }
+      ],
+      "월가 내년 증시 전망 팽팽": [
+        {
+          "title": "“AI가 증시 끌어올릴 것” vs “긴축에 하락”...월가 내년 전망 극과 극 - 서울경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yUXJ6OXpOWkRybjNNYW1oVHYxOGk4NG5nQjBWTHlMRnBYY1JqWFI2Z2E2TTN5QlNkYmE3cURmRWxBTlFCTTl1UzdoNlRBeWlNSGfSAVNBVV95cUxOS2JPdWRZY0pla0psSjNjZlpoX1g2ZDJkTzRZbDJVNmpWOVlPWXhtYVRaRDh1cHliUXlaUGwwWW1EZE56dXppUHlCV0ZIRExNSlEzSQ?oc=5",
+          "source": "서울경제",
+          "published": "12-25 21:15",
+          "snippet": "“AI가 증시 끌어올릴 것” vs “긴축에 하락”...월가 내년 전망 극과 극 서울경제"
+        },
+        {
+          "title": "“증시 반등은 좋은데”…월가, 내년 걱정하는 이유 [머니+] - 에너지경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDWW1mUkdsQy1JSEFObzRMc214S2VKa2xJbUc3NVRTMnU1ZWxfLU0wdUhqYjVJNHVNQm5sTzFoSThzZW95SFRXRGJJUkR5Um5RRnhsQlVRTjY1akk?oc=5",
+          "source": "에너지경제신문",
+          "published": "12-25 12:22",
+          "snippet": "“증시 반등은 좋은데”…월가, 내년 걱정하는 이유 [머니+] 에너지경제신문"
+        },
+        {
+          "title": "월가, 내년 美 증시 전망 극과 극...AI 투자·금리 향방이 최대 변수 - M이코노미뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GV0NaZGVFZVkweGt2RFV0YmUwQ3RKeDhmUVlIOENNbnNNNWcyWGNOSzVsVzN0d3hyUTZXd0Yzb0ZXTEZ6U1FVOGkzaWFRZW5nQy1IY0FVLUtEenM3VE83Zk9VblBGeDQ?oc=5",
+          "source": "M이코노미뉴스",
+          "published": "12-25 11:05",
+          "snippet": "월가, 내년 美 증시 전망 극과 극...AI 투자·금리 향방이 최대 변수 M이코노미뉴스"
+        },
+        {
+          "title": "월가 내년 美 증시 전망 엇갈려…S&P500 전망치 최대 29% 격차 - 산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jWjVyTDM3ZmJWYjFjQnlsYnowUFpFQVNPUzNNdHVxNTBLWXh6V2dzWkFQTkJMLVIyaFpPQkpIaFR4b1B0OEdXOTdKcjVxYUpsWU0yQTJYaVNwS2VwaExJWnkwOWZoYWgzTjZoNTVzWkPSAXRBVV95cUxQd1pmNHhoQzdUY2lRLTJtcWhzcEFkX2NWY0taOERSakRXc3ItelpqajJ2bXh6dE5LVHVnY1lPWlFhZEhTdXZFU0hBUURpcWZkRUlLZWxUUjlpVUF1aE9WM01DeGxjRkNPNC1xUkF1czJoS0JxSQ?oc=5",
+          "source": "산경투데이",
+          "published": "12-25 11:58",
+          "snippet": "월가 내년 美 증시 전망 엇갈려…S&P500 전망치 최대 29% 격차 산경투데이"
+        },
+        {
+          "title": "내년 美 증시 월가 전망 봤더니…'극과 극' - SBS Biz",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51cFJJZW9rYWJNWktKZTVwLThPdTI1RFhoaG1waFBTRHhkQl9lX3FNWTc1dUJkQUlwRGtCY1RIWHlaeE43RG1LVnYtTDkxbkptUkdj0gFYQVVfeXFMTjNSRXJ3aENRX2xib2l6eFJJSEswVUk5eUxWTVNhUy1MSVp6NkV2bV92SWtlanVSNWZNWmRrRjVPcllPd2dNUm8zdWE5alFGV1RHcS11NHJtRw?oc=5",
+          "source": "SBS Biz",
+          "published": "12-25 10:14",
+          "snippet": "내년 美 증시 월가 전망 봤더니…'극과 극' SBS Biz"
+        },
+        {
+          "title": "9000 간다 vs 7000 추락… 월가도 갈린 내년 美 증시전망 - 세계일보",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0taUswVC1ZTHRtUVRkQ3UtR2lkeVVuRVRSbmZ3dVBrY2k5WnNKZlRaZGtKYWhocDVmaGFhLUltbk42Z2M1dUNTdktVOHdBTi1CeWt2cUVDNEM?oc=5",
+          "source": "세계일보",
+          "published": "12-25 14:47",
+          "snippet": "9000 간다 vs 7000 추락… 월가도 갈린 내년 美 증시전망 세계일보"
+        }
+      ]
+    },
+    "queries": {
+      "국민연금 국내주식 한도 축소": [
+        "국민연금 국내주식 비중",
+        "국민연금 국내주식 투자 현황",
+        "국민연금 국내주식 보유 현황",
+        "국민연금 국내주식",
+        "국민연금 국내주식 비중 확대",
+        "국민연금 국내주식 수익률",
+        "국민연금 국내주식 비율",
+        "국민연금 국내주식 투자 비중"
+      ],
+      "코스피 내년 전망 엇갈려": [
+        "코스피 내년 전망",
+        "코스피 내년 마지막 불꽃",
+        "코스피 내년 상반기 추가 폭락 경고 및 김영익 교수 주가 전망에 대해 알려줘",
+        "코스피 내년"
+      ],
+      "기업 사이버 공격 해킹 비상": [
+        "기업 사이버보험",
+        "기업 은행 사이버 연수원",
+        "사이버 펑크 기업",
+        "사이버 펑크 노마드 기업 부랑자 차이",
+        "사이버펑크2077 노마드 부랑아 기업",
+        "사이버펑크 노마드 부랑아 기업 차이",
+        "사이버펑크 기업 루트",
+        "사이버펑크 2077 기업"
+      ],
+      "뉴욕증시 산타랠리 기대감": [],
+      "미중 무역휴전 연장 소식": [
+        "미중 무역휴전"
+      ],
+      "월가 내년 증시 전망 팽팽": [
+        "월가 내년 톱픽 은 트레이드 데스크"
+      ]
+    },
+    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-26 이슈 · 발행 2026-12-26_\n\n🇰🇷 **국내 경제:** `국민연금 국내주식 한도 축소` · `코스피 내년 전망 엇갈려` · `기업 사이버 공격 해킹 비상`\n🌐 **해외 경제:** `뉴욕증시 산타랠리 기대감` · `미중 무역휴전 연장 소식` · `월가 내년 증시 전망 팽팽`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 국민연금 국내주식 비중 상한 26.8%로 축소\n> 키워드: 국민연금 국내주식 한도 축소\n\n**📌 무슨 일이 있었나**\n- 국민연금이 내년 국내주식 투자 상한선을 기존 28.8%에서 26.8%로 2%p 하향 조정하며 자산 배분 비중을 축소한다.\n- 국내주식 허용 범위 또한 기존보다 좁혀진 ±4%p로 조정됨에 따라 시장 변동성에 대응하는 운용 유연성이 다소 줄어들 전망이다.\n- 코스피가 5000선 아래로 주저앉으며 국민연금이 국내 주식 시장에서 약 108조 원의 손실을 기록한 것이 이번 한도 축소의 배경으로 작용했다.\n- 해외 투자 확대에 따른 환율 변동 리스크를 관리하기 위해 한국은행과의 외환 스와프(환헤지) 거래를 1년 더 연장하기로 결정했다.\n- 과거 수익률 제고를 위해 국내주식 한도를 늘렸던 정책을 철회하고 다시 비중을 줄이는 방향으로 선회하며 포트폴리오 다변화에 집중한다.\n\n**💬 핵심 Q&A**\n- **Q. 코스피가 5000선으로 급락한 상황에서 비중 상한을 더 낮추는 이유는 무엇인가?**\n  A. 국내 주식 시장에서만 108조 원에 달하는 대규모 평가 손실이 발생하면서 기금 전체의 수익률 방어와 리스크 관리가 시급해졌기 때문이다. 특정 시장에 편중된 위험을 분산하고 장기적인 수익 안정성을 확보하기 위해 국내 비중을 줄이고 글로벌 자산으로 눈을 돌리는 전략적 판단이다.\n- **Q. 허용 범위를 ±4%p로 축소한 조치가 시장에 미치는 구체적인 영향은 무엇인가?**\n  A. 운용역들이 시장 상황에 따라 주식을 더 사거나 팔 수 있는 재량권이 줄어듦을 의미하며 이는 시장 급락 시 '안전판' 역할을 하던 국민연금의 매수세가 약해질 수 있음을 시사한다. 주가가 일정 범위를 벗어날 경우 기계적인 비중 조절 매물이 쏟아져 나와 증시 변동성을 오히려 키울 우려가 있다.\n- **Q. 한국은행과의 환헤지 연장이 국내 증시와 어떤 상관관계가 있는가?**\n  A. 국민연금이 해외 투자를 위해 시장에서 직접 달러를 사들이면 원화 가치가 하락하여 국내 증시의 외국인 수급에 악영향을 줄 수 있다. 한은과의 스와프 연장은 시장을 통하지 않고 달러를 조달하게 함으로써 환율을 안정시키고 간접적으로 국내 금융 시장의 심리적 위축을 막는 효과가 있다.\n\n**👀 앞으로 볼 포인트**\n- 국민연금의 국내주식 기계적 매도 물량 출회 시점\n- 한국은행과의 환헤지 연장에 따른 원·달러 환율 추이\n- 내년도 기금운용본부의 해외 자산 배분 세부 실행 계획\n\n<sub>참고: [더스쿠프](https://news.google.com/rss/articles/CBMibkFVX3lxTE84eGEwbTZoU0twZFRfcVZpOFZpSHZBUHd3dzFxOE5qcnlVYXhUS3g3ZmF1WGszVVFUZjBmREo2UEpOSWU5N1lPbUN6aEdiM1B0eFFIVnVjVi1ERzRod3BtXzFoOGZXUUEtWVduZVlB?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9NZGdZQmxSRzJxYjd1Vi1mdkh3Mnc5T01lZkhwZ3hYSHIzRVhzMzlwV0ZXb0tjdkplU3NEaUhJZWt1dHR4d3Uta1pBN282bHdveGd6MGdYcHd2ekNZd0Z6YVRZcW5vM2F2UjBDd3BiUUk?oc=5) / [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1cmZVSFVzandXNjdZN2dKdWZfWWtHdnc3bFBUb0phOWdVaFNDVUt1aFNhYmFSZGtfZFBjT0x6YnFnTjhsYmgtZjZXMUFOZw?oc=5)</sub>\n\n---\n\n### 2. 코스피 9000선 낙관론 vs 7000선 비관론 팽팽\n> 키워드: 코스피 내년 전망 엇갈려\n\n**📌 무슨 일이 있었나**\n- 국내 증권사들은 내년 코스피 상단을 최고 9000선까지 제시하며 강세장을 전망하는 반면 월가 등 외신은 7000선에 머물 것으로 내다봤다.\n- 올해 코스피 전망치가 두 달 만에 상단을 돌파하는 등 예측이 빗나간 사례가 많아 증권가 전망에 대한 투자자들의 신뢰도는 낮아진 상태이다.\n- 2026년 증시는 조선·방산·원자력 등 기존 주도주들이 힘을 잃은 반면 금융주들은 상대적으로 견조한 흐름을 보이며 버텼다.\n- 국내 큰손인 국민연금이 국내주식 비중 한도를 축소하기로 결정하면서 수급 측면에서의 하방 압력이 내년 증시의 주요 변수로 떠올랐다.\n- 증권사들의 작년 예상치가 대부분 실제 지수 흐름과 일치하지 않았다는 비판 속에 내년 전망치 역시 기관별로 극명한 차이를 보인다.\n\n**💬 핵심 Q&A**\n- **Q. 국내 증권사가 제시한 9000선과 월가의 7000선 전망은 왜 이렇게 큰 차이가 나는가?**\n  A. 국내 증권사들은 반도체 및 수출 기업의 실적 회복과 밸류업 정책에 따른 저평가 해소에 무게를 두는 반면, 월가는 한국의 높은 대외 의존도와 글로벌 긴축 여파를 더 심각하게 보기 때문이다. 특히 국민연금의 국내 비중 축소와 같은 수급 악재를 해외 기관들이 더 보수적으로 평가하고 있다.\n- **Q. 작년 주도주였던 '조방원' 섹터가 지고 금융주가 버틴 현상을 어떻게 해석해야 하는가?**\n  A. 수출 경기 둔화 우려로 인해 성장주 성격의 조선, 방산, 원자력 섹터에서 차익 실현 매물이 쏟아진 반면, 금리 환경과 주주 환원 정책의 수혜를 입는 금융주로 자금이 이동했기 때문이다. 이는 시장의 성격이 공격적인 성장 중심에서 방어적인 가치주 중심으로 이동하고 있음을 보여준다.\n- **Q. 증권사 전망치가 자주 틀림에도 불구하고 투자자가 주목해야 할 지표는 무엇인가?**\n  A. 지수 숫자 자체보다는 증권사들이 전망의 근거로 삼는 이익 성장률의 방향성과 환율 변동폭에 주목해야 한다. 기업들의 실제 영업이익 추정치가 분기별로 하향 조정되는지 여부가 지수 9000선 달성 혹은 7000선 추락을 결정짓는 실질적인 분기점이 될 것이다.\n\n**👀 앞으로 볼 포인트**\n- 국내 주요 증권사들의 내년도 기업 이익 추정치 하향 여부\n- 금융주 중심의 밸류업 프로그램 지속 가능성\n- 외국인 투자자의 코스피 순매도 전환 시점\n\n<sub>참고: [더구루](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hYUpyS2dRUnhaNlRPb3dRU25WMlFIbkYyY0tFbjZhRDI2MGVmeHp3WmZ4OFc1ZEpwV0pWS3UzdnZrMW1yQTZNUWRGMVh6QlNfT0xzZm8yUEt6RFgyNUE?oc=5) / [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1cmZVSFVzandXNjdZN2dKdWZfWWtHdnc3bFBUb0phOWdVaFNDVUt1aFNhYmFSZGtfZFBjT0x6YnFnTjhsYmgtZjZXMUFOZw?oc=5) / [한스경제](https://news.google.com/rss/articles/CBMia0FVX3lxTFBlR0xWVVJfeW1Id3pOaU0zNzVTMDJVejVESUFienZWNWx6c084TmM3ZXVlUzhtTmVDdjkxNzlCU3kxR3Rfd3UyS2liY3I3R3E0RFp4VGpUZ0VzTmNvM1hYN0w5d2VjZHRYaFpN0gFvQVVfeXFMT1BBeEExWVl4SkxFWEZjVUIxQkxJQnlyVUt2UE5NeW1kMXo0M3hRRUlFZGpiNEIwNmFxNWZTa285YUlEUmMwdTdUdjF2T1AwNkJyeWxPZVVxM2pjd0tNbU1ZdVF2OTRaZUdlaVFQSzM4?oc=5)</sub>\n\n---\n\n### 3. 단돈 9만원에 뚫리는 보안에 사이버보험 가입 급증\n> 키워드: 기업 사이버 공격 해킹 비상\n\n**📌 무슨 일이 있었나**\n- 유럽중앙은행(ECB)은 대규모 사이버 공격으로 인한 금융 시스템 마비에 대비해 시민들에게 비상용 현금을 보관하라는 지침을 내렸다.\n- 네이버클라우드의 공공기관용 서비스가 해킹당해 일부 관리자 정보가 유출되는 사고가 발생하며 공공 보안망에 비상이 걸렸다.\n- 단돈 9만 원 수준의 저가형 해킹 도구로도 기업 전산망을 마비시킬 수 있는 환경이 조성되면서 한국 기업들이 주요 표적이 되고 있다.\n- 사이버 공격 위협이 커지자 기업들이 앞다투어 사이버보험에 가입하며 올해 11개월 만에 보험료 규모가 작년 전체 수준을 넘어섰다.\n- 국가안보실은 연휴 기간을 노린 사이버 테러 가능성을 경고하며 정부 및 주요 기업의 대비 태세를 긴급 점검했다.\n\n**💬 핵심 Q&A**\n- **Q. 유럽중앙은행이 디지털 시대에 역설적으로 '현찰 보관'을 권고한 이유는 무엇인가?**\n  A. 고도화된 사이버 공격이 은행 결제 시스템이나 전력망을 동시에 타격할 경우 디지털 결제 수단이 완전히 먹통이 될 수 있기 때문이다. 이는 사이버 위협을 단순한 정보 유출 사고가 아닌 국가 경제 시스템의 물리적 마비를 초래할 수 있는 안보 위협으로 간주하기 시작했음을 의미한다.\n- **Q. 네이버클라우드 공공 서비스 해킹 사고가 산업계에 주는 경고는 무엇인가?**\n  A. 가장 높은 보안 수준을 요구하는 공공기관용 클라우드조차 관리자 계정 탈취에 취약할 수 있음을 보여준 사례이다. 이는 개별 기업의 보안을 넘어 공급망 전체의 보안(Supply Chain Security)이 무너질 경우 연결된 모든 공공 서비스가 도미노처럼 위험해질 수 있음을 시사한다.\n- **Q. 사이버보험 가입이 급증하는 것이 기업의 리스크 관리에 실질적인 도움이 되는가?**\n  A. 해킹 사고 발생 시 발생하는 막대한 복구 비용과 법적 배상 책임을 분산할 수 있다는 점에서 재무적 완충 작용을 한다. 다만 보험 가입이 보안 사고 자체를 막아주는 것은 아니므로, 보험사들이 요구하는 보안 준수 사항을 이행하는 과정에서 기업 전반의 보안 표준이 상향 평준화되는 부수적 효과를 기대할 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 정부의 공공 클라우드 보안 가이드라인 강화 대책\n- 사이버보험 특약 범위 및 보상 한도 상향 추이\n- AI 기반 해킹 툴에 대응하는 보안 솔루션 시장 성장세\n\n<sub>참고: [한겨레](https://news.google.com/rss/articles/CBMibkFVX3lxTE5yWG9qdV9TOUltbkdIQWg3YVhKaUl1bmkzSUR0b3NrQ2hmSi1jODZsWUxtaFAycmVEdDhvWWM5ZzdHT0tmSlZrVzhFQXlfdlQ2YThCV1R0TXB3XzUxZUJ5V3BHRFdBejF3RDJCWk1R?oc=5) / [MBC 뉴스](https://news.google.com/rss/articles/CBMiekFVX3lxTE1NSVdKYjJLQWt1ZFo2bDhHX3BnUXJsbjFsSS1mQWo4LTI3UG1Ickt6eFluRER0Y0hDRmVlNnNNM2Y2UmlUa3VscHdCUlhMV01ybVpMcDVKcnByTl9HSHhnMGNXOXBNX3NuN2FycVRzMV9tdENaUWxOMGhB0gF6QVVfeXFMT01OTXQ4V0xqaUxDUWRUNmRvZXZCWjJQcGNCM2dBN1hrdlhoOHVLNFNOUHpTTmpwVU4yWVZ0Q2JGM3JyUkR0VnpveHUyV1cxYlFmR1JoaXk1d0IwVldqVlBJaTExdG1OX0xkWFU2MFlONjF3alFPZS1PTUE?oc=5) / [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4ZUt2ZmNFM3F1NGxXNWNBWjkyaTQ5SDB5Y0IyMVZEQlhJTTJxT2V5eW1EWUM5aXluRW11UWQwdUpRZ256emJlUTluRmczUQ?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 미중 무역휴전 연장에 뉴욕증시 산타랠리 시동\n> 키워드: 뉴욕증시 산타랠리 기대감\n\n**📌 무슨 일이 있었나**\n- 뉴욕증시 3대 지수가 미중 무역휴전 연장 소식에 일제히 상승 마감하며 연말 산타랠리에 대한 기대감을 높였다.\n- 나스닥 지수는 기술주 중심의 매수세가 유입되며 0.63% 상승했고 S&P500과 다우 지수 역시 동반 상승세를 기록했다.\n- 미중 양국이 무역 전쟁의 일시적 중단을 연장하기로 합의했다는 소식이 시장의 불확실성을 해소하며 투자 심리를 개선시켰다.\n- 무역 휴전 소식 직후 미중 간의 무역 갈등 완화가 글로벌 공급망 안정으로 이어질 것이라는 분석이 증시 상승의 동력이 되었다.\n- 연말 거래량이 줄어든 상황에서도 호재성 뉴스에 민감하게 반응하며 주요 지수들이 신고가 부근에서 견조한 흐름을 보이고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 미중 무역휴전 연장이 왜 산타랠리의 핵심 트리거가 되었는가?**\n  A. 연말 증시는 대형 이벤트가 부재한 경우가 많은데, 가장 큰 매크로 리스크였던 미중 관세 전쟁의 재발 우려가 사라졌기 때문이다. 관세 비용 증가에 대한 공포가 줄어들면서 기업들의 내년 수익성 전망이 개선된 점이 투자자들을 시장으로 불러모았다.\n- **Q. 나스닥이 0.63% 상승하며 상대적으로 강세를 보인 이유는 무엇인가?**\n  A. 무역 휴전은 글로벌 공급망에 의존하는 대형 기술주들에게 직접적인 비용 절감 효과를 준다. 특히 중국 내 생산 비중이 높거나 중국 시장 매출 비중이 큰 빅테크 기업들의 불확실성이 제거되면서 기술주 중심의 나스닥이 더 탄력적으로 반응한 것이다.\n- **Q. 이번 상승세가 연초까지 이어지는 '1월 효과'로 연결될 가능성은 있는가?**\n  A. 무역 휴전이라는 정치적 합의가 실질적인 경제 지표 개선으로 확인되어야 지속 가능하다. 만약 휴전 연장 직후 발표되는 미국의 소비 지표나 고용 지표가 예상보다 강하게 나올 경우 금리 인하 기대감이 꺾이며 랠리가 단기에 그칠 위험도 존재한다.\n\n**👀 앞으로 볼 포인트**\n- 연말 쇼핑 시즌 소비 데이터 발표 결과\n- 미중 무역휴전의 구체적인 이행 조건 및 기간\n- 나스닥 기술주들의 추가 상승 여력 및 밸류에이션\n\n<sub>참고: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZVjhGZHpHZWxGeXppVlpudnQydkxWd2lpdm5qdVBmc1JvTHliaVBkbFVyUERNU0p1a09maDRCbHRfUmtlTFlPX3AzOWVOUUF5SWFuTlQtZjk1UjjSAWBBVV95cUxQdnQxaFF6WFB4OUppb1d4cDY1Rjc4MC05bzBWN0hJVzNoZVgtOHlJN0UxUTdtbWZxTExmSjI0VThWTUt1dUd0eVJaT19wUTNiT2FSaHZuT2h0dGlEWTF4VVo?oc=5)</sub>\n\n---\n\n### 2. 미중 무역휴전 연장 합의와 칩 통제법의 충돌\n> 키워드: 미중 무역휴전 연장 소식\n\n**📌 무슨 일이 있었나**\n- 미국과 중국이 무역휴전 연장에 합의했으나 중국 측이 장기 갱신을 요구하며 협상이 결렬될 뻔한 위기를 겪었다.\n- 무역휴전 연장 소식에 위험 자산 선호 심리가 살아나며 원·달러 환율은 1,330원대 중반까지 하락하며 달러 약세를 보였다.\n- 트럼프 대통령은 무역휴전 연장 직후 '칩 통제법'에 서명하며 반도체 분야에서의 대중국 압박 수위를 높여 새로운 갈등의 불씨를 지폈다.\n- 시장에서는 트럼프의 오락가락하는 행보로 인해 이번 무역휴전 연장의 실질적인 의미가 퇴색되었다는 비판이 나오고 있다.\n- 중국은 미국의 변덕스러운 정책 변화에 대응하기 위해 보다 확실하고 장기적인 무역 보장을 요구하며 협상 막판까지 진통을 겪었다.\n\n**💬 핵심 Q&A**\n- **Q. 중국이 무역휴전의 '장기 갱신'을 강력히 요구한 배경은 무엇인가?**\n  A. 트럼프 행정부의 예측 불가능한 관세 정책으로 인해 중국 기업들의 경영 계획 수립이 불가능해졌기 때문이다. 단기적인 휴전으로는 글로벌 자본의 중국 이탈을 막기 어렵다고 판단하여 정책적 확실성을 담보받으려 했던 전략적 선택이다.\n- **Q. 무역휴전 직후 서명된 '칩 통제법'은 어떤 모순을 내포하고 있는가?**\n  A. 전체적인 무역 전쟁은 쉬어가되 핵심 기술인 반도체에서는 전쟁을 멈추지 않겠다는 미국의 '선별적 타격' 의지를 보여준다. 이는 관세 부담은 낮아져도 첨단 산업 공급망에서의 미중 분절(Decoupling)은 오히려 가속화될 것임을 의미한다.\n- **Q. 환율이 1,330원대까지 하락한 것이 한국 수출 기업에 득인가 실인가?**\n  A. 단기적으로는 수입 원자재 가격 하락과 외환 시장 안정이라는 긍정적 측면이 있으나, 수출 가격 경쟁력 측면에서는 불리해질 수 있다. 특히 미중 갈등이 반도체 통제로 이어질 경우 환율 하락의 이점보다 수출 물량 감소의 타격이 더 클 수 있어 주의가 필요하다.\n\n**👀 앞으로 볼 포인트**\n- 칩 통제법 시행에 따른 중국의 보복 조치 여부\n- 원·달러 환율 1,330원선 지지 및 추가 하락 가능성\n- 미국 내 반도체 기업들의 대중국 수출 허가 범위\n\n<sub>참고: [MBC 뉴스](https://news.google.com/rss/articles/CBMidkFVX3lxTFBlQWFYOTVMT05qdUJkWXVhWmlRUy1qNV9RWE9UaElyQ2RqazNFYU84UDMtZXJEbW8wcDluRUlUSWZYekU5V0swSjEzX09seTktNXhsQWg0ZFJOZ3ZseXlYUzdsOWppSlVvUnhXUUYyZktzdlpCVlHSAXZBVV95cUxOS3ppZGhvRWo0S1hvSXE0czJxMDN0UkZkSk4xM3NIakJ2S1FSYXFXM0RVNWtMU3NReFhoT3Z2WVp4czRwUE1mYmhjeS1hd0w4ZF82M1hIeXNtcm9EZEF6elV3V3Y0ZS1wakQ3b2ZsOTBJdl9kb1VB?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wUzl1ektzSE96WWRrQ2hqT1pNZ1ctN3RacFg2MHlEZEhYQWpQNGlhZmU3cU11QmlhZjRoTU9CQzlkM19BOElTVGMyNDdSa3VtME1QLVJkZHdzX0HSAWBBVV95cUxQQWZvWjdXRmp6TWtWM0YwaVlFLXQ5RDczdUVVTWJYbWNVRkd6Ty0xVW05dXZGejIyS3lKcS1uQkpWVWxlTEFKd0tSbi1vc0tBaVcxU01mNF9lRVQwclZPaUQ?oc=5) / [머니투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yX1FTdVpiSEJUS1h4Y1VzSkRBZDZRRTdITkU2YWxhbU9ISWdPQkhxa3BYcEgta2pvTXB6Tk5yakdpcV9wdjlIMGdZUUs4ckRLdmFNQ1BxZFNxY2hZTGpJOHpLdkVTSWgz0gFuQVVfeXFMTjc0Tkt5X0w1MWlBZjZ0aWF2YzZYb0IwM01vSkpVNjZrQi0wX3ZtMXFzSlluT0R5Nm5MRFRuVDJOcDFwcVNhVko0MnRlQnJTcXpXMVJGb1lHZjFzeTlzQjBNZDVlbzN1ZjgzRXR3SXc?oc=5)</sub>\n\n---\n\n### 3. S&P 500 전망치 격차 29%로 월가 의견 극과 극\n> 키워드: 월가 내년 증시 전망 팽팽\n\n**📌 무슨 일이 있었나**\n- 월가 전문가들 사이에서 내년 미국 증시 전망이 S&P 500 지수 기준 최대 29%의 격차를 보이며 극명하게 엇갈리고 있다.\n- 낙관론자들은 AI 산업의 폭발적 성장이 증시를 견인할 것으로 보지만 비관론자들은 고금리 긴축 여파로 인한 경기 침체를 경고한다.\n- 일부 분석가들은 지수가 9000선까지 치솟을 것으로 예상하는 반면 다른 쪽에서는 7000선까지 추락할 수 있다는 비관적 시나리오를 제시했다.\n- AI 투자 규모의 지속 가능성과 연준의 금리 인하 시점이 내년 증시 향방을 결정할 최대 변수로 꼽힌다.\n- 증시 반등세는 이어지고 있으나 월가 내부에서는 밸류에이션 거품과 실물 경기 괴리에 대한 우려의 목소리가 커지고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 전망치 격차가 29%나 벌어질 정도로 월가의 시각이 갈리는 근본 원인은 무엇인가?**\n  A. AI 기술이 가져올 생산성 혁명을 '실제 이익'으로 볼 것인지 아니면 '과잉 투자에 따른 거품'으로 볼 것인지에 대한 시각 차이 때문이다. 여기에 고금리 환경이 기업들의 펀더멘털을 얼마나 훼손했는지에 대한 데이터 해석이 기관마다 완전히 다르기 때문이다.\n- **Q. AI 투자가 내년 증시의 '최대 변수'가 되는 메커니즘은 무엇인가?**\n  A. 현재 증시 상승분의 상당 부분이 AI 관련 빅테크에 쏠려 있어 이들의 실적이 기대치에 못 미칠 경우 증시 전체가 무너지는 '집중도 리스크'가 크기 때문이다. AI 인프라 투자가 실제 매출로 연결되는 속도가 둔화될 경우 낙관론이 순식간에 투매로 변할 수 있다.\n- **Q. 투자자가 9000선과 7000선 사이에서 판단의 기준으로 삼아야 할 지표는?**\n  A. 기업들의 '실적 수정치 비율(Earnings Revision Ratio)'을 살펴야 한다. 지수 전망은 주관적이지만 애널리스트들이 실제 기업들의 이익 전망을 상향하는지 하향하는지는 시장의 실질적인 체력을 보여주는 가장 객관적인 지표이기 때문이다.\n\n**👀 앞으로 볼 포인트**\n- 엔비디아 등 AI 대장주들의 분기 실적 가이던스\n- 미국 소비자물가지수(CPI) 둔화 속도와 연준의 반응\n- S&P 500 기업들의 평균 주가수익비율(PER) 변화\n\n<sub>참고: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yUXJ6OXpOWkRybjNNYW1oVHYxOGk4NG5nQjBWTHlMRnBYY1JqWFI2Z2E2TTN5QlNkYmE3cURmRWxBTlFCTTl1UzdoNlRBeWlNSGfSAVNBVV95cUxOS2JPdWRZY0pla0psSjNjZlpoX1g2ZDJkTzRZbDJVNmpWOVlPWXhtYVRaRDh1cHliUXlaUGwwWW1EZE56dXppUHlCV0ZIRExNSlEzSQ?oc=5) / [에너지경제신문](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDWW1mUkdsQy1JSEFObzRMc214S2VKa2xJbUc3NVRTMnU1ZWxfLU0wdUhqYjVJNHVNQm5sTzFoSThzZW95SFRXRGJJUkR5Um5RRnhsQlVRTjY1akk?oc=5) / [M이코노미뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GV0NaZGVFZVkweGt2RFV0YmUwQ3RKeDhmUVlIOENNbnNNNWcyWGNOSzVsVzN0d3hyUTZXd0Yzb0ZXTEZ6U1FVOGkzaWFRZW5nQy1IY0FVLUtEenM3VE83Zk9VblBGeDQ?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
     "generation_mode": "gemini"
   }
 }
