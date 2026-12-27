@@ -52292,148 +52292,122 @@
     "end_date": "2026-12-27",
     "domestic": {
       "keywords": [
-        "부동산 양극화 심화",
-        "개인정보 유출 해킹",
-        "삼성전자 외국인 이탈"
+        "기업 개인정보 해킹 피해",
+        "서울 아파트값 하락세 확대",
+        "고물가에 연말 소비 위축"
       ],
       "results": {
-        "부동산 양극화 심화": {
-          "headline": "부동산 상위 1% 문턱 34억 돌파",
+        "기업 개인정보 해킹 피해": {
+          "headline": "협력사·보안업체 뚫리며 잇단 연쇄 유출",
           "facts": [
-            "부동산 자산 상위 1%에 진입하기 위한 가액 기준이 34억 원으로 나타나며 1년 만에 4억 원이 상승했다.",
-            "상위권 기준선은 급격히 오른 반면 전체 가구의 부동산 자산 중위값은 1억 7,000만 원 수준으로 하락했다.",
-            "상위 1% 가구와 중간 가구 간의 부동산 자산 격차는 약 20배까지 벌어지며 자산 양극화가 심화되는 양상이다.",
-            "최근 1년간 고가 부동산 중심의 가격 상승세가 뚜렷해지면서 자산 상위권 진입 장벽이 더욱 높아졌다."
+            "오리온은 협력사 소통 시스템 등이 해킹되어 약 2,440건의 개인정보가 유출되는 피해를 입었다.",
+            "토스는 미국 보안업체의 해킹 여파로 임직원 정보가 2차 유출되는 사고를 겪었다.",
+            "삼성전자는 반도체 협력사가 해킹 공격을 받으면서 개인정보 1,625건이 유출되는 2차 피해에 노출됐다.",
+            "네이버클라우드 해킹 사건으로 인해 200여 곳에 달하는 공공기관이 연쇄적인 직간접 영향권에 들어갔다."
           ],
           "watch": [
-            "지역별 부동산 가격 격차 지수 변동 추이",
-            "자산 양극화 완화를 위한 정부의 세제 및 대출 규제 방향",
-            "고가 주택 시장의 거래량 및 가격 유지 가능성"
+            "협력사 보안 점검 및 2차 유출 방지책 마련",
+            "네이버클라우드 영향 공공기관 피해 범위 파악"
           ],
           "qna": [
             {
-              "q": "상위 1% 자산 기준이 1년 만에 4억 원이나 급등한 배경은 무엇인가?",
-              "a": "서울 강남권 등 선호 지역의 고가 아파트를 중심으로 가격 상승세가 집중되면서 상위권 자산 가치가 가파르게 상승했다. 반면 지방 및 비선호 지역의 부동산 가격은 정체되거나 하락하며 전체적인 자산 분포의 불균형이 커졌다."
+              "q": "협력사와 외주 보안업체를 통한 2차 개인정보 유출이 반복되는 원인은 무엇인가?",
+              "a": "주요 대기업 및 IT 서비스 기업의 직접적인 시스템 보안 강화로 인해 공격자들이 상대적으로 보안이 취약한 1·2차 협력사 및 외주 솔루션 공급망을 우회 공격 경로로 활용하기 때문이다."
             },
             {
-              "q": "중위 가격 하락과 상위권 가격 상승이 동시에 나타나는 현상의 원인은 무엇인가?",
-              "a": "부동산 시장 내에서도 '똘똘한 한 채' 선호 현상이 강화되면서 자금이 상위권 매물에만 쏠리는 차별화 장세가 나타났기 때문이다. 이는 서민층이 보유한 중저가 주택의 자산 가치는 하락하고 고가 주택의 희소성은 높아지는 결과로 이어졌다."
+              "q": "클라우드 서비스 및 플랫폼 해킹이 공공기관과 민간 기업에 미치는 파급 경로는 어떻게 작동하는가?",
+              "a": "단일 클라우드 인프라나 통합 소통 시스템이 침해될 경우 해당 인프라를 공유하는 수백 개 공공기관 및 제휴사로 침해 여파가 연쇄 확산하는 구조적 위험이 발생한다."
             },
             {
-              "q": "자산 격차가 20배까지 벌어진 상황에서 시장의 유동성은 어디로 집중되는가?",
-              "a": "대출 규제와 금리 부담 속에서도 현금 동원력이 높은 자산가들이 상급지 갈아타기나 증여를 지속하며 핵심 지역의 수요를 뒷받침하고 있다. 이로 인해 부동산 시장의 유동성이 전반적으로 확산되지 못하고 특정 지역과 상품에만 고착화되는 현상이 발생한다."
+              "q": "연이은 데이터 유출 피해에 대해 기업들이 실질적으로 마련해야 할 대응 분기점은 무엇인가?",
+              "a": "자체 보안망 구축에 그치지 않고 협력사 전반의 개인정보 영향평가 강화 및 공급망 전반을 아우르는 제로 트러스트 보안 체계 수립 여부가 핵심 분기점이 된다."
             }
           ]
         },
-        "개인정보 유출 해킹": {
-          "headline": "오리온·네이버클라우드 잇단 해킹 사고",
+        "서울 아파트값 하락세 확대": {
+          "headline": "서울 아파트값 3년8개월 만 최대 낙폭",
           "facts": [
-            "식품업체 오리온의 협력사 소통 포털과 내부 시스템이 외부 공격을 받아 개인정보 2,440건이 유출되었다.",
-            "네이버클라우드의 공공기관 대상 서비스에서도 해킹 사고가 발생하여 관리자 정보가 유출되는 사태가 벌어졌다.",
-            "기업들의 보안 강화 노력에도 불구하고 협력사 포털 등 보안 취약점을 노린 해킹 공격이 반복되고 있다.",
-            "유출된 정보에는 이름, 연락처 등 민감한 개인 식별 정보가 포함되어 추가 피해 우려가 제기된다."
+            "서울 아파트 매매가격 상승폭이 4개월 연속 축소되었으며 집값 추가 하락 전망 비중이 크게 확대되었다.",
+            "강남구와 송파구 등 주요 핵심 지역 아파트값이 4개월째 하락하며 낙폭을 계속해서 넓혀가고 있다.",
+            "강남 및 한강변 벨트에 이어 영등포구와 양천구까지 하락세가 퍼져 서울 25개 자치구 중 12개 구가 마이너스 변동률을 기록했다.",
+            "서울 아파트 매매가격 변동률이 3년 8개월 만에 가장 큰 하락 폭을 나타내며 하락 국면 전환이 뚜렷해졌다."
           ],
           "watch": [
-            "개인정보보호위원회의 사고 경위 조사 및 과징금 부과 여부",
-            "공공 클라우드 보안 인증 체계(CSAP) 강화 및 점검 일정",
-            "피해자 대상 보상 절차 및 2차 피해 방지 대책"
+            "서울 25개 구 전체의 아파트값 마이너스 확산 여부",
+            "강남·송파 등 상급지 낙폭 확대 추이"
           ],
           "qna": [
             {
-              "q": "오리온 협력사 포털 해킹으로 유출된 정보의 구체적인 범위와 위험성은 어느 정도인가?",
-              "a": "협력사 관계자들의 개인정보 2,440건이 유출되었으며, 이는 보이스피싱이나 스팸 메일 등 2차 범죄에 악용될 가능성이 크다. 특히 기업 간 거래 시스템의 취약점이 노출되었다는 점에서 공급망 전반의 보안 신뢰도에 타격을 주었다."
+              "q": "강남과 송파 등 핵심 상급지의 아파트값 낙폭이 상대적으로 가파르게 확대되는 이유는 무엇인가?",
+              "a": "그동안 집값 상승을 주도했던 상급지일수록 단기 급등에 따른 가격 부담감이 높은 상황에서 고금리와 대출 규제 강화가 이격세를 줄이는 주원인으로 작용했기 때문이다."
             },
             {
-              "q": "네이버클라우드 공공기관 서비스에서 관리자 정보가 유출된 원인은 무엇인가?",
-              "a": "외부 공격자가 관리자 계정의 접근 권한을 탈취하면서 발생했으며, 이는 공공 서비스의 핵심 인프라 보안에 허점이 있음을 시사한다. 관리자 정보 유출은 단순 사용자 정보 유출보다 시스템 전체를 통제당할 수 있는 더 큰 위험을 내포한다."
+              "q": "한강벨트에 이어 영등포와 양천 등 외곽·중저가 지역으로 하락세가 전이되는 구조는 어떻게 형성되는가?",
+              "a": "상급지의 거래 절벽과 매물 적체가 하위 지역의 매수 심리를 위축시키며 서울 전역 12개 구 이상으로 하락 변동률이 도미노처럼 확산되는 양상을 보인다."
             },
             {
-              "q": "반복되는 개인정보 유출 사고를 막기 위한 기업의 보안 시스템 강화 방향은 무엇인가?",
-              "a": "단순한 방화벽 구축을 넘어 제로 트러스트 원칙에 기반한 다중 인증 체계를 도입하고 협력사 시스템까지 통합 보안 관제를 확대해야 한다. 또한 사고 발생 시 즉각 대응할 수 있는 사고예방시스템의 실효성을 높이는 것이 필수적이다."
+              "q": "서울 아파트값 하락세가 장기 침체로 이어질지 전환될지 가르는 주요 판가름 요소는 무엇인가?",
+              "a": "매수자들의 집값 하락 전망 수치와 금리 향방, 매물 소진 속도 및 주요 재건축 추진 단지의 실거래가 방어 여부가 핵심 분기점으로 작용한다."
             }
           ]
         },
-        "삼성전자 외국인 이탈": {
-          "headline": "삼성전자 외국인 지분율 17년 만에 최저",
+        "고물가에 연말 소비 위축": {
+          "headline": "고물가·고금리에 사라진 연말 대목 특수",
           "facts": [
-            "삼성전자의 외국인 지분율이 글로벌 금융위기 당시 수준인 17년 만의 최저치로 떨어졌다.",
-            "외국인 투자자들은 국내 증시에서 약 232조 원 규모의 매도세를 보이며 코스피 시장을 떠나고 있다.",
-            "외국인의 이탈에도 불구하고 개인 투자자들은 테마주와 삼성전자를 중심으로 '빚투'를 지속하며 시장을 지탱하고 있다.",
-            "삼성전자는 1월 중 약 75조 원 규모의 주주 환원 및 자금 집행 가능성이 제기되며 반등 여부에 관심이 쏠린다."
+            "고물가와 고금리 기조가 장기화되면서 12월 숙박 및 음식점 업종의 신용카드 이용 금액이 급감했다.",
+            "대구 지역 붕어빵 가격이 1개에 1천 원까지 치솟는 등 대표적 겨울 간식 물가마저 상승해 소비 심리를 압박했다.",
+            "소비 위축 속에서 연말 증시는 S&P500이 7,430선을 회복하는 등 연준 의사록과 랠리 재개 여부에 주목하고 있다.",
+            "국내 증시 또한 연말 반등 여부를 모색하는 가운데 트럼프 대통령의 정책 거부권 행사와 FOMC 의사록 발표를 주요 변수로 안고 있다."
           ],
           "watch": [
-            "1월 발표 예정인 삼성전자의 대규모 주주환원 정책 규모",
-            "외국인 순매도세 진정 여부 및 원·달러 환율 추이",
-            "반도체 업황 회복 속도와 2027년 실적 전망치 수정"
+            "12월 연말 숙박·음식점 카드이용액 최종 집계",
+            "미국 FOMC 의사록 공개에 따른 증시 랠리 지속성"
           ],
           "qna": [
             {
-              "q": "외국인 지분율이 금융위기 수준인 17년 만의 최저치로 떨어진 결정적 이유는 무엇인가?",
-              "a": "글로벌 반도체 경쟁 심화와 삼성전자의 기술 경쟁력에 대한 의구심이 커지면서 외국인들이 자금을 회수하고 있기 때문이다. 또한 한국 증시 전반의 매력도 저하와 환율 변동성 확대가 외국인 투자자의 포트폴리오 조정 속도를 높였다."
+              "q": "고물가와 고금리가 연말 특수 소멸과 숙박·음식 카드이용액 급감으로 이어진 메커니즘은 무엇인가?",
+              "a": "필수 생계비 부담이 커진 가계가 외식과 숙박 등 비필수 가처분 소득 지출을 가장 먼저 축소하면서 연말 대목 소비가 직접적인 타격을 입었기 때문이다."
             },
             {
-              "q": "외국인의 대규모 매도세에도 불구하고 개인 투자자들이 '빚투'를 지속하는 배경은 무엇인가?",
-              "a": "주가가 충분히 하락했다는 저점 매수 심리와 향후 발표될 주주환원 정책에 대한 기대감이 작용하고 있다. 그러나 증시 변동성이 큰 상황에서 신용 거래를 통한 투자는 반대매매 위험을 높여 시장의 불안정성을 가중시킬 수 있다."
+              "q": "체감 물가 상승이 자영업자와 지역 실물 경제 밸류체인에 미치는 파급 효과는 어떠한가?",
+              "a": "겨울철 대표 저가 간식 가격까지 급등하면서 소비자의 구매 횟수가 감소하고, 이는 자영업자의 매출 감소와 연쇄적인 연말 고용 위축으로 이어진다."
             },
             {
-              "q": "1월로 예정된 75조 원 규모의 자금 집행이 삼성전자 주가 반등의 트리거가 될 수 있는가?",
-              "a": "대규모 배당이나 자사주 매입 등 강력한 주주 친화 정책이 실행될 경우 수급 개선에 긍정적인 영향을 줄 수 있다. 다만 주가의 지속적인 우상향을 위해서는 수급적 요인뿐만 아니라 차세대 반도체 공정의 수율 확보 등 근본적인 펀더멘털 개선이 뒷받침되어야 한다."
+              "q": "실물 소비 위축 상황에서도 연말 코스피 및 글로벌 증시 반등이 가시화될 수 있는 분기점은 무엇인가?",
+              "a": "연준의 FOMC 의사록에서 확인될 금리 정책 기조와 트럼프 정책 변수로 인한 불확실성 해소 여부가 증시 랠리를 가르는 기준이 된다."
             }
           ]
         }
       },
       "news": {
-        "부동산 양극화 심화": [
+        "기업 개인정보 해킹 피해": [
           {
-            "title": "부동산 상위 1% 컷은 34억, 중위가격은 1.7억···갈수록 심화하는 부동산 양극화 - 경향신문",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZT3pVeWowMDZSRWl5QUlUVElOeWVncUZHZnFzN3Blc3NBZmNPTHdWVkwxVjlXTlU0dUx6RHgzU0VibVFZb2Z5SDRlX2lpd0V5al9Ta3VmTHh3Z9IBX0FVX3lxTE9YYVdiTTJUb1JHYnlOUzQ4Z3AxbmNnaXY3RHdMWWw0emxqOFNFWWxjQlJVUTR1MExIMlh6VzQya0ZKVzZxbmhsSV9LQlp4Wkp2SkhvaEd3Mms0UWlZeEtV?oc=5",
-            "source": "경향신문",
-            "published": "12-27 10:54",
-            "snippet": "부동산 상위 1% 컷은 34억, 중위가격은 1.7억···갈수록 심화하는 부동산 양극화 경향신문 34억 있어야 상위 1%…중위값은 1000만원 줄어 'K자 양극화' 한국경제 난 월세 사는데 친구는 “부모님이 집 해주셨어”…청년층 ‘자산 불평등’ 이 정도라니 서울경제 ‘같은 서른살’…순자산 김씨 11억, 이씨는 1900만원 에너지경제신문 부동산 상위 1% 문턱 34억원…전체 가구 중앙값의 20배 마켓인"
+            "title": "오리온 “협력사 소통 시스템 등 해킹…개인정보 2,440건 유출” - KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85bWhxMFNOZkhjaVFJWDYtMFBCMFdpVno1VnBmWFdMYVZsVnlJenRHWElsajhOanJmdDA3bmZiMXFuazM2RXlqVFIxZzM0RTNJRFM1SWRFM2huamM?oc=5",
+            "source": "KBS 뉴스",
+            "published": "12-27 10:02",
+            "snippet": "오리온 “협력사 소통 시스템 등 해킹…개인정보 2,440건 유출” KBS 뉴스 오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출 연합뉴스 주민번호·여권번호·폰번호까지 싹…오리온 내부 시스템 해킹에 2차 피해 우려 문화일보 오리온, 외부 해킹 공격 받아…개인정보 2440건 유출 쿠키뉴스 오리온, 협력사 포털 외부 공격 받아… 개인정보 2440건 유출 Chosunbiz"
           },
           {
-            "title": "기준선 오를 때 중위값은 하락…심화되는 부동산 양극화 - 뉴스투데이",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81NnByZ1ZJQUFMeDB3TnlXc1NZZWhlYlhYcmtTdm1lZG9fUkhUVUo0b3ZLc1ZLQTZtQ0N2aWgxdTJfTGVrRHk1cHNqNzdGZEowNUdoN1RhWEJSakxXOFE?oc=5",
-            "source": "뉴스투데이",
-            "published": "12-27 09:05",
-            "snippet": "기준선 오를 때 중위값은 하락…심화되는 부동산 양극화 뉴스투데이"
+            "title": "토스, 임직원 정보 유출…美 보안업체 해킹에 2차 피해 - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzY2RpbnUyRUZzV3NuZW1FUlZJVGlKNnRzTTJuS29CamlDcHVvRWtieVozZ2FDOWdfdk8xOU5RcDlMcTZGOGQ3ajFwN1hwSVNLQ1F4RUNWak9oTVh0U3RkMmljbFVQSW9yOU9yeHlLQmzSAXRBVV95cUxPQ1pKdHNIV2djZ2FEYTlxYlc5N2FkMjBsMG1Ldnp6V2Zpb3BFMmVjcVYzSEJkUGNBdVo0dDFmVTNBYndCMVB5MERfZUNObmpyNVRsbzFkRlhZZkw2YTd1QzJaNHZ3M0MzWVRzWFJwbUdxSmxHZw?oc=5",
+            "source": "연합인포맥스",
+            "published": "12-27 17:34",
+            "snippet": "토스, 임직원 정보 유출…美 보안업체 해킹에 2차 피해 연합인포맥스 Google 뉴스에서 헤드라인 및 의견 더보기"
           },
           {
-            "title": "부동산 자산 34억원 있어야 ‘부동산 상위 1%’…1년 새 문턱 4억↑ - 부산일보",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lbkNxSFp3SmZFSnBCSWpBOVFsWHNqZE15cUpuTTRPYnpCamtCQjhjME1kREZ0bGZaem9ENmI5YjNuaHVnbDlSS2FzSVpLU1psaVF6N3B5aGhNdDFsbkVTSGhueWhQeWVNVHZJdEpxTHE0T3U5?oc=5",
-            "source": "부산일보",
-            "published": "12-27 11:33",
-            "snippet": "부동산 자산 34억원 있어야 ‘부동산 상위 1%’…1년 새 문턱 4억↑ 부산일보"
+            "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출 - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
+            "source": "한겨레",
+            "published": "12-27 17:53",
+            "snippet": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출 한겨레 삼성전자 DS부문 임직원 개인정보 유출…협력사 해킹 여파 연합뉴스 삼성전자 반도체 협력사 해킹…개인정보 천6백여 건 유출 KBS 뉴스 삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수 경향신문 삼성전자, 협력사 해킹에 개인정보 1600여건 유출... 개인정보위 조사 착수 보안뉴스"
           },
           {
-            "title": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져 - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHMVlKcTcxUnp6VTZSLWpTeEE5MlJ2NGpjTGZKNmVmSThjb2t4OXlBNmxGTnV2OTU2LWNmZExVbVZpV29QM1RoQTgyTGdkbEpWUjJwZml2a0tpdjljMUdVaw?oc=5",
-            "source": "연합뉴스",
-            "published": "12-27 05:51",
-            "snippet": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져 연합뉴스"
-          },
-          {
-            "title": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑ - Chosunbiz",
-            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU3RkTTJwR3lFT0M5dWtSZXFEbUc5NVhsT01QNjZWN0tGMk1YakNiU0o0M2dQSEF6MDM1R3BlMEFwai1uYm1RUVlIdVZVRmRPUzdQUi1WaEo1MFBpaFVJbXlsY2VrdnhhRkprSEhkSWY1UzJ5cE5UR09rNGVMLXo1b0E0ZC1SZ9IBmgFBVV95cUxQS1FnWW5FZEt2SG1XMDJsSFhQWFZQaVUxUThsR0JIQXdtV1RhUkthMTFfV1ZqVGtpWE5tWi1qeHhNd3VMQ2FpUlNrSFg1UUdRZ0EwRXJoMndCS2k2Ym96bkhRUld2NlhHX1NQY3lBMVpEVUxwSWUzYmwzcHBoN2c3RnZ4ZUNOM1p5OXlaTEs2ZkVlaWNVU0RRTEdB?oc=5",
-            "source": "Chosunbiz",
-            "published": "12-27 10:05",
-            "snippet": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑ Chosunbiz"
-          },
-          {
-            "title": "부동산 상위 1% 진입하려면 34억원…중간 가구와 격차 20배로 - 아시아투데이",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kd3pTSnUzQnBwWUZ1b213NmdwWE5PUlpFMnNfVXVUM2x4WmQtSnhaMFgxcTlKdzZRTzMtNV9YN3AwUFlPYWZlRkV1MUd1STR3TVR6S0tJRG1qSFdhZ256VWtwQXl6R2dOcXVYNzZR?oc=5",
-            "source": "아시아투데이",
-            "published": "12-27 10:26",
-            "snippet": "부동산 상위 1% 진입하려면 34억원…중간 가구와 격차 20배로 아시아투데이"
-          }
-        ],
-        "개인정보 유출 해킹": [
-          {
-            "title": "오리온 협력사 포털 해킹…\"외부공격에 개인정보 2440건 유출\" - 머니투데이",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TMVB1dDhxZ1kzZFB0VmNoWjEzMHUxc3JLVnd0Q0YydjV1OUR5SC1MOVVaczdiRHlwTWhQX1hPMi1MemdzRjJtU01MTU5WWE1lZ0Z3Rzk5TWlVcTMyZ2V6ZVRXYXpsZGQ0eWfSAW9BVV95cUxPYlhjSlpWZHZTckltUEthUXEtVWxxQVlRcVVCZWJpNkZKTmlZb0xFdHRXeGI5NkRzTG5JQWdRSW1BcU9fVXRzZklpbnpJZTZEbW5CanVCWUtOSzc3Qjk0bUZVNkF6dE0zRFhvSXNacUE?oc=5",
-            "source": "머니투데이",
-            "published": "12-27 09:44",
-            "snippet": "오리온 협력사 포털 해킹…\"외부공격에 개인정보 2440건 유출\" 머니투데이 오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출 연합뉴스 오리온 “협력사 소통 시스템 등 해킹…개인정보 2,440건 유출” KBS 뉴스 오리온, 협력사 포털 외부 공격 받아… 개인정보 2440건 유출 Chosunbiz 오리온 협력사 포털·내부 시스템 해킹…개인정보 2,440건 유출 연합뉴스TV"
+            "title": "네이버클라우드 해킹에 공공기관 200여곳 영향 - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wUG5HbkVlQXI0MDZKQ00tUXp1V1VlRkFXYzVtUmhzaVpPU3Jiem9YaDNac1U5NHVncThMNFFva2duY1FITW92LVNKM3o4TnljeFd3MmFka0NGbUg3MjBWOUdqQ3R6VlREMDQ1ejZlQUw?oc=5",
+            "source": "연합인포맥스",
+            "published": "12-27 14:56",
+            "snippet": "네이버클라우드 해킹에 공공기관 200여곳 영향 연합인포맥스 클라우드 연쇄 해킹에 공공 부문도 불안…“사후관리 강화해야” 한겨레 성탄절 전후 잇단 해킹 피해…공공·민간 가리지 않았다 전자신문 네이버클라우드, 공공·민간·금융 전체 고객에 긴급 보안 조치 시행 글로벌경제신문 네이버클라우드 해킹에 공공 200여 곳 영향…해커 형사고소 추진 SBS 뉴스"
           },
           {
             "title": "\"아직도 털릴 게 남았다\" 개인정보 유출, 왜 반복되나 - 연합인포맥스",
@@ -52443,299 +52417,288 @@
             "snippet": "\"아직도 털릴 게 남았다\" 개인정보 유출, 왜 반복되나 연합인포맥스 [AI 대격변 2026] AI 해킹 기승에 보안 AI 맞불…정책은 ‘징벌’ 치우쳐 IT조선 국가안보실 \"연휴 노린 사이버 공격 막아야\"‥대비 태세 점검 MBC 뉴스 청와대, 성탄절 사이버 안보 점검…연휴 노린 사이버공격 선제 대응 서울경제 [AI 보안정책진단 ②] 운영 맡겨도 남는 기관 책임…공공 클라우드 보안인력 과제 디지털데일리"
           },
           {
-            "title": "네이버클라우드 공공기관 서비스 해킹…관리자 정보 유출 - 뉴스1",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vTnVyenNyZkR6SHFMQmhMbm5VeG5kWlpuOGVRcnB3ZXRMMkNWTk5tTGdsYUd4TU10V19ueTZsM0Jmb2VKUWZ4bzJZdThrUVduY3d3OGFta2FieWJGeTVoa0lLWTZQLThq?oc=5",
-            "source": "뉴스1",
-            "published": "12-26 09:15",
-            "snippet": "네이버클라우드 공공기관 서비스 해킹…관리자 정보 유출 뉴스1 성탄절 전후 잇단 해킹 피해…공공·민간 가리지 않았다 전자신문 NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란 지디넷코리아 [IT큐레이션] ‘크리스마스의 악몽’ 네이버클라우드 공공 클라우드 해킹과 국방 AI의 씁쓸함 ER 이코노믹리뷰 네이버클라우드, 공공·민간·금융 전체 고객에 긴급 보안 조치 시행 글로벌경제신문"
-          },
-          {
-            "title": "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출 - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rc3ZoOG9DdGk1SUtEVktzaThiLXMtLUFrWGd5VDlMZ3pQU015d3E0VzMyRTZuTW1OdjVWMWhkWVYtZko4V2hGR1B4b3JIdU00UE8zLWRzemE1alHSAWBBVV95cUxPUGJIaWdqdmN3dWJ6eXB3UnQ1S0VJMWtZZ0toa3NnbkJ3VE1sTlk3c2xrU0hjZWI3dThTV2JjVWZHMlJBUl8tdWNFYzI3Rm4wb3pZMG8tdzVJQ2d2aDI2QnQ?oc=5",
-            "source": "연합뉴스",
-            "published": "12-27 09:31",
-            "snippet": "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출 연합뉴스"
-          },
-          {
-            "title": "오리온, 협력사 소통 포털 해킹으로 개인정보 2440건 유출 - 보안뉴스",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DTXJKckxjQ2NpZjFGQ0dsOTB6eDJYMUY3VmNBSGpaREttS25hU0NDZGJGWjBRbEF6ZzFRZXBveXdhemdTNWJYaGVrUGJaNDJYc0stUDVTbERCMW1ZeHFOa293Y3NaNVZNeEdv?oc=5",
-            "source": "보안뉴스",
-            "published": "12-27 10:28",
-            "snippet": "오리온, 협력사 소통 포털 해킹으로 개인정보 2440건 유출 보안뉴스"
-          },
-          {
-            "title": "오리온, 협력사 포털 등 해킹…개인정보 2440건 유출 - 한겨레",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93MkhIT0FabTNOQzMzd1VBenlVaXNtSEZHdzNOLWttWDh6YV9VdEh0UTY4NkJNak9XVTNZWFFMN00ySzdFNmNxd29BTm8yS0huQ3ZWdjhDSF8wMEpEWnQ0UXltdHNTX1Rua3E0TlI2TWZvdw?oc=5",
-            "source": "한겨레",
-            "published": "12-27 11:12",
-            "snippet": "오리온, 협력사 포털 등 해킹…개인정보 2440건 유출 한겨레"
+            "title": "눈놀이 하던 3세 아이 사망…항공편 결항등 피해, 日 삿포로 적설량 57cm - 문화일보",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZMUs5VzBqTmJULW9NZVhzZWRTM3BVR3NOMTkwQUsxSTF1YW50VVZBb2dLVFVobnJtbkpmVXBLTXItSnVuVzR2Z0s3RnVHVW02?oc=5",
+            "source": "문화일보",
+            "published": "12-27 11:45",
+            "snippet": "눈놀이 하던 3세 아이 사망…항공편 결항등 피해, 日 삿포로 적설량 57cm 문화일보 하얗게 ‘순삭’된 日 열도 근황 “폭설에 홋카이도 공항 마비” [지금뉴스] KBS 뉴스 유치원 스키 캠프 왔다가…눈놀이 중 실종된 3세 끝내 숨져 SBS 뉴스 영하 39도 한기 밀려온 일본…홋카이도 110㎝ 폭설에 발 동동 전자신문 日, 올겨울 최강 한파에 '눈폭탄'…204편 결항, 공항서 밤샘 속출 마켓인"
           }
         ],
-        "삼성전자 외국인 이탈": [
+        "서울 아파트값 하락세 확대": [
           {
-            "title": "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저 - 마켓인",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLYkpNR1YtLTg0b1NyaFZFX3dRRUhGMFQyUTcxLXoxQkdtUjFOMzAyRkZCdUhoQ3Fod28xNG9WV1BCWERUaEdEajFRMFZzMUU4NkczazVIQmdPcnV2MVNfQTE3S05GRTZuMTJYRnB4RU1hRVE?oc=5",
-            "source": "마켓인",
-            "published": "12-26 16:08",
-            "snippet": "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저 마켓인 Google 뉴스에서 헤드라인 및 의견 더보기"
+            "title": "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑ - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pQ3ZQTG1CUTVGQ0VVMm1XUlBQaHNnaE9FQ2RFT3NQUy1LT3V1SS1JMnpKMl94SUp2T1JGVWYyQUVZUWJiME0zQ2ZLQjN1a2Fkbk1hcnFyeEhTVUXSAWBBVV95cUxNckZWV0RiMGNibGVKaTJheFZkUW1qSkJZSVFHdlVDYXUxdE10NEoxcUYtd1lTVnp1TktVak5XazMtTnkwQTZWZWtNdGFvSlFZWVBPekxuWjJtZzhteTdzcGU?oc=5",
+            "source": "연합뉴스",
+            "published": "12-27 13:40",
+            "snippet": "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑ 연합뉴스 고가 대단지 50곳 3년 11개월 만에 최대 하락…전세는 서울 25구 모두 올라 조선일보 집값 떨어진 서울 7개 구, 전셋값은 모두 올랐다…매매·전세 '엇박자' 아주경제 서울 매수 심리 5주 연속 하락…집값 하락 번지는데 전세는 아직 강세 서울경제 강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장 뉴시스"
           },
           {
-            "title": "삼성전자, 고효율 히트펌프 냉난방시스템 ‘EHS 올인원’ 국내 출시 – 삼성전자 뉴스룸 - samsung.com",
-            "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPdkt1aGVwZFBXdFQ2YjlKYXA5NEphMXRVWndZUkZNS2RvY0k0TU9nZ2x4NUtyVWhlZm5tWG02V2tLQjB3Qk5lbDRYXzJxSkl5STZNMUhMOW5sTGdtSnppWDhjRnA2dTlzQUJORElNTnJlckNXbkRxcUEtNHBGR3doNVlWcDQtczBXMVA4T2VoVlJrQm1BMzB1RTRyS196d3VXbGZVa2tTMlpVXzZjVGJLNDRsSUlQNllRd0RtWXJOMDBHclQ4NENGTUNqdXJGN01HeV9IYUhZbGhmTm5QVkpFZ21OWnZUcS1kUUR5dEd6VFhUT3RFNDVMVHVJTUE0QzFrcEtMRERxTV9jN3FkZVlPZG54OGJfeU95dHItSHVKWVlWdW1lOEw5bXd5cEpubHdNN2NXR2pBZm1ocTZEaE9v?oc=5",
-            "source": "samsung.com",
-            "published": "12-27 10:00",
-            "snippet": "삼성전자, 고효율 히트펌프 냉난방시스템 ‘EHS 올인원’ 국내 출시 – 삼성전자 뉴스룸 samsung.com 삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시 연합뉴스 냉방하며 버린 열로 온수까지…삼성전자, 실외기 한 대로 끝낸 'EHS 올인원' 출시 전자신문 삼성전자, 에어컨+보일러 'EHS 올인원' 국내 출시 연합인포맥스 삼성전자, 실외기 한 대로 냉방·난방·온수…‘EHS 올인원’ 국내 출시 마켓인"
+            "title": "전국 주유소 기름값 32주 연속 하락...서울 휘발유 리터당 1850원대 - 조선일보",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUxvaWxWcGFoNDQzaGhhYTc2aVpPN0NyVnRDeHVZN1duNm9VVXJ5SkF4YzlOcWthVnlvbXc0OTJmU2xZT1pSWjdzbkcySVZOalNPLXM3OVY1MXFsMVJ4cHBiNTQwNFFocVpUVWFhOENUOGQwYS03TERtN0J6WXdvYWlnWQ?oc=5",
+            "source": "조선일보",
+            "published": "12-26 10:09",
+            "snippet": "전국 주유소 기름값 32주 연속 하락...서울 휘발유 리터당 1850원대 조선일보 정유업계, 최고가격 손실보전 이의신청 대신 행정소송 직행하나 연합뉴스 휘발유값 32주 연속 하락…정부, 최고가격제 정상화 검토 뉴시스 주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입 매일경제 마켓 부산 휘발유 가격 9개월만에 1700원대…조금씩 내려 부산일보"
           },
           {
-            "title": "삼성전자 주주들 기다리는 1월…75조 '돈 보따리' 풀리나 [분석+] - 한국경제",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFWllJa3pwRVJvd2xKMTF3N2pocFhrLXNKRjJSbVFQWElCcGdmeS1BSXFVcXRlOWdTWXhFc3VVRjg2VDZwX1l3d0I0T1F5MEFXV2hjZ3RSZjNvUQ?oc=5",
-            "source": "한국경제",
-            "published": "12-26 11:33",
-            "snippet": "삼성전자 주주들 기다리는 1월…75조 '돈 보따리' 풀리나 [분석+] 한국경제 \"올해 기술주 시장서 애플 선전 이유…AI투자 절제·주주환원\" 연합뉴스 빅테크 2000억弗·애플 20억弗…WSJ \"애플 주가 버팀목은 '절제'\" 파이낸셜뉴스 AI 투자 경쟁 속 애플의 역발상…빅테크보다 주가 더 올랐다 매일경제TV 애플, AI 투자 최소화·주주환원 확대…효율적 경영으로 주가 선전 블로터"
+            "title": "조국 “한국은행은 ‘서울’은행 아니다”…“독립성이 서울 주소지에서 나오나” - 주간조선",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VcGFPenhXV3pUbkhoN1h3Q1l6Zkk0Z1VqWXBDXzdzWDZjaWlmc2pWdHlXamRSQUtOd2thT2FveUF6TmRaNWQ1YUFMbXJxVnB4RmFnSGNZaUVMNUlDWGRxS05iQVMxdmRFWW9v?oc=5",
+            "source": "주간조선",
+            "published": "12-27 14:41",
+            "snippet": "조국 “한국은행은 ‘서울’은행 아니다”…“독립성이 서울 주소지에서 나오나” 주간조선"
           },
           {
-            "title": "크리스마스의 기적…CU점주, 심폐소생술로 외국인 구했다 - 연합뉴스TV",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yMWFxeXRMM1ZwX0pwVTFxUjM1NUh2VWc4UWM0enBUSGR0TDR6Ni0tMEs1UnNBNjJOSEVBZDhEUzdHdy1QUXQxakZhaHlLZTZwanNKZTJibTQtWXFjcUd5ZGdwRjExWHc?oc=5",
-            "source": "연합뉴스TV",
-            "published": "12-26 14:43",
-            "snippet": "크리스마스의 기적…CU점주, 심폐소생술로 외국인 구했다 연합뉴스TV 편의점 점주는 심폐소생술, 손님들은 119 신고…외국인 살린 성탄절의 기적 경향신문 산타는 편의점에 있었다…쓰러진 외국인 구한 37세 점주 전자신문 CU 점주, 심폐소생술로 외국인 살려…\"다행스럽고 감사\" 연합뉴스 성탄절의 기적…쓰러진 외국인 여성 살린 편의점 점주 “오히려 감사” 주간조선"
+            "title": "서울 핵심 아파트값 4개월째 하락…강남·송파 낙폭 확대 - 글로벌이코노믹",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTVYtOG1RWVVqS1hmM25LRWFlU3Z4Z3EyYllJdHE4TndNdDZRTE9PUmxXY0x5ak03SENkYkw1NGhhd09EazlGTU42cnAxRktlY0dVQWp0d0wzVGcwLW1iakQ2YnBpWmZwbFNjdDNxZXJLaG1SMDFxSnI2cVJXX3o3ZTExVVg?oc=5",
+            "source": "글로벌이코노믹",
+            "published": "12-27 13:57",
+            "snippet": "서울 핵심 아파트값 4개월째 하락…강남·송파 낙폭 확대 글로벌이코노믹"
           },
           {
-            "title": "[마켓 뷰] 외국인 232조 던지고 월가도 코스피 1만 접었다…2027년 반등 시험대 - https://www.moneystorm.kr/",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JOWpaWE9MSlBVWDQ2dy1rcUJveTdXNkF1ZWpvSGgyY1ByY240RzYxLUxXLURob2pmcnVCaTE2MkVXSUhxZ0UxWFlzRk9iSnRrUGJBcW00X21ZVG9pMWdOTmNpYkdfX3V4QV9B?oc=5",
-            "source": "https://www.moneystorm.kr/",
-            "published": "12-26 10:18",
-            "snippet": "[마켓 뷰] 외국인 232조 던지고 월가도 코스피 1만 접었다…2027년 반등 시험대 https://www.moneystorm.kr/"
+            "title": "강남·한강벨트 이어 영등포·양천도 하락 \"서울 12개 구 마이너스\" - 프라임경제",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuYnl4d1JvdHoxMlZGRnRuNXJpS3NicUtXX2Z6Y2RPalNaZ0dUM1RQVy1xeG1yNWI2SzNPTlhaTUE3VEhqa2N2RjBxaDQwVnpnN2JlQ2kzUkJObFJ2SUhLUlZ5SEl4cHVLenQzcA?oc=5",
+            "source": "프라임경제",
+            "published": "12-27 11:25",
+            "snippet": "강남·한강벨트 이어 영등포·양천도 하락 \"서울 12개 구 마이너스\" 프라임경제"
           },
           {
-            "title": "[증시 프리즘] 반토막 난 증시에도 개미는 못 떠났다…테마주 쫓아 다시 '빚투’ - https://www.moneystorm.kr/",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GRHZFNDlscjRxSktwSG5LMmVPQlMyRWhZTXhGYlJVRlNEYzNvYWpDd0c4MUgzLXdBekpiOUFZUEVEdHdZaWhCLVdoN0tTWjJQaEN1QmVmTjV4WFpuYjVJUXM4S3d5YWZmVEJJ?oc=5",
-            "source": "https://www.moneystorm.kr/",
-            "published": "12-27 06:26",
-            "snippet": "[증시 프리즘] 반토막 난 증시에도 개미는 못 떠났다…테마주 쫓아 다시 '빚투’ https://www.moneystorm.kr/"
+            "title": "서울 아파트값 3년 8개월 만에 최대 낙폭...하락세 갈수록 뚜렷 - 팩트공감",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGWTktaXNMVlJnZVNGZGwzOG9pS0FDc2RQRDRWVm0zV2dPT0ROeExrcTdzdmJFZmVKSGdZTXNiSnVWeWFXN3lsLVVVNnRuNXI0UGQ1Z2g0QjJSVnhKWnpKMUFOOV94cUdW?oc=5",
+            "source": "팩트공감",
+            "published": "12-27 16:45",
+            "snippet": "서울 아파트값 3년 8개월 만에 최대 낙폭...하락세 갈수록 뚜렷 팩트공감"
+          }
+        ],
+        "고물가에 연말 소비 위축": [
+          {
+            "title": "고물가·고금리에 사라진 연말 특수…12월 숙박음식 카드이용액 급감 - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tRXZ5Z29qTFFfUWNHNDJuZ3NEUmNrU18wTGhPTTc5dTNIMElWWmozbS1qOEtLWXZVVFdSbGplaHgwTk1qX19DcEJrcnNNMDBNc1F0TVRZMmlBdmJKNVA2MDNKMGtUN1FvOFd4YlUzeEU?oc=5",
+            "source": "연합인포맥스",
+            "published": "12-26 07:17",
+            "snippet": "고물가·고금리에 사라진 연말 특수…12월 숙박음식 카드이용액 급감 연합인포맥스 “스몰 송년회” “호떡도 비싸”...‘물가 한파’에 달라진 연말 소비 미주중앙일보 자취 감춘 연말 특수…소상공인 ‘울상’ KBS 뉴스 [사설] 지갑 닫은 소비자들…연말 특수 사라진 식당가 한숨 국제신문 “연말 특수 실종…내년 줄폐업 쓰나미 우려” 마켓인"
+          },
+          {
+            "title": "붕어빵 한 개 1천원…고물가에 달라진 대구 겨울 간식 풍경 - 영남일보",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOeXdxZERIdWlMeGhjdjFiTlNUVHAzSy1jVlY4SWptSlJEUEs3ak8zWHcxMnRkeC15OEhuZE5HTGs2MmZ3X2NmNGZ1anB5RE04Z2NWYTkyTi1qUzdSZ2JUOFQ2LWZLa24yRzU0?oc=5",
+            "source": "영남일보",
+            "published": "12-26 15:56",
+            "snippet": "붕어빵 한 개 1천원…고물가에 달라진 대구 겨울 간식 풍경 영남일보 겨울철 간식 가격 껑충 충청매일 호떡·고구마… 겨울철 대표 간식 가격도 오름세 부산일보 1만원 넘은 냉동 핫도그…호떡·고구마값도 올랐다 부산파이낸셜뉴스 호떡·핫도그 줄줄이 올랐다…겨울 간식 가격 인상 행렬 연합뉴스TV"
+          },
+          {
+            "title": "[사설] 돼지에게 돼지 먹인다? 소비자를 설득할 자신이 없다 - 돼지와사람",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUTC1ZZ2pkZkJIa2RJU0M0YUFHMzhsa1V0UHhBa08wdExtajNyUUN3UzVnSUJSQkR4OGllUjFwR3hQMVpoYVRQV0xJUVdPMnJLN1ltVHlOU3V3YU1Ma0dlaEtn?oc=5",
+            "source": "돼지와사람",
+            "published": "12-27 08:49",
+            "snippet": "[사설] 돼지에게 돼지 먹인다? 소비자를 설득할 자신이 없다 돼지와사람"
+          },
+          {
+            "title": "연말 반등 발판…코스피 다시 날개 펼까 - 인천일보",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sODNnci1vYUlMdF9HSk5sMzN3dVZyTjVQNjRkclNpWDUzZ014LWRnR0ZoUzB3Q05CdGZZbzV6Qy1vMG1CeFdLanNoa1VpYTMtN211bGdacHNvTUJpUkEtbGg1U0lsYlFRTjlEb3M2RDY?oc=5",
+            "source": "인천일보",
+            "published": "12-27 16:56",
+            "snippet": "연말 반등 발판…코스피 다시 날개 펼까 인천일보"
+          },
+          {
+            "title": "[주간 월가 레이더] S&P500 7430선 회복⋯연준 의사록, 연말 랠리 가른다 - 포커스온경제",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vYmtiR3hVSWU5S28wbE5tVFFyTVBzSkJNSXI2dnBOem83XzhEWFZJNHFOUzlGcl9UNDMzRnI2QzRTNHNXU1prR1JJRFpGUFVadGNzUDRZNDh0VEJWbHhZ?oc=5",
+            "source": "포커스온경제",
+            "published": "12-27 05:09",
+            "snippet": "[주간 월가 레이더] S&P500 7430선 회복⋯연준 의사록, 연말 랠리 가른다 포커스온경제"
+          },
+          {
+            "title": "[주간증시전망] 연말 마지막 고비…트럼프 ‘거부권’·FOMC 의사록 주목 - 글로벌이코노믹",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakRHSXViTXNFclRZYU9sYXJSblU4d2x2VHpyZ1YxZkRYakR2U18yZW1uRnAwLXR5Wlc3dEgtUzJTenZxT3IxUmFtcnNKdFh2Y25icmtKbkRxb1dpVFpxVXhkMDhhNVc1NmxUcXRRa19fUXREbzAwb0FaeldITmNMNTlOelA?oc=5",
+            "source": "글로벌이코노믹",
+            "published": "12-27 12:00",
+            "snippet": "[주간증시전망] 연말 마지막 고비…트럼프 ‘거부권’·FOMC 의사록 주목 글로벌이코노믹"
           }
         ]
       },
       "queries": {
-        "부동산 양극화 심화": [
-          "부동산 양극화",
-          "부동산 양극화 원인",
-          "부동산 양극화 디시",
-          "부동산 양극화 해결방안",
-          "서울 부동산 양극화",
-          "대구 부동산 양극화",
-          "지방 부동산 양극화",
-          "일본 부동산 양극화"
+        "기업 개인정보 해킹 피해": [
+          "개인정보 영향평가 기업"
         ],
-        "개인정보 유출 해킹": [
-          "개인정보 유출시 대응",
-          "개인정보 유출여부 조회",
-          "개인정보 유출등 대응 안내서",
-          "개인정보 유출시 처벌",
-          "개인정보 유출이란",
-          "개인정보 유출등 대응 매뉴얼",
-          "개인정보 유출자 사고예방시스템"
+        "서울 아파트값 하락세 확대": [
+          "서울 아파트값",
+          "서울 아파트값 87주 연속 상승 원인과 강북권 중저가 아파트 매수세 현황",
+          "서울 아파트값 하락세 전환 및 송파구 집값 하락 원인과 전망",
+          "서울 아파트값 상승폭 둔화 및 강남 한강변 하락세 현황",
+          "서울 아파트값 상승률",
+          "서울 아파트값 상승세 보합세 진입 강남발 하락세 한강벨트 확산",
+          "서울 아파트값 상승",
+          "서울 아파트값 추이"
         ],
-        "삼성전자 외국인 이탈": [
-          "삼성전자 외국인 지분율",
-          "삼성전자 외국인 매매동향",
-          "삼성전자 외국인 지분율 추이",
-          "삼성전자 외국인 지분율 그래프",
-          "삼성전자 외국인 보유율",
-          "삼성전자 외국인",
-          "삼성전자 외국인 매도 이유",
-          "삼성전자 외국인 비중"
-        ]
+        "고물가에 연말 소비 위축": []
       }
     },
     "global": {
       "keywords": [
-        "FOMC 의사록 주목",
-        "서학개미 순매수 폭증",
-        "뉴욕증시 산타랠리 시동"
+        "월가 하이퍼스케일러 주목",
+        "연준 추가 긴축 우려",
+        "미중 반도체 수출통제 갈등"
       ],
       "results": {
-        "FOMC 의사록 주목": {
-          "headline": "2027년 금리 경로 가늠할 FOMC 의사록",
+        "월가 하이퍼스케일러 주목": {
+          "headline": "월가 M7 대신 AI 하이퍼스케일러 주목",
           "facts": [
-            "연말 증시가 관망세에 접어든 가운데 미국 연준의 FOMC 의사록 공개가 시장의 최대 변수로 부상했다.",
-            "뉴욕증시는 산타 랠리의 안착 여부를 시험받고 있으며, 의사록에 담긴 금리 경로와 AI 칩 법안 향방에 주목하고 있다.",
-            "코스피는 5,200선을 회복했으나 연말 배당락과 미 금리 불확실성으로 인해 변동성이 커질 전망이다.",
-            "시장 참여자들은 이번 의사록을 통해 2027년까지 이어질 연준의 통화정책 기조와 인플레이션 판단을 확인하려 한다."
+            "월가 투자은행들이 내년 증시를 이끌 핵심 주도주로 아마존, 마이크로소프트, 알파벳 등 'AI 하이퍼스케일러'를 꼽았다.",
+            "기존 '매그니피센트 7(M7)' 구도에서 벗어나 대규모 AI 인프라를 자체 구축하고 서비스하는 초대형 기술주로 시장 중심이 이동하고 있다.",
+            "월가는 내년 AI 하이퍼스케일러 기업들의 총 투자 규모가 1,877조 원에 달할 것으로 전망했다.",
+            "고점 대비 최대 34% 하락했던 주요 하이퍼스케일러 종목들이 독보적인 인프라 경쟁력을 바탕으로 재평가받고 있다."
           ],
           "watch": [
-            "FOMC 의사록 내 금리 인하 중단 가능성 언급 여부",
-            "미국 대중 AI 칩 규제 법안의 구체적 내용 및 통과 시점",
-            "연말 배당락 이후 국내 증시의 기관 및 외국인 수급 변화"
+            "하이퍼스케일러 3사의 내년 AI 캡엑스 집행 실적",
+            "M7 대비 하이퍼스케일러 주가 수익률 격차 변화"
           ],
           "qna": [
             {
-              "q": "이번 FOMC 의사록에서 시장이 가장 주목하는 2027년 통화정책의 핵심 쟁점은 무엇인가?",
-              "a": "금리 인하 사이클이 언제 종료될지, 그리고 최종 금리 수준이 어디에서 형성될지에 대한 연준 위원들의 견해 차이를 확인하는 것이다. 특히 인플레이션 둔화 속도에 대한 연준의 확신 정도에 따라 내년도 금리 인하 횟수가 조정될 수 있다."
+              "q": "월가가 기존 M7 패러다임을 버리고 'AI 하이퍼스케일러'에 다시 주목하는 이유는 무엇인가?",
+              "a": "단순한 AI 기술 보유를 넘어 초대형 데이터센터와 자본력을 갖추고 실제 수익화 모델을 창출할 수 있는 주체는 자본지출 1,877조 원을 감당하는 하이퍼스케일러로 한정되기 때문이다."
             },
             {
-              "q": "산타 랠리가 지속되기 위해 FOMC 의사록이 충족해야 할 조건은 무엇인가?",
-              "a": "연준이 추가 금리 인상 가능성을 완전히 배제하고, 경제 연착륙에 대한 긍정적인 전망을 유지해야 한다. 만약 의사록에서 매파적(통화 긴축 선호) 발언이 예상보다 강하게 나타날 경우 연말 랠리는 중단되고 조정 국면에 진입할 수 있다."
+              "q": "1,877조 원에 달하는 대규모 AI 투자가 글로벌 IT 밸류체인에 미치는 파급 경로는 무엇인가?",
+              "a": "하이퍼스케일러의 캡엑스 확대는 서버, 고성능 반도체, 데이터센터 전력 인프라 공급 업체들의 주문 증가로 이어지며 밸류체인 전반의 실적을 견인한다."
             },
             {
-              "q": "연말 배당락 시점과 FOMC 의사록 공개가 맞물리며 국내 증시에 미칠 영향은 무엇인가?",
-              "a": "배당락으로 인한 지수 하락 압력과 미 연준의 불확실성이 겹치면서 투자자들의 관망 심리가 극대화될 수 있다. 이는 거래량 감소로 이어져 작은 수급 변화에도 지수가 크게 출렁이는 변동성 장세를 유발할 가능성이 크다."
+              "q": "고점 대비 34% 하락했던 이들 기술주가 지속 가능한 재반등을 이뤄낼 분기점은 어디에 있는가?",
+              "a": "대규모 투자가 단순 비용으로 소모되지 않고 실제 클라우드 및 AI 서비스 매출 성장률로 입증되는 시점이 지속적 주가 상승의 판가름 기준이 된다."
             }
           ]
         },
-        "서학개미 순매수 폭증": {
-          "headline": "서학개미 하반기 27조 순매수 '역대 최대'",
+        "연준 추가 긴축 우려": {
+          "headline": "미 근원물가에 연준 추가 긴축 우려 재발",
           "facts": [
-            "국내 투자자들이 하반기에만 미국 주식을 약 27조 원 순매수하며 역대 최대 기록을 경신했다.",
-            "2026년 한 해 동안 서학개미의 전체 순매수 규모는 300억 달러에 달하며 미국 시장 쏠림 현상이 심화되었다.",
-            "앤트로픽 등 AI 관련 기업의 주가 급등에 힘입어 한 주간에만 3,000억 원 이상의 자금이 유입되기도 했다.",
-            "정부가 국내 증시 유턴을 위해 각종 혜택을 제공했음에도 불구하고 서학개미의 복귀율은 37% 급감하며 실효성을 거두지 못했다."
+            "미국 경제의 견조한 성장세 속에서도 근원물가 상승세가 이어지면서 미국 연방준비제도의 추가 긴축 가능성에 시장이 집중하고 있다.",
+            "코스피 시장은 미 연준의 긴축 우려와 반도체 업황의 피크아웃 경계감이 겹치며 1월 효과 기대감이 위축되고 있다.",
+            "뉴욕증시에서 다우존스 지수는 0.86% 상승하며 50,539.15를 기록했으나 반도체주는 대중 수출 통제 우려로 약세를 보였다.",
+            "새해 증시 향방은 산타 랠리 뒷심과 함께 미 연준의 금리 행보 및 반도체 칩 법안 타결 여부에 좌우될 것으로 보인다."
           ],
           "watch": [
-            "미국 기술주 실적 발표에 따른 서학개미의 수익률 변동",
-            "원·달러 환율 상승이 해외 주식 투자 심리에 미치는 영향",
-            "국내 증시 밸류업 정책의 추가 인센티브 발표 여부"
+            "미국 근원물가지수 세부 발표 지표",
+            "연준 위원들의 추가 금리 인상 발언 및 FOMC 행보"
           ],
           "qna": [
             {
-              "q": "국내 증시 복귀 혜택에도 불구하고 서학개미의 미국 주식 매수세가 역대 최대를 기록한 이유는 무엇인가?",
-              "a": "국내 증시의 낮은 수익률과 지배구조 불확실성에 실망한 투자자들이 성장성이 검증된 미국 빅테크 기업으로 자금을 옮기고 있기 때문이다. 파격적인 혜택보다 근본적인 시장의 상승 모멘텀 부재가 서학개미의 이탈을 가속화하고 있다."
+              "q": "미국 경제 성장 속에서 근원물가가 하락하지 않고 상승세를 유지하는 역설적 원인은 무엇인가?",
+              "a": "탄탄한 고용시장과 소비 수요가 밑바탕이 되면서 서비스 물가와 주거비 등 핵심 근원물가 항목의 하강 속도가 지연되고 있기 때문이다."
             },
             {
-              "q": "앤트로픽 등 특정 AI 기업의 급등이 서학개미의 투자 포트폴리오에 미친 영향은 무엇인가?",
-              "a": "기존 대형주 중심에서 비상장 및 신규 상장 AI 관련주로 투자 외연이 확장되는 계기가 되었다. 이는 고위험 고수익을 추구하는 서학개미의 성향이 강해졌음을 의미하며, 특정 테마에 대한 집중도가 높아져 변동성 리스크도 함께 커졌다."
+              "q": "연준의 추가 긴축 우려가 국내 코스피 시장과 반도체 업종 포지션에 미치는 파급 경로는 어떠한가?",
+              "a": "고금리 장기화 우려로 외국인 투자자의 자금 이탈 위험이 커지는 동시에 반도체 피크아웃 우려와 맞물려 국내 증시 상단을 제한하게 된다."
             },
             {
-              "q": "서학개미의 순매수 폭증이 원·달러 환율과 국내 금융 시장 유동성에 미치는 파급 효과는 무엇인가?",
-              "a": "해외 주식 매수를 위한 환전 수요가 지속되면서 원·달러 환율에 하방 압력을 가하고 원화 가치 약세를 부추기는 요인이 된다. 또한 국내 증시에서 빠져나간 자금이 미국 시장에 묶이면서 국내 금융 시장의 유동성 고갈과 거래 침체를 심화시킨다."
+              "q": "뉴욕증시 다우지수가 50,539선을 넘긴 상황에서 시장 불확실성을 해소할 핵심 분기점은 무엇인가?",
+              "a": "미 연준의 통화정책 전환 여부와 칩 법안 등 정부 정책 타결 지표가 확인되어야 통화 긴축 경계감이 실질적으로 완화될 수 있다."
             }
           ]
         },
-        "뉴욕증시 산타랠리 시동": {
-          "headline": "뉴욕증시 산타랠리 안착 시험대 진입",
+        "미중 반도체 수출통제 갈등": {
+          "headline": "트럼프 수출통제 서명에 반도체 매도세",
           "facts": [
-            "뉴욕증시가 아마존, 스페이스X, 비자 등 주요 종목을 중심으로 산타 랠리에 시동을 걸었다.",
-            "연말 랠리의 지속 여부는 이번 주 공개될 FOMC 의사록 내용과 대중 AI 칩 규제 법안의 향방에 달려 있다.",
-            "미국 증시는 크리스마스 휴장 이후 거래를 재개하며 연말 안갯속 장세 속에서도 상승 모멘텀을 탐색 중이다.",
-            "주요 기술주들의 주가 추이가 뉴욕증시 전체의 방향성을 결정짓는 핵심 지표로 작용하고 있다."
+            "트럼프 미국 대통령의 반도체 수출통제법 서명이 임박하면서 글로벌 반도체 패권 갈등에 대한 긴장감이 고조되고 있다.",
+            "원화 환율은 연말 수급과 함께 미 연준의 긴축 행보 및 미중 반도체 갈등이라는 거시적 변수에 갇혀 변동성을 키우고 있다.",
+            "SK하이닉스는 반도체 업계 최초로 HBM4E 8단 제품의 양산을 시작하며 기술적 격차 확보에 나섰다.",
+            "코스피 시장에서 외국인 지분 보유 비중이 8개월 만에 최저 수준으로 떨어졌으며 특히 반도체 종목에 매도세가 집중되었다."
           ],
           "watch": [
-            "아마존 및 스페이스X의 연말 실적 전망과 주가 반응",
-            "미 연준 의사록 공개 이후 국채 금리 변동 추이",
-            "대중 AI 칩 규제 법안이 엔비디아 등 반도체주에 미칠 영향"
+            "트럼프 대통령의 반도체 수출통제법 최종 서명 여부",
+            "외국인 투자자의 국내 반도체주 순매도세 지속 여부"
           ],
           "qna": [
             {
-              "q": "이번 산타 랠리에서 아마존과 스페이스X가 주도주로 부각되는 구체적인 이유는 무엇인가?",
-              "a": "아마존은 연말 쇼핑 시즌의 강력한 소비 지표를 바탕으로 실적 기대감이 높고, 스페이스X는 우주 산업의 상업적 성과가 가시화되며 투자 심리를 자극하고 있다. 이들 기업은 단순한 기술주를 넘어 실질적인 매출 성장세를 증명하며 시장의 신뢰를 얻고 있다."
+              "q": "트럼프 정부의 반도체 수출통제법 서명 추진이 글로벌 반도체 공급망과 증시에 미치는 직격탄은 무엇인가?",
+              "a": "대중국 수출 규제 강도가 높아짐에 따라 주요 반도체 기업들의 중국향 매출 감소 우려가 심화되고, 외국인 투자자들의 매도세 확산으로 이어지기 때문이다."
             },
             {
-              "q": "대중 AI 칩 규제 법안이 뉴욕증시의 연말 랠리를 중단시킬 변수가 될 수 있는가?",
-              "a": "규제 수위가 예상보다 높을 경우 엔비디아를 포함한 AI 칩 밸류체인 전반의 수익성 악화 우려를 낳아 기술주 투매를 유발할 수 있다. 이는 산타 랠리의 핵심 동력인 AI 산업에 대한 낙관론을 꺾어 시장 전체의 하락 압력으로 작용할 가능성이 있다."
+              "q": "SK하이닉스의 세계 최초 HBM4E 8단 양산 발표에도 불구하고 반도체주 전반이 약세를 보이는 원인은 무엇인가?",
+              "a": "차세대 기술 선점이라는 기업 호재보다 미중 수출 통제 법안과 외국인 비중 8개월 만에 최저치 탈출 실패 등 대외 악재가 크게 작용하고 있기 때문이다."
             },
             {
-              "q": "연준 의사록 공개 이후 뉴욕증시의 유동성이 기술주에서 가치주로 이동할 가능성이 있는가?",
-              "a": "의사록에서 고금리 유지 기간이 길어질 것이라는 신호가 나올 경우 밸류에이션 부담이 큰 기술주보다는 비자 등 안정적인 현금 흐름을 가진 가치주로 자금이 이동할 수 있다. 반면 완화적인 기조가 확인된다면 기술주 중심의 랠리가 더욱 탄력을 받을 전망이다."
+              "q": "미중 반도체 갈등 상황에서 원화 환율과 국내 반도체 산업의 반등 분기점은 무엇인가?",
+              "a": "미국의 규제 구체화 범위 발표 이후 대중 수출 피해 규모 산출 및 국내 기업들의 고성능 메모리 대체 공급처 확보 여부가 분기점이 된다."
             }
           ]
         }
       },
       "news": {
-        "FOMC 의사록 주목": [
+        "월가 하이퍼스케일러 주목": [
           {
-            "title": "[주간증시전망] 5200선 되찾은 코스피…연말 배당락·美 FOMC 의사록 주목 - 브릿지경제",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tQ2U5a2o0UGNQTndJekR0cElXMHBOdWxLOUFkcXNuNWk3WDBnRkEwOXNZMEMzTWg2cC0yNFZzbXZvUWZWVkdnTko4N01UX3lXRWtKUzhFa2w3UQ?oc=5",
-            "source": "브릿지경제",
-            "published": "12-27 10:42",
-            "snippet": "[주간증시전망] 5200선 되찾은 코스피…연말 배당락·美 FOMC 의사록 주목 브릿지경제"
+            "title": "월가, 내년 주도주로 아마존·MS·알파벳 등 'AI 하이퍼스케일러' 주목 - 글로벌이코노믹",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWlFnazBjbVZ2TjVKc1N4Wm5tZEdZdWlZSHpPS1NCNlM4RnRleWQ0OVlMS2k5bUpnSTFJZU9Ba2stNkF0emVodC0zWng5bGs5ZFhBTlFFM1h1NWZJVHR5Y3ExUC02cVZPcWR1d2ZqNEM4U045QVduMmh4SzlsUXRjZWZBeHE?oc=5",
+            "source": "글로벌이코노믹",
+            "published": "12-27 13:49",
+            "snippet": "월가, 내년 주도주로 아마존·MS·알파벳 등 'AI 하이퍼스케일러' 주목 글로벌이코노믹"
           },
           {
-            "title": "연말 증시 관망세…배당락·美금리·FOMC 의사록 주목[주간증시전망] - 뉴시스",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDbEZ0S0hDWTAtcmVqbS1hMWE0U0ZUOVAtd21aZS1KdkZEeUx5bi1VSkgwci12TVd1aV9kSGdZNndIRmdwMXc3RjRxNVBjWS1uR0N5SkhVSXdQVlQ3N0lIRNIBeEFVX3lxTFBRNVNELVM4QWxSSnZTdTFTQm5kbk1nRHJKaG9TVTlad0RUZGJPXzh0Ti1hX3dfamoyNUtyS3YwdnpYQWdOVm5OUjJlckRkS2w5elh6WXlQb2dMUHJfUm5NRmdReHVfRlNZSHBkeEVRMjFuSGZxVzNEWQ?oc=5",
-            "source": "뉴시스",
-            "published": "12-27 07:00",
-            "snippet": "연말 증시 관망세…배당락·美금리·FOMC 의사록 주목[주간증시전망] 뉴시스"
-          },
-          {
-            "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목 - 공감신문",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXdjhhQlpPeW93aE02NEtLNGJzazQzSUt6TEQ1UjFwZUpCdkd5TXUzZUtSVUpLa3JCeDhpQ3J0LWhyMEQwc25nbjVxTDFVdnc3bEwwXzl3ZGNkQThhWVVEcDlxTlVQa042?oc=5",
-            "source": "공감신문",
-            "published": "12-27 08:07",
-            "snippet": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목 공감신문"
-          },
-          {
-            "title": "산타 랠리 출발한 뉴욕증시, 이번 주 FOMC 의사록 주목 - 재경일보",
-            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Gb2lrbVBfd3ZMemlPclF4XzNETnBzemJxVWdYMkdRVkpINFpfZkNlcjg3a2FMNzJnc3R1Nkk0clNTVlYzdnBRMk1TUQ?oc=5",
-            "source": "재경일보",
-            "published": "12-27 07:14",
-            "snippet": "산타 랠리 출발한 뉴욕증시, 이번 주 FOMC 의사록 주목 재경일보"
-          },
-          {
-            "title": "올 수출 1조1700억弗 넘을까…美 연준 의사록 공개 주목 [한동훈의 위클리전망대] - 서울경제",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpMVZZSDRzV2ZNbDVTdG9VNGhIYTZ6eTZpckZCUUhIUkt5MWFNYlV0TGl2VFFvRVhDVy1KZWktTnNNOEF5VGhCLXZjZnZua29jNlHSAVNBVV95cUxOTW9VVEFEM1NqVjFlZ0tNNmVmM1hfUXRyM05yRXNXZld0SGVybk5zV0JEcTZEZk02WkxPemYzc3h4Z3kyN3ZSMHJvMEFmeDZwZlhmYw?oc=5",
-            "source": "서울경제",
-            "published": "12-27 09:54",
-            "snippet": "올 수출 1조1700억弗 넘을까…美 연준 의사록 공개 주목 [한동훈의 위클리전망대] 서울경제"
-          },
-          {
-            "title": "美 증시, 연말 앞두고 연준 의사록 주목…2027년 금리경로 가늠 - 블로터",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3NFVPQ3FBYTE1a1NPN3BOYkNhd0wtNWFPNktEd1VlTl9FMzMyYmU2QXFkeDNKRE5qMk1Bcl9LQ3BnVHRYS2JuQ1RQVFJGODNselNhQ3czSUZNRjdwbUl5bkxrdmVoRlZ10gFsQVVfeXFMTWUzUXUtblRFdl9tVnFuVWNmWmJNWWc4MVNnUmFza0UyUElpZTYtTk5oYWlxcDJnZmFQTTktX3VFaUZJVGs0T3Y4cTNUVHhrOWV1NW91Z2VDWm9GdFcyM0xRcldQYlJ1VWgteXBT?oc=5",
-            "source": "블로터",
-            "published": "12-26 13:00",
-            "snippet": "美 증시, 연말 앞두고 연준 의사록 주목…2027년 금리경로 가늠 블로터"
-          }
-        ],
-        "서학개미 순매수 폭증": [
-          {
-            "title": "[2026 증시 결산] ② 서학개미 올해 300억달러 순매수…투자 성적은? - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RXzB3dkM3SE84YzhFVWlTbGdqanNPUVYtUWRSQjBZNnlRRHZoUENvdDRTdkd5RlN0cUhWUWFfZy1PZTJfelBXdnREM0FKZmpjRHJhM2owN1VMMmvSAWBBVV95cUxQclMyWHl6R09lUUxtb1F5RW1ILWVkTnViNjlxTTJVRlhCNTJUUk5tVXhpT2pVbVNyV2FuUDNfdE1DUnI2bTYtUDFrMUh2Xy1qcExQSnd4eGhsZDFHTzZPSFg?oc=5",
+            "title": "\"매그니피센트7은 잊어라\"…월가, 내년 AI 초대형 기술주 주목 - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WTzlpWC1rLUlpYkdUS1RTQUJJNFZqM0d1NnRNaFdkTDU5NGJnXzBaYjhYTUhwVTBaOHlNSUU3bDZ5NUI2LUtSSC1OYjVCQ2lneVZxVEI5U2hpdGPSAWBBVV95cUxPcnRvaGNjaWFEYlNRLWszb0tSNG5fV1ZKOF81TFdJc0h3WkNsQkpTc1NzNVAxU2RaNGY0NnlkZ0F1ajlDSDVzNGV0YTRPT3ozVE13OFc5ZmJnQl9zY18yWXA?oc=5",
             "source": "연합뉴스",
-            "published": "12-27 07:02",
-            "snippet": "[2026 증시 결산] ② 서학개미 올해 300억달러 순매수…투자 성적은? 연합뉴스"
+            "published": "12-27 16:53",
+            "snippet": "\"매그니피센트7은 잊어라\"…월가, 내년 AI 초대형 기술주 주목 연합뉴스"
           },
           {
-            "title": "국장 떠나 미장으로…서학개미, 하반기 27조 순매수 ‘역대 최대’ - 이데일리",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaVlpNHlPWm9KTE5lbW1tdGN5SUY2Wmczal9fVFBGTGRiWnk3VW01NUNhb1kzOHItUjNDVEpOeFlwaGpXU3NoUi1xc2I0ZzVqN1ZCRjBNQm4wNEVLdktaZ1lXMmIzbDk3LUNtZVZfOGxqNXpZc2dpS1FqTktmTVNXRw?oc=5",
+            "title": "월가 내년 AI 주도주 주목…초대형 기업 1877조원 투자 전망 - 전남일보|진일보",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nOVZUYTFRODRkaW96Qmx2MXM5NU5WcTdwY0ZrTGo0eFY5RVRPZ2Q4RzMwQ2NFU1JZSTUzeUNUcGtpaGp0YV9pUzlCODdPb0FRbWNmYzdBc0Q4NzFId3ZOWUtDSFRST0NvOUtoZ19jNA?oc=5",
+            "source": "전남일보|진일보",
+            "published": "12-27 17:32",
+            "snippet": "월가 내년 AI 주도주 주목…초대형 기업 1877조원 투자 전망 전남일보|진일보"
+          },
+          {
+            "title": "M7은 잊어라…월가, 내년 증시 주도주로 'AI 하이퍼스케일러' 지목 - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SYXNCcmxnLTlTYmY5NDFUNFV3ZkdXcmtnNTh1M18xQzI2ZFg5OGhmM1dueXVGaWVQNXFEaE8taEtrZmg4em05WWFuSW9DTjFYVlFfX2I2dXFVQnZrNmotdtIBeEFVX3lxTFBvTzVPRE9tdmpES0xBSzhaU0FVUWtoWkFmYzFyZWFXRjJGVFdBTHE5UTRkSEl0bnFkcTFESnF3c0Q1SElVN3YwWkltUDJ3WmtjWE1LTGRTTFA5QjRRdlZpQWVLVmFDYjZPc2FoSndjcWxBVWhNazFjOA?oc=5",
+            "source": "뉴시스",
+            "published": "12-27 13:33",
+            "snippet": "M7은 잊어라…월가, 내년 증시 주도주로 'AI 하이퍼스케일러' 지목 뉴시스"
+          },
+          {
+            "title": "고점 대비 34% 떨어졌는데…월가가 다시 주목하는 '이것' - 한국경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RQ1dxMFB1TDB5OWIxNGhDckdFa05aWFhWaUxmSHEwX3gyZFpFNG9UNU02OVAtV0VoV0RTY0NBTDZvV2VrYlBiY0ZuYkdJLUlRb3NEcVBldUw2dw?oc=5",
+            "source": "한국경제",
+            "published": "12-27 14:47",
+            "snippet": "고점 대비 34% 떨어졌는데…월가가 다시 주목하는 '이것' 한국경제"
+          },
+          {
+            "title": "AI 투자 다음 승자는…월가, 하이퍼스케일러에 눈길 - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWh1QTVxRU1qVG9ueWp5dzlOUVRUUG93S0dGOTdzZUYzZFU3ZkxDcjUwS2dQY1VVdUNMYkg0akpJUmRlSUd6MENIUUJGeDZNdnBUN1dtY3FmUDdrN0tOUmtkZGZPOGprcWZWc2lla0tQSTJxbGtORVRCbUhtR2xYYw?oc=5",
             "source": "이데일리",
-            "published": "12-27 10:10",
-            "snippet": "국장 떠나 미장으로…서학개미, 하반기 27조 순매수 ‘역대 최대’ 이데일리"
-          },
-          {
-            "title": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수 - 매일경제 마켓",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KNzAxLU9wYlEzbC1Vck5SNHEwb3ZiS1JEai03LXF0czBnYS0xcHJMaWV4U3R1ckNiTEVmX1RQRjA3TmVfa1V3bWdtMWczdEJYOUE?oc=5",
-            "source": "매일경제 마켓",
-            "published": "12-26 08:00",
-            "snippet": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수 매일경제 마켓"
-          },
-          {
-            "title": "[서학개미 레이더] 다우 1.95% 올라 나스닥 1.20% 제쳤다 - 코인리더스",
-            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE53bVN4dl9SMVBUcDRockt3Y2phR3U1bnQ4cjdXc0lTVkx5Sno1UktNM29zdU5GR2RPcTZSQkVTNHNROElLNktGRmVB?oc=5",
-            "source": "코인리더스",
-            "published": "12-27 09:20",
-            "snippet": "[서학개미 레이더] 다우 1.95% 올라 나스닥 1.20% 제쳤다 코인리더스"
-          },
-          {
-            "title": "[서학개미 레이더] 인상 확률 83%·10년물 5%대…FOMC 의사록이 시험대 - 코인리더스",
-            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9TWnAtVTNhd2t2czZucGVudHJ0aUM3NGJkZURZOUZGSzE0dVNkVHV3QUF4RjdubF82US1oM2dSejlOcFBrUDQtU093?oc=5",
-            "source": "코인리더스",
-            "published": "12-27 09:17",
-            "snippet": "[서학개미 레이더] 인상 확률 83%·10년물 5%대…FOMC 의사록이 시험대 코인리더스"
-          },
-          {
-            "title": "“미국 주식 팔고 코스피 사” 파격 혜택 줘도 안 한다…‘서학개미 유턴’ 반짝 그친 RIA…37% 급감 [투자360] - 헤럴드경제",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mTUp0V0F4TnBIQVRRYW43WFhsbmNDOFBwUTV0cnBnVWtTSDFsWkhlMFVPYnNCVjE0YzBNUGllZWY3TlBRSlNvcVpBbUtIYWdxdE44QjJSMA?oc=5",
-            "source": "헤럴드경제",
-            "published": "12-27 06:40",
-            "snippet": "“미국 주식 팔고 코스피 사” 파격 혜택 줘도 안 한다…‘서학개미 유턴’ 반짝 그친 RIA…37% 급감 [투자360] 헤럴드경제"
+            "published": "12-27 15:37",
+            "snippet": "AI 투자 다음 승자는…월가, 하이퍼스케일러에 눈길 이데일리"
           }
         ],
-        "뉴욕증시 산타랠리 시동": [
+        "연준 추가 긴축 우려": [
           {
-            "title": "뉴욕증시 산타랠리 시동…아마존·스페이스X·비자 주목 - 더페어",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zVFFqS0RnYTRqMDZDMWk3MlVuM3BGRkxPYk50TC16cXZlNU9IR0E0Y0FEUEZXc2FUdVZlOVVDMTNLTzRUTjVwUU41Q2dhd2VyQTZfNjR5M2d2RWpoZW55YXhQUHVacUVFQWNrdTZ4amrSAXRBVV95cUxORm54dWVhQy0yWVV2ajBjREVPZHlCcGRjb3doVnRPYkVaakdsLW9BQVFaajh1QXRvX2JRUXVXWGhqQVFNdDFUMGVGOE5ILW1LSHJEU1R4Zmk4TDg5T1dJc2RYaDVKYWgyRzNTNGxtdWhkRUUwSQ?oc=5",
-            "source": "더페어",
-            "published": "12-27 00:00",
-            "snippet": "뉴욕증시 산타랠리 시동…아마존·스페이스X·비자 주목 더페어"
+            "title": "美, 성장 속 근원물가 상승세 지속..연준 추가 긴축에 촉각 - 한국정경신문",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtX2pwdEFuYkliOGk5M1hMX2FVSlVYY3BvWngyVFhrdXl0VmR5ancyRmMwU1J5LTA2T0I3RWJuTjk4WjFibFhQaV9NS3pHSHRrdFE?oc=5",
+            "source": "한국정경신문",
+            "published": "12-27 12:54",
+            "snippet": "美, 성장 속 근원물가 상승세 지속..연준 추가 긴축에 촉각 한국정경신문"
+          },
+          {
+            "title": "코스피 1월 효과, 미 연준 긴축·반도체 피크아웃 경계 - 데일리바이트",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLXNySktKYkJCRlQ5SzlBR0pSRzN3YU1wTDNSdjNaUFhtYzJjTEtBemdqQlNVdHBDUERJSmx3cHRmcV9sY0EzYkNuNjdXY1VxVHZZQkV0cG5TenFtTVNUbmJ0OW1HOEpfRFF2aDUzY0RWVXAyOExNNVpXMUxKQU91elpJT0ZaLTZxdlJmRkdZelM3MURiaTlocw?oc=5",
+            "source": "데일리바이트",
+            "published": "12-27 06:15",
+            "snippet": "코스피 1월 효과, 미 연준 긴축·반도체 피크아웃 경계 데일리바이트"
+          },
+          {
+            "title": "'스페이스X 2주씩' 기부에 '트럼프 계좌' 하루새 100만개 추가개설 - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfbms4SHZRYm5tWU5JY2JPN0RTbUVxZGhERFhRT1pPVnZVaHpQNHY4YVFRQTRPdnZYUWxuQkpDcjZ1N2YzR29xcjV2RmxPTlY2Y2c2NUZTeFgydjlrdU9wZnA2NmhRWjJXaVJwdzBORVg1SFV4VnfSAXZBVV95cUxOTTVteTBUZG0zaGZqTUlaZF9hVlZpa3p4QlFvMEhrMUg4T3NnSFRFT3hMMnkxSUdnZFg0eks4NDhISUVoU2kxNGtNTDdzUTdoVkdnSGhLbWVnWmxRaE5weXc0Q1p5VVJPWjhxWTloazZsblh2Tkt3?oc=5",
+            "source": "MBC 뉴스",
+            "published": "12-27 17:29",
+            "snippet": "'스페이스X 2주씩' 기부에 '트럼프 계좌' 하루새 100만개 추가개설 MBC 뉴스 머스크 ’주식 2주씩’ 기부에…’트럼프 계좌’ 하루새 100만개 늘었다 연합뉴스TV 머스크 “SpaceX, 추가 활성화된 아동 계좌에 주식 2주씩 지급” Investing.com 한국어 머스크 \"美 모든 아동에 최대한 신속히 스페이스X 주식 지급\" 한국경제 평소 기부 적더니...26조 쏜 머스크의 진짜 '속마음' [자막뉴스] YTN"
+          },
+          {
+            "title": "불법촬영 우려… 네덜란드, 메타 ‘AI 안경’ 판매 중단 판결 - 조선일보",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3d5RDRaeDZaX09UeXM1ZFV6RzdjTXFqRV9DOE83dllscjlsX1hQZnpjRTNmTGZWa1VGQldaUDNvemsydDNJWmxVeWdsLVJfdnhkNEx0OE9jeU96eVBmYWI3ZXQ4S3Fqa2hsWDktZ1NQQ2VEWFlHOWRySnZRV2J0UVRSQQ?oc=5",
+            "source": "조선일보",
+            "published": "12-26 00:34",
+            "snippet": "불법촬영 우려… 네덜란드, 메타 ‘AI 안경’ 판매 중단 판결 조선일보 네덜란드, 메타 AI안경 판매 중단 명령…“사생활 침해”vs“잘못된 평가” KBS 뉴스 '변태 안경' 논란에…네덜란드 법원, 메타 스마트 안경에 제동 아시아경제 스마트폰 이을 스마트안경…시장 확장성은 개인정보 보호 문턱에 달려 글로벌이코노믹 \"몰카 촬영 너무 쉽다”…네덜란드, 메타 AI글래스 판매금지 지디넷코리아"
+          },
+          {
+            "title": "[뉴욕증시 브리핑] 다우존스 0.86% 오르며 50,539.15…반도체주는 수출 통제 우려에 약세 - 센머니",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLWl83V2VFY3Bvc0JvS3RmSTU0NlR1bXJlZmV4RUlraElOaWQwOXZDaDl3M0MyRDBPMnppQ1A5bDFwVVlxUjFHRnNLMDVfREk?oc=5",
+            "source": "센머니",
+            "published": "12-27 17:41",
+            "snippet": "[뉴욕증시 브리핑] 다우존스 0.86% 오르며 50,539.15…반도체주는 수출 통제 우려에 약세 센머니"
           },
           {
             "title": "[뉴욕증시-주간전망] 안갯속 새해 문턱…산타 뒷심, 연준·칩 법안에 달렸다 - 연합인포맥스",
@@ -52743,290 +52706,272 @@
             "source": "연합인포맥스",
             "published": "12-27 07:00",
             "snippet": "[뉴욕증시-주간전망] 안갯속 새해 문턱…산타 뒷심, 연준·칩 법안에 달렸다 연합인포맥스"
+          }
+        ],
+        "미중 반도체 수출통제 갈등": [
+          {
+            "title": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각 - 지디넷코리아",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBseEdzUm9oU3lWTmdTdXpTRF9iYVpzVGVwemxZY2F0VGp1U3lYY0tNQm1jOGRmQUdiYUhUSENYTWlld0dXRGdSQzFaTkpzd21kcWg5Z2RR?oc=5",
+            "source": "지디넷코리아",
+            "published": "12-27 17:11",
+            "snippet": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각 지디넷코리아 美 반도체 봉쇄 서명 D-4…中 희토류 보복 엄포에 韓 차·방산 긴장 마켓인 미국 하원, 대중국 반도체 수출 규제에 100% 만장일치 네이버페이 머니스토리 트럼프 '칩 통제법' 서명에 삼성전자 배당락까지[다음주 주요변수 미리보기] 한국경제 [뉴욕환시-주간] 연말 모드 속 中에 촉각…반도체 보복하면 강달러 관측 연합인포맥스"
           },
           {
-            "title": "뉴욕증시, 연준 의사록·대중 AI 칩 규제 촉각…연말 랠리 시험대 - 베타뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtZVZPZUF0T3FRa1BGbnMwYzhzWl9tZkVCT3RBMXV1OWxRUldUeGtDckFOQnBpUE1zMDBYWmFvb3c0QWFlSEhoQ1hyRFFmUjgxTGpvM3locERPOWRVSGtXT1ZkYW4?oc=5",
-            "source": "베타뉴스",
-            "published": "12-27 08:15",
-            "snippet": "뉴욕증시, 연준 의사록·대중 AI 칩 규제 촉각…연말 랠리 시험대 베타뉴스"
+            "title": "[주간환율전망] 연말 수급에 갇힌 원화···美긴축·반도체 갈등 변수 - 서울파이낸스",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96MURLVmlCaWp1YjI2MVJkekROMFZva0tfVTdsSE11M1paM0hmUGYxcEV6dnFyRG8xLXEtRUVxTnlOMXhZdnFnZjZWbGxIR21MWS1yMFQ5eXZ4cTZMbGxacU5FcGNqd1RCMUE?oc=5",
+            "source": "서울파이낸스",
+            "published": "12-27 17:00",
+            "snippet": "[주간환율전망] 연말 수급에 갇힌 원화···美긴축·반도체 갈등 변수 서울파이낸스"
           },
           {
-            "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목 - 공감신문",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXdjhhQlpPeW93aE02NEtLNGJzazQzSUt6TEQ1UjFwZUpCdkd5TXUzZUtSVUpLa3JCeDhpQ3J0LWhyMEQwc25nbjVxTDFVdnc3bEwwXzl3ZGNkQThhWVVEcDlxTlVQa042?oc=5",
-            "source": "공감신문",
-            "published": "12-27 08:07",
-            "snippet": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목 공감신문"
+            "title": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초 - JTBC",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tcERDR2Ytc1Z5Nm9GeWEyeWFfWXh3azFKNldtNlgtbXlfLVRIM2c5WlE2Wmt5ZTM3dTJiWW9mWHdqdnlWbkt1NzhMVnNmdERQSGFJUw?oc=5",
+            "source": "JTBC",
+            "published": "12-27 11:58",
+            "snippet": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초 JTBC SK, 첫 HBM4E 양산 발표…내년 차세대 AI메모리 '진검승부' 이데일리 내년 HBM '엔비디아 과반' 깨져…삼전닉스 7세대 경쟁 본격화(종합) 연합뉴스 SK하이닉스, ‘HBM4E’ 개발 완료하고 양산 개시 SK hynix “내년 엔비디아 HBM 점유율, 50% 아래로”… 삼성전자·SK하이닉스 주도권 경쟁 격화 Chosunbiz"
           },
           {
-            "title": "산타 랠리 불붙은 뉴욕증시…코스피 어디로 > 뉴스 - 지데일리",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iaXZXVmR1SENMSktDWVhHOVlfaDRWVnBJcDFLaG5pdjNEZHo1Q3Jrd3lFQWZRT3hucW1UeEpXYlRobWlvbWh0NndoejVxd2h0Slo3SGNYaVVDOE91UGt2LVI1N0E3Q2hUX1cwYQ?oc=5",
-            "source": "지데일리",
-            "published": "12-27 09:14",
-            "snippet": "산타 랠리 불붙은 뉴욕증시…코스피 어디로 > 뉴스 지데일리"
+            "title": "경제연구기관장 \"내년 한국 경제 3.7% 성장\"…반도체 호황에도 정부 전망 밑돌아 - KBC광주방송",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XWGs0ZFZqX2g4b0VvZ0RyWVhRb2tHWFZ0RVdCYUhtSDhrSjliWnZHRGVHN3JHWlBQVS1LZGNZbFUxVlZKdVgtS2RrNVdPeDZuOW54Q1pNcVAyWklKSGJVYUlR?oc=5",
+            "source": "KBC광주방송",
+            "published": "12-27 08:27",
+            "snippet": "경제연구기관장 \"내년 한국 경제 3.7% 성장\"…반도체 호황에도 정부 전망 밑돌아 KBC광주방송 [그래픽] 2027 한국 경제 전망 연합뉴스 [2027 경제전망] ② 반도체 호황 내년까지 간다…2028년은 갈림길 매일경제 마켓 [2027 경제전망] 반도체가 3.7% 성장 견인…고금리·고용 한파 ‘복병’ 스트레이트뉴스 [2027 경제전망①] 성장 눈높이 높아진 한국 경제…고금리·환율이 경기 회복 좌우 아주경제"
           },
           {
-            "title": "[미국 증시] 美 주식 25일 휴장일, 왜?…뉴욕증시 재개일과 다음 휴장은? - CBC뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Wc3dlcW5oZEUwVW9HaHhKZTlpVXFLdTRFX0QzTU51ektDN25aM1pGMXN4MklFeDYycUkxN1lTLWhMVE0waEZuRF9HTXNsNG5RVU1uVUc4TmlyYUNZYUE3Rzh4czBIdUFn?oc=5",
-            "source": "CBC뉴스",
-            "published": "12-27 02:43",
-            "snippet": "[미국 증시] 美 주식 25일 휴장일, 왜?…뉴욕증시 재개일과 다음 휴장은? CBC뉴스"
+            "title": "코스피 외국인 비중 8개월 만에 최저…반도체주 집중 매도 - KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sRkVQOUplNE8zT2ZRZzdIY2xCM2hpYU1aZkZnMGVCa1RtaVZPWWV3TEZwMTJmcVNlb3JCNG0zSGdiMXpMS3hISnhISWswNjVFVTEwVS0yNjNGRTg?oc=5",
+            "source": "KBS 뉴스",
+            "published": "12-26 10:59",
+            "snippet": "코스피 외국인 비중 8개월 만에 최저…반도체주 집중 매도 KBS 뉴스 외인 순매도 232조 ‘사상 최대’… 리먼사태 7배 IT조선 美 증시엔 산타 왔는데…코스피, 내년 초에야 매수 확대 기대 [선데이 머니카페] 서울경제 외국인 코스피서 11조 5,000억 원 팔았다…삼성전자 외국인 지분율 17년래 최저 제민일보 삼전닉스 털어낸 외국인…코스피 비중 8개월 만에 최저 이데일리"
+          },
+          {
+            "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출 - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
+            "source": "한겨레",
+            "published": "12-27 17:53",
+            "snippet": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출 한겨레 삼성전자 DS부문 임직원 개인정보 유출…협력사 해킹 여파 연합뉴스 삼성전자 반도체 협력사 해킹…개인정보 천6백여 건 유출 KBS 뉴스 삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수 경향신문 삼성전자, 협력사 해킹에 개인정보 1600여건 유출... 개인정보위 조사 착수 보안뉴스"
           }
         ]
       },
       "queries": {
-        "FOMC 의사록 주목": [
-          "fomc 의사록",
-          "fomc 의사록 발표 시간",
-          "fomc 의사록 공개",
-          "fomc 의사록 예상",
-          "fomc 의사록 일정",
-          "fomc 의사록 전문",
-          "fomc 의사록 발표",
-          "fomc 의사록 디시"
+        "월가 하이퍼스케일러 주목": [],
+        "연준 추가 긴축 우려": [
+          "연준 추가 금리인상",
+          "연준 추가 긴축"
         ],
-        "서학개미 순매수 폭증": [
-          "서학개미 순매수 순위",
-          "서학개미 순매수",
-          "서학개미 순매수 상위 종목",
-          "서학개미 순매수 상위",
-          "서학개미 순매수 종목",
-          "서학개미 순매수 금액",
-          "서학개미 미국 주식 순매수"
-        ],
-        "뉴욕증시 산타랠리 시동": []
+        "미중 반도체 수출통제 갈등": [
+          "미중 반도체 전쟁",
+          "미중 반도체 패권 경쟁과 글로벌 공급망 재편",
+          "미중 반도체",
+          "미중 반도체 패권 경쟁",
+          "미중 반도체 규제",
+          "미중 반도체 합의",
+          "미중 반도체 협력",
+          "미중 반도체 협력 합의"
+        ]
       }
     },
     "keywords": [
-      "부동산 양극화 심화",
-      "개인정보 유출 해킹",
-      "삼성전자 외국인 이탈",
-      "FOMC 의사록 주목",
-      "서학개미 순매수 폭증",
-      "뉴욕증시 산타랠리 시동"
+      "기업 개인정보 해킹 피해",
+      "서울 아파트값 하락세 확대",
+      "고물가에 연말 소비 위축",
+      "월가 하이퍼스케일러 주목",
+      "연준 추가 긴축 우려",
+      "미중 반도체 수출통제 갈등"
     ],
     "results": {
-      "부동산 양극화 심화": {
-        "headline": "부동산 상위 1% 문턱 34억 돌파",
+      "기업 개인정보 해킹 피해": {
+        "headline": "협력사·보안업체 뚫리며 잇단 연쇄 유출",
         "facts": [
-          "부동산 자산 상위 1%에 진입하기 위한 가액 기준이 34억 원으로 나타나며 1년 만에 4억 원이 상승했다.",
-          "상위권 기준선은 급격히 오른 반면 전체 가구의 부동산 자산 중위값은 1억 7,000만 원 수준으로 하락했다.",
-          "상위 1% 가구와 중간 가구 간의 부동산 자산 격차는 약 20배까지 벌어지며 자산 양극화가 심화되는 양상이다.",
-          "최근 1년간 고가 부동산 중심의 가격 상승세가 뚜렷해지면서 자산 상위권 진입 장벽이 더욱 높아졌다."
+          "오리온은 협력사 소통 시스템 등이 해킹되어 약 2,440건의 개인정보가 유출되는 피해를 입었다.",
+          "토스는 미국 보안업체의 해킹 여파로 임직원 정보가 2차 유출되는 사고를 겪었다.",
+          "삼성전자는 반도체 협력사가 해킹 공격을 받으면서 개인정보 1,625건이 유출되는 2차 피해에 노출됐다.",
+          "네이버클라우드 해킹 사건으로 인해 200여 곳에 달하는 공공기관이 연쇄적인 직간접 영향권에 들어갔다."
         ],
         "watch": [
-          "지역별 부동산 가격 격차 지수 변동 추이",
-          "자산 양극화 완화를 위한 정부의 세제 및 대출 규제 방향",
-          "고가 주택 시장의 거래량 및 가격 유지 가능성"
+          "협력사 보안 점검 및 2차 유출 방지책 마련",
+          "네이버클라우드 영향 공공기관 피해 범위 파악"
         ],
         "qna": [
           {
-            "q": "상위 1% 자산 기준이 1년 만에 4억 원이나 급등한 배경은 무엇인가?",
-            "a": "서울 강남권 등 선호 지역의 고가 아파트를 중심으로 가격 상승세가 집중되면서 상위권 자산 가치가 가파르게 상승했다. 반면 지방 및 비선호 지역의 부동산 가격은 정체되거나 하락하며 전체적인 자산 분포의 불균형이 커졌다."
+            "q": "협력사와 외주 보안업체를 통한 2차 개인정보 유출이 반복되는 원인은 무엇인가?",
+            "a": "주요 대기업 및 IT 서비스 기업의 직접적인 시스템 보안 강화로 인해 공격자들이 상대적으로 보안이 취약한 1·2차 협력사 및 외주 솔루션 공급망을 우회 공격 경로로 활용하기 때문이다."
           },
           {
-            "q": "중위 가격 하락과 상위권 가격 상승이 동시에 나타나는 현상의 원인은 무엇인가?",
-            "a": "부동산 시장 내에서도 '똘똘한 한 채' 선호 현상이 강화되면서 자금이 상위권 매물에만 쏠리는 차별화 장세가 나타났기 때문이다. 이는 서민층이 보유한 중저가 주택의 자산 가치는 하락하고 고가 주택의 희소성은 높아지는 결과로 이어졌다."
+            "q": "클라우드 서비스 및 플랫폼 해킹이 공공기관과 민간 기업에 미치는 파급 경로는 어떻게 작동하는가?",
+            "a": "단일 클라우드 인프라나 통합 소통 시스템이 침해될 경우 해당 인프라를 공유하는 수백 개 공공기관 및 제휴사로 침해 여파가 연쇄 확산하는 구조적 위험이 발생한다."
           },
           {
-            "q": "자산 격차가 20배까지 벌어진 상황에서 시장의 유동성은 어디로 집중되는가?",
-            "a": "대출 규제와 금리 부담 속에서도 현금 동원력이 높은 자산가들이 상급지 갈아타기나 증여를 지속하며 핵심 지역의 수요를 뒷받침하고 있다. 이로 인해 부동산 시장의 유동성이 전반적으로 확산되지 못하고 특정 지역과 상품에만 고착화되는 현상이 발생한다."
+            "q": "연이은 데이터 유출 피해에 대해 기업들이 실질적으로 마련해야 할 대응 분기점은 무엇인가?",
+            "a": "자체 보안망 구축에 그치지 않고 협력사 전반의 개인정보 영향평가 강화 및 공급망 전반을 아우르는 제로 트러스트 보안 체계 수립 여부가 핵심 분기점이 된다."
           }
         ]
       },
-      "개인정보 유출 해킹": {
-        "headline": "오리온·네이버클라우드 잇단 해킹 사고",
+      "서울 아파트값 하락세 확대": {
+        "headline": "서울 아파트값 3년8개월 만 최대 낙폭",
         "facts": [
-          "식품업체 오리온의 협력사 소통 포털과 내부 시스템이 외부 공격을 받아 개인정보 2,440건이 유출되었다.",
-          "네이버클라우드의 공공기관 대상 서비스에서도 해킹 사고가 발생하여 관리자 정보가 유출되는 사태가 벌어졌다.",
-          "기업들의 보안 강화 노력에도 불구하고 협력사 포털 등 보안 취약점을 노린 해킹 공격이 반복되고 있다.",
-          "유출된 정보에는 이름, 연락처 등 민감한 개인 식별 정보가 포함되어 추가 피해 우려가 제기된다."
+          "서울 아파트 매매가격 상승폭이 4개월 연속 축소되었으며 집값 추가 하락 전망 비중이 크게 확대되었다.",
+          "강남구와 송파구 등 주요 핵심 지역 아파트값이 4개월째 하락하며 낙폭을 계속해서 넓혀가고 있다.",
+          "강남 및 한강변 벨트에 이어 영등포구와 양천구까지 하락세가 퍼져 서울 25개 자치구 중 12개 구가 마이너스 변동률을 기록했다.",
+          "서울 아파트 매매가격 변동률이 3년 8개월 만에 가장 큰 하락 폭을 나타내며 하락 국면 전환이 뚜렷해졌다."
         ],
         "watch": [
-          "개인정보보호위원회의 사고 경위 조사 및 과징금 부과 여부",
-          "공공 클라우드 보안 인증 체계(CSAP) 강화 및 점검 일정",
-          "피해자 대상 보상 절차 및 2차 피해 방지 대책"
+          "서울 25개 구 전체의 아파트값 마이너스 확산 여부",
+          "강남·송파 등 상급지 낙폭 확대 추이"
         ],
         "qna": [
           {
-            "q": "오리온 협력사 포털 해킹으로 유출된 정보의 구체적인 범위와 위험성은 어느 정도인가?",
-            "a": "협력사 관계자들의 개인정보 2,440건이 유출되었으며, 이는 보이스피싱이나 스팸 메일 등 2차 범죄에 악용될 가능성이 크다. 특히 기업 간 거래 시스템의 취약점이 노출되었다는 점에서 공급망 전반의 보안 신뢰도에 타격을 주었다."
+            "q": "강남과 송파 등 핵심 상급지의 아파트값 낙폭이 상대적으로 가파르게 확대되는 이유는 무엇인가?",
+            "a": "그동안 집값 상승을 주도했던 상급지일수록 단기 급등에 따른 가격 부담감이 높은 상황에서 고금리와 대출 규제 강화가 이격세를 줄이는 주원인으로 작용했기 때문이다."
           },
           {
-            "q": "네이버클라우드 공공기관 서비스에서 관리자 정보가 유출된 원인은 무엇인가?",
-            "a": "외부 공격자가 관리자 계정의 접근 권한을 탈취하면서 발생했으며, 이는 공공 서비스의 핵심 인프라 보안에 허점이 있음을 시사한다. 관리자 정보 유출은 단순 사용자 정보 유출보다 시스템 전체를 통제당할 수 있는 더 큰 위험을 내포한다."
+            "q": "한강벨트에 이어 영등포와 양천 등 외곽·중저가 지역으로 하락세가 전이되는 구조는 어떻게 형성되는가?",
+            "a": "상급지의 거래 절벽과 매물 적체가 하위 지역의 매수 심리를 위축시키며 서울 전역 12개 구 이상으로 하락 변동률이 도미노처럼 확산되는 양상을 보인다."
           },
           {
-            "q": "반복되는 개인정보 유출 사고를 막기 위한 기업의 보안 시스템 강화 방향은 무엇인가?",
-            "a": "단순한 방화벽 구축을 넘어 제로 트러스트 원칙에 기반한 다중 인증 체계를 도입하고 협력사 시스템까지 통합 보안 관제를 확대해야 한다. 또한 사고 발생 시 즉각 대응할 수 있는 사고예방시스템의 실효성을 높이는 것이 필수적이다."
+            "q": "서울 아파트값 하락세가 장기 침체로 이어질지 전환될지 가르는 주요 판가름 요소는 무엇인가?",
+            "a": "매수자들의 집값 하락 전망 수치와 금리 향방, 매물 소진 속도 및 주요 재건축 추진 단지의 실거래가 방어 여부가 핵심 분기점으로 작용한다."
           }
         ]
       },
-      "삼성전자 외국인 이탈": {
-        "headline": "삼성전자 외국인 지분율 17년 만에 최저",
+      "고물가에 연말 소비 위축": {
+        "headline": "고물가·고금리에 사라진 연말 대목 특수",
         "facts": [
-          "삼성전자의 외국인 지분율이 글로벌 금융위기 당시 수준인 17년 만의 최저치로 떨어졌다.",
-          "외국인 투자자들은 국내 증시에서 약 232조 원 규모의 매도세를 보이며 코스피 시장을 떠나고 있다.",
-          "외국인의 이탈에도 불구하고 개인 투자자들은 테마주와 삼성전자를 중심으로 '빚투'를 지속하며 시장을 지탱하고 있다.",
-          "삼성전자는 1월 중 약 75조 원 규모의 주주 환원 및 자금 집행 가능성이 제기되며 반등 여부에 관심이 쏠린다."
+          "고물가와 고금리 기조가 장기화되면서 12월 숙박 및 음식점 업종의 신용카드 이용 금액이 급감했다.",
+          "대구 지역 붕어빵 가격이 1개에 1천 원까지 치솟는 등 대표적 겨울 간식 물가마저 상승해 소비 심리를 압박했다.",
+          "소비 위축 속에서 연말 증시는 S&P500이 7,430선을 회복하는 등 연준 의사록과 랠리 재개 여부에 주목하고 있다.",
+          "국내 증시 또한 연말 반등 여부를 모색하는 가운데 트럼프 대통령의 정책 거부권 행사와 FOMC 의사록 발표를 주요 변수로 안고 있다."
         ],
         "watch": [
-          "1월 발표 예정인 삼성전자의 대규모 주주환원 정책 규모",
-          "외국인 순매도세 진정 여부 및 원·달러 환율 추이",
-          "반도체 업황 회복 속도와 2027년 실적 전망치 수정"
+          "12월 연말 숙박·음식점 카드이용액 최종 집계",
+          "미국 FOMC 의사록 공개에 따른 증시 랠리 지속성"
         ],
         "qna": [
           {
-            "q": "외국인 지분율이 금융위기 수준인 17년 만의 최저치로 떨어진 결정적 이유는 무엇인가?",
-            "a": "글로벌 반도체 경쟁 심화와 삼성전자의 기술 경쟁력에 대한 의구심이 커지면서 외국인들이 자금을 회수하고 있기 때문이다. 또한 한국 증시 전반의 매력도 저하와 환율 변동성 확대가 외국인 투자자의 포트폴리오 조정 속도를 높였다."
+            "q": "고물가와 고금리가 연말 특수 소멸과 숙박·음식 카드이용액 급감으로 이어진 메커니즘은 무엇인가?",
+            "a": "필수 생계비 부담이 커진 가계가 외식과 숙박 등 비필수 가처분 소득 지출을 가장 먼저 축소하면서 연말 대목 소비가 직접적인 타격을 입었기 때문이다."
           },
           {
-            "q": "외국인의 대규모 매도세에도 불구하고 개인 투자자들이 '빚투'를 지속하는 배경은 무엇인가?",
-            "a": "주가가 충분히 하락했다는 저점 매수 심리와 향후 발표될 주주환원 정책에 대한 기대감이 작용하고 있다. 그러나 증시 변동성이 큰 상황에서 신용 거래를 통한 투자는 반대매매 위험을 높여 시장의 불안정성을 가중시킬 수 있다."
+            "q": "체감 물가 상승이 자영업자와 지역 실물 경제 밸류체인에 미치는 파급 효과는 어떠한가?",
+            "a": "겨울철 대표 저가 간식 가격까지 급등하면서 소비자의 구매 횟수가 감소하고, 이는 자영업자의 매출 감소와 연쇄적인 연말 고용 위축으로 이어진다."
           },
           {
-            "q": "1월로 예정된 75조 원 규모의 자금 집행이 삼성전자 주가 반등의 트리거가 될 수 있는가?",
-            "a": "대규모 배당이나 자사주 매입 등 강력한 주주 친화 정책이 실행될 경우 수급 개선에 긍정적인 영향을 줄 수 있다. 다만 주가의 지속적인 우상향을 위해서는 수급적 요인뿐만 아니라 차세대 반도체 공정의 수율 확보 등 근본적인 펀더멘털 개선이 뒷받침되어야 한다."
+            "q": "실물 소비 위축 상황에서도 연말 코스피 및 글로벌 증시 반등이 가시화될 수 있는 분기점은 무엇인가?",
+            "a": "연준의 FOMC 의사록에서 확인될 금리 정책 기조와 트럼프 정책 변수로 인한 불확실성 해소 여부가 증시 랠리를 가르는 기준이 된다."
           }
         ]
       },
-      "FOMC 의사록 주목": {
-        "headline": "2027년 금리 경로 가늠할 FOMC 의사록",
+      "월가 하이퍼스케일러 주목": {
+        "headline": "월가 M7 대신 AI 하이퍼스케일러 주목",
         "facts": [
-          "연말 증시가 관망세에 접어든 가운데 미국 연준의 FOMC 의사록 공개가 시장의 최대 변수로 부상했다.",
-          "뉴욕증시는 산타 랠리의 안착 여부를 시험받고 있으며, 의사록에 담긴 금리 경로와 AI 칩 법안 향방에 주목하고 있다.",
-          "코스피는 5,200선을 회복했으나 연말 배당락과 미 금리 불확실성으로 인해 변동성이 커질 전망이다.",
-          "시장 참여자들은 이번 의사록을 통해 2027년까지 이어질 연준의 통화정책 기조와 인플레이션 판단을 확인하려 한다."
+          "월가 투자은행들이 내년 증시를 이끌 핵심 주도주로 아마존, 마이크로소프트, 알파벳 등 'AI 하이퍼스케일러'를 꼽았다.",
+          "기존 '매그니피센트 7(M7)' 구도에서 벗어나 대규모 AI 인프라를 자체 구축하고 서비스하는 초대형 기술주로 시장 중심이 이동하고 있다.",
+          "월가는 내년 AI 하이퍼스케일러 기업들의 총 투자 규모가 1,877조 원에 달할 것으로 전망했다.",
+          "고점 대비 최대 34% 하락했던 주요 하이퍼스케일러 종목들이 독보적인 인프라 경쟁력을 바탕으로 재평가받고 있다."
         ],
         "watch": [
-          "FOMC 의사록 내 금리 인하 중단 가능성 언급 여부",
-          "미국 대중 AI 칩 규제 법안의 구체적 내용 및 통과 시점",
-          "연말 배당락 이후 국내 증시의 기관 및 외국인 수급 변화"
+          "하이퍼스케일러 3사의 내년 AI 캡엑스 집행 실적",
+          "M7 대비 하이퍼스케일러 주가 수익률 격차 변화"
         ],
         "qna": [
           {
-            "q": "이번 FOMC 의사록에서 시장이 가장 주목하는 2027년 통화정책의 핵심 쟁점은 무엇인가?",
-            "a": "금리 인하 사이클이 언제 종료될지, 그리고 최종 금리 수준이 어디에서 형성될지에 대한 연준 위원들의 견해 차이를 확인하는 것이다. 특히 인플레이션 둔화 속도에 대한 연준의 확신 정도에 따라 내년도 금리 인하 횟수가 조정될 수 있다."
+            "q": "월가가 기존 M7 패러다임을 버리고 'AI 하이퍼스케일러'에 다시 주목하는 이유는 무엇인가?",
+            "a": "단순한 AI 기술 보유를 넘어 초대형 데이터센터와 자본력을 갖추고 실제 수익화 모델을 창출할 수 있는 주체는 자본지출 1,877조 원을 감당하는 하이퍼스케일러로 한정되기 때문이다."
           },
           {
-            "q": "산타 랠리가 지속되기 위해 FOMC 의사록이 충족해야 할 조건은 무엇인가?",
-            "a": "연준이 추가 금리 인상 가능성을 완전히 배제하고, 경제 연착륙에 대한 긍정적인 전망을 유지해야 한다. 만약 의사록에서 매파적(통화 긴축 선호) 발언이 예상보다 강하게 나타날 경우 연말 랠리는 중단되고 조정 국면에 진입할 수 있다."
+            "q": "1,877조 원에 달하는 대규모 AI 투자가 글로벌 IT 밸류체인에 미치는 파급 경로는 무엇인가?",
+            "a": "하이퍼스케일러의 캡엑스 확대는 서버, 고성능 반도체, 데이터센터 전력 인프라 공급 업체들의 주문 증가로 이어지며 밸류체인 전반의 실적을 견인한다."
           },
           {
-            "q": "연말 배당락 시점과 FOMC 의사록 공개가 맞물리며 국내 증시에 미칠 영향은 무엇인가?",
-            "a": "배당락으로 인한 지수 하락 압력과 미 연준의 불확실성이 겹치면서 투자자들의 관망 심리가 극대화될 수 있다. 이는 거래량 감소로 이어져 작은 수급 변화에도 지수가 크게 출렁이는 변동성 장세를 유발할 가능성이 크다."
+            "q": "고점 대비 34% 하락했던 이들 기술주가 지속 가능한 재반등을 이뤄낼 분기점은 어디에 있는가?",
+            "a": "대규모 투자가 단순 비용으로 소모되지 않고 실제 클라우드 및 AI 서비스 매출 성장률로 입증되는 시점이 지속적 주가 상승의 판가름 기준이 된다."
           }
         ]
       },
-      "서학개미 순매수 폭증": {
-        "headline": "서학개미 하반기 27조 순매수 '역대 최대'",
+      "연준 추가 긴축 우려": {
+        "headline": "미 근원물가에 연준 추가 긴축 우려 재발",
         "facts": [
-          "국내 투자자들이 하반기에만 미국 주식을 약 27조 원 순매수하며 역대 최대 기록을 경신했다.",
-          "2026년 한 해 동안 서학개미의 전체 순매수 규모는 300억 달러에 달하며 미국 시장 쏠림 현상이 심화되었다.",
-          "앤트로픽 등 AI 관련 기업의 주가 급등에 힘입어 한 주간에만 3,000억 원 이상의 자금이 유입되기도 했다.",
-          "정부가 국내 증시 유턴을 위해 각종 혜택을 제공했음에도 불구하고 서학개미의 복귀율은 37% 급감하며 실효성을 거두지 못했다."
+          "미국 경제의 견조한 성장세 속에서도 근원물가 상승세가 이어지면서 미국 연방준비제도의 추가 긴축 가능성에 시장이 집중하고 있다.",
+          "코스피 시장은 미 연준의 긴축 우려와 반도체 업황의 피크아웃 경계감이 겹치며 1월 효과 기대감이 위축되고 있다.",
+          "뉴욕증시에서 다우존스 지수는 0.86% 상승하며 50,539.15를 기록했으나 반도체주는 대중 수출 통제 우려로 약세를 보였다.",
+          "새해 증시 향방은 산타 랠리 뒷심과 함께 미 연준의 금리 행보 및 반도체 칩 법안 타결 여부에 좌우될 것으로 보인다."
         ],
         "watch": [
-          "미국 기술주 실적 발표에 따른 서학개미의 수익률 변동",
-          "원·달러 환율 상승이 해외 주식 투자 심리에 미치는 영향",
-          "국내 증시 밸류업 정책의 추가 인센티브 발표 여부"
+          "미국 근원물가지수 세부 발표 지표",
+          "연준 위원들의 추가 금리 인상 발언 및 FOMC 행보"
         ],
         "qna": [
           {
-            "q": "국내 증시 복귀 혜택에도 불구하고 서학개미의 미국 주식 매수세가 역대 최대를 기록한 이유는 무엇인가?",
-            "a": "국내 증시의 낮은 수익률과 지배구조 불확실성에 실망한 투자자들이 성장성이 검증된 미국 빅테크 기업으로 자금을 옮기고 있기 때문이다. 파격적인 혜택보다 근본적인 시장의 상승 모멘텀 부재가 서학개미의 이탈을 가속화하고 있다."
+            "q": "미국 경제 성장 속에서 근원물가가 하락하지 않고 상승세를 유지하는 역설적 원인은 무엇인가?",
+            "a": "탄탄한 고용시장과 소비 수요가 밑바탕이 되면서 서비스 물가와 주거비 등 핵심 근원물가 항목의 하강 속도가 지연되고 있기 때문이다."
           },
           {
-            "q": "앤트로픽 등 특정 AI 기업의 급등이 서학개미의 투자 포트폴리오에 미친 영향은 무엇인가?",
-            "a": "기존 대형주 중심에서 비상장 및 신규 상장 AI 관련주로 투자 외연이 확장되는 계기가 되었다. 이는 고위험 고수익을 추구하는 서학개미의 성향이 강해졌음을 의미하며, 특정 테마에 대한 집중도가 높아져 변동성 리스크도 함께 커졌다."
+            "q": "연준의 추가 긴축 우려가 국내 코스피 시장과 반도체 업종 포지션에 미치는 파급 경로는 어떠한가?",
+            "a": "고금리 장기화 우려로 외국인 투자자의 자금 이탈 위험이 커지는 동시에 반도체 피크아웃 우려와 맞물려 국내 증시 상단을 제한하게 된다."
           },
           {
-            "q": "서학개미의 순매수 폭증이 원·달러 환율과 국내 금융 시장 유동성에 미치는 파급 효과는 무엇인가?",
-            "a": "해외 주식 매수를 위한 환전 수요가 지속되면서 원·달러 환율에 하방 압력을 가하고 원화 가치 약세를 부추기는 요인이 된다. 또한 국내 증시에서 빠져나간 자금이 미국 시장에 묶이면서 국내 금융 시장의 유동성 고갈과 거래 침체를 심화시킨다."
+            "q": "뉴욕증시 다우지수가 50,539선을 넘긴 상황에서 시장 불확실성을 해소할 핵심 분기점은 무엇인가?",
+            "a": "미 연준의 통화정책 전환 여부와 칩 법안 등 정부 정책 타결 지표가 확인되어야 통화 긴축 경계감이 실질적으로 완화될 수 있다."
           }
         ]
       },
-      "뉴욕증시 산타랠리 시동": {
-        "headline": "뉴욕증시 산타랠리 안착 시험대 진입",
+      "미중 반도체 수출통제 갈등": {
+        "headline": "트럼프 수출통제 서명에 반도체 매도세",
         "facts": [
-          "뉴욕증시가 아마존, 스페이스X, 비자 등 주요 종목을 중심으로 산타 랠리에 시동을 걸었다.",
-          "연말 랠리의 지속 여부는 이번 주 공개될 FOMC 의사록 내용과 대중 AI 칩 규제 법안의 향방에 달려 있다.",
-          "미국 증시는 크리스마스 휴장 이후 거래를 재개하며 연말 안갯속 장세 속에서도 상승 모멘텀을 탐색 중이다.",
-          "주요 기술주들의 주가 추이가 뉴욕증시 전체의 방향성을 결정짓는 핵심 지표로 작용하고 있다."
+          "트럼프 미국 대통령의 반도체 수출통제법 서명이 임박하면서 글로벌 반도체 패권 갈등에 대한 긴장감이 고조되고 있다.",
+          "원화 환율은 연말 수급과 함께 미 연준의 긴축 행보 및 미중 반도체 갈등이라는 거시적 변수에 갇혀 변동성을 키우고 있다.",
+          "SK하이닉스는 반도체 업계 최초로 HBM4E 8단 제품의 양산을 시작하며 기술적 격차 확보에 나섰다.",
+          "코스피 시장에서 외국인 지분 보유 비중이 8개월 만에 최저 수준으로 떨어졌으며 특히 반도체 종목에 매도세가 집중되었다."
         ],
         "watch": [
-          "아마존 및 스페이스X의 연말 실적 전망과 주가 반응",
-          "미 연준 의사록 공개 이후 국채 금리 변동 추이",
-          "대중 AI 칩 규제 법안이 엔비디아 등 반도체주에 미칠 영향"
+          "트럼프 대통령의 반도체 수출통제법 최종 서명 여부",
+          "외국인 투자자의 국내 반도체주 순매도세 지속 여부"
         ],
         "qna": [
           {
-            "q": "이번 산타 랠리에서 아마존과 스페이스X가 주도주로 부각되는 구체적인 이유는 무엇인가?",
-            "a": "아마존은 연말 쇼핑 시즌의 강력한 소비 지표를 바탕으로 실적 기대감이 높고, 스페이스X는 우주 산업의 상업적 성과가 가시화되며 투자 심리를 자극하고 있다. 이들 기업은 단순한 기술주를 넘어 실질적인 매출 성장세를 증명하며 시장의 신뢰를 얻고 있다."
+            "q": "트럼프 정부의 반도체 수출통제법 서명 추진이 글로벌 반도체 공급망과 증시에 미치는 직격탄은 무엇인가?",
+            "a": "대중국 수출 규제 강도가 높아짐에 따라 주요 반도체 기업들의 중국향 매출 감소 우려가 심화되고, 외국인 투자자들의 매도세 확산으로 이어지기 때문이다."
           },
           {
-            "q": "대중 AI 칩 규제 법안이 뉴욕증시의 연말 랠리를 중단시킬 변수가 될 수 있는가?",
-            "a": "규제 수위가 예상보다 높을 경우 엔비디아를 포함한 AI 칩 밸류체인 전반의 수익성 악화 우려를 낳아 기술주 투매를 유발할 수 있다. 이는 산타 랠리의 핵심 동력인 AI 산업에 대한 낙관론을 꺾어 시장 전체의 하락 압력으로 작용할 가능성이 있다."
+            "q": "SK하이닉스의 세계 최초 HBM4E 8단 양산 발표에도 불구하고 반도체주 전반이 약세를 보이는 원인은 무엇인가?",
+            "a": "차세대 기술 선점이라는 기업 호재보다 미중 수출 통제 법안과 외국인 비중 8개월 만에 최저치 탈출 실패 등 대외 악재가 크게 작용하고 있기 때문이다."
           },
           {
-            "q": "연준 의사록 공개 이후 뉴욕증시의 유동성이 기술주에서 가치주로 이동할 가능성이 있는가?",
-            "a": "의사록에서 고금리 유지 기간이 길어질 것이라는 신호가 나올 경우 밸류에이션 부담이 큰 기술주보다는 비자 등 안정적인 현금 흐름을 가진 가치주로 자금이 이동할 수 있다. 반면 완화적인 기조가 확인된다면 기술주 중심의 랠리가 더욱 탄력을 받을 전망이다."
+            "q": "미중 반도체 갈등 상황에서 원화 환율과 국내 반도체 산업의 반등 분기점은 무엇인가?",
+            "a": "미국의 규제 구체화 범위 발표 이후 대중 수출 피해 규모 산출 및 국내 기업들의 고성능 메모리 대체 공급처 확보 여부가 분기점이 된다."
           }
         ]
       }
     },
     "news": {
-      "부동산 양극화 심화": [
+      "기업 개인정보 해킹 피해": [
         {
-          "title": "부동산 상위 1% 컷은 34억, 중위가격은 1.7억···갈수록 심화하는 부동산 양극화 - 경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZT3pVeWowMDZSRWl5QUlUVElOeWVncUZHZnFzN3Blc3NBZmNPTHdWVkwxVjlXTlU0dUx6RHgzU0VibVFZb2Z5SDRlX2lpd0V5al9Ta3VmTHh3Z9IBX0FVX3lxTE9YYVdiTTJUb1JHYnlOUzQ4Z3AxbmNnaXY3RHdMWWw0emxqOFNFWWxjQlJVUTR1MExIMlh6VzQya0ZKVzZxbmhsSV9LQlp4Wkp2SkhvaEd3Mms0UWlZeEtV?oc=5",
-          "source": "경향신문",
-          "published": "12-27 10:54",
-          "snippet": "부동산 상위 1% 컷은 34억, 중위가격은 1.7억···갈수록 심화하는 부동산 양극화 경향신문 34억 있어야 상위 1%…중위값은 1000만원 줄어 'K자 양극화' 한국경제 난 월세 사는데 친구는 “부모님이 집 해주셨어”…청년층 ‘자산 불평등’ 이 정도라니 서울경제 ‘같은 서른살’…순자산 김씨 11억, 이씨는 1900만원 에너지경제신문 부동산 상위 1% 문턱 34억원…전체 가구 중앙값의 20배 마켓인"
+          "title": "오리온 “협력사 소통 시스템 등 해킹…개인정보 2,440건 유출” - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85bWhxMFNOZkhjaVFJWDYtMFBCMFdpVno1VnBmWFdMYVZsVnlJenRHWElsajhOanJmdDA3bmZiMXFuazM2RXlqVFIxZzM0RTNJRFM1SWRFM2huamM?oc=5",
+          "source": "KBS 뉴스",
+          "published": "12-27 10:02",
+          "snippet": "오리온 “협력사 소통 시스템 등 해킹…개인정보 2,440건 유출” KBS 뉴스 오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출 연합뉴스 주민번호·여권번호·폰번호까지 싹…오리온 내부 시스템 해킹에 2차 피해 우려 문화일보 오리온, 외부 해킹 공격 받아…개인정보 2440건 유출 쿠키뉴스 오리온, 협력사 포털 외부 공격 받아… 개인정보 2440건 유출 Chosunbiz"
         },
         {
-          "title": "기준선 오를 때 중위값은 하락…심화되는 부동산 양극화 - 뉴스투데이",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81NnByZ1ZJQUFMeDB3TnlXc1NZZWhlYlhYcmtTdm1lZG9fUkhUVUo0b3ZLc1ZLQTZtQ0N2aWgxdTJfTGVrRHk1cHNqNzdGZEowNUdoN1RhWEJSakxXOFE?oc=5",
-          "source": "뉴스투데이",
-          "published": "12-27 09:05",
-          "snippet": "기준선 오를 때 중위값은 하락…심화되는 부동산 양극화 뉴스투데이"
+          "title": "토스, 임직원 정보 유출…美 보안업체 해킹에 2차 피해 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzY2RpbnUyRUZzV3NuZW1FUlZJVGlKNnRzTTJuS29CamlDcHVvRWtieVozZ2FDOWdfdk8xOU5RcDlMcTZGOGQ3ajFwN1hwSVNLQ1F4RUNWak9oTVh0U3RkMmljbFVQSW9yOU9yeHlLQmzSAXRBVV95cUxPQ1pKdHNIV2djZ2FEYTlxYlc5N2FkMjBsMG1Ldnp6V2Zpb3BFMmVjcVYzSEJkUGNBdVo0dDFmVTNBYndCMVB5MERfZUNObmpyNVRsbzFkRlhZZkw2YTd1QzJaNHZ3M0MzWVRzWFJwbUdxSmxHZw?oc=5",
+          "source": "연합인포맥스",
+          "published": "12-27 17:34",
+          "snippet": "토스, 임직원 정보 유출…美 보안업체 해킹에 2차 피해 연합인포맥스 Google 뉴스에서 헤드라인 및 의견 더보기"
         },
         {
-          "title": "부동산 자산 34억원 있어야 ‘부동산 상위 1%’…1년 새 문턱 4억↑ - 부산일보",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lbkNxSFp3SmZFSnBCSWpBOVFsWHNqZE15cUpuTTRPYnpCamtCQjhjME1kREZ0bGZaem9ENmI5YjNuaHVnbDlSS2FzSVpLU1psaVF6N3B5aGhNdDFsbkVTSGhueWhQeWVNVHZJdEpxTHE0T3U5?oc=5",
-          "source": "부산일보",
-          "published": "12-27 11:33",
-          "snippet": "부동산 자산 34억원 있어야 ‘부동산 상위 1%’…1년 새 문턱 4억↑ 부산일보"
+          "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
+          "source": "한겨레",
+          "published": "12-27 17:53",
+          "snippet": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출 한겨레 삼성전자 DS부문 임직원 개인정보 유출…협력사 해킹 여파 연합뉴스 삼성전자 반도체 협력사 해킹…개인정보 천6백여 건 유출 KBS 뉴스 삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수 경향신문 삼성전자, 협력사 해킹에 개인정보 1600여건 유출... 개인정보위 조사 착수 보안뉴스"
         },
         {
-          "title": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHMVlKcTcxUnp6VTZSLWpTeEE5MlJ2NGpjTGZKNmVmSThjb2t4OXlBNmxGTnV2OTU2LWNmZExVbVZpV29QM1RoQTgyTGdkbEpWUjJwZml2a0tpdjljMUdVaw?oc=5",
-          "source": "연합뉴스",
-          "published": "12-27 05:51",
-          "snippet": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져 연합뉴스"
-        },
-        {
-          "title": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑ - Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU3RkTTJwR3lFT0M5dWtSZXFEbUc5NVhsT01QNjZWN0tGMk1YakNiU0o0M2dQSEF6MDM1R3BlMEFwai1uYm1RUVlIdVZVRmRPUzdQUi1WaEo1MFBpaFVJbXlsY2VrdnhhRkprSEhkSWY1UzJ5cE5UR09rNGVMLXo1b0E0ZC1SZ9IBmgFBVV95cUxQS1FnWW5FZEt2SG1XMDJsSFhQWFZQaVUxUThsR0JIQXdtV1RhUkthMTFfV1ZqVGtpWE5tWi1qeHhNd3VMQ2FpUlNrSFg1UUdRZ0EwRXJoMndCS2k2Ym96bkhRUld2NlhHX1NQY3lBMVpEVUxwSWUzYmwzcHBoN2c3RnZ4ZUNOM1p5OXlaTEs2ZkVlaWNVU0RRTEdB?oc=5",
-          "source": "Chosunbiz",
-          "published": "12-27 10:05",
-          "snippet": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑ Chosunbiz"
-        },
-        {
-          "title": "부동산 상위 1% 진입하려면 34억원…중간 가구와 격차 20배로 - 아시아투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kd3pTSnUzQnBwWUZ1b213NmdwWE5PUlpFMnNfVXVUM2x4WmQtSnhaMFgxcTlKdzZRTzMtNV9YN3AwUFlPYWZlRkV1MUd1STR3TVR6S0tJRG1qSFdhZ256VWtwQXl6R2dOcXVYNzZR?oc=5",
-          "source": "아시아투데이",
-          "published": "12-27 10:26",
-          "snippet": "부동산 상위 1% 진입하려면 34억원…중간 가구와 격차 20배로 아시아투데이"
-        }
-      ],
-      "개인정보 유출 해킹": [
-        {
-          "title": "오리온 협력사 포털 해킹…\"외부공격에 개인정보 2440건 유출\" - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TMVB1dDhxZ1kzZFB0VmNoWjEzMHUxc3JLVnd0Q0YydjV1OUR5SC1MOVVaczdiRHlwTWhQX1hPMi1MemdzRjJtU01MTU5WWE1lZ0Z3Rzk5TWlVcTMyZ2V6ZVRXYXpsZGQ0eWfSAW9BVV95cUxPYlhjSlpWZHZTckltUEthUXEtVWxxQVlRcVVCZWJpNkZKTmlZb0xFdHRXeGI5NkRzTG5JQWdRSW1BcU9fVXRzZklpbnpJZTZEbW5CanVCWUtOSzc3Qjk0bUZVNkF6dE0zRFhvSXNacUE?oc=5",
-          "source": "머니투데이",
-          "published": "12-27 09:44",
-          "snippet": "오리온 협력사 포털 해킹…\"외부공격에 개인정보 2440건 유출\" 머니투데이 오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출 연합뉴스 오리온 “협력사 소통 시스템 등 해킹…개인정보 2,440건 유출” KBS 뉴스 오리온, 협력사 포털 외부 공격 받아… 개인정보 2440건 유출 Chosunbiz 오리온 협력사 포털·내부 시스템 해킹…개인정보 2,440건 유출 연합뉴스TV"
+          "title": "네이버클라우드 해킹에 공공기관 200여곳 영향 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wUG5HbkVlQXI0MDZKQ00tUXp1V1VlRkFXYzVtUmhzaVpPU3Jiem9YaDNac1U5NHVncThMNFFva2duY1FITW92LVNKM3o4TnljeFd3MmFka0NGbUg3MjBWOUdqQ3R6VlREMDQ1ejZlQUw?oc=5",
+          "source": "연합인포맥스",
+          "published": "12-27 14:56",
+          "snippet": "네이버클라우드 해킹에 공공기관 200여곳 영향 연합인포맥스 클라우드 연쇄 해킹에 공공 부문도 불안…“사후관리 강화해야” 한겨레 성탄절 전후 잇단 해킹 피해…공공·민간 가리지 않았다 전자신문 네이버클라우드, 공공·민간·금융 전체 고객에 긴급 보안 조치 시행 글로벌경제신문 네이버클라우드 해킹에 공공 200여 곳 영향…해커 형사고소 추진 SBS 뉴스"
         },
         {
           "title": "\"아직도 털릴 게 남았다\" 개인정보 유출, 왜 반복되나 - 연합인포맥스",
@@ -53036,173 +52981,180 @@
           "snippet": "\"아직도 털릴 게 남았다\" 개인정보 유출, 왜 반복되나 연합인포맥스 [AI 대격변 2026] AI 해킹 기승에 보안 AI 맞불…정책은 ‘징벌’ 치우쳐 IT조선 국가안보실 \"연휴 노린 사이버 공격 막아야\"‥대비 태세 점검 MBC 뉴스 청와대, 성탄절 사이버 안보 점검…연휴 노린 사이버공격 선제 대응 서울경제 [AI 보안정책진단 ②] 운영 맡겨도 남는 기관 책임…공공 클라우드 보안인력 과제 디지털데일리"
         },
         {
-          "title": "네이버클라우드 공공기관 서비스 해킹…관리자 정보 유출 - 뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vTnVyenNyZkR6SHFMQmhMbm5VeG5kWlpuOGVRcnB3ZXRMMkNWTk5tTGdsYUd4TU10V19ueTZsM0Jmb2VKUWZ4bzJZdThrUVduY3d3OGFta2FieWJGeTVoa0lLWTZQLThq?oc=5",
-          "source": "뉴스1",
-          "published": "12-26 09:15",
-          "snippet": "네이버클라우드 공공기관 서비스 해킹…관리자 정보 유출 뉴스1 성탄절 전후 잇단 해킹 피해…공공·민간 가리지 않았다 전자신문 NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란 지디넷코리아 [IT큐레이션] ‘크리스마스의 악몽’ 네이버클라우드 공공 클라우드 해킹과 국방 AI의 씁쓸함 ER 이코노믹리뷰 네이버클라우드, 공공·민간·금융 전체 고객에 긴급 보안 조치 시행 글로벌경제신문"
-        },
+          "title": "눈놀이 하던 3세 아이 사망…항공편 결항등 피해, 日 삿포로 적설량 57cm - 문화일보",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZMUs5VzBqTmJULW9NZVhzZWRTM3BVR3NOMTkwQUsxSTF1YW50VVZBb2dLVFVobnJtbkpmVXBLTXItSnVuVzR2Z0s3RnVHVW02?oc=5",
+          "source": "문화일보",
+          "published": "12-27 11:45",
+          "snippet": "눈놀이 하던 3세 아이 사망…항공편 결항등 피해, 日 삿포로 적설량 57cm 문화일보 하얗게 ‘순삭’된 日 열도 근황 “폭설에 홋카이도 공항 마비” [지금뉴스] KBS 뉴스 유치원 스키 캠프 왔다가…눈놀이 중 실종된 3세 끝내 숨져 SBS 뉴스 영하 39도 한기 밀려온 일본…홋카이도 110㎝ 폭설에 발 동동 전자신문 日, 올겨울 최강 한파에 '눈폭탄'…204편 결항, 공항서 밤샘 속출 마켓인"
+        }
+      ],
+      "서울 아파트값 하락세 확대": [
         {
-          "title": "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rc3ZoOG9DdGk1SUtEVktzaThiLXMtLUFrWGd5VDlMZ3pQU015d3E0VzMyRTZuTW1OdjVWMWhkWVYtZko4V2hGR1B4b3JIdU00UE8zLWRzemE1alHSAWBBVV95cUxPUGJIaWdqdmN3dWJ6eXB3UnQ1S0VJMWtZZ0toa3NnbkJ3VE1sTlk3c2xrU0hjZWI3dThTV2JjVWZHMlJBUl8tdWNFYzI3Rm4wb3pZMG8tdzVJQ2d2aDI2QnQ?oc=5",
+          "title": "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑ - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pQ3ZQTG1CUTVGQ0VVMm1XUlBQaHNnaE9FQ2RFT3NQUy1LT3V1SS1JMnpKMl94SUp2T1JGVWYyQUVZUWJiME0zQ2ZLQjN1a2Fkbk1hcnFyeEhTVUXSAWBBVV95cUxNckZWV0RiMGNibGVKaTJheFZkUW1qSkJZSVFHdlVDYXUxdE10NEoxcUYtd1lTVnp1TktVak5XazMtTnkwQTZWZWtNdGFvSlFZWVBPekxuWjJtZzhteTdzcGU?oc=5",
           "source": "연합뉴스",
-          "published": "12-27 09:31",
-          "snippet": "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출 연합뉴스"
+          "published": "12-27 13:40",
+          "snippet": "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑ 연합뉴스 고가 대단지 50곳 3년 11개월 만에 최대 하락…전세는 서울 25구 모두 올라 조선일보 집값 떨어진 서울 7개 구, 전셋값은 모두 올랐다…매매·전세 '엇박자' 아주경제 서울 매수 심리 5주 연속 하락…집값 하락 번지는데 전세는 아직 강세 서울경제 강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장 뉴시스"
         },
         {
-          "title": "오리온, 협력사 소통 포털 해킹으로 개인정보 2440건 유출 - 보안뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DTXJKckxjQ2NpZjFGQ0dsOTB6eDJYMUY3VmNBSGpaREttS25hU0NDZGJGWjBRbEF6ZzFRZXBveXdhemdTNWJYaGVrUGJaNDJYc0stUDVTbERCMW1ZeHFOa293Y3NaNVZNeEdv?oc=5",
-          "source": "보안뉴스",
-          "published": "12-27 10:28",
-          "snippet": "오리온, 협력사 소통 포털 해킹으로 개인정보 2440건 유출 보안뉴스"
+          "title": "전국 주유소 기름값 32주 연속 하락...서울 휘발유 리터당 1850원대 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUxvaWxWcGFoNDQzaGhhYTc2aVpPN0NyVnRDeHVZN1duNm9VVXJ5SkF4YzlOcWthVnlvbXc0OTJmU2xZT1pSWjdzbkcySVZOalNPLXM3OVY1MXFsMVJ4cHBiNTQwNFFocVpUVWFhOENUOGQwYS03TERtN0J6WXdvYWlnWQ?oc=5",
+          "source": "조선일보",
+          "published": "12-26 10:09",
+          "snippet": "전국 주유소 기름값 32주 연속 하락...서울 휘발유 리터당 1850원대 조선일보 정유업계, 최고가격 손실보전 이의신청 대신 행정소송 직행하나 연합뉴스 휘발유값 32주 연속 하락…정부, 최고가격제 정상화 검토 뉴시스 주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입 매일경제 마켓 부산 휘발유 가격 9개월만에 1700원대…조금씩 내려 부산일보"
         },
         {
-          "title": "오리온, 협력사 포털 등 해킹…개인정보 2440건 유출 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93MkhIT0FabTNOQzMzd1VBenlVaXNtSEZHdzNOLWttWDh6YV9VdEh0UTY4NkJNak9XVTNZWFFMN00ySzdFNmNxd29BTm8yS0huQ3ZWdjhDSF8wMEpEWnQ0UXltdHNTX1Rua3E0TlI2TWZvdw?oc=5",
-          "source": "한겨레",
-          "published": "12-27 11:12",
-          "snippet": "오리온, 협력사 포털 등 해킹…개인정보 2440건 유출 한겨레"
+          "title": "조국 “한국은행은 ‘서울’은행 아니다”…“독립성이 서울 주소지에서 나오나” - 주간조선",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VcGFPenhXV3pUbkhoN1h3Q1l6Zkk0Z1VqWXBDXzdzWDZjaWlmc2pWdHlXamRSQUtOd2thT2FveUF6TmRaNWQ1YUFMbXJxVnB4RmFnSGNZaUVMNUlDWGRxS05iQVMxdmRFWW9v?oc=5",
+          "source": "주간조선",
+          "published": "12-27 14:41",
+          "snippet": "조국 “한국은행은 ‘서울’은행 아니다”…“독립성이 서울 주소지에서 나오나” 주간조선"
+        },
+        {
+          "title": "서울 핵심 아파트값 4개월째 하락…강남·송파 낙폭 확대 - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTVYtOG1RWVVqS1hmM25LRWFlU3Z4Z3EyYllJdHE4TndNdDZRTE9PUmxXY0x5ak03SENkYkw1NGhhd09EazlGTU42cnAxRktlY0dVQWp0d0wzVGcwLW1iakQ2YnBpWmZwbFNjdDNxZXJLaG1SMDFxSnI2cVJXX3o3ZTExVVg?oc=5",
+          "source": "글로벌이코노믹",
+          "published": "12-27 13:57",
+          "snippet": "서울 핵심 아파트값 4개월째 하락…강남·송파 낙폭 확대 글로벌이코노믹"
+        },
+        {
+          "title": "강남·한강벨트 이어 영등포·양천도 하락 \"서울 12개 구 마이너스\" - 프라임경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuYnl4d1JvdHoxMlZGRnRuNXJpS3NicUtXX2Z6Y2RPalNaZ0dUM1RQVy1xeG1yNWI2SzNPTlhaTUE3VEhqa2N2RjBxaDQwVnpnN2JlQ2kzUkJObFJ2SUhLUlZ5SEl4cHVLenQzcA?oc=5",
+          "source": "프라임경제",
+          "published": "12-27 11:25",
+          "snippet": "강남·한강벨트 이어 영등포·양천도 하락 \"서울 12개 구 마이너스\" 프라임경제"
+        },
+        {
+          "title": "서울 아파트값 3년 8개월 만에 최대 낙폭...하락세 갈수록 뚜렷 - 팩트공감",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGWTktaXNMVlJnZVNGZGwzOG9pS0FDc2RQRDRWVm0zV2dPT0ROeExrcTdzdmJFZmVKSGdZTXNiSnVWeWFXN3lsLVVVNnRuNXI0UGQ1Z2g0QjJSVnhKWnpKMUFOOV94cUdW?oc=5",
+          "source": "팩트공감",
+          "published": "12-27 16:45",
+          "snippet": "서울 아파트값 3년 8개월 만에 최대 낙폭...하락세 갈수록 뚜렷 팩트공감"
         }
       ],
-      "삼성전자 외국인 이탈": [
+      "고물가에 연말 소비 위축": [
         {
-          "title": "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저 - 마켓인",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLYkpNR1YtLTg0b1NyaFZFX3dRRUhGMFQyUTcxLXoxQkdtUjFOMzAyRkZCdUhoQ3Fod28xNG9WV1BCWERUaEdEajFRMFZzMUU4NkczazVIQmdPcnV2MVNfQTE3S05GRTZuMTJYRnB4RU1hRVE?oc=5",
-          "source": "마켓인",
-          "published": "12-26 16:08",
-          "snippet": "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저 마켓인 Google 뉴스에서 헤드라인 및 의견 더보기"
+          "title": "고물가·고금리에 사라진 연말 특수…12월 숙박음식 카드이용액 급감 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tRXZ5Z29qTFFfUWNHNDJuZ3NEUmNrU18wTGhPTTc5dTNIMElWWmozbS1qOEtLWXZVVFdSbGplaHgwTk1qX19DcEJrcnNNMDBNc1F0TVRZMmlBdmJKNVA2MDNKMGtUN1FvOFd4YlUzeEU?oc=5",
+          "source": "연합인포맥스",
+          "published": "12-26 07:17",
+          "snippet": "고물가·고금리에 사라진 연말 특수…12월 숙박음식 카드이용액 급감 연합인포맥스 “스몰 송년회” “호떡도 비싸”...‘물가 한파’에 달라진 연말 소비 미주중앙일보 자취 감춘 연말 특수…소상공인 ‘울상’ KBS 뉴스 [사설] 지갑 닫은 소비자들…연말 특수 사라진 식당가 한숨 국제신문 “연말 특수 실종…내년 줄폐업 쓰나미 우려” 마켓인"
         },
         {
-          "title": "삼성전자, 고효율 히트펌프 냉난방시스템 ‘EHS 올인원’ 국내 출시 – 삼성전자 뉴스룸 - samsung.com",
-          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPdkt1aGVwZFBXdFQ2YjlKYXA5NEphMXRVWndZUkZNS2RvY0k0TU9nZ2x4NUtyVWhlZm5tWG02V2tLQjB3Qk5lbDRYXzJxSkl5STZNMUhMOW5sTGdtSnppWDhjRnA2dTlzQUJORElNTnJlckNXbkRxcUEtNHBGR3doNVlWcDQtczBXMVA4T2VoVlJrQm1BMzB1RTRyS196d3VXbGZVa2tTMlpVXzZjVGJLNDRsSUlQNllRd0RtWXJOMDBHclQ4NENGTUNqdXJGN01HeV9IYUhZbGhmTm5QVkpFZ21OWnZUcS1kUUR5dEd6VFhUT3RFNDVMVHVJTUE0QzFrcEtMRERxTV9jN3FkZVlPZG54OGJfeU95dHItSHVKWVlWdW1lOEw5bXd5cEpubHdNN2NXR2pBZm1ocTZEaE9v?oc=5",
-          "source": "samsung.com",
-          "published": "12-27 10:00",
-          "snippet": "삼성전자, 고효율 히트펌프 냉난방시스템 ‘EHS 올인원’ 국내 출시 – 삼성전자 뉴스룸 samsung.com 삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시 연합뉴스 냉방하며 버린 열로 온수까지…삼성전자, 실외기 한 대로 끝낸 'EHS 올인원' 출시 전자신문 삼성전자, 에어컨+보일러 'EHS 올인원' 국내 출시 연합인포맥스 삼성전자, 실외기 한 대로 냉방·난방·온수…‘EHS 올인원’ 국내 출시 마켓인"
+          "title": "붕어빵 한 개 1천원…고물가에 달라진 대구 겨울 간식 풍경 - 영남일보",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOeXdxZERIdWlMeGhjdjFiTlNUVHAzSy1jVlY4SWptSlJEUEs3ak8zWHcxMnRkeC15OEhuZE5HTGs2MmZ3X2NmNGZ1anB5RE04Z2NWYTkyTi1qUzdSZ2JUOFQ2LWZLa24yRzU0?oc=5",
+          "source": "영남일보",
+          "published": "12-26 15:56",
+          "snippet": "붕어빵 한 개 1천원…고물가에 달라진 대구 겨울 간식 풍경 영남일보 겨울철 간식 가격 껑충 충청매일 호떡·고구마… 겨울철 대표 간식 가격도 오름세 부산일보 1만원 넘은 냉동 핫도그…호떡·고구마값도 올랐다 부산파이낸셜뉴스 호떡·핫도그 줄줄이 올랐다…겨울 간식 가격 인상 행렬 연합뉴스TV"
         },
         {
-          "title": "삼성전자 주주들 기다리는 1월…75조 '돈 보따리' 풀리나 [분석+] - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFWllJa3pwRVJvd2xKMTF3N2pocFhrLXNKRjJSbVFQWElCcGdmeS1BSXFVcXRlOWdTWXhFc3VVRjg2VDZwX1l3d0I0T1F5MEFXV2hjZ3RSZjNvUQ?oc=5",
-          "source": "한국경제",
-          "published": "12-26 11:33",
-          "snippet": "삼성전자 주주들 기다리는 1월…75조 '돈 보따리' 풀리나 [분석+] 한국경제 \"올해 기술주 시장서 애플 선전 이유…AI투자 절제·주주환원\" 연합뉴스 빅테크 2000억弗·애플 20억弗…WSJ \"애플 주가 버팀목은 '절제'\" 파이낸셜뉴스 AI 투자 경쟁 속 애플의 역발상…빅테크보다 주가 더 올랐다 매일경제TV 애플, AI 투자 최소화·주주환원 확대…효율적 경영으로 주가 선전 블로터"
+          "title": "[사설] 돼지에게 돼지 먹인다? 소비자를 설득할 자신이 없다 - 돼지와사람",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUTC1ZZ2pkZkJIa2RJU0M0YUFHMzhsa1V0UHhBa08wdExtajNyUUN3UzVnSUJSQkR4OGllUjFwR3hQMVpoYVRQV0xJUVdPMnJLN1ltVHlOU3V3YU1Ma0dlaEtn?oc=5",
+          "source": "돼지와사람",
+          "published": "12-27 08:49",
+          "snippet": "[사설] 돼지에게 돼지 먹인다? 소비자를 설득할 자신이 없다 돼지와사람"
         },
         {
-          "title": "크리스마스의 기적…CU점주, 심폐소생술로 외국인 구했다 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yMWFxeXRMM1ZwX0pwVTFxUjM1NUh2VWc4UWM0enBUSGR0TDR6Ni0tMEs1UnNBNjJOSEVBZDhEUzdHdy1QUXQxakZhaHlLZTZwanNKZTJibTQtWXFjcUd5ZGdwRjExWHc?oc=5",
-          "source": "연합뉴스TV",
-          "published": "12-26 14:43",
-          "snippet": "크리스마스의 기적…CU점주, 심폐소생술로 외국인 구했다 연합뉴스TV 편의점 점주는 심폐소생술, 손님들은 119 신고…외국인 살린 성탄절의 기적 경향신문 산타는 편의점에 있었다…쓰러진 외국인 구한 37세 점주 전자신문 CU 점주, 심폐소생술로 외국인 살려…\"다행스럽고 감사\" 연합뉴스 성탄절의 기적…쓰러진 외국인 여성 살린 편의점 점주 “오히려 감사” 주간조선"
+          "title": "연말 반등 발판…코스피 다시 날개 펼까 - 인천일보",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sODNnci1vYUlMdF9HSk5sMzN3dVZyTjVQNjRkclNpWDUzZ014LWRnR0ZoUzB3Q05CdGZZbzV6Qy1vMG1CeFdLanNoa1VpYTMtN211bGdacHNvTUJpUkEtbGg1U0lsYlFRTjlEb3M2RDY?oc=5",
+          "source": "인천일보",
+          "published": "12-27 16:56",
+          "snippet": "연말 반등 발판…코스피 다시 날개 펼까 인천일보"
         },
         {
-          "title": "[마켓 뷰] 외국인 232조 던지고 월가도 코스피 1만 접었다…2027년 반등 시험대 - https://www.moneystorm.kr/",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JOWpaWE9MSlBVWDQ2dy1rcUJveTdXNkF1ZWpvSGgyY1ByY240RzYxLUxXLURob2pmcnVCaTE2MkVXSUhxZ0UxWFlzRk9iSnRrUGJBcW00X21ZVG9pMWdOTmNpYkdfX3V4QV9B?oc=5",
-          "source": "https://www.moneystorm.kr/",
-          "published": "12-26 10:18",
-          "snippet": "[마켓 뷰] 외국인 232조 던지고 월가도 코스피 1만 접었다…2027년 반등 시험대 https://www.moneystorm.kr/"
+          "title": "[주간 월가 레이더] S&P500 7430선 회복⋯연준 의사록, 연말 랠리 가른다 - 포커스온경제",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vYmtiR3hVSWU5S28wbE5tVFFyTVBzSkJNSXI2dnBOem83XzhEWFZJNHFOUzlGcl9UNDMzRnI2QzRTNHNXU1prR1JJRFpGUFVadGNzUDRZNDh0VEJWbHhZ?oc=5",
+          "source": "포커스온경제",
+          "published": "12-27 05:09",
+          "snippet": "[주간 월가 레이더] S&P500 7430선 회복⋯연준 의사록, 연말 랠리 가른다 포커스온경제"
         },
         {
-          "title": "[증시 프리즘] 반토막 난 증시에도 개미는 못 떠났다…테마주 쫓아 다시 '빚투’ - https://www.moneystorm.kr/",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GRHZFNDlscjRxSktwSG5LMmVPQlMyRWhZTXhGYlJVRlNEYzNvYWpDd0c4MUgzLXdBekpiOUFZUEVEdHdZaWhCLVdoN0tTWjJQaEN1QmVmTjV4WFpuYjVJUXM4S3d5YWZmVEJJ?oc=5",
-          "source": "https://www.moneystorm.kr/",
-          "published": "12-27 06:26",
-          "snippet": "[증시 프리즘] 반토막 난 증시에도 개미는 못 떠났다…테마주 쫓아 다시 '빚투’ https://www.moneystorm.kr/"
+          "title": "[주간증시전망] 연말 마지막 고비…트럼프 ‘거부권’·FOMC 의사록 주목 - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakRHSXViTXNFclRZYU9sYXJSblU4d2x2VHpyZ1YxZkRYakR2U18yZW1uRnAwLXR5Wlc3dEgtUzJTenZxT3IxUmFtcnNKdFh2Y25icmtKbkRxb1dpVFpxVXhkMDhhNVc1NmxUcXRRa19fUXREbzAwb0FaeldITmNMNTlOelA?oc=5",
+          "source": "글로벌이코노믹",
+          "published": "12-27 12:00",
+          "snippet": "[주간증시전망] 연말 마지막 고비…트럼프 ‘거부권’·FOMC 의사록 주목 글로벌이코노믹"
         }
       ],
-      "FOMC 의사록 주목": [
+      "월가 하이퍼스케일러 주목": [
         {
-          "title": "[주간증시전망] 5200선 되찾은 코스피…연말 배당락·美 FOMC 의사록 주목 - 브릿지경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tQ2U5a2o0UGNQTndJekR0cElXMHBOdWxLOUFkcXNuNWk3WDBnRkEwOXNZMEMzTWg2cC0yNFZzbXZvUWZWVkdnTko4N01UX3lXRWtKUzhFa2w3UQ?oc=5",
-          "source": "브릿지경제",
-          "published": "12-27 10:42",
-          "snippet": "[주간증시전망] 5200선 되찾은 코스피…연말 배당락·美 FOMC 의사록 주목 브릿지경제"
+          "title": "월가, 내년 주도주로 아마존·MS·알파벳 등 'AI 하이퍼스케일러' 주목 - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWlFnazBjbVZ2TjVKc1N4Wm5tZEdZdWlZSHpPS1NCNlM4RnRleWQ0OVlMS2k5bUpnSTFJZU9Ba2stNkF0emVodC0zWng5bGs5ZFhBTlFFM1h1NWZJVHR5Y3ExUC02cVZPcWR1d2ZqNEM4U045QVduMmh4SzlsUXRjZWZBeHE?oc=5",
+          "source": "글로벌이코노믹",
+          "published": "12-27 13:49",
+          "snippet": "월가, 내년 주도주로 아마존·MS·알파벳 등 'AI 하이퍼스케일러' 주목 글로벌이코노믹"
         },
         {
-          "title": "연말 증시 관망세…배당락·美금리·FOMC 의사록 주목[주간증시전망] - 뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDbEZ0S0hDWTAtcmVqbS1hMWE0U0ZUOVAtd21aZS1KdkZEeUx5bi1VSkgwci12TVd1aV9kSGdZNndIRmdwMXc3RjRxNVBjWS1uR0N5SkhVSXdQVlQ3N0lIRNIBeEFVX3lxTFBRNVNELVM4QWxSSnZTdTFTQm5kbk1nRHJKaG9TVTlad0RUZGJPXzh0Ti1hX3dfamoyNUtyS3YwdnpYQWdOVm5OUjJlckRkS2w5elh6WXlQb2dMUHJfUm5NRmdReHVfRlNZSHBkeEVRMjFuSGZxVzNEWQ?oc=5",
+          "title": "\"매그니피센트7은 잊어라\"…월가, 내년 AI 초대형 기술주 주목 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WTzlpWC1rLUlpYkdUS1RTQUJJNFZqM0d1NnRNaFdkTDU5NGJnXzBaYjhYTUhwVTBaOHlNSUU3bDZ5NUI2LUtSSC1OYjVCQ2lneVZxVEI5U2hpdGPSAWBBVV95cUxPcnRvaGNjaWFEYlNRLWszb0tSNG5fV1ZKOF81TFdJc0h3WkNsQkpTc1NzNVAxU2RaNGY0NnlkZ0F1ajlDSDVzNGV0YTRPT3ozVE13OFc5ZmJnQl9zY18yWXA?oc=5",
+          "source": "연합뉴스",
+          "published": "12-27 16:53",
+          "snippet": "\"매그니피센트7은 잊어라\"…월가, 내년 AI 초대형 기술주 주목 연합뉴스"
+        },
+        {
+          "title": "월가 내년 AI 주도주 주목…초대형 기업 1877조원 투자 전망 - 전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nOVZUYTFRODRkaW96Qmx2MXM5NU5WcTdwY0ZrTGo0eFY5RVRPZ2Q4RzMwQ2NFU1JZSTUzeUNUcGtpaGp0YV9pUzlCODdPb0FRbWNmYzdBc0Q4NzFId3ZOWUtDSFRST0NvOUtoZ19jNA?oc=5",
+          "source": "전남일보|진일보",
+          "published": "12-27 17:32",
+          "snippet": "월가 내년 AI 주도주 주목…초대형 기업 1877조원 투자 전망 전남일보|진일보"
+        },
+        {
+          "title": "M7은 잊어라…월가, 내년 증시 주도주로 'AI 하이퍼스케일러' 지목 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SYXNCcmxnLTlTYmY5NDFUNFV3ZkdXcmtnNTh1M18xQzI2ZFg5OGhmM1dueXVGaWVQNXFEaE8taEtrZmg4em05WWFuSW9DTjFYVlFfX2I2dXFVQnZrNmotdtIBeEFVX3lxTFBvTzVPRE9tdmpES0xBSzhaU0FVUWtoWkFmYzFyZWFXRjJGVFdBTHE5UTRkSEl0bnFkcTFESnF3c0Q1SElVN3YwWkltUDJ3WmtjWE1LTGRTTFA5QjRRdlZpQWVLVmFDYjZPc2FoSndjcWxBVWhNazFjOA?oc=5",
           "source": "뉴시스",
-          "published": "12-27 07:00",
-          "snippet": "연말 증시 관망세…배당락·美금리·FOMC 의사록 주목[주간증시전망] 뉴시스"
+          "published": "12-27 13:33",
+          "snippet": "M7은 잊어라…월가, 내년 증시 주도주로 'AI 하이퍼스케일러' 지목 뉴시스"
         },
         {
-          "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목 - 공감신문",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXdjhhQlpPeW93aE02NEtLNGJzazQzSUt6TEQ1UjFwZUpCdkd5TXUzZUtSVUpLa3JCeDhpQ3J0LWhyMEQwc25nbjVxTDFVdnc3bEwwXzl3ZGNkQThhWVVEcDlxTlVQa042?oc=5",
-          "source": "공감신문",
-          "published": "12-27 08:07",
-          "snippet": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목 공감신문"
+          "title": "고점 대비 34% 떨어졌는데…월가가 다시 주목하는 '이것' - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RQ1dxMFB1TDB5OWIxNGhDckdFa05aWFhWaUxmSHEwX3gyZFpFNG9UNU02OVAtV0VoV0RTY0NBTDZvV2VrYlBiY0ZuYkdJLUlRb3NEcVBldUw2dw?oc=5",
+          "source": "한국경제",
+          "published": "12-27 14:47",
+          "snippet": "고점 대비 34% 떨어졌는데…월가가 다시 주목하는 '이것' 한국경제"
         },
         {
-          "title": "산타 랠리 출발한 뉴욕증시, 이번 주 FOMC 의사록 주목 - 재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Gb2lrbVBfd3ZMemlPclF4XzNETnBzemJxVWdYMkdRVkpINFpfZkNlcjg3a2FMNzJnc3R1Nkk0clNTVlYzdnBRMk1TUQ?oc=5",
-          "source": "재경일보",
-          "published": "12-27 07:14",
-          "snippet": "산타 랠리 출발한 뉴욕증시, 이번 주 FOMC 의사록 주목 재경일보"
-        },
-        {
-          "title": "올 수출 1조1700억弗 넘을까…美 연준 의사록 공개 주목 [한동훈의 위클리전망대] - 서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpMVZZSDRzV2ZNbDVTdG9VNGhIYTZ6eTZpckZCUUhIUkt5MWFNYlV0TGl2VFFvRVhDVy1KZWktTnNNOEF5VGhCLXZjZnZua29jNlHSAVNBVV95cUxOTW9VVEFEM1NqVjFlZ0tNNmVmM1hfUXRyM05yRXNXZld0SGVybk5zV0JEcTZEZk02WkxPemYzc3h4Z3kyN3ZSMHJvMEFmeDZwZlhmYw?oc=5",
-          "source": "서울경제",
-          "published": "12-27 09:54",
-          "snippet": "올 수출 1조1700억弗 넘을까…美 연준 의사록 공개 주목 [한동훈의 위클리전망대] 서울경제"
-        },
-        {
-          "title": "美 증시, 연말 앞두고 연준 의사록 주목…2027년 금리경로 가늠 - 블로터",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3NFVPQ3FBYTE1a1NPN3BOYkNhd0wtNWFPNktEd1VlTl9FMzMyYmU2QXFkeDNKRE5qMk1Bcl9LQ3BnVHRYS2JuQ1RQVFJGODNselNhQ3czSUZNRjdwbUl5bkxrdmVoRlZ10gFsQVVfeXFMTWUzUXUtblRFdl9tVnFuVWNmWmJNWWc4MVNnUmFza0UyUElpZTYtTk5oYWlxcDJnZmFQTTktX3VFaUZJVGs0T3Y4cTNUVHhrOWV1NW91Z2VDWm9GdFcyM0xRcldQYlJ1VWgteXBT?oc=5",
-          "source": "블로터",
-          "published": "12-26 13:00",
-          "snippet": "美 증시, 연말 앞두고 연준 의사록 주목…2027년 금리경로 가늠 블로터"
-        }
-      ],
-      "서학개미 순매수 폭증": [
-        {
-          "title": "[2026 증시 결산] ② 서학개미 올해 300억달러 순매수…투자 성적은? - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RXzB3dkM3SE84YzhFVWlTbGdqanNPUVYtUWRSQjBZNnlRRHZoUENvdDRTdkd5RlN0cUhWUWFfZy1PZTJfelBXdnREM0FKZmpjRHJhM2owN1VMMmvSAWBBVV95cUxQclMyWHl6R09lUUxtb1F5RW1ILWVkTnViNjlxTTJVRlhCNTJUUk5tVXhpT2pVbVNyV2FuUDNfdE1DUnI2bTYtUDFrMUh2Xy1qcExQSnd4eGhsZDFHTzZPSFg?oc=5",
-          "source": "연합뉴스",
-          "published": "12-27 07:02",
-          "snippet": "[2026 증시 결산] ② 서학개미 올해 300억달러 순매수…투자 성적은? 연합뉴스"
-        },
-        {
-          "title": "국장 떠나 미장으로…서학개미, 하반기 27조 순매수 ‘역대 최대’ - 이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaVlpNHlPWm9KTE5lbW1tdGN5SUY2Wmczal9fVFBGTGRiWnk3VW01NUNhb1kzOHItUjNDVEpOeFlwaGpXU3NoUi1xc2I0ZzVqN1ZCRjBNQm4wNEVLdktaZ1lXMmIzbDk3LUNtZVZfOGxqNXpZc2dpS1FqTktmTVNXRw?oc=5",
+          "title": "AI 투자 다음 승자는…월가, 하이퍼스케일러에 눈길 - 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWh1QTVxRU1qVG9ueWp5dzlOUVRUUG93S0dGOTdzZUYzZFU3ZkxDcjUwS2dQY1VVdUNMYkg0akpJUmRlSUd6MENIUUJGeDZNdnBUN1dtY3FmUDdrN0tOUmtkZGZPOGprcWZWc2lla0tQSTJxbGtORVRCbUhtR2xYYw?oc=5",
           "source": "이데일리",
-          "published": "12-27 10:10",
-          "snippet": "국장 떠나 미장으로…서학개미, 하반기 27조 순매수 ‘역대 최대’ 이데일리"
-        },
-        {
-          "title": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KNzAxLU9wYlEzbC1Vck5SNHEwb3ZiS1JEai03LXF0czBnYS0xcHJMaWV4U3R1ckNiTEVmX1RQRjA3TmVfa1V3bWdtMWczdEJYOUE?oc=5",
-          "source": "매일경제 마켓",
-          "published": "12-26 08:00",
-          "snippet": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수 매일경제 마켓"
-        },
-        {
-          "title": "[서학개미 레이더] 다우 1.95% 올라 나스닥 1.20% 제쳤다 - 코인리더스",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE53bVN4dl9SMVBUcDRockt3Y2phR3U1bnQ4cjdXc0lTVkx5Sno1UktNM29zdU5GR2RPcTZSQkVTNHNROElLNktGRmVB?oc=5",
-          "source": "코인리더스",
-          "published": "12-27 09:20",
-          "snippet": "[서학개미 레이더] 다우 1.95% 올라 나스닥 1.20% 제쳤다 코인리더스"
-        },
-        {
-          "title": "[서학개미 레이더] 인상 확률 83%·10년물 5%대…FOMC 의사록이 시험대 - 코인리더스",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9TWnAtVTNhd2t2czZucGVudHJ0aUM3NGJkZURZOUZGSzE0dVNkVHV3QUF4RjdubF82US1oM2dSejlOcFBrUDQtU093?oc=5",
-          "source": "코인리더스",
-          "published": "12-27 09:17",
-          "snippet": "[서학개미 레이더] 인상 확률 83%·10년물 5%대…FOMC 의사록이 시험대 코인리더스"
-        },
-        {
-          "title": "“미국 주식 팔고 코스피 사” 파격 혜택 줘도 안 한다…‘서학개미 유턴’ 반짝 그친 RIA…37% 급감 [투자360] - 헤럴드경제",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mTUp0V0F4TnBIQVRRYW43WFhsbmNDOFBwUTV0cnBnVWtTSDFsWkhlMFVPYnNCVjE0YzBNUGllZWY3TlBRSlNvcVpBbUtIYWdxdE44QjJSMA?oc=5",
-          "source": "헤럴드경제",
-          "published": "12-27 06:40",
-          "snippet": "“미국 주식 팔고 코스피 사” 파격 혜택 줘도 안 한다…‘서학개미 유턴’ 반짝 그친 RIA…37% 급감 [투자360] 헤럴드경제"
+          "published": "12-27 15:37",
+          "snippet": "AI 투자 다음 승자는…월가, 하이퍼스케일러에 눈길 이데일리"
         }
       ],
-      "뉴욕증시 산타랠리 시동": [
+      "연준 추가 긴축 우려": [
         {
-          "title": "뉴욕증시 산타랠리 시동…아마존·스페이스X·비자 주목 - 더페어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zVFFqS0RnYTRqMDZDMWk3MlVuM3BGRkxPYk50TC16cXZlNU9IR0E0Y0FEUEZXc2FUdVZlOVVDMTNLTzRUTjVwUU41Q2dhd2VyQTZfNjR5M2d2RWpoZW55YXhQUHVacUVFQWNrdTZ4amrSAXRBVV95cUxORm54dWVhQy0yWVV2ajBjREVPZHlCcGRjb3doVnRPYkVaakdsLW9BQVFaajh1QXRvX2JRUXVXWGhqQVFNdDFUMGVGOE5ILW1LSHJEU1R4Zmk4TDg5T1dJc2RYaDVKYWgyRzNTNGxtdWhkRUUwSQ?oc=5",
-          "source": "더페어",
-          "published": "12-27 00:00",
-          "snippet": "뉴욕증시 산타랠리 시동…아마존·스페이스X·비자 주목 더페어"
+          "title": "美, 성장 속 근원물가 상승세 지속..연준 추가 긴축에 촉각 - 한국정경신문",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtX2pwdEFuYkliOGk5M1hMX2FVSlVYY3BvWngyVFhrdXl0VmR5ancyRmMwU1J5LTA2T0I3RWJuTjk4WjFibFhQaV9NS3pHSHRrdFE?oc=5",
+          "source": "한국정경신문",
+          "published": "12-27 12:54",
+          "snippet": "美, 성장 속 근원물가 상승세 지속..연준 추가 긴축에 촉각 한국정경신문"
+        },
+        {
+          "title": "코스피 1월 효과, 미 연준 긴축·반도체 피크아웃 경계 - 데일리바이트",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLXNySktKYkJCRlQ5SzlBR0pSRzN3YU1wTDNSdjNaUFhtYzJjTEtBemdqQlNVdHBDUERJSmx3cHRmcV9sY0EzYkNuNjdXY1VxVHZZQkV0cG5TenFtTVNUbmJ0OW1HOEpfRFF2aDUzY0RWVXAyOExNNVpXMUxKQU91elpJT0ZaLTZxdlJmRkdZelM3MURiaTlocw?oc=5",
+          "source": "데일리바이트",
+          "published": "12-27 06:15",
+          "snippet": "코스피 1월 효과, 미 연준 긴축·반도체 피크아웃 경계 데일리바이트"
+        },
+        {
+          "title": "'스페이스X 2주씩' 기부에 '트럼프 계좌' 하루새 100만개 추가개설 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfbms4SHZRYm5tWU5JY2JPN0RTbUVxZGhERFhRT1pPVnZVaHpQNHY4YVFRQTRPdnZYUWxuQkpDcjZ1N2YzR29xcjV2RmxPTlY2Y2c2NUZTeFgydjlrdU9wZnA2NmhRWjJXaVJwdzBORVg1SFV4VnfSAXZBVV95cUxOTTVteTBUZG0zaGZqTUlaZF9hVlZpa3p4QlFvMEhrMUg4T3NnSFRFT3hMMnkxSUdnZFg0eks4NDhISUVoU2kxNGtNTDdzUTdoVkdnSGhLbWVnWmxRaE5weXc0Q1p5VVJPWjhxWTloazZsblh2Tkt3?oc=5",
+          "source": "MBC 뉴스",
+          "published": "12-27 17:29",
+          "snippet": "'스페이스X 2주씩' 기부에 '트럼프 계좌' 하루새 100만개 추가개설 MBC 뉴스 머스크 ’주식 2주씩’ 기부에…’트럼프 계좌’ 하루새 100만개 늘었다 연합뉴스TV 머스크 “SpaceX, 추가 활성화된 아동 계좌에 주식 2주씩 지급” Investing.com 한국어 머스크 \"美 모든 아동에 최대한 신속히 스페이스X 주식 지급\" 한국경제 평소 기부 적더니...26조 쏜 머스크의 진짜 '속마음' [자막뉴스] YTN"
+        },
+        {
+          "title": "불법촬영 우려… 네덜란드, 메타 ‘AI 안경’ 판매 중단 판결 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3d5RDRaeDZaX09UeXM1ZFV6RzdjTXFqRV9DOE83dllscjlsX1hQZnpjRTNmTGZWa1VGQldaUDNvemsydDNJWmxVeWdsLVJfdnhkNEx0OE9jeU96eVBmYWI3ZXQ4S3Fqa2hsWDktZ1NQQ2VEWFlHOWRySnZRV2J0UVRSQQ?oc=5",
+          "source": "조선일보",
+          "published": "12-26 00:34",
+          "snippet": "불법촬영 우려… 네덜란드, 메타 ‘AI 안경’ 판매 중단 판결 조선일보 네덜란드, 메타 AI안경 판매 중단 명령…“사생활 침해”vs“잘못된 평가” KBS 뉴스 '변태 안경' 논란에…네덜란드 법원, 메타 스마트 안경에 제동 아시아경제 스마트폰 이을 스마트안경…시장 확장성은 개인정보 보호 문턱에 달려 글로벌이코노믹 \"몰카 촬영 너무 쉽다”…네덜란드, 메타 AI글래스 판매금지 지디넷코리아"
+        },
+        {
+          "title": "[뉴욕증시 브리핑] 다우존스 0.86% 오르며 50,539.15…반도체주는 수출 통제 우려에 약세 - 센머니",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLWl83V2VFY3Bvc0JvS3RmSTU0NlR1bXJlZmV4RUlraElOaWQwOXZDaDl3M0MyRDBPMnppQ1A5bDFwVVlxUjFHRnNLMDVfREk?oc=5",
+          "source": "센머니",
+          "published": "12-27 17:41",
+          "snippet": "[뉴욕증시 브리핑] 다우존스 0.86% 오르며 50,539.15…반도체주는 수출 통제 우려에 약세 센머니"
         },
         {
           "title": "[뉴욕증시-주간전망] 안갯속 새해 문턱…산타 뒷심, 연준·칩 법안에 달렸다 - 연합인포맥스",
@@ -53210,89 +53162,85 @@
           "source": "연합인포맥스",
           "published": "12-27 07:00",
           "snippet": "[뉴욕증시-주간전망] 안갯속 새해 문턱…산타 뒷심, 연준·칩 법안에 달렸다 연합인포맥스"
+        }
+      ],
+      "미중 반도체 수출통제 갈등": [
+        {
+          "title": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각 - 지디넷코리아",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBseEdzUm9oU3lWTmdTdXpTRF9iYVpzVGVwemxZY2F0VGp1U3lYY0tNQm1jOGRmQUdiYUhUSENYTWlld0dXRGdSQzFaTkpzd21kcWg5Z2RR?oc=5",
+          "source": "지디넷코리아",
+          "published": "12-27 17:11",
+          "snippet": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각 지디넷코리아 美 반도체 봉쇄 서명 D-4…中 희토류 보복 엄포에 韓 차·방산 긴장 마켓인 미국 하원, 대중국 반도체 수출 규제에 100% 만장일치 네이버페이 머니스토리 트럼프 '칩 통제법' 서명에 삼성전자 배당락까지[다음주 주요변수 미리보기] 한국경제 [뉴욕환시-주간] 연말 모드 속 中에 촉각…반도체 보복하면 강달러 관측 연합인포맥스"
         },
         {
-          "title": "뉴욕증시, 연준 의사록·대중 AI 칩 규제 촉각…연말 랠리 시험대 - 베타뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtZVZPZUF0T3FRa1BGbnMwYzhzWl9tZkVCT3RBMXV1OWxRUldUeGtDckFOQnBpUE1zMDBYWmFvb3c0QWFlSEhoQ1hyRFFmUjgxTGpvM3locERPOWRVSGtXT1ZkYW4?oc=5",
-          "source": "베타뉴스",
-          "published": "12-27 08:15",
-          "snippet": "뉴욕증시, 연준 의사록·대중 AI 칩 규제 촉각…연말 랠리 시험대 베타뉴스"
+          "title": "[주간환율전망] 연말 수급에 갇힌 원화···美긴축·반도체 갈등 변수 - 서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96MURLVmlCaWp1YjI2MVJkekROMFZva0tfVTdsSE11M1paM0hmUGYxcEV6dnFyRG8xLXEtRUVxTnlOMXhZdnFnZjZWbGxIR21MWS1yMFQ5eXZ4cTZMbGxacU5FcGNqd1RCMUE?oc=5",
+          "source": "서울파이낸스",
+          "published": "12-27 17:00",
+          "snippet": "[주간환율전망] 연말 수급에 갇힌 원화···美긴축·반도체 갈등 변수 서울파이낸스"
         },
         {
-          "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목 - 공감신문",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXdjhhQlpPeW93aE02NEtLNGJzazQzSUt6TEQ1UjFwZUpCdkd5TXUzZUtSVUpLa3JCeDhpQ3J0LWhyMEQwc25nbjVxTDFVdnc3bEwwXzl3ZGNkQThhWVVEcDlxTlVQa042?oc=5",
-          "source": "공감신문",
-          "published": "12-27 08:07",
-          "snippet": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목 공감신문"
+          "title": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초 - JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tcERDR2Ytc1Z5Nm9GeWEyeWFfWXh3azFKNldtNlgtbXlfLVRIM2c5WlE2Wmt5ZTM3dTJiWW9mWHdqdnlWbkt1NzhMVnNmdERQSGFJUw?oc=5",
+          "source": "JTBC",
+          "published": "12-27 11:58",
+          "snippet": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초 JTBC SK, 첫 HBM4E 양산 발표…내년 차세대 AI메모리 '진검승부' 이데일리 내년 HBM '엔비디아 과반' 깨져…삼전닉스 7세대 경쟁 본격화(종합) 연합뉴스 SK하이닉스, ‘HBM4E’ 개발 완료하고 양산 개시 SK hynix “내년 엔비디아 HBM 점유율, 50% 아래로”… 삼성전자·SK하이닉스 주도권 경쟁 격화 Chosunbiz"
         },
         {
-          "title": "산타 랠리 불붙은 뉴욕증시…코스피 어디로 > 뉴스 - 지데일리",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iaXZXVmR1SENMSktDWVhHOVlfaDRWVnBJcDFLaG5pdjNEZHo1Q3Jrd3lFQWZRT3hucW1UeEpXYlRobWlvbWh0NndoejVxd2h0Slo3SGNYaVVDOE91UGt2LVI1N0E3Q2hUX1cwYQ?oc=5",
-          "source": "지데일리",
-          "published": "12-27 09:14",
-          "snippet": "산타 랠리 불붙은 뉴욕증시…코스피 어디로 > 뉴스 지데일리"
+          "title": "경제연구기관장 \"내년 한국 경제 3.7% 성장\"…반도체 호황에도 정부 전망 밑돌아 - KBC광주방송",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XWGs0ZFZqX2g4b0VvZ0RyWVhRb2tHWFZ0RVdCYUhtSDhrSjliWnZHRGVHN3JHWlBQVS1LZGNZbFUxVlZKdVgtS2RrNVdPeDZuOW54Q1pNcVAyWklKSGJVYUlR?oc=5",
+          "source": "KBC광주방송",
+          "published": "12-27 08:27",
+          "snippet": "경제연구기관장 \"내년 한국 경제 3.7% 성장\"…반도체 호황에도 정부 전망 밑돌아 KBC광주방송 [그래픽] 2027 한국 경제 전망 연합뉴스 [2027 경제전망] ② 반도체 호황 내년까지 간다…2028년은 갈림길 매일경제 마켓 [2027 경제전망] 반도체가 3.7% 성장 견인…고금리·고용 한파 ‘복병’ 스트레이트뉴스 [2027 경제전망①] 성장 눈높이 높아진 한국 경제…고금리·환율이 경기 회복 좌우 아주경제"
         },
         {
-          "title": "[미국 증시] 美 주식 25일 휴장일, 왜?…뉴욕증시 재개일과 다음 휴장은? - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Wc3dlcW5oZEUwVW9HaHhKZTlpVXFLdTRFX0QzTU51ektDN25aM1pGMXN4MklFeDYycUkxN1lTLWhMVE0waEZuRF9HTXNsNG5RVU1uVUc4TmlyYUNZYUE3Rzh4czBIdUFn?oc=5",
-          "source": "CBC뉴스",
-          "published": "12-27 02:43",
-          "snippet": "[미국 증시] 美 주식 25일 휴장일, 왜?…뉴욕증시 재개일과 다음 휴장은? CBC뉴스"
+          "title": "코스피 외국인 비중 8개월 만에 최저…반도체주 집중 매도 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sRkVQOUplNE8zT2ZRZzdIY2xCM2hpYU1aZkZnMGVCa1RtaVZPWWV3TEZwMTJmcVNlb3JCNG0zSGdiMXpMS3hISnhISWswNjVFVTEwVS0yNjNGRTg?oc=5",
+          "source": "KBS 뉴스",
+          "published": "12-26 10:59",
+          "snippet": "코스피 외국인 비중 8개월 만에 최저…반도체주 집중 매도 KBS 뉴스 외인 순매도 232조 ‘사상 최대’… 리먼사태 7배 IT조선 美 증시엔 산타 왔는데…코스피, 내년 초에야 매수 확대 기대 [선데이 머니카페] 서울경제 외국인 코스피서 11조 5,000억 원 팔았다…삼성전자 외국인 지분율 17년래 최저 제민일보 삼전닉스 털어낸 외국인…코스피 비중 8개월 만에 최저 이데일리"
+        },
+        {
+          "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
+          "source": "한겨레",
+          "published": "12-27 17:53",
+          "snippet": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출 한겨레 삼성전자 DS부문 임직원 개인정보 유출…협력사 해킹 여파 연합뉴스 삼성전자 반도체 협력사 해킹…개인정보 천6백여 건 유출 KBS 뉴스 삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수 경향신문 삼성전자, 협력사 해킹에 개인정보 1600여건 유출... 개인정보위 조사 착수 보안뉴스"
         }
       ]
     },
     "queries": {
-      "부동산 양극화 심화": [
-        "부동산 양극화",
-        "부동산 양극화 원인",
-        "부동산 양극화 디시",
-        "부동산 양극화 해결방안",
-        "서울 부동산 양극화",
-        "대구 부동산 양극화",
-        "지방 부동산 양극화",
-        "일본 부동산 양극화"
+      "기업 개인정보 해킹 피해": [
+        "개인정보 영향평가 기업"
       ],
-      "개인정보 유출 해킹": [
-        "개인정보 유출시 대응",
-        "개인정보 유출여부 조회",
-        "개인정보 유출등 대응 안내서",
-        "개인정보 유출시 처벌",
-        "개인정보 유출이란",
-        "개인정보 유출등 대응 매뉴얼",
-        "개인정보 유출자 사고예방시스템"
+      "서울 아파트값 하락세 확대": [
+        "서울 아파트값",
+        "서울 아파트값 87주 연속 상승 원인과 강북권 중저가 아파트 매수세 현황",
+        "서울 아파트값 하락세 전환 및 송파구 집값 하락 원인과 전망",
+        "서울 아파트값 상승폭 둔화 및 강남 한강변 하락세 현황",
+        "서울 아파트값 상승률",
+        "서울 아파트값 상승세 보합세 진입 강남발 하락세 한강벨트 확산",
+        "서울 아파트값 상승",
+        "서울 아파트값 추이"
       ],
-      "삼성전자 외국인 이탈": [
-        "삼성전자 외국인 지분율",
-        "삼성전자 외국인 매매동향",
-        "삼성전자 외국인 지분율 추이",
-        "삼성전자 외국인 지분율 그래프",
-        "삼성전자 외국인 보유율",
-        "삼성전자 외국인",
-        "삼성전자 외국인 매도 이유",
-        "삼성전자 외국인 비중"
+      "고물가에 연말 소비 위축": [],
+      "월가 하이퍼스케일러 주목": [],
+      "연준 추가 긴축 우려": [
+        "연준 추가 금리인상",
+        "연준 추가 긴축"
       ],
-      "FOMC 의사록 주목": [
-        "fomc 의사록",
-        "fomc 의사록 발표 시간",
-        "fomc 의사록 공개",
-        "fomc 의사록 예상",
-        "fomc 의사록 일정",
-        "fomc 의사록 전문",
-        "fomc 의사록 발표",
-        "fomc 의사록 디시"
-      ],
-      "서학개미 순매수 폭증": [
-        "서학개미 순매수 순위",
-        "서학개미 순매수",
-        "서학개미 순매수 상위 종목",
-        "서학개미 순매수 상위",
-        "서학개미 순매수 종목",
-        "서학개미 순매수 금액",
-        "서학개미 미국 주식 순매수"
-      ],
-      "뉴욕증시 산타랠리 시동": []
+      "미중 반도체 수출통제 갈등": [
+        "미중 반도체 전쟁",
+        "미중 반도체 패권 경쟁과 글로벌 공급망 재편",
+        "미중 반도체",
+        "미중 반도체 패권 경쟁",
+        "미중 반도체 규제",
+        "미중 반도체 합의",
+        "미중 반도체 협력",
+        "미중 반도체 협력 합의"
+      ]
     },
-    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-27 이슈 · 발행 2026-12-27_\n\n🇰🇷 **국내 경제:** `부동산 양극화 심화` · `개인정보 유출 해킹` · `삼성전자 외국인 이탈`\n🌐 **해외 경제:** `FOMC 의사록 주목` · `서학개미 순매수 폭증` · `뉴욕증시 산타랠리 시동`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 부동산 상위 1% 문턱 34억 돌파\n> 키워드: 부동산 양극화 심화\n\n**📌 무슨 일이 있었나**\n- 부동산 자산 상위 1%에 진입하기 위한 가액 기준이 34억 원으로 나타나며 1년 만에 4억 원이 상승했다.\n- 상위권 기준선은 급격히 오른 반면 전체 가구의 부동산 자산 중위값은 1억 7,000만 원 수준으로 하락했다.\n- 상위 1% 가구와 중간 가구 간의 부동산 자산 격차는 약 20배까지 벌어지며 자산 양극화가 심화되는 양상이다.\n- 최근 1년간 고가 부동산 중심의 가격 상승세가 뚜렷해지면서 자산 상위권 진입 장벽이 더욱 높아졌다.\n\n**💬 핵심 Q&A**\n- **Q. 상위 1% 자산 기준이 1년 만에 4억 원이나 급등한 배경은 무엇인가?**\n  A. 서울 강남권 등 선호 지역의 고가 아파트를 중심으로 가격 상승세가 집중되면서 상위권 자산 가치가 가파르게 상승했다. 반면 지방 및 비선호 지역의 부동산 가격은 정체되거나 하락하며 전체적인 자산 분포의 불균형이 커졌다.\n- **Q. 중위 가격 하락과 상위권 가격 상승이 동시에 나타나는 현상의 원인은 무엇인가?**\n  A. 부동산 시장 내에서도 '똘똘한 한 채' 선호 현상이 강화되면서 자금이 상위권 매물에만 쏠리는 차별화 장세가 나타났기 때문이다. 이는 서민층이 보유한 중저가 주택의 자산 가치는 하락하고 고가 주택의 희소성은 높아지는 결과로 이어졌다.\n- **Q. 자산 격차가 20배까지 벌어진 상황에서 시장의 유동성은 어디로 집중되는가?**\n  A. 대출 규제와 금리 부담 속에서도 현금 동원력이 높은 자산가들이 상급지 갈아타기나 증여를 지속하며 핵심 지역의 수요를 뒷받침하고 있다. 이로 인해 부동산 시장의 유동성이 전반적으로 확산되지 못하고 특정 지역과 상품에만 고착화되는 현상이 발생한다.\n\n**👀 앞으로 볼 포인트**\n- 지역별 부동산 가격 격차 지수 변동 추이\n- 자산 양극화 완화를 위한 정부의 세제 및 대출 규제 방향\n- 고가 주택 시장의 거래량 및 가격 유지 가능성\n\n<sub>참고: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZT3pVeWowMDZSRWl5QUlUVElOeWVncUZHZnFzN3Blc3NBZmNPTHdWVkwxVjlXTlU0dUx6RHgzU0VibVFZb2Z5SDRlX2lpd0V5al9Ta3VmTHh3Z9IBX0FVX3lxTE9YYVdiTTJUb1JHYnlOUzQ4Z3AxbmNnaXY3RHdMWWw0emxqOFNFWWxjQlJVUTR1MExIMlh6VzQya0ZKVzZxbmhsSV9LQlp4Wkp2SkhvaEd3Mms0UWlZeEtV?oc=5) / [뉴스투데이](https://news.google.com/rss/articles/CBMiXkFVX3lxTE81NnByZ1ZJQUFMeDB3TnlXc1NZZWhlYlhYcmtTdm1lZG9fUkhUVUo0b3ZLc1ZLQTZtQ0N2aWgxdTJfTGVrRHk1cHNqNzdGZEowNUdoN1RhWEJSakxXOFE?oc=5) / [부산일보](https://news.google.com/rss/articles/CBMidEFVX3lxTE5lbkNxSFp3SmZFSnBCSWpBOVFsWHNqZE15cUpuTTRPYnpCamtCQjhjME1kREZ0bGZaem9ENmI5YjNuaHVnbDlSS2FzSVpLU1psaVF6N3B5aGhNdDFsbkVTSGhueWhQeWVNVHZJdEpxTHE0T3U5?oc=5)</sub>\n\n---\n\n### 2. 오리온·네이버클라우드 잇단 해킹 사고\n> 키워드: 개인정보 유출 해킹\n\n**📌 무슨 일이 있었나**\n- 식품업체 오리온의 협력사 소통 포털과 내부 시스템이 외부 공격을 받아 개인정보 2,440건이 유출되었다.\n- 네이버클라우드의 공공기관 대상 서비스에서도 해킹 사고가 발생하여 관리자 정보가 유출되는 사태가 벌어졌다.\n- 기업들의 보안 강화 노력에도 불구하고 협력사 포털 등 보안 취약점을 노린 해킹 공격이 반복되고 있다.\n- 유출된 정보에는 이름, 연락처 등 민감한 개인 식별 정보가 포함되어 추가 피해 우려가 제기된다.\n\n**💬 핵심 Q&A**\n- **Q. 오리온 협력사 포털 해킹으로 유출된 정보의 구체적인 범위와 위험성은 어느 정도인가?**\n  A. 협력사 관계자들의 개인정보 2,440건이 유출되었으며, 이는 보이스피싱이나 스팸 메일 등 2차 범죄에 악용될 가능성이 크다. 특히 기업 간 거래 시스템의 취약점이 노출되었다는 점에서 공급망 전반의 보안 신뢰도에 타격을 주었다.\n- **Q. 네이버클라우드 공공기관 서비스에서 관리자 정보가 유출된 원인은 무엇인가?**\n  A. 외부 공격자가 관리자 계정의 접근 권한을 탈취하면서 발생했으며, 이는 공공 서비스의 핵심 인프라 보안에 허점이 있음을 시사한다. 관리자 정보 유출은 단순 사용자 정보 유출보다 시스템 전체를 통제당할 수 있는 더 큰 위험을 내포한다.\n- **Q. 반복되는 개인정보 유출 사고를 막기 위한 기업의 보안 시스템 강화 방향은 무엇인가?**\n  A. 단순한 방화벽 구축을 넘어 제로 트러스트 원칙에 기반한 다중 인증 체계를 도입하고 협력사 시스템까지 통합 보안 관제를 확대해야 한다. 또한 사고 발생 시 즉각 대응할 수 있는 사고예방시스템의 실효성을 높이는 것이 필수적이다.\n\n**👀 앞으로 볼 포인트**\n- 개인정보보호위원회의 사고 경위 조사 및 과징금 부과 여부\n- 공공 클라우드 보안 인증 체계(CSAP) 강화 및 점검 일정\n- 피해자 대상 보상 절차 및 2차 피해 방지 대책\n\n<sub>참고: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE5TMVB1dDhxZ1kzZFB0VmNoWjEzMHUxc3JLVnd0Q0YydjV1OUR5SC1MOVVaczdiRHlwTWhQX1hPMi1MemdzRjJtU01MTU5WWE1lZ0Z3Rzk5TWlVcTMyZ2V6ZVRXYXpsZGQ0eWfSAW9BVV95cUxPYlhjSlpWZHZTckltUEthUXEtVWxxQVlRcVVCZWJpNkZKTmlZb0xFdHRXeGI5NkRzTG5JQWdRSW1BcU9fVXRzZklpbnpJZTZEbW5CanVCWUtOSzc3Qjk0bUZVNkF6dE0zRFhvSXNacUE?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTFBVSEV2ZEZFX3doVWliS2NubUdXNUFjc251YkNVVWdRMGNtb1RxakJPNWVkb0F3Zm9ETGt3UThOaXpxeDZIbzF2UDBabHVxMzR5bjU2RWpSRTVhOGtFNk1uTmlPTWFHN2s4QWdZUU1TbkM?oc=5) / [뉴스1](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vTnVyenNyZkR6SHFMQmhMbm5VeG5kWlpuOGVRcnB3ZXRMMkNWTk5tTGdsYUd4TU10V19ueTZsM0Jmb2VKUWZ4bzJZdThrUVduY3d3OGFta2FieWJGeTVoa0lLWTZQLThq?oc=5)</sub>\n\n---\n\n### 3. 삼성전자 외국인 지분율 17년 만에 최저\n> 키워드: 삼성전자 외국인 이탈\n\n**📌 무슨 일이 있었나**\n- 삼성전자의 외국인 지분율이 글로벌 금융위기 당시 수준인 17년 만의 최저치로 떨어졌다.\n- 외국인 투자자들은 국내 증시에서 약 232조 원 규모의 매도세를 보이며 코스피 시장을 떠나고 있다.\n- 외국인의 이탈에도 불구하고 개인 투자자들은 테마주와 삼성전자를 중심으로 '빚투'를 지속하며 시장을 지탱하고 있다.\n- 삼성전자는 1월 중 약 75조 원 규모의 주주 환원 및 자금 집행 가능성이 제기되며 반등 여부에 관심이 쏠린다.\n\n**💬 핵심 Q&A**\n- **Q. 외국인 지분율이 금융위기 수준인 17년 만의 최저치로 떨어진 결정적 이유는 무엇인가?**\n  A. 글로벌 반도체 경쟁 심화와 삼성전자의 기술 경쟁력에 대한 의구심이 커지면서 외국인들이 자금을 회수하고 있기 때문이다. 또한 한국 증시 전반의 매력도 저하와 환율 변동성 확대가 외국인 투자자의 포트폴리오 조정 속도를 높였다.\n- **Q. 외국인의 대규모 매도세에도 불구하고 개인 투자자들이 '빚투'를 지속하는 배경은 무엇인가?**\n  A. 주가가 충분히 하락했다는 저점 매수 심리와 향후 발표될 주주환원 정책에 대한 기대감이 작용하고 있다. 그러나 증시 변동성이 큰 상황에서 신용 거래를 통한 투자는 반대매매 위험을 높여 시장의 불안정성을 가중시킬 수 있다.\n- **Q. 1월로 예정된 75조 원 규모의 자금 집행이 삼성전자 주가 반등의 트리거가 될 수 있는가?**\n  A. 대규모 배당이나 자사주 매입 등 강력한 주주 친화 정책이 실행될 경우 수급 개선에 긍정적인 영향을 줄 수 있다. 다만 주가의 지속적인 우상향을 위해서는 수급적 요인뿐만 아니라 차세대 반도체 공정의 수율 확보 등 근본적인 펀더멘털 개선이 뒷받침되어야 한다.\n\n**👀 앞으로 볼 포인트**\n- 1월 발표 예정인 삼성전자의 대규모 주주환원 정책 규모\n- 외국인 순매도세 진정 여부 및 원·달러 환율 추이\n- 반도체 업황 회복 속도와 2027년 실적 전망치 수정\n\n<sub>참고: [마켓인](https://news.google.com/rss/articles/CBMic0FVX3lxTFBLYkpNR1YtLTg0b1NyaFZFX3dRRUhGMFQyUTcxLXoxQkdtUjFOMzAyRkZCdUhoQ3Fod28xNG9WV1BCWERUaEdEajFRMFZzMUU4NkczazVIQmdPcnV2MVNfQTE3S05GRTZuMTJYRnB4RU1hRVE?oc=5) / [samsung.com](https://news.google.com/rss/articles/CBMivwJBVV95cUxPdkt1aGVwZFBXdFQ2YjlKYXA5NEphMXRVWndZUkZNS2RvY0k0TU9nZ2x4NUtyVWhlZm5tWG02V2tLQjB3Qk5lbDRYXzJxSkl5STZNMUhMOW5sTGdtSnppWDhjRnA2dTlzQUJORElNTnJlckNXbkRxcUEtNHBGR3doNVlWcDQtczBXMVA4T2VoVlJrQm1BMzB1RTRyS196d3VXbGZVa2tTMlpVXzZjVGJLNDRsSUlQNllRd0RtWXJOMDBHclQ4NENGTUNqdXJGN01HeV9IYUhZbGhmTm5QVkpFZ21OWnZUcS1kUUR5dEd6VFhUT3RFNDVMVHVJTUE0QzFrcEtMRERxTV9jN3FkZVlPZG54OGJfeU95dHItSHVKWVlWdW1lOEw5bXd5cEpubHdNN2NXR2pBZm1ocTZEaE9v?oc=5) / [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFWllJa3pwRVJvd2xKMTF3N2pocFhrLXNKRjJSbVFQWElCcGdmeS1BSXFVcXRlOWdTWXhFc3VVRjg2VDZwX1l3d0I0T1F5MEFXV2hjZ3RSZjNvUQ?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 2027년 금리 경로 가늠할 FOMC 의사록\n> 키워드: FOMC 의사록 주목\n\n**📌 무슨 일이 있었나**\n- 연말 증시가 관망세에 접어든 가운데 미국 연준의 FOMC 의사록 공개가 시장의 최대 변수로 부상했다.\n- 뉴욕증시는 산타 랠리의 안착 여부를 시험받고 있으며, 의사록에 담긴 금리 경로와 AI 칩 법안 향방에 주목하고 있다.\n- 코스피는 5,200선을 회복했으나 연말 배당락과 미 금리 불확실성으로 인해 변동성이 커질 전망이다.\n- 시장 참여자들은 이번 의사록을 통해 2027년까지 이어질 연준의 통화정책 기조와 인플레이션 판단을 확인하려 한다.\n\n**💬 핵심 Q&A**\n- **Q. 이번 FOMC 의사록에서 시장이 가장 주목하는 2027년 통화정책의 핵심 쟁점은 무엇인가?**\n  A. 금리 인하 사이클이 언제 종료될지, 그리고 최종 금리 수준이 어디에서 형성될지에 대한 연준 위원들의 견해 차이를 확인하는 것이다. 특히 인플레이션 둔화 속도에 대한 연준의 확신 정도에 따라 내년도 금리 인하 횟수가 조정될 수 있다.\n- **Q. 산타 랠리가 지속되기 위해 FOMC 의사록이 충족해야 할 조건은 무엇인가?**\n  A. 연준이 추가 금리 인상 가능성을 완전히 배제하고, 경제 연착륙에 대한 긍정적인 전망을 유지해야 한다. 만약 의사록에서 매파적(통화 긴축 선호) 발언이 예상보다 강하게 나타날 경우 연말 랠리는 중단되고 조정 국면에 진입할 수 있다.\n- **Q. 연말 배당락 시점과 FOMC 의사록 공개가 맞물리며 국내 증시에 미칠 영향은 무엇인가?**\n  A. 배당락으로 인한 지수 하락 압력과 미 연준의 불확실성이 겹치면서 투자자들의 관망 심리가 극대화될 수 있다. 이는 거래량 감소로 이어져 작은 수급 변화에도 지수가 크게 출렁이는 변동성 장세를 유발할 가능성이 크다.\n\n**👀 앞으로 볼 포인트**\n- FOMC 의사록 내 금리 인하 중단 가능성 언급 여부\n- 미국 대중 AI 칩 규제 법안의 구체적 내용 및 통과 시점\n- 연말 배당락 이후 국내 증시의 기관 및 외국인 수급 변화\n\n<sub>참고: [브릿지경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tQ2U5a2o0UGNQTndJekR0cElXMHBOdWxLOUFkcXNuNWk3WDBnRkEwOXNZMEMzTWg2cC0yNFZzbXZvUWZWVkdnTko4N01UX3lXRWtKUzhFa2w3UQ?oc=5) / [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDbEZ0S0hDWTAtcmVqbS1hMWE0U0ZUOVAtd21aZS1KdkZEeUx5bi1VSkgwci12TVd1aV9kSGdZNndIRmdwMXc3RjRxNVBjWS1uR0N5SkhVSXdQVlQ3N0lIRNIBeEFVX3lxTFBRNVNELVM4QWxSSnZTdTFTQm5kbk1nRHJKaG9TVTlad0RUZGJPXzh0Ti1hX3dfamoyNUtyS3YwdnpYQWdOVm5OUjJlckRkS2w5elh6WXlQb2dMUHJfUm5NRmdReHVfRlNZSHBkeEVRMjFuSGZxVzNEWQ?oc=5) / [공감신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXdjhhQlpPeW93aE02NEtLNGJzazQzSUt6TEQ1UjFwZUpCdkd5TXUzZUtSVUpLa3JCeDhpQ3J0LWhyMEQwc25nbjVxTDFVdnc3bEwwXzl3ZGNkQThhWVVEcDlxTlVQa042?oc=5)</sub>\n\n---\n\n### 2. 서학개미 하반기 27조 순매수 '역대 최대'\n> 키워드: 서학개미 순매수 폭증\n\n**📌 무슨 일이 있었나**\n- 국내 투자자들이 하반기에만 미국 주식을 약 27조 원 순매수하며 역대 최대 기록을 경신했다.\n- 2026년 한 해 동안 서학개미의 전체 순매수 규모는 300억 달러에 달하며 미국 시장 쏠림 현상이 심화되었다.\n- 앤트로픽 등 AI 관련 기업의 주가 급등에 힘입어 한 주간에만 3,000억 원 이상의 자금이 유입되기도 했다.\n- 정부가 국내 증시 유턴을 위해 각종 혜택을 제공했음에도 불구하고 서학개미의 복귀율은 37% 급감하며 실효성을 거두지 못했다.\n\n**💬 핵심 Q&A**\n- **Q. 국내 증시 복귀 혜택에도 불구하고 서학개미의 미국 주식 매수세가 역대 최대를 기록한 이유는 무엇인가?**\n  A. 국내 증시의 낮은 수익률과 지배구조 불확실성에 실망한 투자자들이 성장성이 검증된 미국 빅테크 기업으로 자금을 옮기고 있기 때문이다. 파격적인 혜택보다 근본적인 시장의 상승 모멘텀 부재가 서학개미의 이탈을 가속화하고 있다.\n- **Q. 앤트로픽 등 특정 AI 기업의 급등이 서학개미의 투자 포트폴리오에 미친 영향은 무엇인가?**\n  A. 기존 대형주 중심에서 비상장 및 신규 상장 AI 관련주로 투자 외연이 확장되는 계기가 되었다. 이는 고위험 고수익을 추구하는 서학개미의 성향이 강해졌음을 의미하며, 특정 테마에 대한 집중도가 높아져 변동성 리스크도 함께 커졌다.\n- **Q. 서학개미의 순매수 폭증이 원·달러 환율과 국내 금융 시장 유동성에 미치는 파급 효과는 무엇인가?**\n  A. 해외 주식 매수를 위한 환전 수요가 지속되면서 원·달러 환율에 하방 압력을 가하고 원화 가치 약세를 부추기는 요인이 된다. 또한 국내 증시에서 빠져나간 자금이 미국 시장에 묶이면서 국내 금융 시장의 유동성 고갈과 거래 침체를 심화시킨다.\n\n**👀 앞으로 볼 포인트**\n- 미국 기술주 실적 발표에 따른 서학개미의 수익률 변동\n- 원·달러 환율 상승이 해외 주식 투자 심리에 미치는 영향\n- 국내 증시 밸류업 정책의 추가 인센티브 발표 여부\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RXzB3dkM3SE84YzhFVWlTbGdqanNPUVYtUWRSQjBZNnlRRHZoUENvdDRTdkd5RlN0cUhWUWFfZy1PZTJfelBXdnREM0FKZmpjRHJhM2owN1VMMmvSAWBBVV95cUxQclMyWHl6R09lUUxtb1F5RW1ILWVkTnViNjlxTTJVRlhCNTJUUk5tVXhpT2pVbVNyV2FuUDNfdE1DUnI2bTYtUDFrMUh2Xy1qcExQSnd4eGhsZDFHTzZPSFg?oc=5) / [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxOaVlpNHlPWm9KTE5lbW1tdGN5SUY2Wmczal9fVFBGTGRiWnk3VW01NUNhb1kzOHItUjNDVEpOeFlwaGpXU3NoUi1xc2I0ZzVqN1ZCRjBNQm4wNEVLdktaZ1lXMmIzbDk3LUNtZVZfOGxqNXpZc2dpS1FqTktmTVNXRw?oc=5) / [매일경제 마켓](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KNzAxLU9wYlEzbC1Vck5SNHEwb3ZiS1JEai03LXF0czBnYS0xcHJMaWV4U3R1ckNiTEVmX1RQRjA3TmVfa1V3bWdtMWczdEJYOUE?oc=5)</sub>\n\n---\n\n### 3. 뉴욕증시 산타랠리 안착 시험대 진입\n> 키워드: 뉴욕증시 산타랠리 시동\n\n**📌 무슨 일이 있었나**\n- 뉴욕증시가 아마존, 스페이스X, 비자 등 주요 종목을 중심으로 산타 랠리에 시동을 걸었다.\n- 연말 랠리의 지속 여부는 이번 주 공개될 FOMC 의사록 내용과 대중 AI 칩 규제 법안의 향방에 달려 있다.\n- 미국 증시는 크리스마스 휴장 이후 거래를 재개하며 연말 안갯속 장세 속에서도 상승 모멘텀을 탐색 중이다.\n- 주요 기술주들의 주가 추이가 뉴욕증시 전체의 방향성을 결정짓는 핵심 지표로 작용하고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 이번 산타 랠리에서 아마존과 스페이스X가 주도주로 부각되는 구체적인 이유는 무엇인가?**\n  A. 아마존은 연말 쇼핑 시즌의 강력한 소비 지표를 바탕으로 실적 기대감이 높고, 스페이스X는 우주 산업의 상업적 성과가 가시화되며 투자 심리를 자극하고 있다. 이들 기업은 단순한 기술주를 넘어 실질적인 매출 성장세를 증명하며 시장의 신뢰를 얻고 있다.\n- **Q. 대중 AI 칩 규제 법안이 뉴욕증시의 연말 랠리를 중단시킬 변수가 될 수 있는가?**\n  A. 규제 수위가 예상보다 높을 경우 엔비디아를 포함한 AI 칩 밸류체인 전반의 수익성 악화 우려를 낳아 기술주 투매를 유발할 수 있다. 이는 산타 랠리의 핵심 동력인 AI 산업에 대한 낙관론을 꺾어 시장 전체의 하락 압력으로 작용할 가능성이 있다.\n- **Q. 연준 의사록 공개 이후 뉴욕증시의 유동성이 기술주에서 가치주로 이동할 가능성이 있는가?**\n  A. 의사록에서 고금리 유지 기간이 길어질 것이라는 신호가 나올 경우 밸류에이션 부담이 큰 기술주보다는 비자 등 안정적인 현금 흐름을 가진 가치주로 자금이 이동할 수 있다. 반면 완화적인 기조가 확인된다면 기술주 중심의 랠리가 더욱 탄력을 받을 전망이다.\n\n**👀 앞으로 볼 포인트**\n- 아마존 및 스페이스X의 연말 실적 전망과 주가 반응\n- 미 연준 의사록 공개 이후 국채 금리 변동 추이\n- 대중 AI 칩 규제 법안이 엔비디아 등 반도체주에 미칠 영향\n\n<sub>참고: [더페어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5zVFFqS0RnYTRqMDZDMWk3MlVuM3BGRkxPYk50TC16cXZlNU9IR0E0Y0FEUEZXc2FUdVZlOVVDMTNLTzRUTjVwUU41Q2dhd2VyQTZfNjR5M2d2RWpoZW55YXhQUHVacUVFQWNrdTZ4amrSAXRBVV95cUxORm54dWVhQy0yWVV2ajBjREVPZHlCcGRjb3doVnRPYkVaakdsLW9BQVFaajh1QXRvX2JRUXVXWGhqQVFNdDFUMGVGOE5ILW1LSHJEU1R4Zmk4TDg5T1dJc2RYaDVKYWgyRzNTNGxtdWhkRUUwSQ?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9jSFpaVWw3UXR0LXBCM3ZqajJpaExSOXVjTlczSmFJbEFrTWhWNmV5TWp6cEdhTURSRDhPb1VGNmNsS2VENjNhazlwSEY0SXZkaVpSTmdmaFFaZXZ4X2EwYjJHVnVEVDBORl82eXV2aXE?oc=5) / [베타뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtZVZPZUF0T3FRa1BGbnMwYzhzWl9tZkVCT3RBMXV1OWxRUldUeGtDckFOQnBpUE1zMDBYWmFvb3c0QWFlSEhoQ1hyRFFmUjgxTGpvM3locERPOWRVSGtXT1ZkYW4?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
+    "newsletter_md": "# ⚡ ZIPPY | AI 경제 데일리 브리핑\n_2026-12-27 이슈 · 발행 2026-12-27_\n\n🇰🇷 **국내 경제:** `기업 개인정보 해킹 피해` · `서울 아파트값 하락세 확대` · `고물가에 연말 소비 위축`\n🌐 **해외 경제:** `월가 하이퍼스케일러 주목` · `연준 추가 긴축 우려` · `미중 반도체 수출통제 갈등`\n\n## 🇰🇷 국내 경제 핵심 이슈\n\n---\n\n### 1. 협력사·보안업체 뚫리며 잇단 연쇄 유출\n> 키워드: 기업 개인정보 해킹 피해\n\n**📌 무슨 일이 있었나**\n- 오리온은 협력사 소통 시스템 등이 해킹되어 약 2,440건의 개인정보가 유출되는 피해를 입었다.\n- 토스는 미국 보안업체의 해킹 여파로 임직원 정보가 2차 유출되는 사고를 겪었다.\n- 삼성전자는 반도체 협력사가 해킹 공격을 받으면서 개인정보 1,625건이 유출되는 2차 피해에 노출됐다.\n- 네이버클라우드 해킹 사건으로 인해 200여 곳에 달하는 공공기관이 연쇄적인 직간접 영향권에 들어갔다.\n\n**💬 핵심 Q&A**\n- **Q. 협력사와 외주 보안업체를 통한 2차 개인정보 유출이 반복되는 원인은 무엇인가?**\n  A. 주요 대기업 및 IT 서비스 기업의 직접적인 시스템 보안 강화로 인해 공격자들이 상대적으로 보안이 취약한 1·2차 협력사 및 외주 솔루션 공급망을 우회 공격 경로로 활용하기 때문이다.\n- **Q. 클라우드 서비스 및 플랫폼 해킹이 공공기관과 민간 기업에 미치는 파급 경로는 어떻게 작동하는가?**\n  A. 단일 클라우드 인프라나 통합 소통 시스템이 침해될 경우 해당 인프라를 공유하는 수백 개 공공기관 및 제휴사로 침해 여파가 연쇄 확산하는 구조적 위험이 발생한다.\n- **Q. 연이은 데이터 유출 피해에 대해 기업들이 실질적으로 마련해야 할 대응 분기점은 무엇인가?**\n  A. 자체 보안망 구축에 그치지 않고 협력사 전반의 개인정보 영향평가 강화 및 공급망 전반을 아우르는 제로 트러스트 보안 체계 수립 여부가 핵심 분기점이 된다.\n\n**👀 앞으로 볼 포인트**\n- 협력사 보안 점검 및 2차 유출 방지책 마련\n- 네이버클라우드 영향 공공기관 피해 범위 파악\n\n<sub>참고: [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE85bWhxMFNOZkhjaVFJWDYtMFBCMFdpVno1VnBmWFdMYVZsVnlJenRHWElsajhOanJmdDA3bmZiMXFuazM2RXlqVFIxZzM0RTNJRFM1SWRFM2huamM?oc=5) / [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTFAzY2RpbnUyRUZzV3NuZW1FUlZJVGlKNnRzTTJuS29CamlDcHVvRWtieVozZ2FDOWdfdk8xOU5RcDlMcTZGOGQ3ajFwN1hwSVNLQ1F4RUNWak9oTVh0U3RkMmljbFVQSW9yOU9yeHlLQmzSAXRBVV95cUxPQ1pKdHNIV2djZ2FEYTlxYlc5N2FkMjBsMG1Ldnp6V2Zpb3BFMmVjcVYzSEJkUGNBdVo0dDFmVTNBYndCMVB5MERfZUNObmpyNVRsbzFkRlhZZkw2YTd1QzJaNHZ3M0MzWVRzWFJwbUdxSmxHZw?oc=5) / [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5)</sub>\n\n---\n\n### 2. 서울 아파트값 3년8개월 만 최대 낙폭\n> 키워드: 서울 아파트값 하락세 확대\n\n**📌 무슨 일이 있었나**\n- 서울 아파트 매매가격 상승폭이 4개월 연속 축소되었으며 집값 추가 하락 전망 비중이 크게 확대되었다.\n- 강남구와 송파구 등 주요 핵심 지역 아파트값이 4개월째 하락하며 낙폭을 계속해서 넓혀가고 있다.\n- 강남 및 한강변 벨트에 이어 영등포구와 양천구까지 하락세가 퍼져 서울 25개 자치구 중 12개 구가 마이너스 변동률을 기록했다.\n- 서울 아파트 매매가격 변동률이 3년 8개월 만에 가장 큰 하락 폭을 나타내며 하락 국면 전환이 뚜렷해졌다.\n\n**💬 핵심 Q&A**\n- **Q. 강남과 송파 등 핵심 상급지의 아파트값 낙폭이 상대적으로 가파르게 확대되는 이유는 무엇인가?**\n  A. 그동안 집값 상승을 주도했던 상급지일수록 단기 급등에 따른 가격 부담감이 높은 상황에서 고금리와 대출 규제 강화가 이격세를 줄이는 주원인으로 작용했기 때문이다.\n- **Q. 한강벨트에 이어 영등포와 양천 등 외곽·중저가 지역으로 하락세가 전이되는 구조는 어떻게 형성되는가?**\n  A. 상급지의 거래 절벽과 매물 적체가 하위 지역의 매수 심리를 위축시키며 서울 전역 12개 구 이상으로 하락 변동률이 도미노처럼 확산되는 양상을 보인다.\n- **Q. 서울 아파트값 하락세가 장기 침체로 이어질지 전환될지 가르는 주요 판가름 요소는 무엇인가?**\n  A. 매수자들의 집값 하락 전망 수치와 금리 향방, 매물 소진 속도 및 주요 재건축 추진 단지의 실거래가 방어 여부가 핵심 분기점으로 작용한다.\n\n**👀 앞으로 볼 포인트**\n- 서울 25개 구 전체의 아파트값 마이너스 확산 여부\n- 강남·송파 등 상급지 낙폭 확대 추이\n\n<sub>참고: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pQ3ZQTG1CUTVGQ0VVMm1XUlBQaHNnaE9FQ2RFT3NQUy1LT3V1SS1JMnpKMl94SUp2T1JGVWYyQUVZUWJiME0zQ2ZLQjN1a2Fkbk1hcnFyeEhTVUXSAWBBVV95cUxNckZWV0RiMGNibGVKaTJheFZkUW1qSkJZSVFHdlVDYXUxdE10NEoxcUYtd1lTVnp1TktVak5XazMtTnkwQTZWZWtNdGFvSlFZWVBPekxuWjJtZzhteTdzcGU?oc=5) / [조선일보](https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUxvaWxWcGFoNDQzaGhhYTc2aVpPN0NyVnRDeHVZN1duNm9VVXJ5SkF4YzlOcWthVnlvbXc0OTJmU2xZT1pSWjdzbkcySVZOalNPLXM3OVY1MXFsMVJ4cHBiNTQwNFFocVpUVWFhOENUOGQwYS03TERtN0J6WXdvYWlnWQ?oc=5) / [주간조선](https://news.google.com/rss/articles/CBMia0FVX3lxTE1VcGFPenhXV3pUbkhoN1h3Q1l6Zkk0Z1VqWXBDXzdzWDZjaWlmc2pWdHlXamRSQUtOd2thT2FveUF6TmRaNWQ1YUFMbXJxVnB4RmFnSGNZaUVMNUlDWGRxS05iQVMxdmRFWW9v?oc=5)</sub>\n\n---\n\n### 3. 고물가·고금리에 사라진 연말 대목 특수\n> 키워드: 고물가에 연말 소비 위축\n\n**📌 무슨 일이 있었나**\n- 고물가와 고금리 기조가 장기화되면서 12월 숙박 및 음식점 업종의 신용카드 이용 금액이 급감했다.\n- 대구 지역 붕어빵 가격이 1개에 1천 원까지 치솟는 등 대표적 겨울 간식 물가마저 상승해 소비 심리를 압박했다.\n- 소비 위축 속에서 연말 증시는 S&P500이 7,430선을 회복하는 등 연준 의사록과 랠리 재개 여부에 주목하고 있다.\n- 국내 증시 또한 연말 반등 여부를 모색하는 가운데 트럼프 대통령의 정책 거부권 행사와 FOMC 의사록 발표를 주요 변수로 안고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 고물가와 고금리가 연말 특수 소멸과 숙박·음식 카드이용액 급감으로 이어진 메커니즘은 무엇인가?**\n  A. 필수 생계비 부담이 커진 가계가 외식과 숙박 등 비필수 가처분 소득 지출을 가장 먼저 축소하면서 연말 대목 소비가 직접적인 타격을 입었기 때문이다.\n- **Q. 체감 물가 상승이 자영업자와 지역 실물 경제 밸류체인에 미치는 파급 효과는 어떠한가?**\n  A. 겨울철 대표 저가 간식 가격까지 급등하면서 소비자의 구매 횟수가 감소하고, 이는 자영업자의 매출 감소와 연쇄적인 연말 고용 위축으로 이어진다.\n- **Q. 실물 소비 위축 상황에서도 연말 코스피 및 글로벌 증시 반등이 가시화될 수 있는 분기점은 무엇인가?**\n  A. 연준의 FOMC 의사록에서 확인될 금리 정책 기조와 트럼프 정책 변수로 인한 불확실성 해소 여부가 증시 랠리를 가르는 기준이 된다.\n\n**👀 앞으로 볼 포인트**\n- 12월 연말 숙박·음식점 카드이용액 최종 집계\n- 미국 FOMC 의사록 공개에 따른 증시 랠리 지속성\n\n<sub>참고: [연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tRXZ5Z29qTFFfUWNHNDJuZ3NEUmNrU18wTGhPTTc5dTNIMElWWmozbS1qOEtLWXZVVFdSbGplaHgwTk1qX19DcEJrcnNNMDBNc1F0TVRZMmlBdmJKNVA2MDNKMGtUN1FvOFd4YlUzeEU?oc=5) / [영남일보](https://news.google.com/rss/articles/CBMia0FVX3lxTFBOeXdxZERIdWlMeGhjdjFiTlNUVHAzSy1jVlY4SWptSlJEUEs3ak8zWHcxMnRkeC15OEhuZE5HTGs2MmZ3X2NmNGZ1anB5RE04Z2NWYTkyTi1qUzdSZ2JUOFQ2LWZLa24yRzU0?oc=5) / [돼지와사람](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUTC1ZZ2pkZkJIa2RJU0M0YUFHMzhsa1V0UHhBa08wdExtajNyUUN3UzVnSUJSQkR4OGllUjFwR3hQMVpoYVRQV0xJUVdPMnJLN1ltVHlOU3V3YU1Ma0dlaEtn?oc=5)</sub>\n\n\n## 🌐 해외·글로벌 경제 핵심 이슈\n\n---\n\n### 1. 월가 M7 대신 AI 하이퍼스케일러 주목\n> 키워드: 월가 하이퍼스케일러 주목\n\n**📌 무슨 일이 있었나**\n- 월가 투자은행들이 내년 증시를 이끌 핵심 주도주로 아마존, 마이크로소프트, 알파벳 등 'AI 하이퍼스케일러'를 꼽았다.\n- 기존 '매그니피센트 7(M7)' 구도에서 벗어나 대규모 AI 인프라를 자체 구축하고 서비스하는 초대형 기술주로 시장 중심이 이동하고 있다.\n- 월가는 내년 AI 하이퍼스케일러 기업들의 총 투자 규모가 1,877조 원에 달할 것으로 전망했다.\n- 고점 대비 최대 34% 하락했던 주요 하이퍼스케일러 종목들이 독보적인 인프라 경쟁력을 바탕으로 재평가받고 있다.\n\n**💬 핵심 Q&A**\n- **Q. 월가가 기존 M7 패러다임을 버리고 'AI 하이퍼스케일러'에 다시 주목하는 이유는 무엇인가?**\n  A. 단순한 AI 기술 보유를 넘어 초대형 데이터센터와 자본력을 갖추고 실제 수익화 모델을 창출할 수 있는 주체는 자본지출 1,877조 원을 감당하는 하이퍼스케일러로 한정되기 때문이다.\n- **Q. 1,877조 원에 달하는 대규모 AI 투자가 글로벌 IT 밸류체인에 미치는 파급 경로는 무엇인가?**\n  A. 하이퍼스케일러의 캡엑스 확대는 서버, 고성능 반도체, 데이터센터 전력 인프라 공급 업체들의 주문 증가로 이어지며 밸류체인 전반의 실적을 견인한다.\n- **Q. 고점 대비 34% 하락했던 이들 기술주가 지속 가능한 재반등을 이뤄낼 분기점은 어디에 있는가?**\n  A. 대규모 투자가 단순 비용으로 소모되지 않고 실제 클라우드 및 AI 서비스 매출 성장률로 입증되는 시점이 지속적 주가 상승의 판가름 기준이 된다.\n\n**👀 앞으로 볼 포인트**\n- 하이퍼스케일러 3사의 내년 AI 캡엑스 집행 실적\n- M7 대비 하이퍼스케일러 주가 수익률 격차 변화\n\n<sub>참고: [글로벌이코노믹](https://news.google.com/rss/articles/CBMihAFBVV95cUxOWlFnazBjbVZ2TjVKc1N4Wm5tZEdZdWlZSHpPS1NCNlM4RnRleWQ0OVlMS2k5bUpnSTFJZU9Ba2stNkF0emVodC0zWng5bGs5ZFhBTlFFM1h1NWZJVHR5Y3ExUC02cVZPcWR1d2ZqNEM4U045QVduMmh4SzlsUXRjZWZBeHE?oc=5) / [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WTzlpWC1rLUlpYkdUS1RTQUJJNFZqM0d1NnRNaFdkTDU5NGJnXzBaYjhYTUhwVTBaOHlNSUU3bDZ5NUI2LUtSSC1OYjVCQ2lneVZxVEI5U2hpdGPSAWBBVV95cUxPcnRvaGNjaWFEYlNRLWszb0tSNG5fV1ZKOF81TFdJc0h3WkNsQkpTc1NzNVAxU2RaNGY0NnlkZ0F1ajlDSDVzNGV0YTRPT3ozVE13OFc5ZmJnQl9zY18yWXA?oc=5) / [전남일보|진일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE1nOVZUYTFRODRkaW96Qmx2MXM5NU5WcTdwY0ZrTGo0eFY5RVRPZ2Q4RzMwQ2NFU1JZSTUzeUNUcGtpaGp0YV9pUzlCODdPb0FRbWNmYzdBc0Q4NzFId3ZOWUtDSFRST0NvOUtoZ19jNA?oc=5)</sub>\n\n---\n\n### 2. 미 근원물가에 연준 추가 긴축 우려 재발\n> 키워드: 연준 추가 긴축 우려\n\n**📌 무슨 일이 있었나**\n- 미국 경제의 견조한 성장세 속에서도 근원물가 상승세가 이어지면서 미국 연방준비제도의 추가 긴축 가능성에 시장이 집중하고 있다.\n- 코스피 시장은 미 연준의 긴축 우려와 반도체 업황의 피크아웃 경계감이 겹치며 1월 효과 기대감이 위축되고 있다.\n- 뉴욕증시에서 다우존스 지수는 0.86% 상승하며 50,539.15를 기록했으나 반도체주는 대중 수출 통제 우려로 약세를 보였다.\n- 새해 증시 향방은 산타 랠리 뒷심과 함께 미 연준의 금리 행보 및 반도체 칩 법안 타결 여부에 좌우될 것으로 보인다.\n\n**💬 핵심 Q&A**\n- **Q. 미국 경제 성장 속에서 근원물가가 하락하지 않고 상승세를 유지하는 역설적 원인은 무엇인가?**\n  A. 탄탄한 고용시장과 소비 수요가 밑바탕이 되면서 서비스 물가와 주거비 등 핵심 근원물가 항목의 하강 속도가 지연되고 있기 때문이다.\n- **Q. 연준의 추가 긴축 우려가 국내 코스피 시장과 반도체 업종 포지션에 미치는 파급 경로는 어떠한가?**\n  A. 고금리 장기화 우려로 외국인 투자자의 자금 이탈 위험이 커지는 동시에 반도체 피크아웃 우려와 맞물려 국내 증시 상단을 제한하게 된다.\n- **Q. 뉴욕증시 다우지수가 50,539선을 넘긴 상황에서 시장 불확실성을 해소할 핵심 분기점은 무엇인가?**\n  A. 미 연준의 통화정책 전환 여부와 칩 법안 등 정부 정책 타결 지표가 확인되어야 통화 긴축 경계감이 실질적으로 완화될 수 있다.\n\n**👀 앞으로 볼 포인트**\n- 미국 근원물가지수 세부 발표 지표\n- 연준 위원들의 추가 금리 인상 발언 및 FOMC 행보\n\n<sub>참고: [한국정경신문](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtX2pwdEFuYkliOGk5M1hMX2FVSlVYY3BvWngyVFhrdXl0VmR5ancyRmMwU1J5LTA2T0I3RWJuTjk4WjFibFhQaV9NS3pHSHRrdFE?oc=5) / [데일리바이트](https://news.google.com/rss/articles/CBMimAFBVV95cUxQLXNySktKYkJCRlQ5SzlBR0pSRzN3YU1wTDNSdjNaUFhtYzJjTEtBemdqQlNVdHBDUERJSmx3cHRmcV9sY0EzYkNuNjdXY1VxVHZZQkV0cG5TenFtTVNUbmJ0OW1HOEpfRFF2aDUzY0RWVXAyOExNNVpXMUxKQU91elpJT0ZaLTZxdlJmRkdZelM3MURiaTlocw?oc=5) / [MBC 뉴스](https://news.google.com/rss/articles/CBMidkFVX3lxTFBfbms4SHZRYm5tWU5JY2JPN0RTbUVxZGhERFhRT1pPVnZVaHpQNHY4YVFRQTRPdnZYUWxuQkpDcjZ1N2YzR29xcjV2RmxPTlY2Y2c2NUZTeFgydjlrdU9wZnA2NmhRWjJXaVJwdzBORVg1SFV4VnfSAXZBVV95cUxOTTVteTBUZG0zaGZqTUlaZF9hVlZpa3p4QlFvMEhrMUg4T3NnSFRFT3hMMnkxSUdnZFg0eks4NDhISUVoU2kxNGtNTDdzUTdoVkdnSGhLbWVnWmxRaE5weXc0Q1p5VVJPWjhxWTloazZsblh2Tkt3?oc=5)</sub>\n\n---\n\n### 3. 트럼프 수출통제 서명에 반도체 매도세\n> 키워드: 미중 반도체 수출통제 갈등\n\n**📌 무슨 일이 있었나**\n- 트럼프 미국 대통령의 반도체 수출통제법 서명이 임박하면서 글로벌 반도체 패권 갈등에 대한 긴장감이 고조되고 있다.\n- 원화 환율은 연말 수급과 함께 미 연준의 긴축 행보 및 미중 반도체 갈등이라는 거시적 변수에 갇혀 변동성을 키우고 있다.\n- SK하이닉스는 반도체 업계 최초로 HBM4E 8단 제품의 양산을 시작하며 기술적 격차 확보에 나섰다.\n- 코스피 시장에서 외국인 지분 보유 비중이 8개월 만에 최저 수준으로 떨어졌으며 특히 반도체 종목에 매도세가 집중되었다.\n\n**💬 핵심 Q&A**\n- **Q. 트럼프 정부의 반도체 수출통제법 서명 추진이 글로벌 반도체 공급망과 증시에 미치는 직격탄은 무엇인가?**\n  A. 대중국 수출 규제 강도가 높아짐에 따라 주요 반도체 기업들의 중국향 매출 감소 우려가 심화되고, 외국인 투자자들의 매도세 확산으로 이어지기 때문이다.\n- **Q. SK하이닉스의 세계 최초 HBM4E 8단 양산 발표에도 불구하고 반도체주 전반이 약세를 보이는 원인은 무엇인가?**\n  A. 차세대 기술 선점이라는 기업 호재보다 미중 수출 통제 법안과 외국인 비중 8개월 만에 최저치 탈출 실패 등 대외 악재가 크게 작용하고 있기 때문이다.\n- **Q. 미중 반도체 갈등 상황에서 원화 환율과 국내 반도체 산업의 반등 분기점은 무엇인가?**\n  A. 미국의 규제 구체화 범위 발표 이후 대중 수출 피해 규모 산출 및 국내 기업들의 고성능 메모리 대체 공급처 확보 여부가 분기점이 된다.\n\n**👀 앞으로 볼 포인트**\n- 트럼프 대통령의 반도체 수출통제법 최종 서명 여부\n- 외국인 투자자의 국내 반도체주 순매도세 지속 여부\n\n<sub>참고: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBseEdzUm9oU3lWTmdTdXpTRF9iYVpzVGVwemxZY2F0VGp1U3lYY0tNQm1jOGRmQUdiYUhUSENYTWlld0dXRGdSQzFaTkpzd21kcWg5Z2RR?oc=5) / [서울파이낸스](https://news.google.com/rss/articles/CBMiakFVX3lxTE96MURLVmlCaWp1YjI2MVJkekROMFZva0tfVTdsSE11M1paM0hmUGYxcEV6dnFyRG8xLXEtRUVxTnlOMXhZdnFnZjZWbGxIR21MWS1yMFQ5eXZ4cTZMbGxacU5FcGNqd1RCMUE?oc=5) / [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tcERDR2Ytc1Z5Nm9GeWEyeWFfWXh3azFKNldtNlgtbXlfLVRIM2c5WlE2Wmt5ZTM3dTJiWW9mWHdqdnlWbkt1NzhMVnNmdERQSGFJUw?oc=5)</sub>\n\n---\n_본 뉴스레터는 AI가 공개 뉴스 보도를 바탕으로 작성했으며 특정 자산에 대한 투자 권유가 아닙니다._",
     "generation_mode": "gemini"
   }
 }
